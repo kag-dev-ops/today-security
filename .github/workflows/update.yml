@@ -1,0 +1,53 @@
+name: 수집과 배포
+
+on:
+  schedule:
+    # UTC 기준. 한국 시간 00:50, 07:50, 16:50 → 01시, 08시, 17시 전에 올라오도록
+    - cron: '50 15,22,7 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['web/**', 'collector/**', '.github/workflows/update.yml']
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+
+      - name: 새 소식 수집
+        if: github.event_name != 'push'
+        run: python3 collector/collect.py
+
+      - name: 수집 결과 저장
+        if: github.event_name != 'push'
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add collector/store.json web/data.js
+          git diff --cached --quiet && exit 0
+          git commit -m '소식 갱신'
+          git pull --rebase
+          git push
+
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: web
+      - id: deploy
+        uses: actions/deploy-pages@v5
