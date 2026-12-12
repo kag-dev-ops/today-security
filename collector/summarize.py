@@ -73,6 +73,15 @@ def detach(store, article):
     article.pop('kind', None)
 
 
+def set_titles(store, incident, korean):
+    """영어 기사만 있는 사건은 원래 영어 제목을 두고, 한글 해석을 title_ko 에 넣는다."""
+    linked = sorted((store['articles'][u] for u in incident['urls'] if u in store['articles']), key=lambda a: a['date'])
+    if all(a['lang'] == 'en' for a in linked):
+        incident.update(title=linked[0]['title'], title_ko=korean)
+    else:
+        incident.update(title=korean, title_ko='')
+
+
 def merge(store, groups):
     by_id = {article_id(u): a for u, a in store['articles'].items() if a['source'] != '보호나라'}
     for group in groups:
@@ -98,7 +107,9 @@ def merge(store, groups):
                 collect.add_to_incident(store, article, {'id': key, **fields})
                 key = article['inc']
                 # 규칙이 먼저 만든 사건에 붙는 경우에도 AI 가 쓴 내용으로 바꾼다
-                store['incidents'][key].update({k: v for k, v in fields.items() if v})
+                incident = store['incidents'][key]
+                incident.update({k: v for k, v in fields.items() if v})
+                set_titles(store, incident, fields['title'])
             else:
                 # 같은 패치를 다룬 글은 첫 건만 패치 목록에 올린다
                 article.update(kind=group['kind'] if n == 0 else 'other',

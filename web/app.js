@@ -17,9 +17,10 @@
   // 외부에서 온 주소는 http(s) 만 링크로 만든다
   const link = (url, label) => /^https?:\/\//.test(url) ? `<a class="link" href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(label)} ↗</a>` : '';
   const sources = x => `<div class="meta">${x.links.map(l => link(l.url, l.source)).join('')}</div>`;
+  const ko = x => x.title_ko ? `<div class="ko">${esc(x.title_ko)}</div>` : '';
   const item = x => `<article class="item">
     <div class="meta"><span class="tag">${x.type}</span><b>${esc(x.org)}</b><span>${x.date} 첫 보도</span><span>관련 보도 ${x.articles}건</span></div>
-    <h3>${esc(x.title)}</h3>${x.summary ? `<p>${esc(x.summary)}</p>` : ''}${sources(x)}</article>`;
+    <h3>${esc(x.title)}</h3>${ko(x)}${x.summary ? `<p>${esc(x.summary)}</p>` : ''}${sources(x)}</article>`;
 
   // 일별 새 사건 (최근 30일)
   function dailyChart(rows) {
@@ -48,12 +49,12 @@
     const max = Math.max(1, counts[0][1]);
     const top = rows.filter(x => ago(x.date) < 3).sort((a, b) => b.articles - a.articles).slice(0, 3);
     const q = state.q.trim().toLowerCase();
-    const found = rows.filter(x => (!state.type || x.type === state.type) && (!q || (x.title + x.org + x.summary + x.type).toLowerCase().includes(q)));
+    const found = rows.filter(x => (!state.type || x.type === state.type) && (!q || (x.title + (x.title_ko || '') + x.org + x.summary + x.type).toLowerCase().includes(q)));
 
     return `<div class="row" style="margin-top:0"><div><h1>해킹·유출 사건 현황</h1><div class="meta">${updated || today} 갱신 · ${since || today} 수집 시작</div></div>${regionSeg()}</div>
     <section class="top" aria-label="주요 사건">${top.map(x => `<article class="feature">
       <div class="meta"><span class="tag hot">주요 사건</span><span>${when(x.date)}</span><span>보도 ${x.articles}건</span></div>
-      <h3>${esc(x.title)}</h3><div class="meta">${x.type}</div><div class="scale">${esc(x.scale)}</div>${sources(x)}</article>`).join('')}</section>
+      <h3>${esc(x.title)}</h3>${ko(x)}<div class="meta">${x.type}</div><div class="scale">${esc(x.scale)}</div>${sources(x)}</article>`).join('')}</section>
     <div class="row"><h2>요약</h2></div>
     <section class="stats">
       <div class="card"><span>최근 7일 새 사건</span><b>${week.length.toLocaleString()}</b></div>
@@ -90,7 +91,7 @@
       const rows = weeks[start], end = new Date(Date.parse(start) + 6 * 864e5).toISOString().slice(0, 10);
       const top = [...rows].sort((a, b) => b.articles - a.articles).slice(0, 5);
       return `<details ${i === 0 ? 'open' : ''}><summary>${start} ~ ${end}<span>국내 ${rows.filter(x => x.region === 'kr').length} · 해외 ${rows.filter(x => x.region !== 'kr').length}</span></summary>
-      <ol>${top.map(x => `<li><b>${esc(x.title)}</b> ${x.links[0] ? link(x.links[0].url, '원문') : ''} <span class="meta" style="display:inline">${x.type} · 보도 ${x.articles}건</span></li>`).join('')}</ol></details>`;
+      <ol>${top.map(x => `<li><b>${esc(x.title)}</b>${ko(x)} ${x.links[0] ? link(x.links[0].url, '원문') : ''} <span class="meta" style="display:inline">${x.type} · 보도 ${x.articles}건</span></li>`).join('')}</ol></details>`;
     }).join('')}</div>`;
   }
 
@@ -99,13 +100,13 @@
     const tally = patches.reduce((m, p) => m.set(p.vendor, (m.get(p.vendor) || 0) + 1), new Map());
     const vendors = [...tally.keys()].filter(v => v !== '기타').sort((a, b) => tally.get(b) - tally.get(a)).slice(0, 14);
     if (tally.has('기타')) vendors.push('기타');
-    const rows = patches.filter(p => (!state.kind || p.kind === state.kind) && (!state.vendor || p.vendor === state.vendor) && (!q || (p.title + p.summary).toLowerCase().includes(q)));
+    const rows = patches.filter(p => (!state.kind || p.kind === state.kind) && (!state.vendor || p.vendor === state.vendor) && (!q || (p.title + (p.title_ko || '') + p.summary).toLowerCase().includes(q)));
     return `<h1>보안 패치</h1><p class="lead">보호나라 보안공지와 기사에 나온 취약점·패치 소식입니다.</p>
     <div class="row">${seg('kind', [['', '전체'], ['보안 패치', '보안 패치'], ['주의 권고', '주의 권고']])}</div>
     <div class="chips">${['', ...vendors].map(v => `<button class="chip ${state.vendor === v ? 'on' : ''}" data-set="vendor" data-v="${v}">${v || '모든 제품'}</button>`).join('')}</div>
     <div class="list">${rows.map(p => `<article class="item">
       <div class="meta"><span class="tag mint">${p.kind}</span>${p.exploited ? '<span class="tag hot">⚠ 실제 악용 중</span>' : ''}<b>${esc(p.vendor)}</b><span>${p.date}</span><span>${esc(p.source)}</span></div>
-      <h3>${esc(p.title)}</h3>${p.summary ? `<p>${esc(p.summary)}</p>` : ''}
+      <h3>${esc(p.title)}</h3>${ko(p)}${p.summary ? `<p>${esc(p.summary)}</p>` : ''}
       ${link(p.url, '원문 보기')}</article>`).join('') || '<div class="empty">해당하는 소식이 없습니다.</div>'}</div>`;
   }
 

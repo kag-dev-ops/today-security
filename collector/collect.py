@@ -146,7 +146,7 @@ def add_to_incident(store, article, fields):
 
 def patch_entry(article, kev):
     boho = article['source'] == '보호나라'
-    title = article.get('ko_title') or article['title']
+    title = article['title']  # 영어 제목은 그대로 두고 해석은 따로 보여준다
     if boho:
         kind = '보안 패치' if re.search(r'업데이트|패치|취약점', title) else '주의 권고'
         vendor = rules.vendor(title)
@@ -155,7 +155,7 @@ def patch_entry(article, kev):
     else:
         kind, vendor = '보안 패치', rules.vendor(article['title'])
     return {
-        'date': article['date'], 'kind': kind, 'vendor': vendor, 'title': title,
+        'date': article['date'], 'kind': kind, 'vendor': vendor, 'title': title, 'title_ko': article.get('ko_title', '') if article['lang'] == 'en' else '',
         'url': article['url'], 'source': article['source'], 'summary': article.get('summary', ''),
         'exploited': any(c in kev for c in article['cves']),
     }
@@ -169,7 +169,7 @@ def publish(store, kev, failed):
         if not linked:
             continue
         incidents.append({
-            **{k: incident.get(k, '') for k in ('id', 'region', 'type', 'org', 'date', 'title', 'summary', 'scale')},
+            **{k: incident.get(k, '') for k in ('id', 'region', 'type', 'org', 'date', 'title', 'title_ko', 'summary', 'scale')},
             'articles': len(linked),
             'links': [{'title': a['title'], 'url': a['url'], 'source': a['source']} for a in linked[:5]],
         })
