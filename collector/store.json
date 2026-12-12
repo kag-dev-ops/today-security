@@ -1202,6 +1202,85 @@
    "kind": "other",
    "ko_title": "AI 사이버 공격 실험, 테트리스·브레이크아웃 게임에 발목",
    "summary": "AWS 환경 보안 점검에 나선 AI 에이전트가 게임에 시간과 자원을 소모\nAI 기반 공격 속도를 늦출 수 있는지 확인한 실험에서 확인된 현상"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210209": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210209",
+   "title": "깃허브, 5월 해킹으로 복사된 내부 저장소 약 4,300개…초기 집계보다 500개 늘어",
+   "date": "2026-12-13",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "7f25e07f68"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210208": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210208",
+   "title": "라이언에어 결제 위탁사 해킹…승객 약 50만 명 이름·예약번호 노출",
+   "date": "2026-12-13",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "4de1312a6e"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210207": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210207",
+   "title": "풀무원 해킹, 57만 명 개인정보 유출…공동현관 비밀번호도 5,800건",
+   "date": "2026-12-13",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "ab90aa177c"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210205": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210205",
+   "title": "극동대 해킹 여파…보안 점검 과정서 교내 인터넷·정보시스템 접속 장애",
+   "date": "2026-12-13",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "a85d4f7cda"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210204": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210204",
+   "title": "[단독] 언론중재위원회 전자신청시스템 해킹…OS 취약점 악용해 DB 접근",
+   "date": "2026-12-13",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "kind": "patch"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210203": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210203",
+   "title": "행복ICT 해킹 피해 확대…세종로컬푸드 농가 개인정보·정산계좌 유출 등 공식 확인",
+   "date": "2026-12-13",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "fbbd7fafa4"
+  },
+  "https://zdnet.co.kr/view/?no=20261211192950": {
+   "url": "https://zdnet.co.kr/view/?no=20261211192950",
+   "title": "\"보안 전문가도 속을 뻔했다\"... AI가 바꾼 피싱의 세계",
+   "date": "2026-12-13",
+   "source": "ZDNet Korea",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "9265cb95d2"
+  },
+  "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/": {
+   "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+   "title": "EVE Online data breach exposes players' real-world identities",
+   "date": "2026-12-13",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "cves": [],
+   "kind": "incident",
+   "inc": "d39a5d4bbf"
   }
  },
  "incidents": {
@@ -1333,7 +1412,8 @@
    "date": "2026-12-12",
    "urls": [
     "https://www.etnews.com/20261212000039",
-    "https://www.boannews.com/news/articleView.html?idxno=147962"
+    "https://www.boannews.com/news/articleView.html?idxno=147962",
+    "https://www.dailysecu.com/news/articleView.html?idxno=210207"
    ],
    "title_ko": ""
   },
@@ -1488,7 +1568,8 @@
    "scale": "승객 약 50만 명",
    "date": "2026-12-12",
    "urls": [
-    "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/"
+    "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
+    "https://www.dailysecu.com/news/articleView.html?idxno=210208"
    ],
    "title_ko": "라이언에어, 결제 업체 침해로 승객 50만 명 정보 유출"
   },
@@ -1718,6 +1799,71 @@
     "https://www.boannews.com/news/articleView.html?idxno=147906"
    ],
    "title_ko": ""
+  },
+  "7f25e07f68": {
+   "id": "7f25e07f68",
+   "region": "kr",
+   "type": "해킹·침해",
+   "org": "깃허브",
+   "title": "깃허브, 5월 해킹으로 복사된 내부 저장소 약 4,300개…초기 집계보다 500개 늘어",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-13",
+   "urls": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210209"
+   ]
+  },
+  "a85d4f7cda": {
+   "id": "a85d4f7cda",
+   "region": "kr",
+   "type": "해킹·침해",
+   "org": "극동대",
+   "title": "극동대 해킹 여파…보안 점검 과정서 교내 인터넷·정보시스템 접속 장애",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-13",
+   "urls": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210205"
+   ]
+  },
+  "fbbd7fafa4": {
+   "id": "fbbd7fafa4",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "행복ICT",
+   "title": "행복ICT 해킹 피해 확대…세종로컬푸드 농가 개인정보·정산계좌 유출 등 공식 확인",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-13",
+   "urls": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210203"
+   ]
+  },
+  "9265cb95d2": {
+   "id": "9265cb95d2",
+   "region": "kr",
+   "type": "피싱·스미싱",
+   "org": "",
+   "title": "\"보안 전문가도 속을 뻔했다\"... AI가 바꾼 피싱의 세계",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-13",
+   "urls": [
+    "https://zdnet.co.kr/view/?no=20261211192950"
+   ]
+  },
+  "d39a5d4bbf": {
+   "id": "d39a5d4bbf",
+   "region": "global",
+   "type": "개인정보 유출",
+   "org": "",
+   "title": "EVE Online data breach exposes players' real-world identities",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-13",
+   "urls": [
+    "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/"
+   ]
   }
  },
  "since": "2026-12-12",
