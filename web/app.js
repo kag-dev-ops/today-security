@@ -18,9 +18,11 @@
   const link = (url, label) => /^https?:\/\//.test(url) ? `<a class="link" href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(label)} ↗</a>` : '';
   const sources = x => `<div class="meta">${x.links.map(l => link(l.url, l.source)).join('')}</div>`;
   const ko = x => x.title_ko ? `<div class="ko">${esc(x.title_ko)}</div>` : '';
+  // 요약은 한 줄이 한 항목인 개조식
+  const points = s => s ? `<ul class="points">${s.split('\n').map(t => `<li>${esc(t)}</li>`).join('')}</ul>` : '';
   const item = x => `<article class="item">
     <div class="meta"><span class="tag">${x.type}</span><b>${esc(x.org)}</b><span>${x.date} 첫 보도</span><span>관련 보도 ${x.articles}건</span></div>
-    <h3>${esc(x.title)}</h3>${ko(x)}${x.summary ? `<p>${esc(x.summary)}</p>` : ''}${sources(x)}</article>`;
+    <h3>${esc(x.title)}</h3>${ko(x)}${points(x.summary)}${sources(x)}</article>`;
 
   // 일별 새 사건 (최근 30일)
   function dailyChart(rows) {
@@ -106,7 +108,7 @@
     <div class="chips">${['', ...vendors].map(v => `<button class="chip ${state.vendor === v ? 'on' : ''}" data-set="vendor" data-v="${v}">${v || '모든 제품'}</button>`).join('')}</div>
     <div class="list">${rows.map(p => `<article class="item">
       <div class="meta"><span class="tag mint">${p.kind}</span>${p.exploited ? '<span class="tag hot">⚠ 실제 악용 중</span>' : ''}<b>${esc(p.vendor)}</b><span>${p.date}</span><span>${esc(p.source)}</span></div>
-      <h3>${esc(p.title)}</h3>${ko(p)}${p.summary ? `<p>${esc(p.summary)}</p>` : ''}
+      <h3>${esc(p.title)}</h3>${ko(p)}${points(p.summary)}
       ${link(p.url, '원문 보기')}</article>`).join('') || '<div class="empty">해당하는 소식이 없습니다.</div>'}</div>`;
   }
 

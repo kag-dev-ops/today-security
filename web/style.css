@@ -87,3 +87,5 @@ footer{color:var(--mute);font-size:13px;padding-top:30px;padding-bottom:30px}
   header{position:static}
   nav a{padding:5px 10px}
 }
+.points{margin:6px 0;padding-left:18px}
+.points li{margin:2px 0}

@@ -9,7 +9,11 @@ API 를 부르지 않는다. 요약은 이 파일을 실행하는 Claude 가 직
 import hashlib
 import json
 import sys
+import time
+import urllib.parse
+import urllib.robotparser
 from datetime import date, datetime, timedelta
+from html.parser import HTMLParser
 
 import collect
 
@@ -29,6 +33,48 @@ def waiting(store):
     return sorted(rows, key=lambda a: a['date'], reverse=True)[:LIMIT]
 
 
+class Paragraphs(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.depth, self.text = 0, []
+
+    def handle_starttag(self, tag, attrs):
+        if tag == 'p':
+            self.depth = 1
+
+    def handle_endtag(self, tag):
+        if tag == 'p':
+            self.depth = 0
+            self.text.append('\n')
+
+    def handle_data(self, data):
+        if self.depth:
+            self.text.append(data)
+
+
+ROBOTS = {}
+
+
+def read_article(url):
+    """요약할 때만 읽는 기사 본문. 저장소에는 남기지 않는다. 못 읽으면 빈 문자열."""
+    host = '{0.scheme}://{0.netloc}'.format(urllib.parse.urlsplit(url))
+    try:
+        if host not in ROBOTS:
+            robots = urllib.robotparser.RobotFileParser()
+            robots.parse(collect.fetch(host + '/robots.txt').decode('utf-8', 'replace').splitlines())
+            ROBOTS[host] = robots
+        if not ROBOTS[host].can_fetch(collect.AGENT, url):
+            return ''
+        parser = Paragraphs()
+        parser.feed(collect.fetch(url).decode('utf-8', 'replace'))
+        time.sleep(1)
+    except Exception as error:
+        print(f'본문을 못 읽음: {url} ({error})', file=sys.stderr)
+        return ''
+    lines = (' '.join(line.split()) for line in ''.join(parser.text).split('\n'))
+    return '\n'.join(line for line in lines if len(line) > 30)[:3000]
+
+
 def pending():
     store = collect.load_store()
     rows = waiting(store)
@@ -43,7 +89,7 @@ def pending():
              for x in store['incidents'].values()
              if any(store['articles'].get(u, {}).get('ai') for u in x['urls'])][-150:]
     articles = [{'id': article_id(a['url']), 'title': a['title'], 'date': a['date'], 'source': a['source'],
-                 'description': descriptions.get(a['url'], '')} for a in rows]
+                 'description': descriptions.get(a['url'], ''), 'body': read_article(a['url'])} for a in rows]
     WORK.mkdir(exist_ok=True)
     collect.save(WORK / 'pending.json',
                  json.dumps({'known_incidents': known, 'articles': articles}, ensure_ascii=False, indent=1))
@@ -85,6 +131,8 @@ def set_titles(store, incident, korean):
 def merge(store, groups):
     by_id = {article_id(u): a for u, a in store['articles'].items() if a['source'] != '보호나라'}
     for group in groups:
+        if isinstance(group.get('summary'), list):  # 개조식 항목은 줄바꿈으로 저장한다
+            group['summary'] = '\n'.join(group['summary'])
         check(group)  # 하나라도 틀리면 아무것도 저장하지 않는다
     used, count = set(), 0
     for group in groups:
