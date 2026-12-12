@@ -974,6 +974,204 @@
     "CVE-2026-143532",
     "CVE-2026-52910"
    ]
+  },
+  "https://www.boannews.com/news/articleView.html?idxno=147962": {
+   "url": "https://www.boannews.com/news/articleView.html?idxno=147962",
+   "title": "풀무원, 고객 개인정보 유출... ‘공동현관 비밀번호’도",
+   "date": "2026-12-12",
+   "source": "보안뉴스",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "ab90aa177c"
+  },
+  "https://www.boannews.com/news/articleView.html?idxno=147961": {
+   "url": "https://www.boannews.com/news/articleView.html?idxno=147961",
+   "title": "‘텔레그램 채팅방 이전합니다’ 피싱 주의보... 로그인 코드 입력 유도해 계정탈취",
+   "date": "2026-12-12",
+   "source": "보안뉴스",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "419e701275"
+  },
+  "https://www.boannews.com/news/articleView.html?idxno=147960": {
+   "url": "https://www.boannews.com/news/articleView.html?idxno=147960",
+   "title": "기아샵 고객 90만명 차량정보 유출... NHN클라우드 해킹 여파",
+   "date": "2026-12-12",
+   "source": "보안뉴스",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "d98def77a5"
+  },
+  "https://www.boannews.com/news/articleView.html?idxno=147879": {
+   "url": "https://www.boannews.com/news/articleView.html?idxno=147879",
+   "title": "[배종찬의 보안 빅데이터] 해킹당한 내 개인정보는 과연 얼마짜리인가",
+   "date": "2026-12-12",
+   "source": "보안뉴스",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "f7ef7be18d"
+  },
+  "https://www.boannews.com/news/articleView.html?idxno=147957": {
+   "url": "https://www.boannews.com/news/articleView.html?idxno=147957",
+   "title": "강남언니, 시술 내역·사진도 유출... 7월에도 172만명 피해",
+   "date": "2026-12-12",
+   "source": "보안뉴스",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "727e9f2a10"
+  },
+  "https://www.boannews.com/news/articleView.html?idxno=147928": {
+   "url": "https://www.boannews.com/news/articleView.html?idxno=147928",
+   "title": "美 의원, “FBI 해킹에 판사·백악관 직원 신원조사 자료도 유출”... 파텔 국장 출석 요구",
+   "date": "2026-12-11",
+   "source": "보안뉴스",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "fd58fc8af3"
+  },
+  "https://www.boannews.com/news/articleView.html?idxno=147864": {
+   "url": "https://www.boannews.com/news/articleView.html?idxno=147864",
+   "title": "대사관 주거비·급여 보내던 시스템 멈춰... 미국 국무부, 사이버 침해 인정",
+   "date": "2026-12-11",
+   "source": "보안뉴스",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "925078ba26"
+  },
+  "https://www.boannews.com/news/articleView.html?idxno=147941": {
+   "url": "https://www.boannews.com/news/articleView.html?idxno=147941",
+   "title": "LG CNS·LG엔솔·LG전자 침해조사 민관합동조사단 구성",
+   "date": "2026-12-11",
+   "source": "보안뉴스",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "ea49b166b3"
+  },
+  "https://www.boannews.com/news/articleView.html?idxno=147871": {
+   "url": "https://www.boannews.com/news/articleView.html?idxno=147871",
+   "title": "파일 열자 원격 조종... 북한 해킹 조직 김수키, 일본 기관 PC에 애니데스크 실행",
+   "date": "2026-12-11",
+   "source": "보안뉴스",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "1784a72155"
+  },
+  "https://www.boannews.com/news/articleView.html?idxno=147901": {
+   "url": "https://www.boannews.com/news/articleView.html?idxno=147901",
+   "title": "공개형 AI도 해킹 실력 최첨단급... 영국 AISI, 키미·미토스 5 비교 시험",
+   "date": "2026-12-11",
+   "source": "보안뉴스",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "c86c2d9fd4"
+  },
+  "https://www.boannews.com/news/articleView.html?idxno=147918": {
+   "url": "https://www.boannews.com/news/articleView.html?idxno=147918",
+   "title": "대법원 포털 우회 접근... 비공개 판례 데이터 유출",
+   "date": "2026-12-10",
+   "source": "보안뉴스",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "e4e397c325"
+  },
+  "https://www.boannews.com/news/articleView.html?idxno=147917": {
+   "url": "https://www.boannews.com/news/articleView.html?idxno=147917",
+   "title": "롯데ON 개인정보 ‘714만명’ 유출... 롯데멤버스 ‘고객번호’ 포함",
+   "date": "2026-12-10",
+   "source": "보안뉴스",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "16ca418507"
+  },
+  "https://www.boannews.com/news/articleView.html?idxno=147913": {
+   "url": "https://www.boannews.com/news/articleView.html?idxno=147913",
+   "title": "[배종찬의 보안 빅데이터] 고객 신뢰 무참히 날려버린 페이코 해킹 사태",
+   "date": "2026-12-10",
+   "source": "보안뉴스",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "8775611948"
+  },
+  "https://www.boannews.com/news/articleView.html?idxno=147914": {
+   "url": "https://www.boannews.com/news/articleView.html?idxno=147914",
+   "title": "개인정보위, 중소기업에 유출 예방 기술 지원",
+   "date": "2026-12-10",
+   "source": "보안뉴스",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "bc0acdc407"
+  },
+  "https://www.boannews.com/news/articleView.html?idxno=147911": {
+   "url": "https://www.boannews.com/news/articleView.html?idxno=147911",
+   "title": "초등교사 45만명 개인정보 유출... 교육 콘텐츠 기업 아이스크림미디어 과징금 17억원",
+   "date": "2026-12-10",
+   "source": "보안뉴스",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "3ff480f0a2"
+  },
+  "https://www.boannews.com/news/articleView.html?idxno=147902": {
+   "url": "https://www.boannews.com/news/articleView.html?idxno=147902",
+   "title": "패치 하루 만에 공격 시도 잇따라... 마이크로소프트 ASP.NET 결함 ‘NemesIIS’ 노려",
+   "date": "2026-12-10",
+   "source": "보안뉴스",
+   "lang": "ko",
+   "cves": [],
+   "kind": "patch"
+  },
+  "https://www.boannews.com/news/articleView.html?idxno=147870": {
+   "url": "https://www.boannews.com/news/articleView.html?idxno=147870",
+   "title": "인증 없이 데이터 읽고 바꿀 수도... SAP, 위험도 만점 결함 2개 등 12월 보안 패치",
+   "date": "2026-12-10",
+   "source": "보안뉴스",
+   "lang": "ko",
+   "cves": [],
+   "kind": "patch"
+  },
+  "https://www.boannews.com/news/articleView.html?idxno=147906": {
+   "url": "https://www.boannews.com/news/articleView.html?idxno=147906",
+   "title": "상시평가 해킹 이어 오발송까지... 금융보안원 내부 통제 도마",
+   "date": "2026-12-10",
+   "source": "보안뉴스",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "841aec21df"
+  },
+  "https://www.boannews.com/news/articleView.html?idxno=147895": {
+   "url": "https://www.boannews.com/news/articleView.html?idxno=147895",
+   "title": "랜섬웨어 지급 금지, 레드팀 면책... 영국, 수차례 미룬 국가 사이버 행동계획 공개",
+   "date": "2026-12-10",
+   "source": "보안뉴스",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "b62f57e259"
+  },
+  "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/": {
+   "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+   "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+   "date": "2026-12-13",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "cves": [],
+   "kind": "incident",
+   "inc": "eb2a7f886e"
   }
  },
  "incidents": {
@@ -989,7 +1187,8 @@
    "urls": [
     "https://www.dailysecu.com/news/articleView.html?idxno=210166",
     "https://www.dailysecu.com/news/articleView.html?idxno=210163",
-    "https://www.dailysecu.com/news/articleView.html?idxno=210161"
+    "https://www.dailysecu.com/news/articleView.html?idxno=210161",
+    "https://www.boannews.com/news/articleView.html?idxno=147960"
    ],
    "title_ko": ""
   },
@@ -1102,7 +1301,8 @@
    "scale": "57만 명",
    "date": "2026-12-12",
    "urls": [
-    "https://www.etnews.com/20261212000039"
+    "https://www.etnews.com/20261212000039",
+    "https://www.boannews.com/news/articleView.html?idxno=147962"
    ],
    "title_ko": ""
   },
@@ -1184,9 +1384,10 @@
    "title": "대법원 비공개 판례 데이터 21건 유출…29명 성명·형선고 노출",
    "summary": "사법정보공개포털 우회 경로로 비공개 판례 21건 열람, 7일 오후 3시 57분 확인\n비공개 판례 21건에 포함된 29명 성명과 1명 형선고 내역 유출\n열람 이용자 대상 데이터 삭제 조치와 삭제 확인, 취약점·열람자 수 미공개",
    "scale": "판례 21건, 29명 노출",
-   "date": "2026-12-11",
+   "date": "2026-12-10",
    "urls": [
-    "https://www.dailysecu.com/news/articleView.html?idxno=210176"
+    "https://www.dailysecu.com/news/articleView.html?idxno=210176",
+    "https://www.boannews.com/news/articleView.html?idxno=147918"
    ],
    "title_ko": ""
   },
@@ -1387,6 +1588,201 @@
     "https://www.dailysecu.com/news/articleView.html?idxno=210157"
    ],
    "title_ko": ""
+  },
+  "16ca418507": {
+   "id": "16ca418507",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "롯데ON",
+   "title": "롯데ON 개인정보 ‘714만명’ 유출... 롯데멤버스 ‘고객번호’ 포함",
+   "summary": "",
+   "scale": "714만명",
+   "date": "2026-12-10",
+   "urls": [
+    "https://www.boannews.com/news/articleView.html?idxno=147917"
+   ]
+  },
+  "8775611948": {
+   "id": "8775611948",
+   "region": "kr",
+   "type": "해킹·침해",
+   "org": "",
+   "title": "고객 신뢰 무참히 날려버린 페이코 해킹 사태",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-10",
+   "urls": [
+    "https://www.boannews.com/news/articleView.html?idxno=147913"
+   ]
+  },
+  "bc0acdc407": {
+   "id": "bc0acdc407",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "개인정보위",
+   "title": "개인정보위, 중소기업에 유출 예방 기술 지원",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-10",
+   "urls": [
+    "https://www.boannews.com/news/articleView.html?idxno=147914"
+   ]
+  },
+  "3ff480f0a2": {
+   "id": "3ff480f0a2",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "초등교사",
+   "title": "초등교사 45만명 개인정보 유출... 교육 콘텐츠 기업 아이스크림미디어 과징금 17억원",
+   "summary": "",
+   "scale": "45만명",
+   "date": "2026-12-10",
+   "urls": [
+    "https://www.boannews.com/news/articleView.html?idxno=147911"
+   ]
+  },
+  "841aec21df": {
+   "id": "841aec21df",
+   "region": "kr",
+   "type": "해킹·침해",
+   "org": "상시평가",
+   "title": "상시평가 해킹 이어 오발송까지... 금융보안원 내부 통제 도마",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-10",
+   "urls": [
+    "https://www.boannews.com/news/articleView.html?idxno=147906"
+   ]
+  },
+  "b62f57e259": {
+   "id": "b62f57e259",
+   "region": "global",
+   "type": "랜섬웨어",
+   "org": "",
+   "title": "랜섬웨어 지급 금지, 레드팀 면책... 영국, 수차례 미룬 국가 사이버 행동계획 공개",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-10",
+   "urls": [
+    "https://www.boannews.com/news/articleView.html?idxno=147895"
+   ]
+  },
+  "fd58fc8af3": {
+   "id": "fd58fc8af3",
+   "region": "global",
+   "type": "개인정보 유출",
+   "org": "",
+   "title": "美 의원, “FBI 해킹에 판사·백악관 직원 신원조사 자료도 유출”... 파텔 국장 출석 요구",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-11",
+   "urls": [
+    "https://www.boannews.com/news/articleView.html?idxno=147928"
+   ]
+  },
+  "925078ba26": {
+   "id": "925078ba26",
+   "region": "global",
+   "type": "해킹·침해",
+   "org": "대사관",
+   "title": "대사관 주거비·급여 보내던 시스템 멈춰... 미국 국무부, 사이버 침해 인정",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-11",
+   "urls": [
+    "https://www.boannews.com/news/articleView.html?idxno=147864"
+   ]
+  },
+  "ea49b166b3": {
+   "id": "ea49b166b3",
+   "region": "kr",
+   "type": "해킹·침해",
+   "org": "LG",
+   "title": "LG CNS·LG엔솔·LG전자 침해조사 민관합동조사단 구성",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-11",
+   "urls": [
+    "https://www.boannews.com/news/articleView.html?idxno=147941"
+   ]
+  },
+  "1784a72155": {
+   "id": "1784a72155",
+   "region": "global",
+   "type": "해킹·침해",
+   "org": "파일",
+   "title": "파일 열자 원격 조종... 북한 해킹 조직 김수키, 일본 기관 PC에 애니데스크 실행",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-11",
+   "urls": [
+    "https://www.boannews.com/news/articleView.html?idxno=147871"
+   ]
+  },
+  "c86c2d9fd4": {
+   "id": "c86c2d9fd4",
+   "region": "global",
+   "type": "해킹·침해",
+   "org": "공개형",
+   "title": "공개형 AI도 해킹 실력 최첨단급... 영국 AISI, 키미·미토스 5 비교 시험",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-11",
+   "urls": [
+    "https://www.boannews.com/news/articleView.html?idxno=147901"
+   ]
+  },
+  "419e701275": {
+   "id": "419e701275",
+   "region": "kr",
+   "type": "피싱·스미싱",
+   "org": "텔레그램",
+   "title": "‘텔레그램 채팅방 이전합니다’ 피싱 주의보... 로그인 코드 입력 유도해 계정탈취",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-12",
+   "urls": [
+    "https://www.boannews.com/news/articleView.html?idxno=147961"
+   ]
+  },
+  "f7ef7be18d": {
+   "id": "f7ef7be18d",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "해킹당한",
+   "title": "해킹당한 내 개인정보는 과연 얼마짜리인가",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-12",
+   "urls": [
+    "https://www.boannews.com/news/articleView.html?idxno=147879"
+   ]
+  },
+  "727e9f2a10": {
+   "id": "727e9f2a10",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "강남언니",
+   "title": "강남언니, 시술 내역·사진도 유출... 7월에도 172만명 피해",
+   "summary": "",
+   "scale": "172만명",
+   "date": "2026-12-12",
+   "urls": [
+    "https://www.boannews.com/news/articleView.html?idxno=147957"
+   ]
+  },
+  "eb2a7f886e": {
+   "id": "eb2a7f886e",
+   "region": "global",
+   "type": "해킹·침해",
+   "org": "",
+   "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-13",
+   "urls": [
+    "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/"
+   ]
   }
  },
  "since": "2026-12-12",

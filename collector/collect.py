@@ -33,6 +33,7 @@ MAX_BYTES = 8_000_000
 FEEDS = [
     ('데일리시큐', 'https://www.dailysecu.com/rss/allArticle.xml', 'ko'),
     ('데일리시큐', 'https://www.dailysecu.com/rss/S1N2.xml', 'ko'),
+    ('보안뉴스', 'https://www.boannews.com/rss/allArticle.xml', 'ko'),
     ('전자신문', 'https://rss.etnews.com/04046.xml', 'ko'),
     ('전자신문', 'https://rss.etnews.com/Section902.xml', 'ko'),
     ('ZDNet Korea', 'https://zdnet.co.kr/feed', 'ko'),

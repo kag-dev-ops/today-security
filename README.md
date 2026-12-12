@@ -24,6 +24,6 @@
 
 ## 출처
 
-KISA 보호나라, 데일리시큐, 전자신문, ZDNet Korea, The Hacker News, BleepingComputer, CISA KEV.
+KISA 보호나라, 보안뉴스, 데일리시큐, 전자신문, ZDNet Korea, The Hacker News, BleepingComputer, CISA KEV.
 Google 뉴스 RSS 는 개인 리더 외 이용을 금지하므로 쓰지 않는다.
 기사 본문은 싣지 않고 제목·요약·원문 링크만 보여준다.
