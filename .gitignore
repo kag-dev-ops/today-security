@@ -1,0 +1,6 @@
+__pycache__/
+*.tmp
+.DS_Store
+collector/work/
+시안/
+기획안.md
