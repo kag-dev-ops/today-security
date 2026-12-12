@@ -7,6 +7,7 @@
    "source": "데일리시큐",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
    "inc": "dc53cfb4d2"
   },
@@ -17,6 +18,7 @@
    "source": "데일리시큐",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
    "inc": "bce556f5b8"
   },
@@ -27,6 +29,7 @@
    "source": "데일리시큐",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
    "inc": "ac2bd0003e"
   },
@@ -37,7 +40,10 @@
    "source": "데일리시큐",
    "lang": "ko",
    "cves": [],
-   "kind": "other"
+   "ai": true,
+   "kind": "other",
+   "ko_title": "정보보안 학생 곽도훈, 크롬 취약점 발견으로 구글 보상 프로그램서 실력 입증",
+   "summary": "정보보안을 공부하는 곽도훈 학생이 구글 크롬의 보안 취약점을 찾아 구글 취약점 보상 프로그램에서 실력을 인정받았다는 소식이다."
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210197": {
    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210197",
@@ -46,6 +52,7 @@
    "source": "데일리시큐",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
    "inc": "ba61dbffd2"
   },
@@ -56,6 +63,7 @@
    "source": "데일리시큐",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
    "inc": "7085158ec0"
   },
@@ -66,6 +74,7 @@
    "source": "데일리시큐",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
    "inc": "58c2beef8b"
   },
@@ -76,6 +85,7 @@
    "source": "데일리시큐",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
    "inc": "fa3fb8b728"
   },
@@ -86,6 +96,7 @@
    "source": "데일리시큐",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
    "inc": "a3cf9dd740"
   },
@@ -96,6 +107,7 @@
    "source": "데일리시큐",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
    "inc": "0adf61aa0f"
   },
@@ -106,6 +118,7 @@
    "source": "데일리시큐",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
    "inc": "d6b04f8b19"
   },
@@ -116,6 +129,7 @@
    "source": "데일리시큐",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
    "inc": "e9da48f157"
   },
@@ -128,7 +142,10 @@
    "cves": [
     "CVE-2026-105519"
    ],
-   "kind": "patch"
+   "ai": true,
+   "kind": "patch",
+   "ko_title": "KISA, MS·팔로알토·F5·지오서버 보안 업데이트 긴급 권고",
+   "summary": "KISA가 마이크로소프트, 팔로알토, F5, 지오서버의 보안 취약점에 대해 보안 업데이트를 긴급 권고했다."
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210186": {
    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210186",
@@ -137,8 +154,10 @@
    "source": "데일리시큐",
    "lang": "ko",
    "cves": [],
-   "kind": "incident",
-   "inc": "10d1b11aba"
+   "ai": true,
+   "kind": "other",
+   "ko_title": "전자금융·온투업체 40곳 침해사고 47건…60억 원 무단 이체",
+   "summary": "전자금융·온투업체 40곳에서 해킹 등 침해사고 47건이 있었고, 이로 인해 60억 원이 무단 이체됐다는 집계가 나왔다."
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210185": {
    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210185",
@@ -147,7 +166,10 @@
    "source": "데일리시큐",
    "lang": "ko",
    "cves": [],
-   "kind": "other"
+   "ai": true,
+   "kind": "other",
+   "ko_title": "개인정보 유출 신고 1,019건 급증, 개인정보위 긴급 기술지원 가동",
+   "summary": "개인정보 유출 신고가 1,019건으로 급증해 개인정보위가 기업·기관을 대상으로 긴급 보안 기술지원을 가동했다."
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210181": {
    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210181",
@@ -156,7 +178,10 @@
    "source": "데일리시큐",
    "lang": "ko",
    "cves": [],
-   "kind": "other"
+   "ai": true,
+   "kind": "other",
+   "ko_title": "알뜰폰 잇단 해킹에 정부 긴급 대응, 연내 민관 합동 모의해킹",
+   "summary": "알뜰폰 사업자의 해킹이 잇따르자 정부가 긴급 대응에 나섰고, 연내 민관 합동 모의해킹에 착수한다."
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210176": {
    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210176",
@@ -165,6 +190,7 @@
    "source": "데일리시큐",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
    "inc": "e4e397c325"
   },
@@ -175,6 +201,7 @@
    "source": "데일리시큐",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
    "inc": "c044939433"
   },
@@ -185,6 +212,7 @@
    "source": "데일리시큐",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
    "inc": "919dfcca46"
   },
@@ -195,6 +223,7 @@
    "source": "데일리시큐",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
    "inc": "d98def77a5"
   },
@@ -205,6 +234,7 @@
    "source": "데일리시큐",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
    "inc": "3a6bcaa759"
   },
@@ -215,8 +245,9 @@
    "source": "데일리시큐",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
-   "inc": "d98def77a5"
+   "inc": "57d4cf204b"
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210163": {
    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210163",
@@ -225,6 +256,7 @@
    "source": "데일리시큐",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
    "inc": "d98def77a5"
   },
@@ -235,7 +267,10 @@
    "source": "데일리시큐",
    "lang": "ko",
    "cves": [],
-   "kind": "other"
+   "ai": true,
+   "kind": "other",
+   "ko_title": "엔키화이트햇 코스닥 상장…AI 모의해킹 자동화 시장 공략",
+   "summary": "모의해킹 기업 엔키화이트햇이 코스닥에 상장했고, AI 모의해킹 자동화와 글로벌 시장 공략에 본격 나선다는 소식이다."
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210161": {
    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210161",
@@ -244,6 +279,7 @@
    "source": "데일리시큐",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
    "inc": "d98def77a5"
   },
@@ -256,7 +292,10 @@
    "cves": [
     "CVE-2026-147577"
    ],
-   "kind": "patch"
+   "ai": true,
+   "kind": "patch",
+   "ko_title": "포티넷 포티매니저 인증 우회 취약점 실제 악용…긴급 조치 필요",
+   "summary": "포티매니저의 인증 우회 취약점이 실제로 악용되고 있어 즉시 조치가 필요하다는 보도다."
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210159": {
    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210159",
@@ -265,6 +304,7 @@
    "source": "데일리시큐",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
    "inc": "8eab858f0e"
   },
@@ -275,6 +315,7 @@
    "source": "데일리시큐",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
    "inc": "15291cd67d"
   },
@@ -285,6 +326,7 @@
    "source": "데일리시큐",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
    "inc": "e127735141"
   },
@@ -295,7 +337,10 @@
    "source": "전자신문",
    "lang": "ko",
    "cves": [],
-   "kind": "other"
+   "ai": true,
+   "kind": "other",
+   "ko_title": "AI 해킹 위협에 산업시설 비상…보안 모니터링 10% 미만",
+   "summary": "AI 해킹 위협이 커지는 가운데 산업시설의 보안 모니터링 비율이 10% 미만이라는 보도다."
   },
   "https://www.etnews.com/20261212000039": {
    "url": "https://www.etnews.com/20261212000039",
@@ -304,6 +349,7 @@
    "source": "전자신문",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
    "inc": "ab90aa177c"
   },
@@ -314,6 +360,7 @@
    "source": "전자신문",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
    "inc": "abf4a7595c"
   },
@@ -324,7 +371,10 @@
    "source": "The Hacker News",
    "lang": "en",
    "cves": [],
-   "kind": "patch"
+   "ai": true,
+   "kind": "patch",
+   "ko_title": "레저, 서명 결함으로 8개 암호화폐 앱 개인키 위험…자금 이동 권고",
+   "summary": "레저가 서명 결함으로 8개 암호화폐 앱의 개인키가 위험할 수 있다며 영향받는 사용자에게 자금을 옮기라고 권고했다."
   },
   "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html": {
    "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
@@ -333,6 +383,7 @@
    "source": "The Hacker News",
    "lang": "en",
    "cves": [],
+   "ai": true,
    "kind": "incident",
    "inc": "9fa4544099"
   },
@@ -343,7 +394,10 @@
    "source": "The Hacker News",
    "lang": "en",
    "cves": [],
-   "kind": "patch"
+   "ai": true,
+   "kind": "other",
+   "ko_title": "ASP.NET NemesIIS 취약점(CVSS 9.8) 패치…대규모 악용 확인",
+   "summary": "ASP.NET의 CVSS 9.8 취약점은 HTTP 요청 한 건으로 인증 없이 원격 코드 실행이 가능하다. 공개 직후부터 2,200여 호스트 대상 악용이 확인됐고, 해커들은 패치 후에도 접근을 유지하려고 ARTEX AI로 ASP.NET 키를 찾는 것으로 보고됐다."
   },
   "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html": {
    "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
@@ -354,7 +408,10 @@
    "cves": [
     "CVE-2026-140097"
    ],
-   "kind": "patch"
+   "ai": true,
+   "kind": "patch",
+   "ko_title": "Vite 치명적 취약점 악용…셸코드 숨겨 Havoc 악성코드 배포",
+   "summary": "치명적 Vite 취약점을 악용해 배터리 화학 데이터에 숨긴 셸코드로 Havoc 악성코드를 배포하는 공격이 확인됐다."
   },
   "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html": {
    "url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
@@ -365,7 +422,9 @@
    "cves": [
     "CVE-2026-145705"
    ],
-   "kind": "patch"
+   "ai": true,
+   "kind": "incident",
+   "inc": "8eab858f0e"
   },
   "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html": {
    "url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
@@ -374,8 +433,9 @@
    "source": "The Hacker News",
    "lang": "en",
    "cves": [],
+   "ai": true,
    "kind": "incident",
-   "inc": "b3ddc07874"
+   "inc": "66a252309a"
   },
   "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html": {
    "url": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
@@ -384,7 +444,10 @@
    "source": "The Hacker News",
    "lang": "en",
    "cves": [],
-   "kind": "patch"
+   "ai": true,
+   "kind": "other",
+   "ko_title": "SharePoint 제로데이 패치 전 2개월 악용…NetScaler에 펌웨어 수준 부트킷",
+   "summary": "SharePoint 제로데이가 패치 전 2개월간 악용됐고, NetScaler에서는 펌웨어 수준에서 살아남는 부트킷이 발견됐다는 보고다."
   },
   "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html": {
    "url": "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html",
@@ -393,6 +456,7 @@
    "source": "The Hacker News",
    "lang": "en",
    "cves": [],
+   "ai": true,
    "kind": "incident",
    "inc": "b8d2019336"
   },
@@ -403,7 +467,10 @@
    "source": "The Hacker News",
    "lang": "en",
    "cves": [],
-   "kind": "patch"
+   "ai": true,
+   "kind": "patch",
+   "ko_title": "Citrix, NetScaler 치명적 취약점 6건 패치",
+   "summary": "Citrix가 NetScaler의 치명적 취약점 6건을 패치했다. 원격 코드 실행과 인증 우회가 가능할 수 있다고 밝혔다."
   },
   "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html": {
    "url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
@@ -414,7 +481,10 @@
    "cves": [
     "CVE-2026-105519"
    ],
-   "kind": "patch"
+   "ai": true,
+   "kind": "other",
+   "ko_title": "IIS2Bleed: IIS 원격 코드 실행 취약점 공개, 마이크로소프트 긴급 패치",
+   "summary": "IIS 서버에서 인증 없이 원격 코드를 실행할 수 있는 취약점(IIS2Bleed, CVSS 7.5)이 공개됐다. 마이크로소프트는 실제 악용되는 IIS 원격 코드 실행 취약점에 대해 긴급 패치를 냈다."
   },
   "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html": {
    "url": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
@@ -425,7 +495,10 @@
    "cves": [
     "CVE-2026-147577"
    ],
-   "kind": "patch"
+   "ai": true,
+   "kind": "patch",
+   "ko_title": "포티넷 인증 없는 코드 실행 치명적 취약점, 실제 공격에 악용 중",
+   "summary": "인증 없이 코드를 실행할 수 있는 포티넷의 치명적 취약점이 실제 공격에 악용되고 있다. 대상 제품은 제목만으로는 확인되지 않는다."
   },
   "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html": {
    "url": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html",
@@ -436,7 +509,10 @@
    "cves": [
     "CVE-2026-0342"
    ],
-   "kind": "patch"
+   "ai": true,
+   "kind": "patch",
+   "ko_title": "PAN-OS SAML 취약점 실제 공격 확인…방화벽 장애 우려",
+   "summary": "팔로알토 네트웍스 PAN-OS의 SAML 취약점이 실제 공격에 악용되고 있으며 방화벽 서비스를 방해할 수 있다고 경고됐다."
   },
   "https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html": {
    "url": "https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html",
@@ -445,7 +521,10 @@
    "source": "The Hacker News",
    "lang": "en",
    "cves": [],
-   "kind": "patch"
+   "ai": true,
+   "kind": "patch",
+   "ko_title": "널리 쓰이는 파이썬 orjson 라이브러리, 미패치 코드 실행 취약점",
+   "summary": "파이썬 orjson 라이브러리에 아직 패치되지 않은 코드 실행 취약점이 있다는 보도다."
   },
   "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html": {
    "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html",
@@ -456,7 +535,10 @@
    "cves": [
     "CVE-2026-142748"
    ],
-   "kind": "patch"
+   "ai": true,
+   "kind": "other",
+   "ko_title": "ASP.NET NemesIIS 취약점(CVSS 9.8) 패치…대규모 악용 확인",
+   "summary": "ASP.NET의 CVSS 9.8 취약점은 HTTP 요청 한 건으로 인증 없이 원격 코드 실행이 가능하다. 공개 직후부터 2,200여 호스트 대상 악용이 확인됐고, 해커들은 패치 후에도 접근을 유지하려고 ARTEX AI로 ASP.NET 키를 찾는 것으로 보고됐다."
   },
   "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html": {
    "url": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html",
@@ -465,7 +547,10 @@
    "source": "The Hacker News",
    "lang": "en",
    "cves": [],
-   "kind": "patch"
+   "ai": true,
+   "kind": "patch",
+   "ko_title": "아파치 HTTP/2 치명적 취약점 패치…역방향 DNS 조회 서버 원격 코드 실행 위험",
+   "summary": "아파치 서버의 HTTP/2 치명적 취약점이 패치됐다. 역방향 DNS 조회를 쓰는 서버에서 원격 코드 실행이 가능할 수 있다."
   },
   "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html": {
    "url": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html",
@@ -474,7 +559,10 @@
    "source": "The Hacker News",
    "lang": "en",
    "cves": [],
-   "kind": "patch"
+   "ai": true,
+   "kind": "other",
+   "ko_title": "Ivanti·SAP·WatchGuard 중대 취약점 패치…CVSS 10.0 3건 인증 불필요",
+   "summary": "Ivanti, SAP, WatchGuard가 중대 취약점을 패치했으며 CVSS 10.0 취약점 3건은 로그인 없이 악용될 수 있다. Ivanti ITSM의 CVSS 10.0 원격 코드 실행 취약점은 패치 하루 뒤 공격 대상이 됐다."
   },
   "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html": {
    "url": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
@@ -485,7 +573,10 @@
    "cves": [
     "CVE-2026-144435"
    ],
-   "kind": "patch"
+   "ai": true,
+   "kind": "patch",
+   "ko_title": "F5 BIG-IP 제로데이 2건 실제 악용 경고",
+   "summary": "F5가 실제 악용되고 있는 취약점 2건을 경고했다. 치명적인 BIG-IP 원격 코드 실행 취약점과 BIG-IP APM·AI 보안 관련 제로데이가 포함된 것으로 보도됐다."
   },
   "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html": {
    "url": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html",
@@ -496,7 +587,10 @@
    "cves": [
     "CVE-2026-131530"
    ],
-   "kind": "patch"
+   "ai": true,
+   "kind": "patch",
+   "ko_title": "Cisco 보안 이메일 게이트웨이 취약점 악용…root 권한 획득 가능",
+   "summary": "Cisco Secure Email Gateway의 결함이 악용되고 있으며, 이를 통해 전체 root 접근 권한을 얻을 수 있다고 보도됐다."
   },
   "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html": {
    "url": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
@@ -507,7 +601,10 @@
    "cves": [
     "CVE-2026-136270"
    ],
-   "kind": "patch"
+   "ai": true,
+   "kind": "patch",
+   "ko_title": "26년 된 glibc 취약점, 우분투·데비안 로컬 권한 상승 가능",
+   "summary": "26년 된 glibc 결함으로 로컬 공격자가 우분투와 데비안에서 권한을 상승시킬 수 있다고 보도됐다."
   },
   "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html": {
    "url": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html",
@@ -516,7 +613,10 @@
    "source": "The Hacker News",
    "lang": "en",
    "cves": [],
-   "kind": "patch"
+   "ai": true,
+   "kind": "patch",
+   "ko_title": "gVisor 취약점 4건 연쇄로 컨테이너 샌드박스 탈출·호스트 root 획득",
+   "summary": "연구진이 gVisor의 취약점 4건을 연쇄로 묶어 컨테이너 샌드박스를 벗어나 호스트 root 권한을 얻을 수 있음을 보였다."
   },
   "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html": {
    "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
@@ -527,7 +627,10 @@
    "cves": [
     "CVE-2026-142748"
    ],
-   "kind": "patch"
+   "ai": true,
+   "kind": "other",
+   "ko_title": "ASP.NET NemesIIS 취약점(CVSS 9.8) 패치…대규모 악용 확인",
+   "summary": "ASP.NET의 CVSS 9.8 취약점은 HTTP 요청 한 건으로 인증 없이 원격 코드 실행이 가능하다. 공개 직후부터 2,200여 호스트 대상 악용이 확인됐고, 해커들은 패치 후에도 접근을 유지하려고 ARTEX AI로 ASP.NET 키를 찾는 것으로 보고됐다."
   },
   "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html": {
    "url": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
@@ -536,7 +639,10 @@
    "source": "The Hacker News",
    "lang": "en",
    "cves": [],
-   "kind": "patch"
+   "ai": true,
+   "kind": "patch",
+   "ko_title": "IIS2Bleed: IIS 원격 코드 실행 취약점 공개, 마이크로소프트 긴급 패치",
+   "summary": "IIS 서버에서 인증 없이 원격 코드를 실행할 수 있는 취약점(IIS2Bleed, CVSS 7.5)이 공개됐다. 마이크로소프트는 실제 악용되는 IIS 원격 코드 실행 취약점에 대해 긴급 패치를 냈다."
   },
   "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html": {
    "url": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
@@ -547,7 +653,10 @@
    "cves": [
     "CVE-2026-142748"
    ],
-   "kind": "patch"
+   "ai": true,
+   "kind": "patch",
+   "ko_title": "ASP.NET NemesIIS 취약점(CVSS 9.8) 패치…대규모 악용 확인",
+   "summary": "ASP.NET의 CVSS 9.8 취약점은 HTTP 요청 한 건으로 인증 없이 원격 코드 실행이 가능하다. 공개 직후부터 2,200여 호스트 대상 악용이 확인됐고, 해커들은 패치 후에도 접근을 유지하려고 ARTEX AI로 ASP.NET 키를 찾는 것으로 보고됐다."
   },
   "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html": {
    "url": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html",
@@ -556,7 +665,10 @@
    "source": "The Hacker News",
    "lang": "en",
    "cves": [],
-   "kind": "patch"
+   "ai": true,
+   "kind": "patch",
+   "ko_title": "마이크로소프트, 역대 최대 1,329건 보안 취약점 패치…2건 실제 악용",
+   "summary": "마이크로소프트가 역대 최대 규모인 1,329건의 보안 취약점을 패치했다. 그중 2건은 해커가 실제로 악용하고 있다."
   },
   "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html": {
    "url": "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html",
@@ -565,7 +677,10 @@
    "source": "The Hacker News",
    "lang": "en",
    "cves": [],
-   "kind": "patch"
+   "ai": true,
+   "kind": "patch",
+   "ko_title": "Ivanti·SAP·WatchGuard 중대 취약점 패치…CVSS 10.0 3건 인증 불필요",
+   "summary": "Ivanti, SAP, WatchGuard가 중대 취약점을 패치했으며 CVSS 10.0 취약점 3건은 로그인 없이 악용될 수 있다. Ivanti ITSM의 CVSS 10.0 원격 코드 실행 취약점은 패치 하루 뒤 공격 대상이 됐다."
   },
   "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html": {
    "url": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
@@ -574,8 +689,10 @@
    "source": "The Hacker News",
    "lang": "en",
    "cves": [],
-   "kind": "incident",
-   "inc": "7553aa3096"
+   "ai": true,
+   "kind": "other",
+   "ko_title": "Fortra, AI 기반 공격 이후 Cobalt Strike 라이선스 키 전부 폐기",
+   "summary": "Fortra가 AI 기반 공격이 보고된 뒤 모든 Cobalt Strike 라이선스 키를 폐기했다. 공격의 세부 내용은 제목만으로 확인되지 않는다."
   },
   "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html": {
    "url": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
@@ -586,7 +703,10 @@
    "cves": [
     "CVE-2026-143532"
    ],
-   "kind": "patch"
+   "ai": true,
+   "kind": "other",
+   "ko_title": "리눅스 CVE 2,300여 건 2주 만에 통지…9년 된 TCP 포트 하이재킹 취약점 포함",
+   "summary": "리눅스 관련 CVE 통지가 2주 만에 2,300건을 넘었고, 그중에는 9년 된 TCP 포트 하이재킹 취약점도 포함됐다."
   },
   "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html": {
    "url": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
@@ -597,7 +717,10 @@
    "cves": [
     "CVE-2026-145693"
    ],
-   "kind": "patch"
+   "ai": true,
+   "kind": "patch",
+   "ko_title": "CISA, 마이크로소프트 Exchange 치명적 취약점 악용 경고",
+   "summary": "CISA가 마이크로소프트 Exchange의 치명적 취약점이 이메일 계정을 노린 공격에 악용되고 있다고 경고했다."
   },
   "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html": {
    "url": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
@@ -606,6 +729,7 @@
    "source": "The Hacker News",
    "lang": "en",
    "cves": [],
+   "ai": true,
    "kind": "incident",
    "inc": "d045c31613"
   },
@@ -616,6 +740,7 @@
    "source": "BleepingComputer",
    "lang": "en",
    "cves": [],
+   "ai": true,
    "kind": "incident",
    "inc": "4de1312a6e"
   },
@@ -626,8 +751,9 @@
    "source": "BleepingComputer",
    "lang": "en",
    "cves": [],
+   "ai": true,
    "kind": "incident",
-   "inc": "3e6a960f86"
+   "inc": "bce556f5b8"
   },
   "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/": {
    "url": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
@@ -636,7 +762,10 @@
    "source": "BleepingComputer",
    "lang": "en",
    "cves": [],
-   "kind": "patch"
+   "ai": true,
+   "kind": "other",
+   "ko_title": "널리 쓰이는 파이썬 orjson 라이브러리, 미패치 코드 실행 취약점",
+   "summary": "파이썬 orjson 라이브러리에 아직 패치되지 않은 코드 실행 취약점이 있다는 보도다."
   },
   "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/": {
    "url": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/",
@@ -645,7 +774,10 @@
    "source": "BleepingComputer",
    "lang": "en",
    "cves": [],
-   "kind": "patch"
+   "ai": true,
+   "kind": "patch",
+   "ko_title": "FL Studio, 코드 실행 취약점 수정을 위해 업데이트 요청",
+   "summary": "FL Studio가 코드 실행 취약점을 고치기 위해 사용자에게 업데이트를 요청했다."
   },
   "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/": {
    "url": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
@@ -654,8 +786,10 @@
    "source": "BleepingComputer",
    "lang": "en",
    "cves": [],
-   "kind": "incident",
-   "inc": "3dc86ab79e"
+   "ai": true,
+   "kind": "other",
+   "ko_title": "경찰, Chaos 랜섬웨어 사이트 압수…BlackSuit과 연관 확인",
+   "summary": "경찰이 Chaos 랜섬웨어 사이트를 압수했고 BlackSuit과 연관이 있다고 확인했다."
   },
   "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/": {
    "url": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
@@ -664,6 +798,7 @@
    "source": "BleepingComputer",
    "lang": "en",
    "cves": [],
+   "ai": true,
    "kind": "incident",
    "inc": "66a252309a"
   },
@@ -674,7 +809,10 @@
    "source": "BleepingComputer",
    "lang": "en",
    "cves": [],
-   "kind": "patch"
+   "ai": true,
+   "kind": "other",
+   "ko_title": "F5 BIG-IP 제로데이 2건 실제 악용 경고",
+   "summary": "F5가 실제 악용되고 있는 취약점 2건을 경고했다. 치명적인 BIG-IP 원격 코드 실행 취약점과 BIG-IP APM·AI 보안 관련 제로데이가 포함된 것으로 보도됐다."
   },
   "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/": {
    "url": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/",
@@ -683,6 +821,7 @@
    "source": "BleepingComputer",
    "lang": "en",
    "cves": [],
+   "ai": true,
    "kind": "incident",
    "inc": "f905860283"
   },
@@ -693,6 +832,7 @@
    "source": "BleepingComputer",
    "lang": "en",
    "cves": [],
+   "ai": true,
    "kind": "incident",
    "inc": "2a67482d8c"
   },
@@ -703,7 +843,10 @@
    "source": "BleepingComputer",
    "lang": "en",
    "cves": [],
-   "kind": "patch"
+   "ai": true,
+   "kind": "other",
+   "ko_title": "PAN-OS SAML 취약점 실제 공격 확인…방화벽 장애 우려",
+   "summary": "팔로알토 네트웍스 PAN-OS의 SAML 취약점이 실제 공격에 악용되고 있으며 방화벽 서비스를 방해할 수 있다고 경고됐다."
   },
   "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73324": {
    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73324",
@@ -834,18 +977,345 @@
   }
  },
  "incidents": {
-  "7553aa3096": {
-   "id": "7553aa3096",
+  "d98def77a5": {
+   "id": "d98def77a5",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "NHN클라우드",
+   "title": "NHN클라우드 해킹 여파…와플랫·인크로스·숭실대 개인정보 유출",
+   "summary": "NHN클라우드 해킹 여파로 자회사 와플랫(AI 노인 돌봄 서비스), 인크로스(티딜 고객), 숭실대에서 개인정보가 유출됐다. 숭실대는 31,718명 규모이며 추가 피해를 조사 중이다.",
+   "scale": "숭실대 31,718명 (추가 조사 중)",
+   "date": "2026-12-11",
+   "urls": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210166",
+    "https://www.dailysecu.com/news/articleView.html?idxno=210163",
+    "https://www.dailysecu.com/news/articleView.html?idxno=210161"
+   ],
+   "title_ko": ""
+  },
+  "dc53cfb4d2": {
+   "id": "dc53cfb4d2",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "굿닥",
+   "title": "굿닥 해킹 데이터 580만 건 다크웹 공개 정황",
+   "summary": "굿닥의 해킹 데이터 580만 건이 다크웹에 무료로 공개된 정황이 보도됐다. 64개 의료기관의 예약 정보와 주민등록번호가 포함된 것으로 전해졌으며, 공식 확인 여부는 제목만으로 알 수 없다.",
+   "scale": "580만 건",
+   "date": "2026-12-12",
+   "urls": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210202"
+   ],
+   "title_ko": ""
+  },
+  "bce556f5b8": {
+   "id": "bce556f5b8",
+   "region": "global",
+   "type": "해킹·침해",
+   "org": "체코 내무부",
+   "title": "체코 정부, 사이버 공격 대응으로 IT 시스템 차단",
+   "summary": "체코 내무부가 사이버 공격을 탐지한 뒤 시스템을 차단했고, 여권·신분증 창구 업무도 중단됐다.",
+   "scale": "",
+   "date": "2026-12-12",
+   "urls": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210200",
+    "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/"
+   ],
+   "title_ko": ""
+  },
+  "ac2bd0003e": {
+   "id": "ac2bd0003e",
+   "region": "global",
+   "type": "개인정보 유출",
+   "org": "라쿠텐증권",
+   "title": "라쿠텐증권, 자산정보 유출 고객에 1인당 2,000엔 지급",
+   "summary": "자산정보가 유출된 라쿠텐증권이 약 271만 건을 대상으로 고객 1인당 2,000엔을 지급하기로 했다.",
+   "scale": "약 271만 건",
+   "date": "2026-12-12",
+   "urls": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210199"
+   ],
+   "title_ko": ""
+  },
+  "ba61dbffd2": {
+   "id": "ba61dbffd2",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "웅진씽크빅",
+   "title": "웅진씽크빅 해킹 피해 확대…개인정보 5,441건 유출 확인",
+   "summary": "웅진씽크빅은 12일 공지에서 개인정보 5,441건과 교사·임직원 인사정보가 유출된 것을 확인했다. 피해 범위가 넓어지고 있다.",
+   "scale": "개인정보 5,441건",
+   "date": "2026-12-12",
+   "urls": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210197"
+   ],
+   "title_ko": ""
+  },
+  "7085158ec0": {
+   "id": "7085158ec0",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "한국교육시설안전원",
+   "title": "4만 명 정보유출 사고 후 접근통제 부실 의혹…한국교육시설안전원 특별감사 요구",
+   "summary": "4만 명 규모의 정보유출 사고를 겪은 한국교육시설안전원의 내부 접근통제가 부실했다는 의혹이 제기돼 특별감사가 요구됐다.",
+   "scale": "4만 명",
+   "date": "2026-12-12",
+   "urls": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210196"
+   ],
+   "title_ko": ""
+  },
+  "58c2beef8b": {
+   "id": "58c2beef8b",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "아만다",
+   "title": "소개팅 앱 아만다, 비회원 개인정보까지 유출 확인",
+   "summary": "소개팅 앱 아만다에서 가입하지 않은 비회원의 개인정보까지 유출된 것이 확인됐다.",
+   "scale": "",
+   "date": "2026-12-12",
+   "urls": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210195"
+   ],
+   "title_ko": ""
+  },
+  "fa3fb8b728": {
+   "id": "fa3fb8b728",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "에어프레미아",
+   "title": "에어프레미아, 믹스패널 해킹으로 개인정보 유출",
+   "summary": "에어프레미아가 믹스패널 해킹으로 개인정보를 유출했다고 보도됐다. 메타엠에 이어 잇따른 공급망 보안 사고로 소개됐다.",
+   "scale": "",
+   "date": "2026-12-12",
+   "urls": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210194"
+   ],
+   "title_ko": ""
+  },
+  "ab90aa177c": {
+   "id": "ab90aa177c",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "풀무원",
+   "title": "풀무원, 고객 57만 명 개인정보 유출",
+   "summary": "풀무원 고객 57만 명의 개인정보가 유출됐고, 공동현관 비밀번호 5,800여 건이 포함됐다.",
+   "scale": "57만 명",
+   "date": "2026-12-12",
+   "urls": [
+    "https://www.etnews.com/20261212000039"
+   ],
+   "title_ko": ""
+  },
+  "abf4a7595c": {
+   "id": "abf4a7595c",
+   "region": "kr",
+   "type": "해킹·침해",
+   "org": "나이스정보통신",
+   "title": "나이스정보통신 정보 유출…대형 PG사 또 해킹",
+   "summary": "나이스정보통신에서 정보 유출이 확인됐다. 대형 PG사가 또 해킹을 당했다는 보도다.",
+   "scale": "",
+   "date": "2026-12-12",
+   "urls": [
+    "https://www.etnews.com/20261212000034"
+   ],
+   "title_ko": ""
+  },
+  "a3cf9dd740": {
+   "id": "a3cf9dd740",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "퀀티파이드이에스지",
+   "title": "퀀티파이드이에스지 해킹…ESG 보고서 플랫폼 개인정보 유출",
+   "summary": "기업 ESG 보고서 작성 플랫폼 퀀티파이드이에스지가 해킹돼 개인정보가 유출됐다.",
+   "scale": "",
+   "date": "2026-12-11",
+   "urls": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210193"
+   ],
+   "title_ko": ""
+  },
+  "0adf61aa0f": {
+   "id": "0adf61aa0f",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "글로벌금융판매",
+   "title": "글로벌금융판매 해킹…고객 보험계약·설계사 주민번호·계좌정보 유출 정황",
+   "summary": "보험 판매 업체 글로벌금융판매가 해킹돼 고객 보험계약 정보와 설계사의 주민등록번호·계좌정보가 유출된 정황이 보도됐다. 확인되지는 않았다.",
+   "scale": "",
+   "date": "2026-12-11",
+   "urls": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210192"
+   ],
+   "title_ko": ""
+  },
+  "d6b04f8b19": {
+   "id": "d6b04f8b19",
+   "region": "global",
+   "type": "해킹·침해",
+   "org": "네슬레",
+   "title": "네슬레 해킹 공식 확인…한국 네스프레소 고객정보 안전 여부 관심",
+   "summary": "네슬레가 해킹 사실을 공식 확인했다. 스위스로 옮겨진 한국 네스프레소 고객정보의 안전 여부가 쟁점이지만, 한국 고객 피해 여부는 제목만으로 확인되지 않는다.",
+   "scale": "",
+   "date": "2026-12-11",
+   "urls": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210191"
+   ],
+   "title_ko": ""
+  },
+  "e9da48f157": {
+   "id": "e9da48f157",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "BGF리테일",
+   "title": "CU 고객센터 해킹으로 개인정보 497건 유출",
+   "summary": "CU 고객센터가 해킹돼 개인정보 497건이 유출됐고, 운영사 BGF리테일은 시스템 가동을 중단했다.",
+   "scale": "개인정보 497건",
+   "date": "2026-12-11",
+   "urls": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210190"
+   ],
+   "title_ko": ""
+  },
+  "e4e397c325": {
+   "id": "e4e397c325",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "대법원",
+   "title": "대법원 비공개 판례 데이터 21건 유출…29명 성명·형선고 노출",
+   "summary": "대법원의 비공개 판례 데이터 21건이 유출돼 29명의 성명과 형선고 내역이 노출됐다.",
+   "scale": "판례 21건, 29명 노출",
+   "date": "2026-12-11",
+   "urls": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210176"
+   ],
+   "title_ko": ""
+  },
+  "c044939433": {
+   "id": "c044939433",
+   "region": "kr",
+   "type": "해킹·침해",
+   "org": "",
+   "title": "국내 화장품 쇼핑몰 해킹 정황…중국 해커 16만여 건 탈취 주장",
+   "summary": "더스트아이가 국내 화장품 쇼핑몰의 해킹 정황을 탐지했다고 보도됐다. 중국 해커의 16만여 건 탈취 주장은 확인되지 않았고, AI 공격 도구 아르텍스 사용이 추정된다.",
+   "scale": "16만여 건 (해커 주장, 미확인)",
+   "date": "2026-12-11",
+   "urls": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210173"
+   ],
+   "title_ko": ""
+  },
+  "919dfcca46": {
+   "id": "919dfcca46",
+   "region": "kr",
+   "type": "랜섬웨어",
+   "org": "",
+   "title": "랜섬웨어 조직 메타인크립터, 국내 기업 2곳 해킹 주장",
+   "summary": "랜섬웨어 조직 메타인크립터가 국내 기업 2곳을 해킹했다고 주장하며 총 100만 달러를 요구했다. 주장일 뿐 확인되지 않았다.",
+   "scale": "총 100만 달러 요구 (주장)",
+   "date": "2026-12-11",
+   "urls": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210167"
+   ],
+   "title_ko": ""
+  },
+  "3a6bcaa759": {
+   "id": "3a6bcaa759",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "나눔과나눔",
+   "title": "공영장례 지원단체 나눔과나눔 해킹…유족 정보 유출 가능성",
+   "summary": "공영장례 지원단체 나눔과나눔이 해킹돼 유족의 주민등록번호와 가족관계증명서가 유출됐을 가능성이 제기됐다.",
+   "scale": "",
+   "date": "2026-12-11",
+   "urls": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210165"
+   ],
+   "title_ko": ""
+  },
+  "57d4cf204b": {
+   "id": "57d4cf204b",
+   "region": "global",
+   "type": "해킹·침해",
+   "org": "NHN테코러스",
+   "title": "일본 NHN테코러스 해킹 피해 확산…게임 데이터 유출·이메일 서비스 중단",
+   "summary": "일본 NHN테코러스의 해킹 피해가 확산돼 사이게임즈 데이터가 유출됐다. 게임 5종을 AWS로 옮기는 중이며 이메일 서비스도 중단됐다.",
+   "scale": "",
+   "date": "2026-12-11",
+   "urls": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210164"
+   ],
+   "title_ko": ""
+  },
+  "4de1312a6e": {
+   "id": "4de1312a6e",
+   "region": "global",
+   "type": "개인정보 유출",
+   "org": "라이언에어",
+   "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
+   "summary": "라이언에어 결제 처리 업체의 데이터 침해로 승객 약 50만 명이 영향을 받았다.",
+   "scale": "승객 약 50만 명",
+   "date": "2026-12-12",
+   "urls": [
+    "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/"
+   ],
+   "title_ko": "라이언에어, 결제 업체 침해로 승객 50만 명 정보 유출"
+  },
+  "9fa4544099": {
+   "id": "9fa4544099",
+   "region": "global",
+   "type": "해킹·침해",
+   "org": "HashiCorp",
+   "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+   "summary": "HashiCorp는 HCP Terraform 침해로 고객이 영향을 받았다고 확인했으며, 서비스는 아직 중단된 상태다.",
+   "scale": "",
+   "date": "2026-12-12",
+   "urls": [
+    "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html"
+   ],
+   "title_ko": "HashiCorp, HCP Terraform 침해로 고객 영향 확인…서비스 중단 상태"
+  },
+  "66a252309a": {
+   "id": "66a252309a",
+   "region": "global",
+   "type": "해킹·침해",
+   "org": "GitHub",
+   "title": "GitHub says hackers breached 4,300 internal repos in May incident",
+   "summary": "GitHub는 5월 사고로 해커가 내부 저장소 약 4,300개를 침해했고 기업 고객 데이터 노출이 확인됐다고 밝혔다.",
+   "scale": "내부 저장소 약 4,300개",
+   "date": "2026-12-11",
+   "urls": [
+    "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
+    "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html"
+   ],
+   "title_ko": "GitHub, 5월 사고로 내부 저장소 약 4,300개 침해…기업 고객 데이터 노출 확인"
+  },
+  "f905860283": {
+   "id": "f905860283",
+   "region": "global",
+   "type": "해킹·침해",
+   "org": "미 사이버사령부",
+   "title": "Hackers reportedly breach US Cyber Command, target Pentagon",
+   "summary": "미 사이버사령부가 해킹당했고 펜타곤을 노렸다는 보도가 나왔으나 아직 확인되지 않았다.",
+   "scale": "",
+   "date": "2026-12-11",
+   "urls": [
+    "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/"
+   ],
+   "title_ko": "미 사이버사령부 해킹 보도…펜타곤 노렸다"
+  },
+  "2a67482d8c": {
+   "id": "2a67482d8c",
    "region": "global",
    "type": "해킹·침해",
    "org": "",
-   "title": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
-   "summary": "",
-   "scale": "",
-   "date": "2026-12-08",
+   "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
+   "summary": "노출된 랜섬웨어 서버 자료에서 침해된 FortiGate 방화벽 238대가 드러났다.",
+   "scale": "방화벽 238대",
+   "date": "2026-12-11",
    "urls": [
-    "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html"
-   ]
+    "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/"
+   ],
+   "title_ko": "노출된 랜섬웨어 서버 자료에서 FortiGate 방화벽 238대 침해 확인"
   },
   "d045c31613": {
    "id": "d045c31613",
@@ -853,418 +1323,70 @@
    "type": "해킹·침해",
    "org": "",
    "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
-   "summary": "",
-   "scale": "",
+   "summary": "AI를 활용한 해커가 Apereo CAS 서버를 침해해 MFA 비밀값 약 9,000건을 빼낸 것으로 보도됐다.",
+   "scale": "MFA 비밀값 약 9,000건",
    "date": "2026-12-08",
    "urls": [
     "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html"
-   ]
+   ],
+   "title_ko": "AI 활용 해커, Apereo CAS 서버 침해로 MFA 비밀값 약 9,000건 탈취"
+  },
+  "b8d2019336": {
+   "id": "b8d2019336",
+   "region": "global",
+   "type": "악성코드",
+   "org": "",
+   "title": "Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates",
+   "summary": "태국 야당 대표의 아이폰이 재부팅과 iOS 업데이트 이후에도 살아남도록 만든 스파이웨어에 해킹된 것으로 보도됐다.",
+   "scale": "",
+   "date": "2026-12-11",
+   "urls": [
+    "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html"
+   ],
+   "title_ko": "태국 야당 대표 아이폰, 재부팅·iOS 업데이트에도 살아남는 스파이웨어에 감염"
+  },
+  "8eab858f0e": {
+   "id": "8eab858f0e",
+   "region": "global",
+   "type": "해킹·침해",
+   "org": "",
+   "title": "NemesIIS 공격으로 MS 웹서버 3,247대 침해 확인…랜섬웨어까지 확산",
+   "summary": "NemesIIS 공격으로 마이크로소프트 웹서버 3,247대가 침해된 것이 확인됐고 랜섬웨어 공격까지 번지고 있다. IIS2Bleed 취약점을 노린 탐색도 시작됐다고 보도됐다.",
+   "scale": "웹서버 3,247대",
+   "date": "2026-12-11",
+   "urls": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210159",
+    "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html"
+   ],
+   "title_ko": ""
   },
   "15291cd67d": {
    "id": "15291cd67d",
    "region": "kr",
    "type": "개인정보 유출",
    "org": "코웨이",
-   "title": "코웨이 해킹으로 고객 7만 8,000명 개인정보 유출…모바일 주문 시스템 인증 취약점 악용",
-   "summary": "",
-   "scale": "7만 8,000명",
+   "title": "코웨이 해킹으로 고객 7만 8,000명 개인정보 유출",
+   "summary": "코웨이가 해킹돼 고객 7만 8,000명의 개인정보가 유출됐다. 모바일 주문 시스템의 인증 취약점이 악용된 것으로 보도됐다.",
+   "scale": "고객 7만 8,000명",
    "date": "2026-12-10",
    "urls": [
     "https://www.dailysecu.com/news/articleView.html?idxno=210158"
-   ]
+   ],
+   "title_ko": ""
   },
   "e127735141": {
    "id": "e127735141",
    "region": "kr",
    "type": "개인정보 유출",
    "org": "롯데온",
-   "title": "롯데온 해킹, 회원 714만 명 개인정보 유출…환불계좌·공동현관 비밀번호까지",
-   "summary": "",
-   "scale": "714만 명",
+   "title": "롯데온 해킹, 회원 714만 명 개인정보 유출",
+   "summary": "롯데온 해킹으로 회원 714만 명의 개인정보가 유출됐고, 환불계좌와 공동현관 비밀번호까지 포함됐다.",
+   "scale": "회원 714만 명",
    "date": "2026-12-10",
    "urls": [
     "https://www.dailysecu.com/news/articleView.html?idxno=210157"
-   ]
-  },
-  "a3cf9dd740": {
-   "id": "a3cf9dd740",
-   "region": "kr",
-   "type": "개인정보 유출",
-   "org": "",
-   "title": "기업 ESG 보고서 작성 플랫폼 해킹… 퀀티파이드이에스지 개인정보 유출",
-   "summary": "",
-   "scale": "",
-   "date": "2026-12-11",
-   "urls": [
-    "https://www.dailysecu.com/news/articleView.html?idxno=210193"
-   ]
-  },
-  "0adf61aa0f": {
-   "id": "0adf61aa0f",
-   "region": "kr",
-   "type": "개인정보 유출",
-   "org": "글로벌금융판매",
-   "title": "글로벌금융판매 해킹…고객 보험계약 정보·설계사 주민번호·계좌정보 유출 정황",
-   "summary": "",
-   "scale": "",
-   "date": "2026-12-11",
-   "urls": [
-    "https://www.dailysecu.com/news/articleView.html?idxno=210192"
-   ]
-  },
-  "d6b04f8b19": {
-   "id": "d6b04f8b19",
-   "region": "kr",
-   "type": "해킹·침해",
-   "org": "네슬레",
-   "title": "네슬레 해킹 공식 확인…스위스로 이전된 한국 네스프레소 고객정보는 안전한가",
-   "summary": "",
-   "scale": "",
-   "date": "2026-12-11",
-   "urls": [
-    "https://www.dailysecu.com/news/articleView.html?idxno=210191"
-   ]
-  },
-  "e9da48f157": {
-   "id": "e9da48f157",
-   "region": "kr",
-   "type": "개인정보 유출",
-   "org": "CU",
-   "title": "CU 고객센터 해킹으로 개인정보 497건 유출…BGF리테일, 시스템 가동 중단",
-   "summary": "",
-   "scale": "497건",
-   "date": "2026-12-11",
-   "urls": [
-    "https://www.dailysecu.com/news/articleView.html?idxno=210190"
-   ]
-  },
-  "10d1b11aba": {
-   "id": "10d1b11aba",
-   "region": "kr",
-   "type": "해킹·침해",
-   "org": "",
-   "title": "전자금융·온투업체 40곳서 해킹 등 침해사고 47건…60억원 무단이체 피해",
-   "summary": "",
-   "scale": "47건",
-   "date": "2026-12-11",
-   "urls": [
-    "https://www.dailysecu.com/news/articleView.html?idxno=210186"
-   ]
-  },
-  "e4e397c325": {
-   "id": "e4e397c325",
-   "region": "kr",
-   "type": "개인정보 유출",
-   "org": "대법원",
-   "title": "대법원 비공개 판례 데이터 21건 유출…29명 성명·형선고 내역 노출",
-   "summary": "",
-   "scale": "21건",
-   "date": "2026-12-11",
-   "urls": [
-    "https://www.dailysecu.com/news/articleView.html?idxno=210176"
-   ]
-  },
-  "c044939433": {
-   "id": "c044939433",
-   "region": "kr",
-   "type": "해킹·침해",
-   "org": "",
-   "title": "더스트아이, 국내 화장품 쇼핑몰 해킹 정황 탐지...중국 해커 \"16만여 건 탈취\" 주장...AI 공격 도구 '아르텍스' 사용 추정",
-   "summary": "",
-   "scale": "",
-   "date": "2026-12-11",
-   "urls": [
-    "https://www.dailysecu.com/news/articleView.html?idxno=210173"
-   ]
-  },
-  "919dfcca46": {
-   "id": "919dfcca46",
-   "region": "kr",
-   "type": "랜섬웨어",
-   "org": "",
-   "title": "랜섬웨어 조직 메타인크립터, 국내 기업 2곳 해킹 주장…총 100만 달러 요구",
-   "summary": "",
-   "scale": "",
-   "date": "2026-12-11",
-   "urls": [
-    "https://www.dailysecu.com/news/articleView.html?idxno=210167"
-   ]
-  },
-  "d98def77a5": {
-   "id": "d98def77a5",
-   "region": "kr",
-   "type": "개인정보 유출",
-   "org": "NHN",
-   "title": "NHN 자회사 와플랫도 해킹, AI 노인 돌봄 서비스 개인정보 유출",
-   "summary": "",
-   "scale": "31,718명",
-   "date": "2026-12-11",
-   "urls": [
-    "https://www.dailysecu.com/news/articleView.html?idxno=210166",
-    "https://www.dailysecu.com/news/articleView.html?idxno=210164",
-    "https://www.dailysecu.com/news/articleView.html?idxno=210163",
-    "https://www.dailysecu.com/news/articleView.html?idxno=210161"
-   ]
-  },
-  "3a6bcaa759": {
-   "id": "3a6bcaa759",
-   "region": "kr",
-   "type": "개인정보 유출",
-   "org": "",
-   "title": "공영장례 지원단체 나눔과나눔 해킹…유족 주민번호·가족관계증명서 유출 가능성",
-   "summary": "",
-   "scale": "",
-   "date": "2026-12-11",
-   "urls": [
-    "https://www.dailysecu.com/news/articleView.html?idxno=210165"
-   ]
-  },
-  "8eab858f0e": {
-   "id": "8eab858f0e",
-   "region": "kr",
-   "type": "랜섬웨어",
-   "org": "MS",
-   "title": "MS 웹서버 대규모 해킹…3,247대 침해 확인, 랜섬웨어 공격까지 확산",
-   "summary": "",
-   "scale": "",
-   "date": "2026-12-11",
-   "urls": [
-    "https://www.dailysecu.com/news/articleView.html?idxno=210159"
-   ]
-  },
-  "b3ddc07874": {
-   "id": "b3ddc07874",
-   "region": "global",
-   "type": "해킹·침해",
-   "org": "",
-   "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
-   "summary": "",
-   "scale": "",
-   "date": "2026-12-11",
-   "urls": [
-    "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html"
-   ]
-  },
-  "b8d2019336": {
-   "id": "b8d2019336",
-   "region": "global",
-   "type": "해킹·침해",
-   "org": "",
-   "title": "Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates",
-   "summary": "",
-   "scale": "",
-   "date": "2026-12-11",
-   "urls": [
-    "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html"
-   ]
-  },
-  "66a252309a": {
-   "id": "66a252309a",
-   "region": "global",
-   "type": "해킹·침해",
-   "org": "",
-   "title": "GitHub says hackers breached 4,300 internal repos in May incident",
-   "summary": "",
-   "scale": "",
-   "date": "2026-12-11",
-   "urls": [
-    "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/"
-   ]
-  },
-  "f905860283": {
-   "id": "f905860283",
-   "region": "global",
-   "type": "해킹·침해",
-   "org": "",
-   "title": "Hackers reportedly breach US Cyber Command, target Pentagon",
-   "summary": "",
-   "scale": "",
-   "date": "2026-12-11",
-   "urls": [
-    "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/"
-   ]
-  },
-  "2a67482d8c": {
-   "id": "2a67482d8c",
-   "region": "global",
-   "type": "랜섬웨어",
-   "org": "",
-   "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
-   "summary": "",
-   "scale": "",
-   "date": "2026-12-11",
-   "urls": [
-    "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/"
-   ]
-  },
-  "dc53cfb4d2": {
-   "id": "dc53cfb4d2",
-   "region": "kr",
-   "type": "개인정보 유출",
-   "org": "굿닥",
-   "title": "굿닥 해킹 데이터 580만 건 다크웹 무료 공개 정황…64개 의료기관 예약정보·주민등록번호까지",
-   "summary": "",
-   "scale": "580만 건",
-   "date": "2026-12-12",
-   "urls": [
-    "https://www.dailysecu.com/news/articleView.html?idxno=210202"
-   ]
-  },
-  "bce556f5b8": {
-   "id": "bce556f5b8",
-   "region": "global",
-   "type": "해킹·침해",
-   "org": "",
-   "title": "체코 내무부, 사이버 공격 탐지 후 시스템 차단…여권·신분증 창구 업무도 중단",
-   "summary": "",
-   "scale": "",
-   "date": "2026-12-12",
-   "urls": [
-    "https://www.dailysecu.com/news/articleView.html?idxno=210200"
-   ]
-  },
-  "ac2bd0003e": {
-   "id": "ac2bd0003e",
-   "region": "global",
-   "type": "개인정보 유출",
-   "org": "",
-   "title": "일본 라쿠텐증권, 자산정보 유출 고객에 1인당 2,000엔 지급…약 271만 건 대상",
-   "summary": "",
-   "scale": "약 271만 건",
-   "date": "2026-12-12",
-   "urls": [
-    "https://www.dailysecu.com/news/articleView.html?idxno=210199"
-   ]
-  },
-  "ba61dbffd2": {
-   "id": "ba61dbffd2",
-   "region": "kr",
-   "type": "개인정보 유출",
-   "org": "웅진씽크빅",
-   "title": "웅진씽크빅 해킹 피해 확대…12일 공지서 개인정보 5,441건·교사 및 임직원 인사정보 유출 확인",
-   "summary": "",
-   "scale": "5,441건",
-   "date": "2026-12-12",
-   "urls": [
-    "https://www.dailysecu.com/news/articleView.html?idxno=210197"
-   ]
-  },
-  "7085158ec0": {
-   "id": "7085158ec0",
-   "region": "kr",
-   "type": "개인정보 유출",
-   "org": "",
-   "title": "4만명 정보유출 사고 당하고도 내부 접근통제 부실 의혹…한국교육시설안전원 특별감사 요구",
-   "summary": "",
-   "scale": "4만명",
-   "date": "2026-12-12",
-   "urls": [
-    "https://www.dailysecu.com/news/articleView.html?idxno=210196"
-   ]
-  },
-  "58c2beef8b": {
-   "id": "58c2beef8b",
-   "region": "kr",
-   "type": "개인정보 유출",
-   "org": "",
-   "title": "소개팅 앱 아만다, 가입한 적 없는 비회원 개인정보까지 유출 확인",
-   "summary": "",
-   "scale": "",
-   "date": "2026-12-12",
-   "urls": [
-    "https://www.dailysecu.com/news/articleView.html?idxno=210195"
-   ]
-  },
-  "fa3fb8b728": {
-   "id": "fa3fb8b728",
-   "region": "kr",
-   "type": "개인정보 유출",
-   "org": "에어프레미아",
-   "title": "에어프레미아, 메타엠 이어 믹스패널 해킹으로 개인정보 유출…잇단 공급망 보안사고",
-   "summary": "",
-   "scale": "",
-   "date": "2026-12-12",
-   "urls": [
-    "https://www.dailysecu.com/news/articleView.html?idxno=210194"
-   ]
-  },
-  "ab90aa177c": {
-   "id": "ab90aa177c",
-   "region": "kr",
-   "type": "개인정보 유출",
-   "org": "풀무원",
-   "title": "풀무원, 고객 57만명 개인정보 유출…공동현관 비밀번호 5800여건 포함",
-   "summary": "",
-   "scale": "57만명",
-   "date": "2026-12-12",
-   "urls": [
-    "https://www.etnews.com/20261212000039"
-   ]
-  },
-  "abf4a7595c": {
-   "id": "abf4a7595c",
-   "region": "kr",
-   "type": "개인정보 유출",
-   "org": "나이스정보통신",
-   "title": "나이스정보통신 정보 유출…대형 PG사 또 해킹",
-   "summary": "",
-   "scale": "",
-   "date": "2026-12-12",
-   "urls": [
-    "https://www.etnews.com/20261212000034"
-   ]
-  },
-  "9fa4544099": {
-   "id": "9fa4544099",
-   "region": "global",
-   "type": "해킹·침해",
-   "org": "",
-   "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
-   "summary": "",
-   "scale": "",
-   "date": "2026-12-12",
-   "urls": [
-    "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html"
-   ]
-  },
-  "4de1312a6e": {
-   "id": "4de1312a6e",
-   "region": "global",
-   "type": "개인정보 유출",
-   "org": "",
-   "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
-   "summary": "",
-   "scale": "",
-   "date": "2026-12-12",
-   "urls": [
-    "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/"
-   ]
-  },
-  "3e6a960f86": {
-   "id": "3e6a960f86",
-   "region": "global",
-   "type": "해킹·침해",
-   "org": "",
-   "title": "Czech government shuts down IT systems to contain cyberattack",
-   "summary": "",
-   "scale": "",
-   "date": "2026-12-12",
-   "urls": [
-    "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/"
-   ]
-  },
-  "3dc86ab79e": {
-   "id": "3dc86ab79e",
-   "region": "global",
-   "type": "랜섬웨어",
-   "org": "",
-   "title": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
-   "summary": "",
-   "scale": "",
-   "date": "2026-12-12",
-   "urls": [
-    "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/"
-   ]
+   ],
+   "title_ko": ""
   }
  },
  "since": "2026-12-12",
