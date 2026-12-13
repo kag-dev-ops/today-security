@@ -1,5 +1,5 @@
 (function () {
-  const { today, collected, summarized, since, ai, incidents, patches } = window.DATA || { today: new Date().toISOString().slice(0, 10), incidents: [], patches: [] };
+  const { today, collected, summarized, incidents, patches } = window.DATA || { today: new Date().toISOString().slice(0, 10), incidents: [], patches: [] };
   const app = document.getElementById('app');
   const tip = document.getElementById('tip');
   const TYPES = ['개인정보 유출', '해킹·침해', '랜섬웨어', '디도스', '피싱·스미싱', '악성코드'];
@@ -115,11 +115,9 @@
 
   const pages = { '#/': home, '#/hot': hot, '#/weekly': weekly, '#/patches': patchPage };
   const route = () => pages[location.hash] ? location.hash : '#/';
-  // 모든 화면 위에 마지막 수집·요약 시각을 보여준다
-  const stamp = () => `<div class="meta"><span>마지막 수집 <b>${esc(collected || '-')}</b></span><span>마지막 요약 <b>${esc(summarized || '-')}</b></span><span>(한국 시간) · ${esc(since || today)}부터 수집</span></div>`;
   function render() {
     tip.hidden = true;
-    app.innerHTML = stamp() + pages[route()]();
+    app.innerHTML = pages[route()]();
     document.querySelectorAll('#nav a').forEach(a => a.classList.toggle('on', a.getAttribute('href') === route()));
   }
 
@@ -156,6 +154,6 @@
   });
   addEventListener('hashchange', () => { render(); scrollTo(0, 0); });
   document.getElementById('notice').textContent = !window.DATA ? '데이터가 없습니다. collector/collect.py 를 먼저 실행하세요.'
-    : ai ? '하루 3번(01시·08시·17시) 기사를 모으고 02:30·09:30·18:30에 AI 가 요약합니다. 방금 들어온 글은 요약이 없을 수 있습니다.' : '하루 3번(01시·08시·17시) 갱신합니다. 지금은 제목 키워드로 분류한 결과입니다.';
+    : `마지막 수집 ${collected || '-'} · 마지막 요약 ${summarized || '-'} (한국 시간)`;
   render();
 })();
