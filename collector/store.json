@@ -1577,6 +1577,87 @@
    "ai": true,
    "kind": "incident",
    "inc": "ba61dbffd2"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210215": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210215",
+   "title": "[긴급] MS ‘NemesIIS’ 악용 전 세계 3,395대 서버 피해…한국 제약기업 기밀자료 유출 정황도",
+   "date": "2026-12-13",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [
+    "CVE-2026-142748"
+   ],
+   "ai": true,
+   "kind": "incident",
+   "inc": "8eab858f0e"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210214": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210214",
+   "title": "그린피스도 메타엠 해킹 피해…위탁업무 종료 2년 지나도록 상담 이력 남아 있었다",
+   "date": "2026-12-13",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "c45d29ef3c"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210213": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210213",
+   "title": "나이스정보통신, 해킹으로 개인정보 4만5,980건 유출…임직원 ID·비밀번호까지",
+   "date": "2026-12-13",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "abf4a7595c"
+  },
+  "https://www.chosun.com/economy/tech_it/2026/12/14/36WCLWWAKNDURA2YJGM6DCRGMQ/": {
+   "url": "https://www.chosun.com/economy/tech_it/2026/12/14/36WCLWWAKNDURA2YJGM6DCRGMQ/",
+   "title": "美 주정부 전산망 AI 해킹… 메릴랜드주, 비상사태 선포",
+   "date": "2026-12-14",
+   "source": "조선일보",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "cfb95efcb7"
+  },
+  "https://www.khan.co.kr/article/202612132055005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news": {
+   "url": "https://www.khan.co.kr/article/202612132055005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
+   "title": "“사법부 독립 침해·삼권분립 훼손” 전국 109개 대학서 시국선언",
+   "date": "2026-12-14",
+   "source": "경향신문",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "대법원장 탄핵소추 후 전국 대학 시국선언 확산",
+   "summary": "대법원장 탄핵소추안 국회 통과 후 전국 109개 대학서 시국선언 173건 확인\n찬반 양측 학생단체 14일 서울대에서 각각 시국선언 예정"
+  },
+  "https://www.fnnews.com/news/202612132204402119": {
+   "url": "https://www.fnnews.com/news/202612132204402119",
+   "title": "'겨울 장마' 울릉도 산사태 주의보 발령…낙석·토사 유출에 일주도로 5.8㎞ 통제",
+   "date": "2026-12-13",
+   "source": "파이낸셜뉴스",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "울릉도 겨울 장마에 산사태 주의보…일주도로 5.8㎞ 통제",
+   "summary": "호우로 지반 약화, 13일 울릉읍·북면 일대 산사태 주의보 발령\n울릉일주도로 절개지 암석·토사 약 30t 붕괴, 인명 피해는 없음\n추가 낙석 우려로 내수전터널~선창자연터널 5.8㎞ 구간 통행 전면 통제"
+  },
+  "https://view.asiae.co.kr/article/2026121322504879624": {
+   "url": "https://view.asiae.co.kr/article/2026121322504879624",
+   "title": "CU 고객센터 외부 침입에 개인정보 유출…성명·연락처 등 497건",
+   "date": "2026-12-13",
+   "source": "아시아경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "e9da48f157"
   }
  },
  "incidents": {
@@ -1722,14 +1803,15 @@
   "abf4a7595c": {
    "id": "abf4a7595c",
    "region": "kr",
-   "type": "해킹·침해",
+   "type": "개인정보 유출",
    "org": "나이스정보통신",
-   "title": "나이스정보통신 정보 유출…대형 PG사 또 해킹",
-   "summary": "나이스정보통신 머니플러스 서비스 해킹으로 가맹점 정보 유출 확인\n11일 추가 공격 방어 과정에서 2차 유출 정황 발견, 피해 규모 파악 중\n지난달 NHN KCP·웰컴페이먼츠·KIS정보통신 해킹에 이은 대형 PG사 피해",
-   "scale": "",
+   "title": "나이스정보통신 해킹으로 임직원·가맹점 개인정보 4만5,980건 유출",
+   "summary": "9일 오후 11시 28분경 머니플러스·단말기 출고관리 시스템 무단 접근, 10일 오전 확인\n본사·대리점 임직원 아이디와 비밀번호까지 유출된 것으로 확인\n유출 규모 4만5,980건, 이 중 가맹점 임직원 45,460건과 임직원 520건\n공격 IP 차단과 계정 잠금 조치 시행",
+   "scale": "45,980건",
    "date": "2026-12-12",
    "urls": [
-    "https://www.etnews.com/20261212000034"
+    "https://www.etnews.com/20261212000034",
+    "https://www.dailysecu.com/news/articleView.html?idxno=210213"
    ],
    "title_ko": ""
   },
@@ -1780,13 +1862,14 @@
    "region": "kr",
    "type": "개인정보 유출",
    "org": "BGF리테일",
-   "title": "CU 고객센터 해킹으로 개인정보 497건 유출",
-   "summary": "고객센터 시스템 외부 해킹으로 문의 고객 개인정보 497건 유출 확인\n4일 서버에 미확인 외부 IP 침입을 인지해 KISA에 신고\n외부 보안 전문기관에 정밀 포렌식 조사 의뢰",
+   "title": "CU 고객센터 침입으로 고객 개인정보 497건 유출",
+   "summary": "4일 고객센터 서버에 미확인 외부 IP 접근 확인, 유출 추정 시점은 2일\n유출 항목은 성명 330건, 휴대전화번호 44건, 이메일 156건\nCU 멤버십 회원 정보와 분리된 시스템이라 회원 정보에는 영향 없다고 회사 설명\n10일 외부 전문기관 포렌식 분석으로 개인정보 유출 최종 확인",
    "scale": "497건",
    "date": "2026-12-11",
    "urls": [
     "https://www.dailysecu.com/news/articleView.html?idxno=210190",
-    "https://view.asiae.co.kr/article/2026121121360388394"
+    "https://view.asiae.co.kr/article/2026121121360388394",
+    "https://view.asiae.co.kr/article/2026121322504879624"
    ],
    "title_ko": ""
   },
@@ -1964,16 +2047,17 @@
   },
   "8eab858f0e": {
    "id": "8eab858f0e",
-   "region": "global",
+   "region": "kr",
    "type": "해킹·침해",
-   "org": "",
-   "title": "NemesIIS 공격으로 MS 웹서버 3,247대 침해 확인…랜섬웨어까지 확산",
-   "summary": "헌트리스 확인, 약 2,945개 조직의 서버 3,247대가 NemesIIS 공격으로 침해\n패치 하루 뒤 공격 관측, 이틀 만에 3,200대 넘는 서버 침해 확인\n사이넷 확인, 일부 공격에서 말록스 랜섬웨어 실행과 '.rox' 확장자 변경\nCVE-2026-105519 IIS 취약점 10일 긴급 패치 배포, 실제 악용 확인",
-   "scale": "웹서버 3,247대",
+   "org": "마이크로소프트",
+   "title": "NemesIIS 공격으로 MS 웹서버 3,395대 피해…국내 제약기업 자료 유출 정황",
+   "summary": "닷넷 ASP.NET 원격 코드 실행 취약점 NemesIIS 악용, 패치 공개 나흘 만에 3,395대 피해 관측\nAI 기반 공격 자동화 도구로 침투하고 랜섬웨어 감염까지 확인\n국내 제약기업 기밀문서 약 5.5GB 탈취 정황, 해외 보안기업 분석으로 드러남\nMS 보안 패치 8일 공개, CISA 9일 실제 악용 취약점 목록 등재",
+   "scale": "3,395대 서버",
    "date": "2026-12-11",
    "urls": [
     "https://www.dailysecu.com/news/articleView.html?idxno=210159",
-    "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html"
+    "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
+    "https://www.dailysecu.com/news/articleView.html?idxno=210215"
    ],
    "title_ko": ""
   },
@@ -2229,6 +2313,34 @@
    "date": "2026-12-10",
    "urls": [
     "https://www.sedaily.com/article/20125014"
+   ],
+   "title_ko": ""
+  },
+  "cfb95efcb7": {
+   "id": "cfb95efcb7",
+   "region": "global",
+   "type": "해킹·침해",
+   "org": "메릴랜드주 정부",
+   "title": "미 메릴랜드주 전산망 AI 해킹, 주정부 비상사태 선포",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-14",
+   "urls": [
+    "https://www.chosun.com/economy/tech_it/2026/12/14/36WCLWWAKNDURA2YJGM6DCRGMQ/"
+   ],
+   "title_ko": ""
+  },
+  "c45d29ef3c": {
+   "id": "c45d29ef3c",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "그린피스",
+   "title": "그린피스 후원자 정보, 수탁사 메타엠 해킹으로 유출",
+   "summary": "위탁업무 종료 2년 이상 지나도 메타엠 상담 시스템에 후원자 상담 이력 잔존\n메타엠 11월 12일 해킹 인지, 12월 8일 후원자 상담 이력 노출 확인\n확인된 유출 항목은 후원자 15명의 휴대전화번호\n위탁 종료 후 개인정보 파기 절차 미흡, 관리·감독 문제 대두",
+   "scale": "후원자 15명",
+   "date": "2026-12-13",
+   "urls": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210214"
    ],
    "title_ko": ""
   }
@@ -4062,6 +4174,6 @@
   "CVE-2026-96951",
   "CVE-2026-97229"
  ],
- "collected_at": "2026-12-13 20:38",
- "summarized_at": "2026-12-13 20:42"
+ "collected_at": "2026-12-14 00:47",
+ "summarized_at": "2026-12-14 00:50"
 }
