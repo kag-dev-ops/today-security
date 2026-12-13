@@ -1666,8 +1666,10 @@
    "source": "동아일보",
    "lang": "ko",
    "cves": [],
-   "kind": "incident",
-   "inc": "5eb67b2eab"
+   "ai": true,
+   "kind": "other",
+   "ko_title": "AI가 해킹하고 해킹당하는 시대…생산 설비까지 노린다",
+   "summary": ""
   },
   "https://www.kmib.co.kr/article/20261213501504": {
    "url": "https://www.kmib.co.kr/article/20261213501504",
@@ -1676,17 +1678,54 @@
    "source": "국민일보",
    "lang": "ko",
    "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "AI 해킹 시대, 100% 예방은 어려워…회복 탄력성 강조",
+   "summary": "AI 기반 해킹 고도화로 사고 100% 예방은 어려움, 전수조사와 제로트러스트 전환 필요\n피해를 신속히 복구하는 회복 탄력성 중요, 자진 신고 기업 면책 제도 도입 검토\n내년 AI 예산 약 9조4000억원 편성, 프런티어 AI 개발과 GPU 구매에 투입 계획"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210216": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210216",
+   "title": "[이슈 분석] AI 해킹 도구 ‘아르텍스’ 전 세계 2,500대 서버서 탐지…한국에도 344대, 스텔스몰 추적",
+   "date": "2026-12-14",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "AI 해킹 도구 아르텍스 서버 2,500대 탐지…국내 344대",
+   "summary": "7개국 약 2,500대 서버 탐지, 국내 344대(약 13.8%) 확인\n일부 서버에서 코발트 스트라이크·슬리버 등 기존 C2 도구와 함께 운영 확인\n금융·정부·교육·핵심 인프라 대상 침해 흔적 발견\nNHN클라우드 사고 관련 IP에서 아르텍스 콘솔 관측, 직접 사용 여부는 미확인"
+  },
+  "https://www.chosun.com/economy/tech_it/2026/12/14/66GEZO7HHJBV3NJQ5DTA7KUY6U/": {
+   "url": "https://www.chosun.com/economy/tech_it/2026/12/14/66GEZO7HHJBV3NJQ5DTA7KUY6U/",
+   "title": "NHN 클라우드 뚫리자 기아·日 프로야구까지… 현실이 된 ‘해킹 도미노’",
+   "date": "2026-12-14",
+   "source": "조선일보",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
    "kind": "incident",
-   "inc": "f725ecb568"
+   "inc": "d98def77a5"
+  },
+  "https://www.segye.com/newsView/20261214501887": {
+   "url": "https://www.segye.com/newsView/20261214501887",
+   "title": "택배비 4000원인 줄 알았는데 270만원 결제…연말 스미싱 기승",
+   "date": "2026-12-14",
+   "source": "세계일보",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "택배·범칙금 사칭 스미싱…가짜 결제창으로 해외 고액 결제 피해",
+   "summary": "택배 재배송비·교통 범칙금 결제를 사칭한 문자로 카드 정보와 앱카드 PIN 입력 유도\n가짜 결제창을 통해 해외 가맹점에서 약 270만원·650만원 부정 결제 피해 발생\n금감원, 13일 소비자경보 '주의' 발령하고 의심 링크 클릭과 카드 정보 입력 자제 당부\n택배·범칙금은 공식 홈페이지에서 직접 확인, 경찰청 전자고지는 카카오톡·PASS 앱만 발송"
   }
  },
  "incidents": {
   "d98def77a5": {
    "id": "d98def77a5",
    "region": "kr",
-   "type": "개인정보 유출",
+   "type": "해킹·침해",
    "org": "NHN클라우드",
-   "title": "NHN클라우드 해킹 여파…기아샵·페이코·와플랫 등 개인정보 유출",
+   "title": "NHN클라우드 해킹 여파, 기아·일본 프로야구까지 확산",
    "summary": "6일 NHN클라우드가 광주 데이터센터 일부 가상서버 악성코드 설치 흔적 공지, GPU 드라이버 취약점 악용\n페이코 회원 약 570만 명·가맹점 약 36만 곳 등 약 606만 명 정보 유출 파악\n기아샵 회원 약 90만 명 차량정보 유출, 로그인 비밀번호·주민번호·계좌·카드 번호는 제외\n와플랫·인크로스·숭실대 등 연쇄 피해 확인, 숭실대 31,718명 추가 조사 중",
    "scale": "페이코 약 606만 명·기아샵 약 90만 명·숭실대 31,718명 (추가 조사 중)",
    "date": "2026-12-10",
@@ -1695,7 +1734,8 @@
     "https://www.dailysecu.com/news/articleView.html?idxno=210163",
     "https://www.dailysecu.com/news/articleView.html?idxno=210161",
     "https://www.boannews.com/news/articleView.html?idxno=147913",
-    "https://www.boannews.com/news/articleView.html?idxno=147960"
+    "https://www.boannews.com/news/articleView.html?idxno=147960",
+    "https://www.chosun.com/economy/tech_it/2026/12/14/66GEZO7HHJBV3NJQ5DTA7KUY6U/"
    ],
    "title_ko": ""
   },
@@ -2363,32 +2403,6 @@
     "https://www.dailysecu.com/news/articleView.html?idxno=210214"
    ],
    "title_ko": ""
-  },
-  "5eb67b2eab": {
-   "id": "5eb67b2eab",
-   "region": "kr",
-   "type": "해킹·침해",
-   "org": "AI가",
-   "title": "AI가 해킹하고 해킹당하는 시대…생산 설비까지 노린다",
-   "summary": "",
-   "scale": "",
-   "date": "2026-12-13",
-   "urls": [
-    "https://www.donga.com/news/It/article/all/20261213/135188868/1"
-   ]
-  },
-  "f725ecb568": {
-   "id": "f725ecb568",
-   "region": "kr",
-   "type": "해킹·침해",
-   "org": "",
-   "title": "“AI 해킹 100% 방어는 어려워⋯ 신속 복구 회복 탄력성이 중요”",
-   "summary": "",
-   "scale": "",
-   "date": "2026-12-14",
-   "urls": [
-    "https://www.kmib.co.kr/article/20261213501504"
-   ]
   }
  },
  "since": "2026-12-12",
@@ -4220,6 +4234,6 @@
   "CVE-2026-96951",
   "CVE-2026-97229"
  ],
- "collected_at": "2026-12-14 01:47",
- "summarized_at": "2026-12-14 00:50"
+ "collected_at": "2026-12-14 07:47",
+ "summarized_at": "2026-12-14 07:50"
 }
