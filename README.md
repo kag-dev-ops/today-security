@@ -19,8 +19,8 @@
 
 | 시각 (한국) | 하는 일 |
 |---|---|
-| 00:50, 07:50, 16:50 | GitHub Actions 가 수집·키워드 분류 후 Pages 에 배포 (`.github/workflows/update.yml`) |
-| 02:30, 09:30, 18:30 | Claude 예약 작업이 요약 (`collector/ROUTINE.md`). Claude 구독 한도를 쓰고 API 키는 쓰지 않는다 |
+| 00:50, 07:50, 16:50 | (보조) GitHub Actions 가 수집·키워드 분류 후 Pages 에 배포. 1~1.5시간 늦게 실행될 수 있다 (`.github/workflows/update.yml`) |
+| 00:45, 07:45, 16:45 | Claude 예약 작업이 수집한 뒤 바로 요약 (`collector/ROUTINE.md`). Claude 구독 한도를 쓰고 API 키는 쓰지 않는다 |
 
 ## 출처
 

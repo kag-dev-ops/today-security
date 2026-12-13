@@ -1,12 +1,16 @@
-# 요약 예약 작업 지시문
+# 수집·요약 예약 작업 지시문
 
-Claude 예약 작업(클라우드)이 매일 02:30, 09:30, 18:30 (한국 시간)에 따르는 순서다.
+Claude 예약 작업(클라우드)이 매일 00:45, 07:45, 16:45 (한국 시간)에 따르는 순서다.
+수집이 끝난 것을 확인한 뒤 같은 실행에서 바로 요약한다.
 
 1. `git pull` 로 최신 상태를 받는다.
-2. `cd collector && python3 summarize.py pending` 을 실행한다. 0건이면 여기서 끝낸다.
-3. `work/pending.json` 을 읽고 결과를 `work/result.json` 에 쓴다.
-4. `python3 summarize.py apply work/result.json` 을 실행한다. 오류가 나면 결과 파일을 고쳐 다시 실행한다.
-5. `store.json` 과 `../web/data.js` 만 커밋해서 `main` 에 푸시한다. 푸시가 거절되면 `git pull --rebase` 후 다시 하고,
+2. `cd collector && python3 collect.py` 를 실행하고 끝날 때까지 기다린다.
+   `새 글 N건` 줄이 나오면 수집이 끝난 것이다. `실패:` 로 시작하는 줄은 적어 두었다가 마지막에 보고하고 계속한다.
+   명령 자체가 오류로 끝나면 커밋하지 않고 오류 문구를 보고한 뒤 끝낸다.
+3. `python3 summarize.py pending` 을 실행한다.
+4. `work/pending.json` 을 읽고 결과를 `work/result.json` 에 쓴다. 0건이면 `{"groups": []}` 만 쓴다.
+5. `python3 summarize.py apply work/result.json` 을 실행한다. 오류가 나면 결과 파일을 고쳐 다시 실행한다.
+6. `store.json` 과 `../web/data.js` 만 커밋해서 `main` 에 푸시한다. 푸시가 거절되면 `git pull --rebase` 후 다시 하고,
    충돌이 나면 `git rebase --abort`, `git reset --hard origin/main` 뒤 2번부터 다시 한다.
 
 ## result.json 형식
