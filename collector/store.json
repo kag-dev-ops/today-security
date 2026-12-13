@@ -1347,6 +1347,236 @@
    "kind": "other",
    "ko_title": "중국 연계 해커, 네팔·티베트 홍수 미끼 스피어피싱으로 200여 곳 공격",
    "summary": "2026년 8월 네팔·티베트 홍수를 미끼로 티베트 기관 대상 스피어피싱 캠페인\n악성 아카이브로 HEADACHE 드로퍼를 실행해 Sliver 백도어 설치\n네팔 주정부 계정 도용과 인도 합법 사이트 침해로 악성 파일 링크 유포\n200곳 이상 대상, StormBamboo 그룹 소행으로 분석"
+  },
+  "https://www.chosun.com/economy/tech_it/2026/12/13/2E5G5ZXR7VGEXIEKMV753KEGDQ/": {
+   "url": "https://www.chosun.com/economy/tech_it/2026/12/13/2E5G5ZXR7VGEXIEKMV753KEGDQ/",
+   "title": "사망자들이 실업급여 신청... 美메릴랜드 AI 해킹 비상사태 선포",
+   "date": "2026-12-13",
+   "source": "조선일보",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "미국 메릴랜드, AI 해킹 비상사태 선포",
+   "summary": ""
+  },
+  "https://www.chosun.com/economy/stock-finance/2026/12/13/GQYWIMTDMM4DSZLBHE3DQM3DME/": {
+   "url": "https://www.chosun.com/economy/stock-finance/2026/12/13/GQYWIMTDMM4DSZLBHE3DQM3DME/",
+   "title": "“택배비 4000원 내려다 270만원 결제”… 금감원 스미싱 주의보 발령",
+   "date": "2026-12-13",
+   "source": "조선일보",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "금감원, 택배·범칙금 사칭 스미싱 소비자경보 '주의' 발령",
+   "summary": "택배 재배송비·교통범칙금 사칭 가짜 결제창으로 카드정보 직접 입력 유도\n홍콩 가맹점에서 2000달러(약 270만 원) 부정 결제 사례 확인\n금감원 13일 소비자경보 '주의' 발령"
+  },
+  "https://www.chosun.com/economy/science/2026/12/13/MQ3DCNJYGBSWMZRQGA2TCZJZGQ/": {
+   "url": "https://www.chosun.com/economy/science/2026/12/13/MQ3DCNJYGBSWMZRQGA2TCZJZGQ/",
+   "title": "식약처, 의료인 개인정보 유출 5년 넘게 몰랐다…API 관리 도마",
+   "date": "2026-12-13",
+   "source": "조선일보",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "76ba3cfe64"
+  },
+  "https://www.khan.co.kr/article/202612131631001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news": {
+   "url": "https://www.khan.co.kr/article/202612131631001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
+   "title": "개인정보 유출 반복되자 로펌 ‘집단소송 센터’ 등장…재판 지연에 “집단소송제 확대해야”",
+   "date": "2026-12-13",
+   "source": "경향신문",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "개인정보 유출 집단소송 전담 로펌센터 등장…재판 지연 지적",
+   "summary": "로펌 LKB평산 등 개인정보 유출 집단소송 전담 기구 운영\n기업의 재판 지연 전략으로 피해 구제 장기화 지적\n시민사회, 개인정보 유출 사건에 집단소송제 도입 요구"
+  },
+  "https://www.khan.co.kr/article/202612131443001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news": {
+   "url": "https://www.khan.co.kr/article/202612131443001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+   "title": "“택배 재배송비, 교통범칙금 결제창 함부로 열지 마세요”…스미싱 주의보",
+   "date": "2026-12-13",
+   "source": "경향신문",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "금감원, 택배·범칙금 사칭 스미싱 소비자경보 '주의' 발령",
+   "summary": "택배 재배송비·교통범칙금 사칭 가짜 결제창으로 카드정보 직접 입력 유도\n홍콩 가맹점에서 2000달러(약 270만 원) 부정 결제 사례 확인\n금감원 13일 소비자경보 '주의' 발령"
+  },
+  "https://www.khan.co.kr/article/202612121458001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news": {
+   "url": "https://www.khan.co.kr/article/202612121458001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+   "title": "공동현관 비밀번호까지 털렸다···풀무원도 고객 개인정보 유출",
+   "date": "2026-12-13",
+   "source": "경향신문",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "ab90aa177c"
+  },
+  "https://www.kmib.co.kr/article/20261212500064": {
+   "url": "https://www.kmib.co.kr/article/20261212500064",
+   "title": "“공동현관 뚫렸다” 풀무원 57만명 개인정보 유출 사과",
+   "date": "2026-12-12",
+   "source": "국민일보",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "ab90aa177c"
+  },
+  "https://www.kmib.co.kr/article/20261212500087": {
+   "url": "https://www.kmib.co.kr/article/20261212500087",
+   "title": "“‘텔레그램 채팅방 이전’ 피싱 주의”⋯행안부, 긴급 보안 공지",
+   "date": "2026-12-12",
+   "source": "국민일보",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "행정안전부, 업무용 텔레그램 '채팅방 이전' 피싱 주의 공지",
+   "summary": "업무용 텔레그램 대화방에 '채팅방 이전' 안내 피싱 메시지 반복 발송\n링크 접속 후 가짜 텔레그램 화면에서 전화번호 등 개인정보 입력 유도\n행안부, 내부 직원 대상 주의 공지 배포"
+  },
+  "https://www.kmib.co.kr/article/20261210502401": {
+   "url": "https://www.kmib.co.kr/article/20261210502401",
+   "title": "‘LG 계열사 해킹’ 민관 합동조사 나선다",
+   "date": "2026-12-11",
+   "source": "국민일보",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "ea49b166b3"
+  },
+  "https://www.sedaily.com/article/20125014": {
+   "url": "https://www.sedaily.com/article/20125014",
+   "title": "삼성화재, 임직원 업무용 시스템 해킹…개인정보 유출 없어",
+   "date": "2026-12-10",
+   "source": "서울경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "20cc6822e0"
+  },
+  "https://www.sedaily.com/article/20126093": {
+   "url": "https://www.sedaily.com/article/20126093",
+   "title": "“AI 해킹 대비해 ‘동형암호’ 구축… 통계체계 개편해 물가도 관리”",
+   "date": "2026-12-13",
+   "source": "서울경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "정부, AI 해킹 대비 동형암호 기반 국가데이터 보호체계 구축",
+   "summary": "미토스 등 AI 해킹 위협 대응해 동형암호 기반 보호체계 구축\n국가통계 DB를 AI가 직접 조회하도록 데이터 체계 개편\n내년 목표로 데이터 연계·분석·보호 체계 추진"
+  },
+  "https://view.asiae.co.kr/article/2026121214194805532": {
+   "url": "https://view.asiae.co.kr/article/2026121214194805532",
+   "title": "풀무원서도 고객 개인정보 유출…공동현관 비밀번호 포함",
+   "date": "2026-12-12",
+   "source": "아시아경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "ab90aa177c"
+  },
+  "https://view.asiae.co.kr/article/2026120915464683137": {
+   "url": "https://view.asiae.co.kr/article/2026120915464683137",
+   "title": "전 세계 '해킹 쓰나미'…美는 4년 전 예견했다 [테크토크]",
+   "date": "2026-12-12",
+   "source": "아시아경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "전 세계 '해킹 쓰나미'…미국은 4년 전 대비 시작",
+   "summary": "AI로 누구나 해킹 가능해지며 국내외 대규모 개인정보 유출 사고 잇따름\nLG에너지솔루션 전 세계 생산 시설 가동 중단·재개 사태 발생\n미국은 국가 차원 사이버사령부 등 대응 체계 일찍 구축"
+  },
+  "https://view.asiae.co.kr/article/2026121121360388394": {
+   "url": "https://view.asiae.co.kr/article/2026121121360388394",
+   "title": "\"편의점도 털려\" CU 고객센터 해킹으로 개인정보 497건 유출",
+   "date": "2026-12-11",
+   "source": "아시아경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "e9da48f157"
+  },
+  "https://view.asiae.co.kr/article/2026121115512213425": {
+   "url": "https://view.asiae.co.kr/article/2026121115512213425",
+   "title": "과기정통부, 알뜰폰 해킹 긴급 점검",
+   "date": "2026-12-11",
+   "source": "아시아경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "과기정통부, 알뜰폰 사업자 침해사고 긴급 점검회의 개최",
+   "summary": "알뜰폰 사업자 침해사고 잇따르자 11일 민관 합동 긴급 점검회의 개최\n사업자 21개사 참석, 피해 현황과 악용된 보안 취약점 공유\n사업자별 사고 대응과 보안조치 현황 점검"
+  },
+  "https://view.asiae.co.kr/article/2026121100095768528": {
+   "url": "https://view.asiae.co.kr/article/2026121100095768528",
+   "title": "사이버 공격에 해외공장 멈춰도 \"공시에 없던데요? 몰라요\"…삼전·닉스·현대차도 '남일' 아니다",
+   "date": "2026-12-11",
+   "source": "아시아경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "해외 생산법인 사이버 보안, 정보보호 공시 사각지대",
+   "summary": "정보보호 공시는 국내 법인 단위로만 보안 투자·인력 현황 공개\n해외 생산법인은 공시 의무 대상에서 제외돼 보안 수준 확인 어려움\n사이버 공격 한 번에 국내외 공장이 동시에 멈출 위험 지적"
+  },
+  "https://biz.heraldcorp.com/article/10967568": {
+   "url": "https://biz.heraldcorp.com/article/10967568",
+   "title": "“채팅방 이전” 눌렀다간 계정 탈취…행안부, 내부에 텔레그램 피싱 주의 공지",
+   "date": "2026-12-12",
+   "source": "헤럴드경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "행정안전부, 업무용 텔레그램 '채팅방 이전' 피싱 주의 공지",
+   "summary": "업무용 텔레그램 대화방에 '채팅방 이전' 안내 피싱 메시지 반복 발송\n링크 접속 후 가짜 텔레그램 화면에서 전화번호 등 개인정보 입력 유도\n행안부, 내부 직원 대상 주의 공지 배포"
+  },
+  "https://www.ajunews.com/view/20261212152047960": {
+   "url": "https://www.ajunews.com/view/20261212152047960",
+   "title": "[종합] 풀무원 고객 57만명 정보 유출…공동현관 비밀번호도 노출",
+   "date": "2026-12-12",
+   "source": "아주경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "ab90aa177c"
+  },
+  "https://www.ajunews.com/view/20261212142852946": {
+   "url": "https://www.ajunews.com/view/20261212142852946",
+   "title": "풀무원, 고객 개인정보 유출...공동현관 비밀번호까지",
+   "date": "2026-12-12",
+   "source": "아주경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "ab90aa177c"
+  },
+  "https://www.ajunews.com/view/20261211192706735": {
+   "url": "https://www.ajunews.com/view/20261211192706735",
+   "title": "웅진씽크빅, 스마트올 등 5개 서비스서 개인정보 추가 유출",
+   "date": "2026-12-11",
+   "source": "아주경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "ba61dbffd2"
   }
  },
  "incidents": {
@@ -1416,12 +1646,13 @@
    "region": "kr",
    "type": "개인정보 유출",
    "org": "웅진씽크빅",
-   "title": "웅진씽크빅 해킹 피해 확대…개인정보 5,441건 유출 확인",
-   "summary": "웅진씽크빅 공지 기준 서비스별 개인정보 유출 건수 합산 총 5,441건\nAI스피킹 북패드 앱 5,294건 유출, 이메일·암호화 비밀번호·자녀코드 등 항목\n교사 9건과 임직원 6건 인사정보 유출, 조회 발생 8일 만인 11일 확인",
+   "title": "웅진씽크빅 해킹 피해 확대…스마트올 등 5개 서비스 추가 유출",
+   "summary": "스마트올 진단평가·LMS 등 5개 서비스에서 개인정보 추가 유출 확인\n보호자·자녀 이름, 자녀 생년월일 등 유출, 서비스별 피해 규모 미공개\n3일 외부인 침입 때 회원코드·진단 이력·학년 유출 후 추가 확인",
    "scale": "개인정보 5,441건",
-   "date": "2026-12-12",
+   "date": "2026-12-11",
    "urls": [
-    "https://www.dailysecu.com/news/articleView.html?idxno=210197"
+    "https://www.dailysecu.com/news/articleView.html?idxno=210197",
+    "https://www.ajunews.com/view/20261211192706735"
    ],
    "title_ko": ""
   },
@@ -1472,14 +1703,19 @@
    "region": "kr",
    "type": "개인정보 유출",
    "org": "풀무원",
-   "title": "풀무원 해킹, 고객 약 57만 명 개인정보 유출…공동현관 비밀번호 5,800건 포함",
-   "summary": "12월 9일 오후 8시 32분경 외부 공격자의 시스템 무단 접근 확인\n유출 규모 약 57만 명, 휴면 회원 약 39만 3천 명 포함\n유출 항목에 공동현관 비밀번호 약 5,800건과 주소·전화번호 포함\n개인정보보호위원회·KISA 신고, 신규 서버 구성, 최초 침투 경로는 미공개",
-   "scale": "약 57만 명 (공동현관 비밀번호 약 5,800건)",
+   "title": "풀무원 고객 약 57만 명 개인정보 유출…공동현관 비밀번호 포함",
+   "summary": "9일 오후 8시 32분경 외부 공격자가 시스템에 불법 접근해 고객정보 무단 조회\n유출 정보에 이름·전화번호·성별·주소와 공동현관 비밀번호 포함\n12일 홈페이지·문자 공지, 공동현관 비밀번호 변경 당부",
+   "scale": "약 57만 명",
    "date": "2026-12-12",
    "urls": [
     "https://www.etnews.com/20261212000039",
     "https://www.boannews.com/news/articleView.html?idxno=147962",
-    "https://www.dailysecu.com/news/articleView.html?idxno=210207"
+    "https://www.dailysecu.com/news/articleView.html?idxno=210207",
+    "https://www.kmib.co.kr/article/20261212500064",
+    "https://view.asiae.co.kr/article/2026121214194805532",
+    "https://www.ajunews.com/view/20261212152047960",
+    "https://www.ajunews.com/view/20261212142852946",
+    "https://www.khan.co.kr/article/202612121458001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news"
    ],
    "title_ko": ""
   },
@@ -1545,11 +1781,12 @@
    "type": "개인정보 유출",
    "org": "BGF리테일",
    "title": "CU 고객센터 해킹으로 개인정보 497건 유출",
-   "summary": "CU 고객센터 시스템 해킹으로 개인정보 497건 유출, 10일 포렌식 분석서 확인\n성명 330건·휴대전화번호 44건·이메일 156건 등 항목 중복 포함 집계\n시스템 가동 중단과 침해 경로 차단 후 외부 전문기관 정밀 포렌식 진행",
-   "scale": "개인정보 497건",
+   "summary": "고객센터 시스템 외부 해킹으로 문의 고객 개인정보 497건 유출 확인\n4일 서버에 미확인 외부 IP 침입을 인지해 KISA에 신고\n외부 보안 전문기관에 정밀 포렌식 조사 의뢰",
+   "scale": "497건",
    "date": "2026-12-11",
    "urls": [
-    "https://www.dailysecu.com/news/articleView.html?idxno=210190"
+    "https://www.dailysecu.com/news/articleView.html?idxno=210190",
+    "https://view.asiae.co.kr/article/2026121121360388394"
    ],
    "title_ko": ""
   },
@@ -1816,12 +2053,13 @@
    "region": "kr",
    "type": "해킹·침해",
    "org": "LG CNS·LG에너지솔루션·LG전자",
-   "title": "LG CNS·LG에너지솔루션·LG전자 침해사고 민관합동조사단 구성",
-   "summary": "LG CNS·LG에너지솔루션(6일), LG전자(8일) 침해사고 신고, 과기정통부는 세 사고의 관련성 파악\n10일 침해사고 조사 심의위원회에서 중대한 사고로 판단\n11일 과기정통부·산업부·KISA와 포렌식·악성코드·클라우드 민간 전문가로 조사단 구성\nKISA가 LG 측에 관련 자료 보전 요구, 원인과 피해 규모 조사 진행",
-   "scale": "",
+   "title": "LG CNS·LG에너지솔루션·LG전자 사이버 침해…민관 합동조사단 구성",
+   "summary": "LG 계열사 3곳, 6~8일 사이버 침해 사고 발생해 KISA 등에 신고\nLG에너지솔루션 6개국 생산 시설 15곳 가동 중단 후 9일 전체 정상화\n과기정통부, 중대 사고로 판단해 민관 합동조사단 구성·조사 착수",
+   "scale": "생산 시설 15곳 가동 중단(6개국 12개 생산법인)",
    "date": "2026-12-11",
    "urls": [
-    "https://www.boannews.com/news/articleView.html?idxno=147941"
+    "https://www.boannews.com/news/articleView.html?idxno=147941",
+    "https://www.kmib.co.kr/article/20261210502401"
    ],
    "title_ko": ""
   },
@@ -1942,12 +2180,13 @@
    "region": "kr",
    "type": "개인정보 유출",
    "org": "식품의약품안전처",
-   "title": "식약처 공공데이터 오픈API에 개인정보 118건 노출…민간 플랫폼 공개",
-   "summary": "12월 8일 의료제품 행정처분 정보의 처분사유에 개인정보 포함 사실 발견\n유출 개인정보는 성명·소속 등 총 118건, 민간 플랫폼에 공개\n위반내용 항목 삭제와 해당 개인정보 비공개 처리 완료\n최초 노출 시점과 기간, 민간 플랫폼 규모, 데이터 회수 여부는 미공개",
-   "scale": "118건",
+   "title": "식약처 공공데이터 API에 의료인 118명 개인정보 노출",
+   "summary": "의약품 행정처분 정보 공개 과정에서 의료인 118명 개인정보 노출\n실명·근무지·병원 상세 주소·금품 수수 내역 비식별 처리 없이 공개\n노출 사실을 포털 개설 5년 9개월 뒤에야 파악",
+   "scale": "118명",
    "date": "2026-12-13",
    "urls": [
-    "https://www.dailysecu.com/news/articleView.html?idxno=210210"
+    "https://www.dailysecu.com/news/articleView.html?idxno=210210",
+    "https://www.chosun.com/economy/science/2026/12/13/MQ3DCNJYGBSWMZRQGA2TCZJZGQ/"
    ],
    "title_ko": ""
   },
@@ -1976,6 +2215,20 @@
    "date": "2026-12-13",
    "urls": [
     "https://zdnet.co.kr/view/?no=20261213110815"
+   ],
+   "title_ko": ""
+  },
+  "20cc6822e0": {
+   "id": "20cc6822e0",
+   "region": "kr",
+   "type": "해킹·침해",
+   "org": "삼성화재",
+   "title": "삼성화재 임직원 업무 시스템 해킹 정황…개인정보 유출 없음",
+   "summary": "8일 임직원 업무용 VDI 시스템에 외부 비정상 접근 정황 확인, 10일 공개\n정밀 조사 결과 개인정보 유출 없음으로 확인\n보안 대응 조치 시행 후 금융 당국 신고",
+   "scale": "",
+   "date": "2026-12-10",
+   "urls": [
+    "https://www.sedaily.com/article/20125014"
    ],
    "title_ko": ""
   }
@@ -3809,6 +4062,6 @@
   "CVE-2026-96951",
   "CVE-2026-97229"
  ],
- "collected_at": "2026-12-13 20:21",
- "summarized_at": "2026-12-13 20:21"
+ "collected_at": "2026-12-13 20:38",
+ "summarized_at": "2026-12-13 20:42"
 }
