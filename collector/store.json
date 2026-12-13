@@ -1717,6 +1717,36 @@
    "kind": "other",
    "ko_title": "택배·범칙금 사칭 스미싱…가짜 결제창으로 해외 고액 결제 피해",
    "summary": "택배 재배송비·교통 범칙금 결제를 사칭한 문자로 카드 정보와 앱카드 PIN 입력 유도\n가짜 결제창을 통해 해외 가맹점에서 약 270만원·650만원 부정 결제 피해 발생\n금감원, 13일 소비자경보 '주의' 발령하고 의심 링크 클릭과 카드 정보 입력 자제 당부\n택배·범칙금은 공식 홈페이지에서 직접 확인, 경찰청 전자고지는 카카오톡·PASS 앱만 발송"
+  },
+  "https://www.donga.com/news/Economy/article/all/20261214/135192415/2": {
+   "url": "https://www.donga.com/news/Economy/article/all/20261214/135192415/2",
+   "title": "[단독]‘클라우드 운영’ LG CNS, 임직원 정보 유출 가능성",
+   "date": "2026-12-14",
+   "source": "동아일보",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "41ff157c16"
+  },
+  "https://www.donga.com/news/Economy/article/all/20261214/135192392/2": {
+   "url": "https://www.donga.com/news/Economy/article/all/20261214/135192392/2",
+   "title": "‘채팅방이 이전됩니다’ 텔레그램 피싱 주의보",
+   "date": "2026-12-14",
+   "source": "동아일보",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "5ed32c7e98"
+  },
+  "https://www.donga.com/news/Inter/article/all/20261214/135192413/2": {
+   "url": "https://www.donga.com/news/Inter/article/all/20261214/135192413/2",
+   "title": "美도 동시다발 ‘AI 해킹’… 메릴랜드州 비상사태 선포",
+   "date": "2026-12-14",
+   "source": "동아일보",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "cfb95efcb7"
   }
  },
  "incidents": {
@@ -2386,7 +2416,8 @@
    "scale": "",
    "date": "2026-12-14",
    "urls": [
-    "https://www.chosun.com/economy/tech_it/2026/12/14/36WCLWWAKNDURA2YJGM6DCRGMQ/"
+    "https://www.chosun.com/economy/tech_it/2026/12/14/36WCLWWAKNDURA2YJGM6DCRGMQ/",
+    "https://www.donga.com/news/Inter/article/all/20261214/135192413/2"
    ],
    "title_ko": ""
   },
@@ -2403,6 +2434,32 @@
     "https://www.dailysecu.com/news/articleView.html?idxno=210214"
    ],
    "title_ko": ""
+  },
+  "41ff157c16": {
+   "id": "41ff157c16",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "클라우드",
+   "title": "‘클라우드 운영’ LG CNS, 임직원 정보 유출 가능성",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-14",
+   "urls": [
+    "https://www.donga.com/news/Economy/article/all/20261214/135192415/2"
+   ]
+  },
+  "5ed32c7e98": {
+   "id": "5ed32c7e98",
+   "region": "kr",
+   "type": "피싱·스미싱",
+   "org": "채팅방이",
+   "title": "‘채팅방이 이전됩니다’ 텔레그램 피싱 주의보",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-14",
+   "urls": [
+    "https://www.donga.com/news/Economy/article/all/20261214/135192392/2"
+   ]
   }
  },
  "since": "2026-12-12",
@@ -4234,6 +4291,6 @@
   "CVE-2026-96951",
   "CVE-2026-97229"
  ],
- "collected_at": "2026-12-14 07:47",
+ "collected_at": "2026-12-14 08:43",
  "summarized_at": "2026-12-14 07:50"
 }
