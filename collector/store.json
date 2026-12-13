@@ -1210,8 +1210,9 @@
    "source": "데일리시큐",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
-   "inc": "7f25e07f68"
+   "inc": "66a252309a"
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210208": {
    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210208",
@@ -1220,6 +1221,7 @@
    "source": "데일리시큐",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
    "inc": "4de1312a6e"
   },
@@ -1230,6 +1232,7 @@
    "source": "데일리시큐",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
    "inc": "ab90aa177c"
   },
@@ -1240,6 +1243,7 @@
    "source": "데일리시큐",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
    "inc": "a85d4f7cda"
   },
@@ -1250,7 +1254,9 @@
    "source": "데일리시큐",
    "lang": "ko",
    "cves": [],
-   "kind": "patch"
+   "ai": true,
+   "kind": "incident",
+   "inc": "e7a33e94bd"
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210203": {
    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210203",
@@ -1259,6 +1265,7 @@
    "source": "데일리시큐",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
    "inc": "fbbd7fafa4"
   },
@@ -1269,8 +1276,10 @@
    "source": "ZDNet Korea",
    "lang": "ko",
    "cves": [],
-   "kind": "incident",
-   "inc": "9265cb95d2"
+   "ai": true,
+   "kind": "other",
+   "ko_title": "AI로 정교해진 피싱…보안 전문가도 속을 뻔한 사례",
+   "summary": "생성 AI로 수신자 관심사와 개인정보까지 반영한 맞춤형 피싱 가능\n취약점 공개 후 실제 공격까지 수 시간으로 단축, 공격 비용 하락\nAI로 한 번에 50개 이상 취약점 탐색 가능, 버그 바운티 처리 역량이 관건\nHP는 AI 에이전트 격리와 사용 현황 파악 등 통제 체계 강화 강조"
   },
   "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/": {
    "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
@@ -1279,6 +1288,7 @@
    "source": "BleepingComputer",
    "lang": "en",
    "cves": [],
+   "ai": true,
    "kind": "incident",
    "inc": "d39a5d4bbf"
   },
@@ -1289,6 +1299,7 @@
    "source": "데일리시큐",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
    "inc": "4d9a2a9f10"
   },
@@ -1299,6 +1310,7 @@
    "source": "데일리시큐",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
    "inc": "76ba3cfe64"
   },
@@ -1309,6 +1321,7 @@
    "source": "보안뉴스",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
    "inc": "a6648f9b99"
   },
@@ -1319,6 +1332,7 @@
    "source": "ZDNet Korea",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
    "inc": "1fab50e6e5"
   },
@@ -1329,8 +1343,10 @@
    "source": "The Hacker News",
    "lang": "en",
    "cves": [],
-   "kind": "incident",
-   "inc": "56a924eb7a"
+   "ai": true,
+   "kind": "other",
+   "ko_title": "중국 연계 해커, 네팔·티베트 홍수 미끼 스피어피싱으로 200여 곳 공격",
+   "summary": "2026년 8월 네팔·티베트 홍수를 미끼로 티베트 기관 대상 스피어피싱 캠페인\n악성 아카이브로 HEADACHE 드로퍼를 실행해 Sliver 백도어 설치\n네팔 주정부 계정 도용과 인도 합법 사이트 침해로 악성 파일 링크 유포\n200곳 이상 대상, StormBamboo 그룹 소행으로 분석"
   }
  },
  "incidents": {
@@ -1456,9 +1472,9 @@
    "region": "kr",
    "type": "개인정보 유출",
    "org": "풀무원",
-   "title": "풀무원, 고객 57만 명 개인정보 유출",
-   "summary": "외부 공격자가 9일 오후 8시 32분경 시스템에 침투해 고객 데이터를 무단 조회\n이름·전화번호·배송지 주소와 공동현관 비밀번호 유출\n공동현관 비밀번호 변경 권고, 스미싱·보이스피싱 주의 당부\n침입 경로 봉쇄와 서버 재구성 등 긴급 조치, 관계 당국 신고 완료",
-   "scale": "57만 명",
+   "title": "풀무원 해킹, 고객 약 57만 명 개인정보 유출…공동현관 비밀번호 5,800건 포함",
+   "summary": "12월 9일 오후 8시 32분경 외부 공격자의 시스템 무단 접근 확인\n유출 규모 약 57만 명, 휴면 회원 약 39만 3천 명 포함\n유출 항목에 공동현관 비밀번호 약 5,800건과 주소·전화번호 포함\n개인정보보호위원회·KISA 신고, 신규 서버 구성, 최초 침투 경로는 미공개",
+   "scale": "약 57만 명 (공동현관 비밀번호 약 5,800건)",
    "date": "2026-12-12",
    "urls": [
     "https://www.etnews.com/20261212000039",
@@ -1613,15 +1629,15 @@
    "region": "global",
    "type": "개인정보 유출",
    "org": "라이언에어",
-   "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
-   "summary": "라이언에어, 결제 대행사 APEXX 데이터베이스 침해로 약 500,000명 승객 정보 노출\n노출 항목은 이름·연락처·예약 참조번호이며 결제정보는 미포함이라는 회사 설명\n2026년 12월 3일경 무단 접근, APEXX 결제 처리 중단과 예약 온라인 변경 제한 조치",
+   "title": "라이언에어 결제 위탁사 APEXX 해킹…승객 약 50만 명 이름·예약번호 노출",
+   "summary": "12월 3일 전후 결제 처리업체 APEXX 데이터베이스에 외부인 접근\n노출 항목은 승객 이름·연락처·항공편 예약번호, 결제·여권정보는 제외\n라이언에어 자체 정보시스템은 침해되지 않았다고 설명\nAPEXX 결제 처리 중지와 예약 온라인 변경 일부 제한, 사칭 연락 주의 당부",
    "scale": "승객 약 50만 명",
    "date": "2026-12-12",
    "urls": [
     "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
     "https://www.dailysecu.com/news/articleView.html?idxno=210208"
    ],
-   "title_ko": "라이언에어, 결제 업체 침해로 승객 50만 명 정보 유출"
+   "title_ko": ""
   },
   "9fa4544099": {
    "id": "9fa4544099",
@@ -1641,16 +1657,17 @@
    "id": "66a252309a",
    "region": "global",
    "type": "해킹·침해",
-   "org": "GitHub",
-   "title": "GitHub says hackers breached 4,300 internal repos in May incident",
-   "summary": "5월 사고로 GitHub 내부 저장소 약 4,300개 복제 확인\n초기 집계보다 약 500개 많아진 수치, 고객 제공 정보 포함 저장소 확인\nTanStack 공급망 공격 후 Nx Console 악성 빌드로 직원 GitHub CLI 토큰 탈취\nGHES 업데이트 서명 키 5월 교체 완료, 오용 사실은 보고되지 않음",
-   "scale": "내부 저장소 약 4,300개",
+   "org": "깃허브(GitHub)",
+   "title": "깃허브, 5월 침해로 복사된 내부 저장소 약 4,300개로 확인…초기 집계보다 500개 증가",
+   "summary": "5월 18일 직원 개발환경의 VS Code 확장 'Nx Console' 악성 버전으로 인증 토큰 탈취\n탈취 토큰과 추가 자격증명으로 내부 저장소 약 4,300개 복사 확인\n내부 저장소 11개에서 무단 GitHub Actions 작업 실행, 비밀정보 추출\n고객 운영·행정 정보 일부 포함, 고객 조직 데이터 접근 증거는 미발견",
+   "scale": "내부 저장소 약 4,300개 복사 (초기 집계 약 3,800개)",
    "date": "2026-12-11",
    "urls": [
     "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
-    "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html"
+    "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
+    "https://www.dailysecu.com/news/articleView.html?idxno=210209"
    ],
-   "title_ko": "GitHub, 5월 사고로 내부 저장소 약 4,300개 침해…기업 고객 데이터 노출 확인"
+   "title_ko": ""
   },
   "f905860283": {
    "id": "f905860283",
@@ -1850,135 +1867,117 @@
    ],
    "title_ko": ""
   },
-  "7f25e07f68": {
-   "id": "7f25e07f68",
-   "region": "kr",
-   "type": "해킹·침해",
-   "org": "깃허브",
-   "title": "깃허브, 5월 해킹으로 복사된 내부 저장소 약 4,300개…초기 집계보다 500개 늘어",
-   "summary": "",
-   "scale": "",
-   "date": "2026-12-13",
-   "urls": [
-    "https://www.dailysecu.com/news/articleView.html?idxno=210209"
-   ]
-  },
   "a85d4f7cda": {
    "id": "a85d4f7cda",
    "region": "kr",
    "type": "해킹·침해",
-   "org": "극동대",
-   "title": "극동대 해킹 여파…보안 점검 과정서 교내 인터넷·정보시스템 접속 장애",
-   "summary": "",
+   "org": "극동대학교",
+   "title": "극동대 해킹 여파로 교내 인터넷·정보시스템 접속 장애 발생",
+   "summary": "10일 오후 6시부터 교내 유·무선 인터넷 및 일부 정보시스템 접속 장애 발생\n해킹 피해에 따른 보안 조치와 시스템 점검 과정에서 발생\n장애 범위와 정상화 시점은 공개되지 않음",
    "scale": "",
    "date": "2026-12-13",
    "urls": [
     "https://www.dailysecu.com/news/articleView.html?idxno=210205"
-   ]
+   ],
+   "title_ko": ""
+  },
+  "e7a33e94bd": {
+   "id": "e7a33e94bd",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "언론중재위원회",
+   "title": "언론중재위원회 전자신청시스템 해킹…신분증 사본 등 유출 가능성",
+   "summary": "12월 10일 오전 1시 22분경 OS 취약점 악용해 서버 무단 접속\n11일 오후 5시 38분 침해 인지, 최초 의심 시점부터 약 40시간 경과\n2026년 이후 신청건은 주민등록증·운전면허증·여권 사본 등 신분확인 문서 포함\n취약점 패치와 KISA 신고 완료, 실제 유출 여부와 피해 범위는 조사 중",
+   "scale": "",
+   "date": "2026-12-13",
+   "urls": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210204"
+   ],
+   "title_ko": ""
   },
   "fbbd7fafa4": {
    "id": "fbbd7fafa4",
    "region": "kr",
    "type": "개인정보 유출",
-   "org": "행복ICT",
-   "title": "행복ICT 해킹 피해 확대…세종로컬푸드 농가 개인정보·정산계좌 유출 등 공식 확인",
-   "summary": "",
-   "scale": "",
+   "org": "행복ICT (세종로컬푸드 위탁 운영)",
+   "title": "행복ICT 해킹으로 세종로컬푸드 농가 개인정보·정산계좌 유출 공식 확인",
+   "summary": "12월 4일 발생한 침해, 8일 실제 유출 확인 후 11일 공식 공개\n유출 항목은 농가 대표자 이름·생년월일·전화번호·주소·정산계좌·사업자번호\n정산계좌 변경을 요구하는 사칭 금융사기 우려, 공식 번호로 확인 권고\n피해 농가 수, 전체 유출 건수, 공격 경로는 미공개",
+   "scale": "피해 농가 수 미공개",
    "date": "2026-12-13",
    "urls": [
     "https://www.dailysecu.com/news/articleView.html?idxno=210203"
-   ]
-  },
-  "9265cb95d2": {
-   "id": "9265cb95d2",
-   "region": "kr",
-   "type": "피싱·스미싱",
-   "org": "",
-   "title": "\"보안 전문가도 속을 뻔했다\"... AI가 바꾼 피싱의 세계",
-   "summary": "",
-   "scale": "",
-   "date": "2026-12-13",
-   "urls": [
-    "https://zdnet.co.kr/view/?no=20261211192950"
-   ]
+   ],
+   "title_ko": ""
   },
   "d39a5d4bbf": {
    "id": "d39a5d4bbf",
    "region": "global",
    "type": "개인정보 유출",
-   "org": "",
+   "org": "Fenris Creations (EVE Online)",
    "title": "EVE Online data breach exposes players' real-world identities",
-   "summary": "",
+   "summary": "12월 5일 로그인 서비스 내부 자격증명 탈취, 9일 발견 후 접근 차단\n유출 항목은 이메일·계정명·캐릭터명·본명·생년월일, 비밀번호·결제정보는 제외\n동일 계정 캐릭터 연결과 실명 식별 가능, 캐릭터·게임 화폐 접근 증거는 미발견",
    "scale": "",
    "date": "2026-12-13",
    "urls": [
     "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/"
-   ]
+   ],
+   "title_ko": "EVE Online 개발사 데이터 유출…플레이어 캐릭터와 실명 연결 가능"
   },
   "4d9a2a9f10": {
    "id": "4d9a2a9f10",
    "region": "kr",
    "type": "개인정보 유출",
    "org": "보이저엑스",
-   "title": "보이저엑스, 12일 개인정보 유출 추가 공지…현금영수증 발급정보까지 유출",
-   "summary": "",
-   "scale": "",
+   "title": "보이저엑스 온글잎 개인정보 유출, 현금영수증 발급정보까지 확인",
+   "summary": "온글잎 홈페이지 이용자 외 2023년 갤럭시 S23 행사·와디즈 펀딩 제작 이용자 일부도 대상\n유출 항목은 이름·이메일·전화번호·생년월일·현금영수증 발급정보\n외부인 목적은 글꼴 파일 수집으로 추정, 데이터베이스 저장 개인정보도 함께 유출\n외부 접근 차단과 개인정보보호위원회 신고 완료, 전체 피해 인원은 미공개",
+   "scale": "전체 피해 인원 미공개",
    "date": "2026-12-13",
    "urls": [
     "https://www.dailysecu.com/news/articleView.html?idxno=210211"
-   ]
+   ],
+   "title_ko": ""
   },
   "76ba3cfe64": {
    "id": "76ba3cfe64",
    "region": "kr",
    "type": "개인정보 유출",
-   "org": "식약처",
-   "title": "식약처, 공공데이터 API서 개인정보 118건 유출…민간 플랫폼으로까지 확산",
-   "summary": "",
+   "org": "식품의약품안전처",
+   "title": "식약처 공공데이터 오픈API에 개인정보 118건 노출…민간 플랫폼 공개",
+   "summary": "12월 8일 의료제품 행정처분 정보의 처분사유에 개인정보 포함 사실 발견\n유출 개인정보는 성명·소속 등 총 118건, 민간 플랫폼에 공개\n위반내용 항목 삭제와 해당 개인정보 비공개 처리 완료\n최초 노출 시점과 기간, 민간 플랫폼 규모, 데이터 회수 여부는 미공개",
    "scale": "118건",
    "date": "2026-12-13",
    "urls": [
     "https://www.dailysecu.com/news/articleView.html?idxno=210210"
-   ]
+   ],
+   "title_ko": ""
   },
   "a6648f9b99": {
    "id": "a6648f9b99",
    "region": "global",
    "type": "개인정보 유출",
-   "org": "직원",
-   "title": "직원 사칭한 해커에 클라우드 기록 털려... 미국 텍사스 은행, 고객정보 유출에 금전 협박까지",
-   "summary": "",
-   "scale": "",
+   "org": "인터내셔널뱅크오브커머스(International Bank of Commerce)",
+   "title": "직원 사칭 해커, 미국 텍사스 은행 클라우드 기록 탈취…고객정보 유출 후 금전 요구",
+   "summary": "11월 26일 해커의 먼저 연락으로 사고 인지, 25~26일 외부 클라우드 계정 기록 유출\n유출 항목은 고객 이름·계좌번호·주소·사회보장번호·신분증 번호\n해커가 정보 미공개 대가로 금전 요구, 고객 자금 접근은 없었다고 밝힘\n연방 수사기관 신고와 12월 2일 투자자 고지, 피해 고객 수는 미공개",
+   "scale": "피해 고객 수·요구 금액 미공개",
    "date": "2026-12-13",
    "urls": [
     "https://www.boannews.com/news/articleView.html?idxno=147899"
-   ]
+   ],
+   "title_ko": ""
   },
   "1fab50e6e5": {
    "id": "1fab50e6e5",
-   "region": "kr",
+   "region": "global",
    "type": "해킹·침해",
-   "org": "일주일간",
-   "title": "일주일간 이어진 사이버 공격에…울워스 일부 매장 매대 ‘텅텅’",
-   "summary": "",
-   "scale": "",
+   "org": "울워스그룹(Woolworths)",
+   "title": "울워스, 사이버 공격으로 일부 매장 식료품 공급 차질…온라인몰 중단",
+   "summary": "고객 정보 DB 약 1,400만 명분 접근 후 8일 두 번째 공격 조사를 위해 온라인몰 중단\n7일 고객 추정 일부 데이터 온라인 공개, 진위는 미확인\n일부 시스템 중단으로 물류창고 수작업 전환, 퀸즐랜드·빅토리아 등 매장 진열대 부족\n추가 물량 배송 중이라 밝혔으나 온라인몰 닷새째 중단, 재개 시점 미정",
+   "scale": "고객 정보 DB 약 1,400만 명분 접근 (유출 확인 전)",
    "date": "2026-12-13",
    "urls": [
     "https://zdnet.co.kr/view/?no=20261213110815"
-   ]
-  },
-  "56a924eb7a": {
-   "id": "56a924eb7a",
-   "region": "global",
-   "type": "피싱·스미싱",
-   "org": "",
-   "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
-   "summary": "",
-   "scale": "",
-   "date": "2026-12-13",
-   "urls": [
-    "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html"
-   ]
+   ],
+   "title_ko": ""
   }
  },
  "since": "2026-12-12",
