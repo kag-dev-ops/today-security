@@ -170,6 +170,8 @@ def apply(path):
     with open(path, encoding='utf-8') as file:
         groups = json.load(file)['groups']
     count = merge(store, groups)
+    if count:
+        store['summarized_at'] = datetime.now(collect.KST).strftime('%Y-%m-%d %H:%M')
     collect.save(collect.STORE, json.dumps(store, ensure_ascii=False, indent=1))
     data = collect.publish(store, set(store.get('kev', [])), [])
     print(f"반영 {count}건 · 사건 {len(data['incidents'])} · 패치 {len(data['patches'])} · 남은 글 {len(waiting(store))}")

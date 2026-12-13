@@ -179,7 +179,8 @@ def publish(store, kev, failed):
     patches.sort(key=lambda p: (p['date'], p['source'] == '보호나라'), reverse=True)
     now = datetime.now(KST)
     data = {
-        'today': now.date().isoformat(), 'updated': now.strftime('%Y-%m-%d %H:%M'), 'since': store['since'],
+        'today': now.date().isoformat(), 'since': store['since'],
+        'collected': store.get('collected_at', ''), 'summarized': store.get('summarized_at', ''),
         'ai': any(a.get('ai') for a in articles.values()), 'failed': len(failed),
         'incidents': incidents, 'patches': patches,
     }
@@ -198,6 +199,7 @@ def main():
     before = len(store['articles'])
     failed = gather(store)
     added = len(store['articles']) - before
+    store['collected_at'] = datetime.now(KST).strftime('%Y-%m-%d %H:%M')
     classify(store)
 
     cutoff = (datetime.now(KST) - timedelta(days=KEEP_DAYS)).date().isoformat()

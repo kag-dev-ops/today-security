@@ -1,5 +1,5 @@
 (function () {
-  const { today, updated, since, ai, incidents, patches } = window.DATA || { today: new Date().toISOString().slice(0, 10), incidents: [], patches: [] };
+  const { today, collected, summarized, since, ai, incidents, patches } = window.DATA || { today: new Date().toISOString().slice(0, 10), incidents: [], patches: [] };
   const app = document.getElementById('app');
   const tip = document.getElementById('tip');
   const TYPES = ['개인정보 유출', '해킹·침해', '랜섬웨어', '디도스', '피싱·스미싱', '악성코드'];
@@ -54,7 +54,7 @@
     const q = state.q.trim().toLowerCase();
     const found = rows.filter(x => (!state.type || x.type === state.type) && (!q || (x.title + (x.title_ko || '') + x.org + x.summary + x.type).toLowerCase().includes(q)));
 
-    return `<div class="row" style="margin-top:0"><div><h1>해킹·유출 사건 현황</h1><div class="meta">${updated || today} 갱신 · ${since || today} 수집 시작</div></div>${regionSeg()}</div>
+    return `<div class="row" style="margin-top:0"><h1>해킹·유출 사건 현황</h1>${regionSeg()}</div>
     <section class="top" aria-label="주요 사건">${top.map(x => `<article class="feature">
       <div class="meta"><span class="tag hot">주요 사건</span><span>${when(x.date)}</span><span>보도 ${x.articles}건</span></div>
       <h3>${esc(x.title)}</h3>${ko(x)}<div class="meta">${x.type}</div><div class="scale">${esc(x.scale)}</div>${sources(x)}</article>`).join('')}</section>
@@ -115,9 +115,11 @@
 
   const pages = { '#/': home, '#/hot': hot, '#/weekly': weekly, '#/patches': patchPage };
   const route = () => pages[location.hash] ? location.hash : '#/';
+  // 모든 화면 위에 마지막 수집·요약 시각을 보여준다
+  const stamp = () => `<div class="meta"><span>마지막 수집 <b>${esc(collected || '-')}</b></span><span>마지막 요약 <b>${esc(summarized || '-')}</b></span><span>(한국 시간) · ${esc(since || today)}부터 수집</span></div>`;
   function render() {
     tip.hidden = true;
-    app.innerHTML = pages[route()]();
+    app.innerHTML = stamp() + pages[route()]();
     document.querySelectorAll('#nav a').forEach(a => a.classList.toggle('on', a.getAttribute('href') === route()));
   }
 
