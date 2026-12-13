@@ -1281,6 +1281,56 @@
    "cves": [],
    "kind": "incident",
    "inc": "d39a5d4bbf"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210211": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210211",
+   "title": "보이저엑스, 12일 개인정보 유출 추가 공지…현금영수증 발급정보까지 유출",
+   "date": "2026-12-13",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "4d9a2a9f10"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210210": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210210",
+   "title": "식약처, 공공데이터 API서 개인정보 118건 유출…민간 플랫폼으로까지 확산",
+   "date": "2026-12-13",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "76ba3cfe64"
+  },
+  "https://www.boannews.com/news/articleView.html?idxno=147899": {
+   "url": "https://www.boannews.com/news/articleView.html?idxno=147899",
+   "title": "직원 사칭한 해커에 클라우드 기록 털려... 미국 텍사스 은행, 고객정보 유출에 금전 협박까지",
+   "date": "2026-12-13",
+   "source": "보안뉴스",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "a6648f9b99"
+  },
+  "https://zdnet.co.kr/view/?no=20261213110815": {
+   "url": "https://zdnet.co.kr/view/?no=20261213110815",
+   "title": "일주일간 이어진 사이버 공격에…울워스 일부 매장 매대 ‘텅텅’",
+   "date": "2026-12-13",
+   "source": "ZDNet Korea",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "1fab50e6e5"
+  },
+  "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html": {
+   "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+   "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+   "date": "2026-12-13",
+   "source": "The Hacker News",
+   "lang": "en",
+   "cves": [],
+   "kind": "incident",
+   "inc": "56a924eb7a"
   }
  },
  "incidents": {
@@ -1863,6 +1913,71 @@
    "date": "2026-12-13",
    "urls": [
     "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/"
+   ]
+  },
+  "4d9a2a9f10": {
+   "id": "4d9a2a9f10",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "보이저엑스",
+   "title": "보이저엑스, 12일 개인정보 유출 추가 공지…현금영수증 발급정보까지 유출",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-13",
+   "urls": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210211"
+   ]
+  },
+  "76ba3cfe64": {
+   "id": "76ba3cfe64",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "식약처",
+   "title": "식약처, 공공데이터 API서 개인정보 118건 유출…민간 플랫폼으로까지 확산",
+   "summary": "",
+   "scale": "118건",
+   "date": "2026-12-13",
+   "urls": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210210"
+   ]
+  },
+  "a6648f9b99": {
+   "id": "a6648f9b99",
+   "region": "global",
+   "type": "개인정보 유출",
+   "org": "직원",
+   "title": "직원 사칭한 해커에 클라우드 기록 털려... 미국 텍사스 은행, 고객정보 유출에 금전 협박까지",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-13",
+   "urls": [
+    "https://www.boannews.com/news/articleView.html?idxno=147899"
+   ]
+  },
+  "1fab50e6e5": {
+   "id": "1fab50e6e5",
+   "region": "kr",
+   "type": "해킹·침해",
+   "org": "일주일간",
+   "title": "일주일간 이어진 사이버 공격에…울워스 일부 매장 매대 ‘텅텅’",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-13",
+   "urls": [
+    "https://zdnet.co.kr/view/?no=20261213110815"
+   ]
+  },
+  "56a924eb7a": {
+   "id": "56a924eb7a",
+   "region": "global",
+   "type": "피싱·스미싱",
+   "org": "",
+   "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-13",
+   "urls": [
+    "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html"
    ]
   }
  },
