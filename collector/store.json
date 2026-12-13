@@ -1658,6 +1658,26 @@
    "ai": true,
    "kind": "incident",
    "inc": "e9da48f157"
+  },
+  "https://www.donga.com/news/It/article/all/20261213/135188868/1": {
+   "url": "https://www.donga.com/news/It/article/all/20261213/135188868/1",
+   "title": "AI가 해킹하고 해킹당하는 시대…생산 설비까지 노린다",
+   "date": "2026-12-13",
+   "source": "동아일보",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "5eb67b2eab"
+  },
+  "https://www.kmib.co.kr/article/20261213501504": {
+   "url": "https://www.kmib.co.kr/article/20261213501504",
+   "title": "“AI 해킹 100% 방어는 어려워⋯ 신속 복구 회복 탄력성이 중요”",
+   "date": "2026-12-14",
+   "source": "국민일보",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "f725ecb568"
   }
  },
  "incidents": {
@@ -2343,6 +2363,32 @@
     "https://www.dailysecu.com/news/articleView.html?idxno=210214"
    ],
    "title_ko": ""
+  },
+  "5eb67b2eab": {
+   "id": "5eb67b2eab",
+   "region": "kr",
+   "type": "해킹·침해",
+   "org": "AI가",
+   "title": "AI가 해킹하고 해킹당하는 시대…생산 설비까지 노린다",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-13",
+   "urls": [
+    "https://www.donga.com/news/It/article/all/20261213/135188868/1"
+   ]
+  },
+  "f725ecb568": {
+   "id": "f725ecb568",
+   "region": "kr",
+   "type": "해킹·침해",
+   "org": "",
+   "title": "“AI 해킹 100% 방어는 어려워⋯ 신속 복구 회복 탄력성이 중요”",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-14",
+   "urls": [
+    "https://www.kmib.co.kr/article/20261213501504"
+   ]
   }
  },
  "since": "2026-12-12",
@@ -4174,6 +4220,6 @@
   "CVE-2026-96951",
   "CVE-2026-97229"
  ],
- "collected_at": "2026-12-14 00:47",
+ "collected_at": "2026-12-14 01:47",
  "summarized_at": "2026-12-14 00:50"
 }
