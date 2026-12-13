@@ -47,7 +47,8 @@
   function home() {
     const rows = inRegion();
     const week = rows.filter(x => ago(x.date) < 7);
-    const counts = TYPES.map(t => [t, rows.filter(x => x.type === t).length]).sort((a, b) => b[1] - a[1]);
+    const month = rows.filter(x => ago(x.date) < 30);
+    const counts = TYPES.map(t => [t, month.filter(x => x.type === t).length]).sort((a, b) => b[1] - a[1]);
     const max = Math.max(1, counts[0][1]);
     const top = rows.filter(x => ago(x.date) < 3).sort((a, b) => b.articles - a.articles).slice(0, 3);
     const q = state.q.trim().toLowerCase();
@@ -153,6 +154,6 @@
   });
   addEventListener('hashchange', () => { render(); scrollTo(0, 0); });
   document.getElementById('notice').textContent = !window.DATA ? '데이터가 없습니다. collector/collect.py 를 먼저 실행하세요.'
-    : ai ? '하루 3번(01시·08시·17시) 갱신합니다. AI 가 요약하며, 방금 들어온 글은 요약이 없을 수 있습니다.' : '하루 3번(01시·08시·17시) 갱신합니다. 지금은 제목 키워드로 분류한 결과입니다.';
+    : ai ? '하루 3번(01시·08시·17시) 기사를 모으고 02:30·09:30·18:30에 AI 가 요약합니다. 방금 들어온 글은 요약이 없을 수 있습니다.' : '하루 3번(01시·08시·17시) 갱신합니다. 지금은 제목 키워드로 분류한 결과입니다.';
   render();
 })();
