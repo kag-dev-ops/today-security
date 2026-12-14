@@ -1976,6 +1976,111 @@
    "ai": true,
    "kind": "incident",
    "inc": "8664a5ee42"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210233": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210233",
+   "title": "‘본죽·본도시락’ 운영사 본아이에프, 랜섬웨어 공격 정황...주문·결제 시스템 장애",
+   "date": "2026-12-14",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "b146aa4dac"
+  },
+  "https://it.chosun.com/news/articleView.html?idxno=3000000003320": {
+   "url": "https://it.chosun.com/news/articleView.html?idxno=3000000003320",
+   "title": "다올투자증권, 해킹 시도에 홈페이지 중단… “고객정보 유출 없어”",
+   "date": "2026-12-14",
+   "source": "IT조선",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "a1c5de831f"
+  },
+  "https://www.chosun.com/economy/science/2026/12/14/Z35J5VEJONF7NNGHNUFXV2SYVA/": {
+   "url": "https://www.chosun.com/economy/science/2026/12/14/Z35J5VEJONF7NNGHNUFXV2SYVA/",
+   "title": "한미사이언스 고객 개인정보 유출...사칭 피해 주의 당부",
+   "date": "2026-12-14",
+   "source": "조선일보",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "2893648eb9"
+  },
+  "https://www.chosun.com/economy/science/2026/12/14/MJQWEMDBMRSDOMJVGMYDOMZWGM/": {
+   "url": "https://www.chosun.com/economy/science/2026/12/14/MJQWEMDBMRSDOMJVGMYDOMZWGM/",
+   "title": "해킹 방어기술이 오히려 보안 허점으로… 디지스트, 양자내성암호 취약점 규명",
+   "date": "2026-12-14",
+   "source": "조선일보",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "patch",
+   "ko_title": "디지스트, 양자내성암호 HQC 구현 취약점 규명",
+   "summary": "대상: NIST 차세대 양자내성암호 표준화 후보 HQC 구현체\n특정 환경에서 보호 기법이 공격 성공률을 높일 수 있는 취약점 확인\n김영식 디지스트 교수 연구진 발견, 지난 8일 홍콩 행사에서 결과 발표"
+  },
+  "https://www.chosun.com/economy/science/2026/12/14/RKSBUX4M5FAX5LVH7FV653P42U/": {
+   "url": "https://www.chosun.com/economy/science/2026/12/14/RKSBUX4M5FAX5LVH7FV653P42U/",
+   "title": "해킹 막는 보안 장치가 오히려 해킹 도왔다",
+   "date": "2026-12-14",
+   "source": "조선일보",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "디지스트, 양자내성암호 HQC 구현 취약점 규명",
+   "summary": "대상: NIST 차세대 양자내성암호 표준화 후보 HQC 구현체\n특정 환경에서 보호 기법이 공격 성공률을 높일 수 있는 취약점 확인\n김영식 디지스트 교수 연구진 발견, 지난 8일 홍콩 행사에서 결과 발표"
+  },
+  "https://www.mt.co.kr/politics/2026/12/14/2026121415254849106": {
+   "url": "https://www.mt.co.kr/politics/2026/12/14/2026121415254849106",
+   "title": "'디지털자산법'에 \"재산권 침해·혁신 저하\"…\"입법 지연 안돼\" 우려도",
+   "date": "2026-12-14",
+   "source": "머니투데이",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "디지털자산기본법 지분 제한 규정 재산권 침해 논란",
+   "summary": "거래소 대주주 의결권 지분 20% 이하(승인 시 최대 34%) 제한 추진\n재산권 침해·위헌 가능성과 핵심 사항의 시행령 위임 문제 지적\n스테이블코인 은행 지배력 강화 우려, 산업 육성 입법 우선 논의 주장"
+  },
+  "https://www.ajunews.com/view/20261214141757011": {
+   "url": "https://www.ajunews.com/view/20261214141757011",
+   "title": "본그룹 랜섬웨어 공격에 매장·온라인 주문 차질…복구 작업 중",
+   "date": "2026-12-14",
+   "source": "아주경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "b146aa4dac"
+  },
+  "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73327": {
+   "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73327",
+   "title": "SolarWinds 제품 보안 업데이트 권고",
+   "date": "2026-12-14",
+   "source": "보호나라",
+   "lang": "ko",
+   "cves": [
+    "CVE-2026-127238",
+    "CVE-2026-28333",
+    "CVE-2026-28334"
+   ]
+  },
+  "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73326": {
+   "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73326",
+   "title": "Apache 제품 보안 업데이트 권고",
+   "date": "2026-12-14",
+   "source": "보호나라",
+   "lang": "ko",
+   "cves": [
+    "CVE-2026-130807",
+    "CVE-2026-137827",
+    "CVE-2026-138782",
+    "CVE-2026-141404"
+   ]
   }
  },
  "incidents": {
@@ -2770,12 +2875,14 @@
    "region": "kr",
    "type": "랜섬웨어",
    "org": "본그룹(본죽·본도시락)",
-   "title": "‘본죽’ 운영 본그룹 랜섬웨어 공격…일부 가맹점 운영 차질",
-   "summary": "12일 오후 11시쯤 외부 랜섬웨어 공격 확인\n관련 서버 전면 차단 및 관계 기관 신고 완료\n외식 프랜차이즈 사업 일부 가맹점 운영 차질 발생",
+   "title": "본그룹 랜섬웨어 공격…주문·결제 시스템 장애",
+   "summary": "12월 12일 오후 11시경 랜섬웨어 공격 확인, 관련 서버 전면 차단\n자체 주문 앱 '본오더' 주문 중단, 일부 매장 키오스크·포스 이용 차질\n관계기관 신고 후 공격 경위와 피해 범위 조사 및 복구 작업 진행 중",
    "scale": "",
    "date": "2026-12-14",
    "urls": [
-    "https://www.chosun.com/economy/market_trend/2026/12/14/HEZTKYJSGU3DGZRVMUZWGMDCMY/"
+    "https://www.chosun.com/economy/market_trend/2026/12/14/HEZTKYJSGU3DGZRVMUZWGMDCMY/",
+    "https://www.dailysecu.com/news/articleView.html?idxno=210233",
+    "https://www.ajunews.com/view/20261214141757011"
    ],
    "title_ko": ""
   },
@@ -2784,12 +2891,13 @@
    "region": "kr",
    "type": "해킹·침해",
    "org": "다올투자증권",
-   "title": "다올투자증권 해킹 시도에 홈페이지 서비스 중단",
-   "summary": "13일부터 홈페이지 중단, 복구 시까지 연동 서비스 중지\n계좌개설·서비스 신청 등 인증 서비스와 해외 IP 이용 시 전 매체 이용 중단\nFi PRO·트레이딩뷰·MCP 등 이용 불가\n회사 측 '현재까지 고객정보 유출 없음' 주장",
+   "title": "다올투자증권 해킹 시도…홈페이지·연동 서비스 중단",
+   "summary": "외부 해킹 시도 탐지 후 13일부터 홈페이지·연동 서비스 잠정 중단\n해외 IP 접속 차단, 국내 IP 대상 HTS·MTS 거래는 정상 이용 가능\n회사 측 고객정보 유출·고객자산 피해 없음 주장",
    "scale": "",
    "date": "2026-12-14",
    "urls": [
-    "https://www.mt.co.kr/stock/2026/12/14/2026121411115874825"
+    "https://www.mt.co.kr/stock/2026/12/14/2026121411115874825",
+    "https://it.chosun.com/news/articleView.html?idxno=3000000003320"
    ],
    "title_ko": ""
   },
@@ -2804,6 +2912,20 @@
    "date": "2026-12-14",
    "urls": [
     "https://www.ajunews.com/view/20261214093418569"
+   ],
+   "title_ko": ""
+  },
+  "2893648eb9": {
+   "id": "2893648eb9",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "한미사이언스",
+   "title": "한미사이언스 고객 개인정보 유출…사칭 피해 주의 당부",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-14",
+   "urls": [
+    "https://www.chosun.com/economy/science/2026/12/14/Z35J5VEJONF7NNGHNUFXV2SYVA/"
    ],
    "title_ko": ""
   }
@@ -4637,8 +4759,8 @@
   "CVE-2026-96951",
   "CVE-2026-97229"
  ],
- "collected_at": "2026-12-14 12:41",
- "summarized_at": "2026-12-14 12:43",
+ "collected_at": "2026-12-14 16:47",
+ "summarized_at": "2026-12-14 16:48",
  "down": [
   "rss.donga.com"
  ]
