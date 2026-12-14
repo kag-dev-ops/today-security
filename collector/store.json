@@ -2669,6 +2669,26 @@
    "ai": true,
    "kind": "incident",
    "inc": "35d88e5af9"
+  },
+  "https://www.kmib.co.kr/article/20261214501783": {
+   "url": "https://www.kmib.co.kr/article/20261214501783",
+   "title": "“가짜 K브랜드·기술유출 정부가 잡겠다”",
+   "date": "2026-12-15",
+   "source": "국민일보",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "cc62940d4f"
+  },
+  "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/": {
+   "url": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
+   "title": "Akira ransomware disrupted in global takedown of 300 servers, domains",
+   "date": "2026-12-15",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "cves": [],
+   "kind": "incident",
+   "inc": "898ba13ce5"
   }
  },
  "incidents": {
@@ -3608,6 +3628,32 @@
     "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/"
    ],
    "title_ko": "딜로이트, 직원 급여·개인정보 유출 사고 공개"
+  },
+  "cc62940d4f": {
+   "id": "cc62940d4f",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "가짜",
+   "title": "“가짜 K브랜드·기술유출 정부가 잡겠다”",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-15",
+   "urls": [
+    "https://www.kmib.co.kr/article/20261214501783"
+   ]
+  },
+  "898ba13ce5": {
+   "id": "898ba13ce5",
+   "region": "global",
+   "type": "랜섬웨어",
+   "org": "",
+   "title": "Akira ransomware disrupted in global takedown of 300 servers, domains",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-15",
+   "urls": [
+    "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/"
+   ]
   }
  },
  "since": "2026-12-12",
@@ -5439,7 +5485,7 @@
   "CVE-2026-96951",
   "CVE-2026-97229"
  ],
- "collected_at": "2026-12-15 00:47",
+ "collected_at": "2026-12-15 02:20",
  "summarized_at": "2026-12-15 00:52",
  "down": [
   "rss.donga.com"
