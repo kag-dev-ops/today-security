@@ -37,6 +37,7 @@ FEEDS = [
     ('전자신문', 'https://rss.etnews.com/04046.xml', 'ko'),
     ('전자신문', 'https://rss.etnews.com/Section902.xml', 'ko'),
     ('ZDNet Korea', 'https://zdnet.co.kr/feed', 'ko'),
+    ('IT조선', 'https://it.chosun.com/rss/allArticle.xml', 'ko'),
     # 종이신문 배달이 되는 일간지·경제지. 전체 기사 RSS 는 빨리 밀려나 분야별 RSS 를 쓴다.
     ('조선일보', 'https://www.chosun.com/arc/outboundfeeds/rss/category/national/?outputType=xml', 'ko'),
     ('조선일보', 'https://www.chosun.com/arc/outboundfeeds/rss/category/economy/?outputType=xml', 'ko'),
