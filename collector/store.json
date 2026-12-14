@@ -2081,6 +2081,235 @@
     "CVE-2026-138782",
     "CVE-2026-141404"
    ]
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210237": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210237",
+   "title": "개인정보 유출 사고 10건 중 7건에 ‘이름’ 포함…엘세븐시큐리티, 이름·주소 탐지·차단 기능 강화",
+   "date": "2026-12-14",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "5aaab8370a"
+  },
+  "https://www.boannews.com/news/articleView.html?idxno=147994": {
+   "url": "https://www.boannews.com/news/articleView.html?idxno=147994",
+   "title": "[단독] 엠로클라우드, 해킹으로 공급사 정보 유출 정황... “닷새간 운영 중단”",
+   "date": "2026-12-14",
+   "source": "보안뉴스",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "caf99f6e2d"
+  },
+  "https://www.boannews.com/news/articleView.html?idxno=147991": {
+   "url": "https://www.boannews.com/news/articleView.html?idxno=147991",
+   "title": "[NHN클라우드 해킹] 기아샵·티딜·NHN페이코 ‘해킹 도미노’... 12월14일 현황",
+   "date": "2026-12-14",
+   "source": "보안뉴스",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "d98def77a5"
+  },
+  "https://www.etnews.com/20261214000203": {
+   "url": "https://www.etnews.com/20261214000203",
+   "title": "[2026 우수 정보보호 기술 성과] 엑스큐어넷, AI 정보유출 탐지 기술로 금융·공공시장 공략",
+   "date": "2026-12-14",
+   "source": "전자신문",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "015a12c480"
+  },
+  "https://www.etnews.com/20261214000201": {
+   "url": "https://www.etnews.com/20261214000201",
+   "title": "[2026 우수 정보보호 기술 성과] 인피니그루, 보이스피싱 예방 앱 年 200만건 다운로드",
+   "date": "2026-12-14",
+   "source": "전자신문",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "3aeeac50f7"
+  },
+  "https://www.etnews.com/20261214000198": {
+   "url": "https://www.etnews.com/20261214000198",
+   "title": "[2026 우수 정보보호 기술 성과] 지란지교소프트, AI 정보유출 방지 기술로 대기업 공략",
+   "date": "2026-12-14",
+   "source": "전자신문",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "c9e3a3565b"
+  },
+  "https://www.etnews.com/20261214000493": {
+   "url": "https://www.etnews.com/20261214000493",
+   "title": "홈플러스·롯데카드 이어 미공개정보 유출…MBK 준법경영 도마 위",
+   "date": "2026-12-14",
+   "source": "전자신문",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "117bc260db"
+  },
+  "https://zdnet.co.kr/view/?no=20261214173143": {
+   "url": "https://zdnet.co.kr/view/?no=20261214173143",
+   "title": "MBK 계열사 전 직원, 한앤컴 공개매수 정보 유출 유죄 확정",
+   "date": "2026-12-14",
+   "source": "ZDNet Korea",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "d6ab4a07af"
+  },
+  "https://zdnet.co.kr/view/?no=20261214170851": {
+   "url": "https://zdnet.co.kr/view/?no=20261214170851",
+   "title": "[김혁준의 침해대응] 인터넷 경로 탈취 위협, 국가는 준비돼 있나",
+   "date": "2026-12-14",
+   "source": "ZDNet Korea",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "a9486459cd"
+  },
+  "https://www.chosun.com/national/national_general/2026/12/14/7DFVKV3FCJHVPEPCMNQLG2LV5I/": {
+   "url": "https://www.chosun.com/national/national_general/2026/12/14/7DFVKV3FCJHVPEPCMNQLG2LV5I/",
+   "title": "언론중재위 전산망 해킹…주민등록·여권 사본 등 유출 가능성",
+   "date": "2026-12-14",
+   "source": "조선일보",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "040d13dbc4"
+  },
+  "https://www.chosun.com/economy/science/2026/12/14/GY2GKMLGGU4TIZJRGA4DMMTGGA/": {
+   "url": "https://www.chosun.com/economy/science/2026/12/14/GY2GKMLGGU4TIZJRGA4DMMTGGA/",
+   "title": "대웅 이어 한미까지 해킹…제약·바이오업계 보안 비상",
+   "date": "2026-12-14",
+   "source": "조선일보",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "f88f074dd0"
+  },
+  "https://www.chosun.com/economy/tech_it/2026/12/14/QMS5P5VCIRGCJFGOE6Y2LLJL7Y/": {
+   "url": "https://www.chosun.com/economy/tech_it/2026/12/14/QMS5P5VCIRGCJFGOE6Y2LLJL7Y/",
+   "title": "AI 쥔 해커, 한 달 만에 기업 100곳 털어…AI가 키운 거대 해킹 산업",
+   "date": "2026-12-14",
+   "source": "조선일보",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "aa58e0039a"
+  },
+  "https://www.donga.com/news/Economy/article/all/20261214/135195557/2": {
+   "url": "https://www.donga.com/news/Economy/article/all/20261214/135195557/2",
+   "title": "롯데온 개인정보 유출 사태…엘케이파트너스, 손해배상 공동소송 추진",
+   "date": "2026-12-14",
+   "source": "동아일보",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "e127735141"
+  },
+  "https://www.donga.com/news/Culture/article/all/20261214/135196849/1": {
+   "url": "https://www.donga.com/news/Culture/article/all/20261214/135196849/1",
+   "title": "언론중재위 ‘전자신청시스템’ 해킹 공격…개인정보 유출 가능성",
+   "date": "2026-12-14",
+   "source": "동아일보",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "040d13dbc4"
+  },
+  "https://www.seoul.co.kr/news/newsView.php?id=20261214500269": {
+   "url": "https://www.seoul.co.kr/news/newsView.php?id=20261214500269",
+   "title": "[속보] 서울가정법원 판사들 “사법권 침해하는 탄핵 단호히 반대”",
+   "date": "2026-12-14",
+   "source": "서울신문",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "391663d794"
+  },
+  "https://www.hankyung.com/article/2026121493047": {
+   "url": "https://www.hankyung.com/article/2026121493047",
+   "title": "[속보] 서울가정법원 판사들 \"사법권 침해하는 탄핵 단호히 반대\"",
+   "date": "2026-12-14",
+   "source": "한국경제",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "391663d794"
+  },
+  "https://www.sedaily.com/article/20126516": {
+   "url": "https://www.sedaily.com/article/20126516",
+   "title": "설계도 이어 실물까지…잠수함 장비 대만 유출 의혹 수사",
+   "date": "2026-12-14",
+   "source": "서울경제",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "fcebbceff7"
+  },
+  "https://view.asiae.co.kr/article/2026121419035599834": {
+   "url": "https://view.asiae.co.kr/article/2026121419035599834",
+   "title": "서울가정법원 판사들 \"대법원장 탄핵 반대…사법 독립 침해하는 정치적 시도\"",
+   "date": "2026-12-14",
+   "source": "아시아경제",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "391663d794"
+  },
+  "https://view.asiae.co.kr/article/2026121417485707137": {
+   "url": "https://view.asiae.co.kr/article/2026121417485707137",
+   "title": "[속보] 대구고법 \"사법부 독립 침해 우려…현 상황 엄중 인식\"",
+   "date": "2026-12-14",
+   "source": "아시아경제",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "f081f1ced3"
+  },
+  "https://view.asiae.co.kr/article/2026121417403273777": {
+   "url": "https://view.asiae.co.kr/article/2026121417403273777",
+   "title": "변호사·법학 교수들, 조희대 대법원장 탄핵소추 비판…\"사법 독립 침해\"",
+   "date": "2026-12-14",
+   "source": "아시아경제",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "e4e397c325"
+  },
+  "https://www.edaily.co.kr/News/Read?newsId=03808086645678520": {
+   "url": "https://www.edaily.co.kr/News/Read?newsId=03808086645678520",
+   "title": "英 \"러 FSB가 에너지망 해킹\" 제재 나선다",
+   "date": "2026-12-14",
+   "source": "이데일리",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "de96b9a5e1"
+  },
+  "https://www.ajunews.com/view/20261214163637696": {
+   "url": "https://www.ajunews.com/view/20261214163637696",
+   "title": "&quot;탄핵은 시대적 요구&quot; vs &quot;사법부 독립 침해&quot;…조희대 탄핵에 '두 쪽' 난 대학가",
+   "date": "2026-12-14",
+   "source": "아주경제",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "a81be1607a"
+  },
+  "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html": {
+   "url": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html",
+   "title": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches",
+   "date": "2026-12-14",
+   "source": "The Hacker News",
+   "lang": "en",
+   "cves": [],
+   "kind": "patch"
   }
  },
  "incidents": {
@@ -2099,7 +2328,8 @@
     "https://www.dailysecu.com/news/articleView.html?idxno=210161",
     "https://www.boannews.com/news/articleView.html?idxno=147913",
     "https://www.boannews.com/news/articleView.html?idxno=147960",
-    "https://www.chosun.com/economy/tech_it/2026/12/14/66GEZO7HHJBV3NJQ5DTA7KUY6U/"
+    "https://www.chosun.com/economy/tech_it/2026/12/14/66GEZO7HHJBV3NJQ5DTA7KUY6U/",
+    "https://www.boannews.com/news/articleView.html?idxno=147991"
    ],
    "title_ko": ""
   },
@@ -2309,7 +2539,8 @@
    "date": "2026-12-10",
    "urls": [
     "https://www.dailysecu.com/news/articleView.html?idxno=210176",
-    "https://www.boannews.com/news/articleView.html?idxno=147918"
+    "https://www.boannews.com/news/articleView.html?idxno=147918",
+    "https://view.asiae.co.kr/article/2026121417403273777"
    ],
    "title_ko": ""
   },
@@ -2511,7 +2742,8 @@
    "date": "2026-12-10",
    "urls": [
     "https://www.dailysecu.com/news/articleView.html?idxno=210157",
-    "https://www.boannews.com/news/articleView.html?idxno=147917"
+    "https://www.boannews.com/news/articleView.html?idxno=147917",
+    "https://www.donga.com/news/Economy/article/all/20261214/135195557/2"
    ],
    "title_ko": ""
   },
@@ -2928,6 +3160,217 @@
     "https://www.chosun.com/economy/science/2026/12/14/Z35J5VEJONF7NNGHNUFXV2SYVA/"
    ],
    "title_ko": ""
+  },
+  "5aaab8370a": {
+   "id": "5aaab8370a",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "",
+   "title": "개인정보 유출 사고 10건 중 7건에 ‘이름’ 포함…엘세븐시큐리티, 이름·주소 탐지·차단 기능 강화",
+   "summary": "",
+   "scale": "10건",
+   "date": "2026-12-14",
+   "urls": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210237"
+   ]
+  },
+  "caf99f6e2d": {
+   "id": "caf99f6e2d",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "엠로클라우드",
+   "title": "엠로클라우드, 해킹으로 공급사 정보 유출 정황... “닷새간 운영 중단”",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-14",
+   "urls": [
+    "https://www.boannews.com/news/articleView.html?idxno=147994"
+   ]
+  },
+  "015a12c480": {
+   "id": "015a12c480",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "엑스큐어넷",
+   "title": "엑스큐어넷, AI 정보유출 탐지 기술로 금융·공공시장 공략",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-14",
+   "urls": [
+    "https://www.etnews.com/20261214000203"
+   ]
+  },
+  "3aeeac50f7": {
+   "id": "3aeeac50f7",
+   "region": "kr",
+   "type": "피싱·스미싱",
+   "org": "인피니그루",
+   "title": "인피니그루, 보이스피싱 예방 앱 年 200만건 다운로드",
+   "summary": "",
+   "scale": "200만건",
+   "date": "2026-12-14",
+   "urls": [
+    "https://www.etnews.com/20261214000201"
+   ]
+  },
+  "c9e3a3565b": {
+   "id": "c9e3a3565b",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "지란지교소프트",
+   "title": "지란지교소프트, AI 정보유출 방지 기술로 대기업 공략",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-14",
+   "urls": [
+    "https://www.etnews.com/20261214000198"
+   ]
+  },
+  "117bc260db": {
+   "id": "117bc260db",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "홈플러스",
+   "title": "홈플러스·롯데카드 이어 미공개정보 유출…MBK 준법경영 도마 위",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-14",
+   "urls": [
+    "https://www.etnews.com/20261214000493"
+   ]
+  },
+  "d6ab4a07af": {
+   "id": "d6ab4a07af",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "MBK",
+   "title": "MBK 계열사 전 직원, 한앤컴 공개매수 정보 유출 유죄 확정",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-14",
+   "urls": [
+    "https://zdnet.co.kr/view/?no=20261214173143"
+   ]
+  },
+  "a9486459cd": {
+   "id": "a9486459cd",
+   "region": "kr",
+   "type": "해킹·침해",
+   "org": "인터넷",
+   "title": "인터넷 경로 탈취 위협, 국가는 준비돼 있나",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-14",
+   "urls": [
+    "https://zdnet.co.kr/view/?no=20261214170851"
+   ]
+  },
+  "040d13dbc4": {
+   "id": "040d13dbc4",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "언론중재위",
+   "title": "언론중재위 전산망 해킹…주민등록·여권 사본 등 유출 가능성",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-14",
+   "urls": [
+    "https://www.chosun.com/national/national_general/2026/12/14/7DFVKV3FCJHVPEPCMNQLG2LV5I/",
+    "https://www.donga.com/news/Culture/article/all/20261214/135196849/1"
+   ]
+  },
+  "f88f074dd0": {
+   "id": "f88f074dd0",
+   "region": "kr",
+   "type": "해킹·침해",
+   "org": "대웅",
+   "title": "대웅 이어 한미까지 해킹…제약·바이오업계 보안 비상",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-14",
+   "urls": [
+    "https://www.chosun.com/economy/science/2026/12/14/GY2GKMLGGU4TIZJRGA4DMMTGGA/"
+   ]
+  },
+  "aa58e0039a": {
+   "id": "aa58e0039a",
+   "region": "kr",
+   "type": "해킹·침해",
+   "org": "",
+   "title": "AI 쥔 해커, 한 달 만에 기업 100곳 털어…AI가 키운 거대 해킹 산업",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-14",
+   "urls": [
+    "https://www.chosun.com/economy/tech_it/2026/12/14/QMS5P5VCIRGCJFGOE6Y2LLJL7Y/"
+   ]
+  },
+  "391663d794": {
+   "id": "391663d794",
+   "region": "kr",
+   "type": "해킹·침해",
+   "org": "서울가정법원",
+   "title": "서울가정법원 판사들 “사법권 침해하는 탄핵 단호히 반대”",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-14",
+   "urls": [
+    "https://www.seoul.co.kr/news/newsView.php?id=20261214500269",
+    "https://www.hankyung.com/article/2026121493047",
+    "https://view.asiae.co.kr/article/2026121419035599834"
+   ]
+  },
+  "fcebbceff7": {
+   "id": "fcebbceff7",
+   "region": "global",
+   "type": "개인정보 유출",
+   "org": "설계도",
+   "title": "설계도 이어 실물까지…잠수함 장비 대만 유출 의혹 수사",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-14",
+   "urls": [
+    "https://www.sedaily.com/article/20126516"
+   ]
+  },
+  "f081f1ced3": {
+   "id": "f081f1ced3",
+   "region": "kr",
+   "type": "해킹·침해",
+   "org": "대구고법",
+   "title": "대구고법 \"사법부 독립 침해 우려…현 상황 엄중 인식\"",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-14",
+   "urls": [
+    "https://view.asiae.co.kr/article/2026121417485707137"
+   ]
+  },
+  "de96b9a5e1": {
+   "id": "de96b9a5e1",
+   "region": "global",
+   "type": "해킹·침해",
+   "org": "",
+   "title": "英 \"러 FSB가 에너지망 해킹\" 제재 나선다",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-14",
+   "urls": [
+    "https://www.edaily.co.kr/News/Read?newsId=03808086645678520"
+   ]
+  },
+  "a81be1607a": {
+   "id": "a81be1607a",
+   "region": "kr",
+   "type": "해킹·침해",
+   "org": "&quot;탄핵은",
+   "title": "&quot;탄핵은 시대적 요구&quot; vs &quot;사법부 독립 침해&quot;…조희대 탄핵에 '두 쪽' 난 대학가",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-14",
+   "urls": [
+    "https://www.ajunews.com/view/20261214163637696"
+   ]
   }
  },
  "since": "2026-12-12",
@@ -4759,9 +5202,7 @@
   "CVE-2026-96951",
   "CVE-2026-97229"
  ],
- "collected_at": "2026-12-14 16:47",
+ "collected_at": "2026-12-14 19:10",
  "summarized_at": "2026-12-14 16:48",
- "down": [
-  "rss.donga.com"
- ]
+ "down": []
 }
