@@ -2089,8 +2089,10 @@
    "source": "데일리시큐",
    "lang": "ko",
    "cves": [],
-   "kind": "incident",
-   "inc": "5aaab8370a"
+   "ai": true,
+   "kind": "other",
+   "ko_title": "개인정보 유출 사고 10건 중 7건에 이름 포함, 엘세븐시큐리티 탐지 기능 강화",
+   "summary": "국내 유출 사고 245건 분석, 이름 포함 사고 72%로 가장 많음\n이름·주소 탐지 기능을 차단·스캔 솔루션에 추가"
   },
   "https://www.boannews.com/news/articleView.html?idxno=147994": {
    "url": "https://www.boannews.com/news/articleView.html?idxno=147994",
@@ -2099,6 +2101,7 @@
    "source": "보안뉴스",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
    "inc": "caf99f6e2d"
   },
@@ -2109,6 +2112,7 @@
    "source": "보안뉴스",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
    "inc": "d98def77a5"
   },
@@ -2119,8 +2123,10 @@
    "source": "전자신문",
    "lang": "ko",
    "cves": [],
-   "kind": "incident",
-   "inc": "015a12c480"
+   "ai": true,
+   "kind": "other",
+   "ko_title": "엑스큐어넷, AI 내부 정보유출 탐지 솔루션 '에마스 AI 플러스' 공급 확대",
+   "summary": "과기정통부 2026년 우수 정보보호 기술 지정 후 공급 계약 체결\n금융사·공공기관 대상 입찰 참여 및 기술검증 진행"
   },
   "https://www.etnews.com/20261214000201": {
    "url": "https://www.etnews.com/20261214000201",
@@ -2129,8 +2135,10 @@
    "source": "전자신문",
    "lang": "ko",
    "cves": [],
-   "kind": "incident",
-   "inc": "3aeeac50f7"
+   "ai": true,
+   "kind": "other",
+   "ko_title": "인피니그루 보이스피싱 예방 앱 '시티즌코난' 신규 다운로드 200만 건 돌파",
+   "summary": "유료 멤버십 출시 1년간 신규 다운로드 200만 건, 하루 평균 약 5500건\n누적 다운로드 1200만 건, 2026년 우수 정보보호 기술 지정"
   },
   "https://www.etnews.com/20261214000198": {
    "url": "https://www.etnews.com/20261214000198",
@@ -2139,8 +2147,10 @@
    "source": "전자신문",
    "lang": "ko",
    "cves": [],
-   "kind": "incident",
-   "inc": "c9e3a3565b"
+   "ai": true,
+   "kind": "other",
+   "ko_title": "지란지교소프트, AI 정보유출 방지 기술 '오피스키퍼 EP' 대기업 고객 확대",
+   "summary": "생성형 AI·이메일 민감정보 유출 탐지·차단 기술을 오피스키퍼 EP에 적용\n신규 계약 고객사당 평균 사용자 1000명대로 기존 대비 약 3.5배"
   },
   "https://www.etnews.com/20261214000493": {
    "url": "https://www.etnews.com/20261214000493",
@@ -2149,8 +2159,10 @@
    "source": "전자신문",
    "lang": "ko",
    "cves": [],
-   "kind": "incident",
-   "inc": "117bc260db"
+   "ai": true,
+   "kind": "other",
+   "ko_title": "MBK 계열사 직원, 한앤컴 공개매수 미공개정보 유출 유죄 확정",
+   "summary": "공개매수 준비 업무 중 취득한 미공개정보를 지인 2명에게 전달\n대법원, 징역 1년 집행유예 2년·벌금 3000만 원 원심 확정"
   },
   "https://zdnet.co.kr/view/?no=20261214173143": {
    "url": "https://zdnet.co.kr/view/?no=20261214173143",
@@ -2159,8 +2171,10 @@
    "source": "ZDNet Korea",
    "lang": "ko",
    "cves": [],
-   "kind": "incident",
-   "inc": "d6ab4a07af"
+   "ai": true,
+   "kind": "other",
+   "ko_title": "MBK 계열사 직원, 한앤컴 공개매수 미공개정보 유출 유죄 확정",
+   "summary": "공개매수 준비 업무 중 취득한 미공개정보를 지인 2명에게 전달\n대법원, 징역 1년 집행유예 2년·벌금 3000만 원 원심 확정"
   },
   "https://zdnet.co.kr/view/?no=20261214170851": {
    "url": "https://zdnet.co.kr/view/?no=20261214170851",
@@ -2169,8 +2183,10 @@
    "source": "ZDNet Korea",
    "lang": "ko",
    "cves": [],
-   "kind": "incident",
-   "inc": "a9486459cd"
+   "ai": true,
+   "kind": "other",
+   "ko_title": "인터넷 경로 탈취 위협에 대한 국가 대응 체계 필요성",
+   "summary": "한국 인터넷 경로 서명률이 세계 평균의 20분의 1 수준\n국가 차원의 경로 신뢰 검증 체계 마련 필요성 제기"
   },
   "https://www.chosun.com/national/national_general/2026/12/14/7DFVKV3FCJHVPEPCMNQLG2LV5I/": {
    "url": "https://www.chosun.com/national/national_general/2026/12/14/7DFVKV3FCJHVPEPCMNQLG2LV5I/",
@@ -2179,8 +2195,9 @@
    "source": "조선일보",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
-   "inc": "040d13dbc4"
+   "inc": "e7a33e94bd"
   },
   "https://www.chosun.com/economy/science/2026/12/14/GY2GKMLGGU4TIZJRGA4DMMTGGA/": {
    "url": "https://www.chosun.com/economy/science/2026/12/14/GY2GKMLGGU4TIZJRGA4DMMTGGA/",
@@ -2189,8 +2206,9 @@
    "source": "조선일보",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
-   "inc": "f88f074dd0"
+   "inc": "2893648eb9"
   },
   "https://www.chosun.com/economy/tech_it/2026/12/14/QMS5P5VCIRGCJFGOE6Y2LLJL7Y/": {
    "url": "https://www.chosun.com/economy/tech_it/2026/12/14/QMS5P5VCIRGCJFGOE6Y2LLJL7Y/",
@@ -2199,8 +2217,10 @@
    "source": "조선일보",
    "lang": "ko",
    "cves": [],
-   "kind": "incident",
-   "inc": "aa58e0039a"
+   "ai": true,
+   "kind": "other",
+   "ko_title": "AI 활용 해킹 확산, 한 달 새 기업 100곳 피해",
+   "summary": "AI로 해킹 규모가 커지며 사이버 범죄가 대형 산업화\nAI를 쓰는 해커가 한 달 만에 기업 100곳 침해"
   },
   "https://www.donga.com/news/Economy/article/all/20261214/135195557/2": {
    "url": "https://www.donga.com/news/Economy/article/all/20261214/135195557/2",
@@ -2209,6 +2229,7 @@
    "source": "동아일보",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
    "inc": "e127735141"
   },
@@ -2219,8 +2240,9 @@
    "source": "동아일보",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
-   "inc": "040d13dbc4"
+   "inc": "e7a33e94bd"
   },
   "https://www.seoul.co.kr/news/newsView.php?id=20261214500269": {
    "url": "https://www.seoul.co.kr/news/newsView.php?id=20261214500269",
@@ -2229,8 +2251,10 @@
    "source": "서울신문",
    "lang": "ko",
    "cves": [],
-   "kind": "incident",
-   "inc": "391663d794"
+   "ai": true,
+   "kind": "other",
+   "ko_title": "조희대 대법원장 탄핵소추 후 법원·법학계 사법 독립 침해 반발",
+   "summary": "10일 국회 탄핵소추안 가결 후 법원 내 반대 입장 확산\n서울가정법원·서울북부지법·대구고법 판사회의에서 사법 독립 침해 반대 입장 채택\n변호사 약 900명 시국선언, 법학교수 171명 성명으로 우려 표명"
   },
   "https://www.hankyung.com/article/2026121493047": {
    "url": "https://www.hankyung.com/article/2026121493047",
@@ -2239,8 +2263,10 @@
    "source": "한국경제",
    "lang": "ko",
    "cves": [],
-   "kind": "incident",
-   "inc": "391663d794"
+   "ai": true,
+   "kind": "other",
+   "ko_title": "조희대 대법원장 탄핵소추 후 법원·법학계 사법 독립 침해 반발",
+   "summary": "10일 국회 탄핵소추안 가결 후 법원 내 반대 입장 확산\n서울가정법원·서울북부지법·대구고법 판사회의에서 사법 독립 침해 반대 입장 채택\n변호사 약 900명 시국선언, 법학교수 171명 성명으로 우려 표명"
   },
   "https://www.sedaily.com/article/20126516": {
    "url": "https://www.sedaily.com/article/20126516",
@@ -2249,8 +2275,10 @@
    "source": "서울경제",
    "lang": "ko",
    "cves": [],
-   "kind": "incident",
-   "inc": "fcebbceff7"
+   "ai": true,
+   "kind": "other",
+   "ko_title": "잠수함 장비 대만 밀반출 의혹, 경찰 수사 중",
+   "summary": "어뢰발사관 등 잠수함 장비를 2022~2023년 대만으로 반출한 혐의\n업체 대표 등 2명 입건, 대외무역법 위반 수사 중이며 방산기술보호법 적용 검토"
   },
   "https://view.asiae.co.kr/article/2026121419035599834": {
    "url": "https://view.asiae.co.kr/article/2026121419035599834",
@@ -2259,8 +2287,10 @@
    "source": "아시아경제",
    "lang": "ko",
    "cves": [],
-   "kind": "incident",
-   "inc": "391663d794"
+   "ai": true,
+   "kind": "other",
+   "ko_title": "조희대 대법원장 탄핵소추 후 법원·법학계 사법 독립 침해 반발",
+   "summary": "10일 국회 탄핵소추안 가결 후 법원 내 반대 입장 확산\n서울가정법원·서울북부지법·대구고법 판사회의에서 사법 독립 침해 반대 입장 채택\n변호사 약 900명 시국선언, 법학교수 171명 성명으로 우려 표명"
   },
   "https://view.asiae.co.kr/article/2026121417485707137": {
    "url": "https://view.asiae.co.kr/article/2026121417485707137",
@@ -2269,8 +2299,10 @@
    "source": "아시아경제",
    "lang": "ko",
    "cves": [],
-   "kind": "incident",
-   "inc": "f081f1ced3"
+   "ai": true,
+   "kind": "other",
+   "ko_title": "조희대 대법원장 탄핵소추 후 법원·법학계 사법 독립 침해 반발",
+   "summary": "10일 국회 탄핵소추안 가결 후 법원 내 반대 입장 확산\n서울가정법원·서울북부지법·대구고법 판사회의에서 사법 독립 침해 반대 입장 채택\n변호사 약 900명 시국선언, 법학교수 171명 성명으로 우려 표명"
   },
   "https://view.asiae.co.kr/article/2026121417403273777": {
    "url": "https://view.asiae.co.kr/article/2026121417403273777",
@@ -2279,8 +2311,10 @@
    "source": "아시아경제",
    "lang": "ko",
    "cves": [],
-   "kind": "incident",
-   "inc": "e4e397c325"
+   "ai": true,
+   "kind": "other",
+   "ko_title": "조희대 대법원장 탄핵소추 후 법원·법학계 사법 독립 침해 반발",
+   "summary": "10일 국회 탄핵소추안 가결 후 법원 내 반대 입장 확산\n서울가정법원·서울북부지법·대구고법 판사회의에서 사법 독립 침해 반대 입장 채택\n변호사 약 900명 시국선언, 법학교수 171명 성명으로 우려 표명"
   },
   "https://www.edaily.co.kr/News/Read?newsId=03808086645678520": {
    "url": "https://www.edaily.co.kr/News/Read?newsId=03808086645678520",
@@ -2289,8 +2323,10 @@
    "source": "이데일리",
    "lang": "ko",
    "cves": [],
-   "kind": "incident",
-   "inc": "de96b9a5e1"
+   "ai": true,
+   "kind": "other",
+   "ko_title": "영국, 러시아 FSB의 에너지망 해킹에 제재 추진",
+   "summary": ""
   },
   "https://www.ajunews.com/view/20261214163637696": {
    "url": "https://www.ajunews.com/view/20261214163637696",
@@ -2299,8 +2335,10 @@
    "source": "아주경제",
    "lang": "ko",
    "cves": [],
-   "kind": "incident",
-   "inc": "a81be1607a"
+   "ai": true,
+   "kind": "other",
+   "ko_title": "조희대 대법원장 탄핵소추 후 법원·법학계 사법 독립 침해 반발",
+   "summary": "10일 국회 탄핵소추안 가결 후 법원 내 반대 입장 확산\n서울가정법원·서울북부지법·대구고법 판사회의에서 사법 독립 침해 반대 입장 채택\n변호사 약 900명 시국선언, 법학교수 171명 성명으로 우려 표명"
   },
   "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html": {
    "url": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html",
@@ -2309,7 +2347,328 @@
    "source": "The Hacker News",
    "lang": "en",
    "cves": [],
-   "kind": "patch"
+   "ai": true,
+   "kind": "patch",
+   "ko_title": "Mitel MiCollab·MiVB SVI 악용 취약점 대응 스크립트 개정",
+   "summary": "MiCollab·MiVoice Business SVI 취약점 실제 악용 확인\n패치 출시 전 노출 축소용 하드닝 스크립트 개정판 배포, 고객·파트너 적용 안내"
+  },
+  "https://www.chosun.com/national/court_law/2026/12/14/4T4JK44W7BBHTFBJVFR6IWBAIM/": {
+   "url": "https://www.chosun.com/national/court_law/2026/12/14/4T4JK44W7BBHTFBJVFR6IWBAIM/",
+   "title": "법무부 전자여행허가 홈페이지 해킹… 외국인 1만2000명 정보 유출",
+   "date": "2026-12-14",
+   "source": "조선일보",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "edf49c0eb9"
+  },
+  "https://www.chosun.com/economy/tech_it/2026/12/15/HM2ZRP2MMBETTEVAYM72QILGFM/": {
+   "url": "https://www.chosun.com/economy/tech_it/2026/12/15/HM2ZRP2MMBETTEVAYM72QILGFM/",
+   "title": "AI로 해킹 규모 키워… 거대 산업 된 사이버 범죄",
+   "date": "2026-12-15",
+   "source": "조선일보",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "AI 활용 해킹 확산, 한 달 새 기업 100곳 피해",
+   "summary": "AI로 해킹 규모가 커지며 사이버 범죄가 대형 산업화\nAI를 쓰는 해커가 한 달 만에 기업 100곳 침해"
+  },
+  "https://www.chosun.com/economy/tech_it/2026/12/15/2KDW5CJ7FVA7BOLPX3JFJ4KE7M/": {
+   "url": "https://www.chosun.com/economy/tech_it/2026/12/15/2KDW5CJ7FVA7BOLPX3JFJ4KE7M/",
+   "title": "삼성전자 “기밀 유출 차단” 스마트 안경 반입 일부 제한",
+   "date": "2026-12-15",
+   "source": "조선일보",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "삼성전자, 기밀 유출 차단 위해 스마트 안경 반입 일부 제한",
+   "summary": ""
+  },
+  "https://www.khan.co.kr/article/202612142018001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news": {
+   "url": "https://www.khan.co.kr/article/202612142018001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
+   "title": "‘전자여행허가’ 홈페이지 해킹…외국인 1만2000명 개인정보 유출됐다",
+   "date": "2026-12-15",
+   "source": "경향신문",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "edf49c0eb9"
+  },
+  "https://www.kmib.co.kr/article/20261214501942": {
+   "url": "https://www.kmib.co.kr/article/20261214501942",
+   "title": "법무부 ‘전자여행허가’ 신청 외국인 개인정보 유출",
+   "date": "2026-12-15",
+   "source": "국민일보",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "edf49c0eb9"
+  },
+  "https://www.seoul.co.kr/news/newsView.php?id=20261214500295": {
+   "url": "https://www.seoul.co.kr/news/newsView.php?id=20261214500295",
+   "title": "‘이번엔 외국인’…법무부 ‘전자여행허가’ 홈페이지서 개인정보 유출 추정",
+   "date": "2026-12-14",
+   "source": "서울신문",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "edf49c0eb9"
+  },
+  "https://www.mk.co.kr/news/society/12233979": {
+   "url": "https://www.mk.co.kr/news/society/12233979",
+   "title": "[속보] 외국인 1만2000명 법무부 전자여행허가 신청 정보 유출",
+   "date": "2026-12-15",
+   "source": "매일경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "edf49c0eb9"
+  },
+  "https://www.hankyung.com/article/2026121495891": {
+   "url": "https://www.hankyung.com/article/2026121495891",
+   "title": "법무부 홈페이지도 해킹…외국인 1.2만명 정보 유출",
+   "date": "2026-12-14",
+   "source": "한국경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "edf49c0eb9"
+  },
+  "https://www.hankyung.com/article/2026121495087": {
+   "url": "https://www.hankyung.com/article/2026121495087",
+   "title": "[속보] 외국인 1만2000명 법무부 전자여행허가 신청 정보 유출",
+   "date": "2026-12-14",
+   "source": "한국경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "edf49c0eb9"
+  },
+  "https://www.hankyung.com/article/2026121494517": {
+   "url": "https://www.hankyung.com/article/2026121494517",
+   "title": "온글잎 개인정보 유출…3년 전 내 개인정보 털렸다",
+   "date": "2026-12-14",
+   "source": "한국경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "4d9a2a9f10"
+  },
+  "https://www.sedaily.com/article/20126625": {
+   "url": "https://www.sedaily.com/article/20126625",
+   "title": "법무부 전자여행허가 시스템 공격…외국인 1만 2000명 정보 유출",
+   "date": "2026-12-14",
+   "source": "서울경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "edf49c0eb9"
+  },
+  "https://www.sedaily.com/article/20126603": {
+   "url": "https://www.sedaily.com/article/20126603",
+   "title": "법학교수도 “사법권 독립 침해 반대”…중고교까지 시국선언 확산",
+   "date": "2026-12-14",
+   "source": "서울경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "조희대 대법원장 탄핵소추 후 법원·법학계 사법 독립 침해 반발",
+   "summary": "10일 국회 탄핵소추안 가결 후 법원 내 반대 입장 확산\n서울가정법원·서울북부지법·대구고법 판사회의에서 사법 독립 침해 반대 입장 채택\n변호사 약 900명 시국선언, 법학교수 171명 성명으로 우려 표명"
+  },
+  "https://www.mt.co.kr/thebio/2026/12/14/2026121420155430982": {
+   "url": "https://www.mt.co.kr/thebio/2026/12/14/2026121420155430982",
+   "title": "한미약품그룹 해킹 사고 발생…이름·주민번호 등 고객정보 유출",
+   "date": "2026-12-14",
+   "source": "머니투데이",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "2893648eb9"
+  },
+  "https://www.mt.co.kr/society/2026/12/14/2026121420010010553": {
+   "url": "https://www.mt.co.kr/society/2026/12/14/2026121420010010553",
+   "title": "법무부 '전자여행허가' 홈페이지도 털려…외국인 1.2만명 정보 유출",
+   "date": "2026-12-14",
+   "source": "머니투데이",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "edf49c0eb9"
+  },
+  "https://www.fnnews.com/news/202612142018019032": {
+   "url": "https://www.fnnews.com/news/202612142018019032",
+   "title": "법무부 '전자여행허가' 신청 외국인 1만2000명 개인정보 유출",
+   "date": "2026-12-14",
+   "source": "파이낸셜뉴스",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "edf49c0eb9"
+  },
+  "https://view.asiae.co.kr/article/2026121420093934130": {
+   "url": "https://view.asiae.co.kr/article/2026121420093934130",
+   "title": "한미약품·한미사이언스 등 사이버 공격…고객·주주 개인정보 유출",
+   "date": "2026-12-14",
+   "source": "아시아경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "2893648eb9"
+  },
+  "https://view.asiae.co.kr/article/2026121420215739179": {
+   "url": "https://view.asiae.co.kr/article/2026121420215739179",
+   "title": "법무부 외국인 전자여행허가 홈페이지 해킹…1만2000명 개인정보 유출",
+   "date": "2026-12-14",
+   "source": "아시아경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "edf49c0eb9"
+  },
+  "https://view.asiae.co.kr/article/2026121419492722645": {
+   "url": "https://view.asiae.co.kr/article/2026121419492722645",
+   "title": "서울북부지법 부장판사들 \"대법원장 탄핵소추 깊은 유감…사법 독립 침해 반대\"(상보)",
+   "date": "2026-12-14",
+   "source": "아시아경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "조희대 대법원장 탄핵소추 후 법원·법학계 사법 독립 침해 반발",
+   "summary": "10일 국회 탄핵소추안 가결 후 법원 내 반대 입장 확산\n서울가정법원·서울북부지법·대구고법 판사회의에서 사법 독립 침해 반대 입장 채택\n변호사 약 900명 시국선언, 법학교수 171명 성명으로 우려 표명"
+  },
+  "https://biz.heraldcorp.com/article/10969219": {
+   "url": "https://biz.heraldcorp.com/article/10969219",
+   "title": "법무부 전자여행허가 홈페이지 해킹…외국인 1만2000명 정보 유출된 듯 [세상&]",
+   "date": "2026-12-14",
+   "source": "헤럴드경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "edf49c0eb9"
+  },
+  "https://biz.heraldcorp.com/article/10969183": {
+   "url": "https://biz.heraldcorp.com/article/10969183",
+   "title": "[속보] 서울북부지법 판사들 “대법원장 탄핵소추 깊은 유감…사법부 독립 침해 단호히 반대”",
+   "date": "2026-12-14",
+   "source": "헤럴드경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "조희대 대법원장 탄핵소추 후 법원·법학계 사법 독립 침해 반발",
+   "summary": "10일 국회 탄핵소추안 가결 후 법원 내 반대 입장 확산\n서울가정법원·서울북부지법·대구고법 판사회의에서 사법 독립 침해 반대 입장 채택\n변호사 약 900명 시국선언, 법학교수 171명 성명으로 우려 표명"
+  },
+  "https://www.edaily.co.kr/News/Read?newsId=04214806645678520": {
+   "url": "https://www.edaily.co.kr/News/Read?newsId=04214806645678520",
+   "title": "한미약품그룹, 해킹으로 고객·주주·임직원 개인정보 유출",
+   "date": "2026-12-14",
+   "source": "이데일리",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "2893648eb9"
+  },
+  "https://www.edaily.co.kr/News/Read?newsId=04080326645678520": {
+   "url": "https://www.edaily.co.kr/News/Read?newsId=04080326645678520",
+   "title": "NASA·에너지부까지 뚫렸다…MS 취약점 노린 'AI 해킹' 확산",
+   "date": "2026-12-14",
+   "source": "이데일리",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "2e505ed61f"
+  },
+  "https://www.ajunews.com/view/20261214195521144": {
+   "url": "https://www.ajunews.com/view/20261214195521144",
+   "title": "한미약품그룹, 해킹 피해로 개인정보 유출…&quot;사고 경위 조사 중&quot;",
+   "date": "2026-12-14",
+   "source": "아주경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "2893648eb9"
+  },
+  "https://www.ajunews.com/view/20261214201508158": {
+   "url": "https://www.ajunews.com/view/20261214201508158",
+   "title": "법무부 전자여행허가 홈페이지 해킹…외국인 1만2000명 정보 유출",
+   "date": "2026-12-14",
+   "source": "아주경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "edf49c0eb9"
+  },
+  "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html": {
+   "url": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
+   "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
+   "date": "2026-12-14",
+   "source": "The Hacker News",
+   "lang": "en",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "Kryptos Logic, 프레데터 스파이웨어 제로데이 공급 사실 확인",
+   "summary": "미국 보안업체 Kryptos Logic이 2021~2024년 프레데터 공격에 쓰인 제로데이 공급\n회사는 Intellexa와 거래 사실을 인정하고 미 재무부 제재 이후 중단했다고 밝힘"
+  },
+  "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html": {
+   "url": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
+   "title": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
+   "date": "2026-12-14",
+   "source": "The Hacker News",
+   "lang": "en",
+   "cves": [
+    "CVE-2026-142748",
+    "CVE-2026-145705"
+   ],
+   "ai": true,
+   "kind": "incident",
+   "inc": "e783a32bf3"
+  },
+  "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/": {
+   "url": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/",
+   "title": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
+   "date": "2026-12-14",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "cves": [],
+   "ai": true,
+   "kind": "patch",
+   "ko_title": "Microsoft 365 SoftSeal 취약점 악용, 브랜드 사칭 피싱 1000만 통 이상",
+   "summary": "SoftSeal 취약점으로 Microsoft 365 이메일 인증 검사 우회\n100여 개 브랜드를 사칭한 피싱 메일 1000만 통 이상 발송"
+  },
+  "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/": {
+   "url": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/",
+   "title": "Deloitte discloses data breach affecting employee payroll info",
+   "date": "2026-12-14",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "35d88e5af9"
   }
  },
  "incidents": {
@@ -2318,9 +2677,9 @@
    "region": "kr",
    "type": "해킹·침해",
    "org": "NHN클라우드",
-   "title": "NHN클라우드 해킹 여파, 기아·일본 프로야구까지 확산",
-   "summary": "6일 NHN클라우드가 광주 데이터센터 일부 가상서버 악성코드 설치 흔적 공지, GPU 드라이버 취약점 악용\n페이코 회원 약 570만 명·가맹점 약 36만 곳 등 약 606만 명 정보 유출 파악\n기아샵 회원 약 90만 명 차량정보 유출, 로그인 비밀번호·주민번호·계좌·카드 번호는 제외\n와플랫·인크로스·숭실대 등 연쇄 피해 확인, 숭실대 31,718명 추가 조사 중",
-   "scale": "페이코 약 606만 명·기아샵 약 90만 명·숭실대 31,718명 (추가 조사 중)",
+   "title": "NHN클라우드 해킹 여파, 기아·NHN페이코 등으로 확산",
+   "summary": "NHN클라우드 GPU 취약점 악용 공격으로 7일 침해사고 발생\nNHN페이코 회원 약 570만 명 개인정보 유출, 기아샵 고객 약 90만 명 정보 유출\nSK텔레콤·숭실대 등 고객사 피해 확산, 협력사 연쇄 피해 우려",
+   "scale": "NHN페이코 약 570만 명",
    "date": "2026-12-10",
    "urls": [
     "https://www.dailysecu.com/news/articleView.html?idxno=210166",
@@ -2539,8 +2898,7 @@
    "date": "2026-12-10",
    "urls": [
     "https://www.dailysecu.com/news/articleView.html?idxno=210176",
-    "https://www.boannews.com/news/articleView.html?idxno=147918",
-    "https://view.asiae.co.kr/article/2026121417403273777"
+    "https://www.boannews.com/news/articleView.html?idxno=147918"
    ],
    "title_ko": ""
   },
@@ -2865,14 +3223,16 @@
   "e7a33e94bd": {
    "id": "e7a33e94bd",
    "region": "kr",
-   "type": "개인정보 유출",
+   "type": "해킹·침해",
    "org": "언론중재위원회",
-   "title": "언론중재위원회 전자신청시스템 해킹…신분증 사본 등 유출 가능성",
+   "title": "언론중재위원회 전자신청시스템 해킹, 신분증·여권 사본 등 유출 가능성",
    "summary": "12월 10일 오전 1시 22분경 OS 취약점 악용해 서버 무단 접속\n11일 오후 5시 38분 침해 인지, 최초 의심 시점부터 약 40시간 경과\n2026년 이후 신청건은 주민등록증·운전면허증·여권 사본 등 신분확인 문서 포함\n취약점 패치와 KISA 신고 완료, 실제 유출 여부와 피해 범위는 조사 중",
    "scale": "",
    "date": "2026-12-13",
    "urls": [
-    "https://www.dailysecu.com/news/articleView.html?idxno=210204"
+    "https://www.dailysecu.com/news/articleView.html?idxno=210204",
+    "https://www.chosun.com/national/national_general/2026/12/14/7DFVKV3FCJHVPEPCMNQLG2LV5I/",
+    "https://www.donga.com/news/Culture/article/all/20261214/135196849/1"
    ],
    "title_ko": ""
   },
@@ -2909,12 +3269,13 @@
    "region": "kr",
    "type": "개인정보 유출",
    "org": "보이저엑스",
-   "title": "보이저엑스 온글잎 개인정보 유출, 현금영수증 발급정보까지 확인",
+   "title": "보이저엑스 온글잎 개인정보 유출",
    "summary": "온글잎 홈페이지 이용자 외 2023년 갤럭시 S23 행사·와디즈 펀딩 제작 이용자 일부도 대상\n유출 항목은 이름·이메일·전화번호·생년월일·현금영수증 발급정보\n외부인 목적은 글꼴 파일 수집으로 추정, 데이터베이스 저장 개인정보도 함께 유출\n외부 접근 차단과 개인정보보호위원회 신고 완료, 전체 피해 인원은 미공개",
    "scale": "전체 피해 인원 미공개",
    "date": "2026-12-13",
    "urls": [
-    "https://www.dailysecu.com/news/articleView.html?idxno=210211"
+    "https://www.dailysecu.com/news/articleView.html?idxno=210211",
+    "https://www.hankyung.com/article/2026121494517"
    ],
    "title_ko": ""
   },
@@ -3151,226 +3512,102 @@
    "id": "2893648eb9",
    "region": "kr",
    "type": "개인정보 유출",
-   "org": "한미사이언스",
-   "title": "한미사이언스 고객 개인정보 유출…사칭 피해 주의 당부",
-   "summary": "",
+   "org": "한미약품그룹",
+   "title": "한미약품그룹 해킹, 고객·주주·임직원 개인정보 유출",
+   "summary": "10일 오전 3시경 외부 비인가자의 사이버 공격으로 한미약품·한미사이언스·온라인팜 침해\n이름·휴대폰·주민등록번호·계좌번호·건강·의료정보 등 유출 가능 항목 포함\n비정상 시스템 호출로 내부 접근 후 개인정보 문서 외부 유출\n정확한 유출 규모와 경위 조사 중, 14일 사과문 발표",
    "scale": "",
    "date": "2026-12-14",
    "urls": [
-    "https://www.chosun.com/economy/science/2026/12/14/Z35J5VEJONF7NNGHNUFXV2SYVA/"
+    "https://www.chosun.com/economy/science/2026/12/14/Z35J5VEJONF7NNGHNUFXV2SYVA/",
+    "https://www.chosun.com/economy/science/2026/12/14/GY2GKMLGGU4TIZJRGA4DMMTGGA/",
+    "https://www.mt.co.kr/thebio/2026/12/14/2026121420155430982",
+    "https://view.asiae.co.kr/article/2026121420093934130",
+    "https://www.edaily.co.kr/News/Read?newsId=04214806645678520",
+    "https://www.ajunews.com/view/20261214195521144"
    ],
    "title_ko": ""
   },
-  "5aaab8370a": {
-   "id": "5aaab8370a",
+  "edf49c0eb9": {
+   "id": "edf49c0eb9",
    "region": "kr",
-   "type": "개인정보 유출",
-   "org": "",
-   "title": "개인정보 유출 사고 10건 중 7건에 ‘이름’ 포함…엘세븐시큐리티, 이름·주소 탐지·차단 기능 강화",
-   "summary": "",
-   "scale": "10건",
+   "type": "해킹·침해",
+   "org": "법무부",
+   "title": "법무부 전자여행허가(K-ETA) 홈페이지 해킹, 외국인 1만2000명 개인정보 유출",
+   "summary": "보안 취약점 악용 공격으로 K-ETA 신청 외국인 약 1만2000명 정보 유출 추정\n13일 오후 3시50분 공격 사실 확인, 14일 발표\n비자포털·하이코리아 홈페이지에서도 같은 유형 공격 확인, 추가 유출 조사 중\n정확한 피해 규모와 사고 경위 조사 중",
+   "scale": "외국인 약 1만2000명",
    "date": "2026-12-14",
    "urls": [
-    "https://www.dailysecu.com/news/articleView.html?idxno=210237"
-   ]
+    "https://www.chosun.com/national/court_law/2026/12/14/4T4JK44W7BBHTFBJVFR6IWBAIM/",
+    "https://www.seoul.co.kr/news/newsView.php?id=20261214500295",
+    "https://www.hankyung.com/article/2026121495891",
+    "https://www.hankyung.com/article/2026121495087",
+    "https://www.sedaily.com/article/20126625",
+    "https://www.mt.co.kr/society/2026/12/14/2026121420010010553",
+    "https://www.fnnews.com/news/202612142018019032",
+    "https://view.asiae.co.kr/article/2026121420215739179",
+    "https://biz.heraldcorp.com/article/10969219",
+    "https://www.ajunews.com/view/20261214201508158",
+    "https://www.khan.co.kr/article/202612142018001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
+    "https://www.kmib.co.kr/article/20261214501942",
+    "https://www.mk.co.kr/news/society/12233979"
+   ],
+   "title_ko": ""
   },
   "caf99f6e2d": {
    "id": "caf99f6e2d",
    "region": "kr",
-   "type": "개인정보 유출",
-   "org": "엠로클라우드",
-   "title": "엠로클라우드, 해킹으로 공급사 정보 유출 정황... “닷새간 운영 중단”",
-   "summary": "",
+   "type": "해킹·침해",
+   "org": "엠로",
+   "title": "엠로클라우드 해킹, 공급사 정보 유출 정황…닷새간 서비스 중단",
+   "summary": "해킹 사고로 공급사 정보 유출 정황 발견\n9일 개인정보 유출 가능성 공지 후 삭제, 닷새간 서비스 중단\n복구 이후에도 접속 불안정 이용자 불편 이어짐",
    "scale": "",
    "date": "2026-12-14",
    "urls": [
     "https://www.boannews.com/news/articleView.html?idxno=147994"
-   ]
+   ],
+   "title_ko": ""
   },
-  "015a12c480": {
-   "id": "015a12c480",
-   "region": "kr",
-   "type": "개인정보 유출",
-   "org": "엑스큐어넷",
-   "title": "엑스큐어넷, AI 정보유출 탐지 기술로 금융·공공시장 공략",
-   "summary": "",
-   "scale": "",
-   "date": "2026-12-14",
-   "urls": [
-    "https://www.etnews.com/20261214000203"
-   ]
-  },
-  "3aeeac50f7": {
-   "id": "3aeeac50f7",
-   "region": "kr",
-   "type": "피싱·스미싱",
-   "org": "인피니그루",
-   "title": "인피니그루, 보이스피싱 예방 앱 年 200만건 다운로드",
-   "summary": "",
-   "scale": "200만건",
-   "date": "2026-12-14",
-   "urls": [
-    "https://www.etnews.com/20261214000201"
-   ]
-  },
-  "c9e3a3565b": {
-   "id": "c9e3a3565b",
-   "region": "kr",
-   "type": "개인정보 유출",
-   "org": "지란지교소프트",
-   "title": "지란지교소프트, AI 정보유출 방지 기술로 대기업 공략",
-   "summary": "",
-   "scale": "",
-   "date": "2026-12-14",
-   "urls": [
-    "https://www.etnews.com/20261214000198"
-   ]
-  },
-  "117bc260db": {
-   "id": "117bc260db",
-   "region": "kr",
-   "type": "개인정보 유출",
-   "org": "홈플러스",
-   "title": "홈플러스·롯데카드 이어 미공개정보 유출…MBK 준법경영 도마 위",
-   "summary": "",
-   "scale": "",
-   "date": "2026-12-14",
-   "urls": [
-    "https://www.etnews.com/20261214000493"
-   ]
-  },
-  "d6ab4a07af": {
-   "id": "d6ab4a07af",
-   "region": "kr",
-   "type": "개인정보 유출",
-   "org": "MBK",
-   "title": "MBK 계열사 전 직원, 한앤컴 공개매수 정보 유출 유죄 확정",
-   "summary": "",
-   "scale": "",
-   "date": "2026-12-14",
-   "urls": [
-    "https://zdnet.co.kr/view/?no=20261214173143"
-   ]
-  },
-  "a9486459cd": {
-   "id": "a9486459cd",
-   "region": "kr",
-   "type": "해킹·침해",
-   "org": "인터넷",
-   "title": "인터넷 경로 탈취 위협, 국가는 준비돼 있나",
-   "summary": "",
-   "scale": "",
-   "date": "2026-12-14",
-   "urls": [
-    "https://zdnet.co.kr/view/?no=20261214170851"
-   ]
-  },
-  "040d13dbc4": {
-   "id": "040d13dbc4",
-   "region": "kr",
-   "type": "개인정보 유출",
-   "org": "언론중재위",
-   "title": "언론중재위 전산망 해킹…주민등록·여권 사본 등 유출 가능성",
-   "summary": "",
-   "scale": "",
-   "date": "2026-12-14",
-   "urls": [
-    "https://www.chosun.com/national/national_general/2026/12/14/7DFVKV3FCJHVPEPCMNQLG2LV5I/",
-    "https://www.donga.com/news/Culture/article/all/20261214/135196849/1"
-   ]
-  },
-  "f88f074dd0": {
-   "id": "f88f074dd0",
-   "region": "kr",
-   "type": "해킹·침해",
-   "org": "대웅",
-   "title": "대웅 이어 한미까지 해킹…제약·바이오업계 보안 비상",
-   "summary": "",
-   "scale": "",
-   "date": "2026-12-14",
-   "urls": [
-    "https://www.chosun.com/economy/science/2026/12/14/GY2GKMLGGU4TIZJRGA4DMMTGGA/"
-   ]
-  },
-  "aa58e0039a": {
-   "id": "aa58e0039a",
-   "region": "kr",
-   "type": "해킹·침해",
-   "org": "",
-   "title": "AI 쥔 해커, 한 달 만에 기업 100곳 털어…AI가 키운 거대 해킹 산업",
-   "summary": "",
-   "scale": "",
-   "date": "2026-12-14",
-   "urls": [
-    "https://www.chosun.com/economy/tech_it/2026/12/14/QMS5P5VCIRGCJFGOE6Y2LLJL7Y/"
-   ]
-  },
-  "391663d794": {
-   "id": "391663d794",
-   "region": "kr",
-   "type": "해킹·침해",
-   "org": "서울가정법원",
-   "title": "서울가정법원 판사들 “사법권 침해하는 탄핵 단호히 반대”",
-   "summary": "",
-   "scale": "",
-   "date": "2026-12-14",
-   "urls": [
-    "https://www.seoul.co.kr/news/newsView.php?id=20261214500269",
-    "https://www.hankyung.com/article/2026121493047",
-    "https://view.asiae.co.kr/article/2026121419035599834"
-   ]
-  },
-  "fcebbceff7": {
-   "id": "fcebbceff7",
-   "region": "global",
-   "type": "개인정보 유출",
-   "org": "설계도",
-   "title": "설계도 이어 실물까지…잠수함 장비 대만 유출 의혹 수사",
-   "summary": "",
-   "scale": "",
-   "date": "2026-12-14",
-   "urls": [
-    "https://www.sedaily.com/article/20126516"
-   ]
-  },
-  "f081f1ced3": {
-   "id": "f081f1ced3",
-   "region": "kr",
-   "type": "해킹·침해",
-   "org": "대구고법",
-   "title": "대구고법 \"사법부 독립 침해 우려…현 상황 엄중 인식\"",
-   "summary": "",
-   "scale": "",
-   "date": "2026-12-14",
-   "urls": [
-    "https://view.asiae.co.kr/article/2026121417485707137"
-   ]
-  },
-  "de96b9a5e1": {
-   "id": "de96b9a5e1",
+  "2e505ed61f": {
+   "id": "2e505ed61f",
    "region": "global",
    "type": "해킹·침해",
-   "org": "",
-   "title": "英 \"러 FSB가 에너지망 해킹\" 제재 나선다",
-   "summary": "",
-   "scale": "",
+   "org": "미국 정부기관",
+   "title": "MS 취약점 노린 AI 해킹, 미국 정부기관 80여 곳 피해",
+   "summary": "MS 소프트웨어 취약점 공개 후 AI를 활용한 해킹 확산\nNASA·에너지부·특허청 등 연방·주·지방 정부기관 80여 곳 피해",
+   "scale": "80여 곳",
    "date": "2026-12-14",
    "urls": [
-    "https://www.edaily.co.kr/News/Read?newsId=03808086645678520"
-   ]
+    "https://www.edaily.co.kr/News/Read?newsId=04080326645678520"
+   ],
+   "title_ko": ""
   },
-  "a81be1607a": {
-   "id": "a81be1607a",
-   "region": "kr",
+  "e783a32bf3": {
+   "id": "e783a32bf3",
+   "region": "global",
    "type": "해킹·침해",
-   "org": "&quot;탄핵은",
-   "title": "&quot;탄핵은 시대적 요구&quot; vs &quot;사법부 독립 침해&quot;…조희대 탄핵에 '두 쪽' 난 대학가",
-   "summary": "",
+   "org": "이더스캔(Etherscan)",
+   "title": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
+   "summary": "ASP.NET 취약점 NemesIIS와 IIS 취약점 IIS2Bleed 악용으로 일부 서버 침해\n이더리움 블록체인 탐색기 이더스캔이 침해 사실 공개",
    "scale": "",
    "date": "2026-12-14",
    "urls": [
-    "https://www.ajunews.com/view/20261214163637696"
-   ]
+    "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html"
+   ],
+   "title_ko": "이더스캔, ASP.NET·IIS 취약점 악용해 일부 서버 침해"
+  },
+  "35d88e5af9": {
+   "id": "35d88e5af9",
+   "region": "global",
+   "type": "개인정보 유출",
+   "org": "딜로이트(Deloitte)",
+   "title": "Deloitte discloses data breach affecting employee payroll info",
+   "summary": "9월 공격자가 직원 급여 기록과 개인정보에 접근\n직원 개별 통보로 사고 사실 공개",
+   "scale": "",
+   "date": "2026-12-14",
+   "urls": [
+    "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/"
+   ],
+   "title_ko": "딜로이트, 직원 급여·개인정보 유출 사고 공개"
   }
  },
  "since": "2026-12-12",
@@ -5202,7 +5439,9 @@
   "CVE-2026-96951",
   "CVE-2026-97229"
  ],
- "collected_at": "2026-12-14 19:10",
- "summarized_at": "2026-12-14 16:48",
- "down": []
+ "collected_at": "2026-12-15 00:47",
+ "summarized_at": "2026-12-15 00:52",
+ "down": [
+  "rss.donga.com"
+ ]
 }
