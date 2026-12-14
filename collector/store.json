@@ -1,5 +1,6 @@
 {
  "articles": {
+  "https://it.chosun.com/news/articleView.html?idxno=3000000003183": {"url": "https://it.chosun.com/news/articleView.html?idxno=3000000003183", "title": "[단독] 삼성도 뚫렸나… 협력사 통해 클라우드 해킹 정황 포착", "date": "2026-12-11", "source": "IT조선", "lang": "ko", "cves": []},
   "https://www.dailysecu.com/news/articleView.html?idxno=210202": {
    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210202",
    "title": "[단독] 굿닥 해킹 데이터 580만 건 다크웹 무료 공개 정황…64개 의료기관 예약정보·주민등록번호까지",
