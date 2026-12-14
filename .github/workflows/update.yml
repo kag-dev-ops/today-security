@@ -5,6 +5,9 @@ on:
     # UTC 기준. 한국 시간 00:50, 07:50, 16:50 → 01시, 08시, 17시 전에 올라오도록
     - cron: '50 15,22,7 * * *'
   workflow_dispatch:
+  # 대시보드의 '기사 추가' 창은 이슈를 만든다
+  issues:
+    types: [opened]
   push:
     branches: [main]
     paths: ['web/**', 'collector/**', '.github/workflows/update.yml']
@@ -13,6 +16,7 @@ permissions:
   contents: write
   pages: write
   id-token: write
+  issues: write
 
 concurrency:
   group: update
@@ -20,6 +24,10 @@ concurrency:
 
 jobs:
   update:
+    # 이슈는 저장소 주인이 만든 '[기사 추가]' 만 처리한다
+    if: >-
+      github.event_name != 'issues' ||
+      (github.event.issue.user.login == github.repository_owner && startsWith(github.event.issue.title, '[기사 추가]'))
     runs-on: ubuntu-latest
     timeout-minutes: 15
     environment:
@@ -31,11 +39,11 @@ jobs:
           ref: main
 
       - name: 새 소식 수집
-        if: github.event_name != 'push'
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
         run: python3 collector/collect.py
 
       - name: 수집 결과 저장
-        if: github.event_name != 'push'
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
@@ -44,6 +52,26 @@ jobs:
           git commit -m '소식 갱신'
           git pull --rebase
           git push
+
+      - name: 등록한 기사 추가
+        if: github.event_name != 'push'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          saved=
+          for i in 1 2 3; do
+            git fetch origin main
+            git reset --hard origin/main
+            python3 collector/add.py
+            git add collector/store.json web/data.js
+            if git diff --cached --quiet; then saved=1; break; fi
+            git commit -m '등록한 기사 추가'
+            if git push; then saved=1; break; fi
+          done
+          test -n "$saved"
+          python3 collector/add.py report
 
       - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v5
