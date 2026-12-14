@@ -44,21 +44,13 @@
     return `<svg viewBox="0 0 ${W} ${H}" role="group" aria-label="최근 30일 일별 새 사건 막대 그래프">${grid}${bars}</svg>`;
   }
 
-  function home() {
+  function summary() {
     const rows = inRegion();
     const week = rows.filter(x => ago(x.date) < 7);
     const month = rows.filter(x => ago(x.date) < 30);
     const counts = TYPES.map(t => [t, month.filter(x => x.type === t).length]).sort((a, b) => b[1] - a[1]);
     const max = Math.max(1, counts[0][1]);
-    const top = rows.filter(x => ago(x.date) < 3).sort((a, b) => b.articles - a.articles).slice(0, 3);
-    const q = state.q.trim().toLowerCase();
-    const found = rows.filter(x => (!state.type || x.type === state.type) && (!q || (x.title + (x.title_ko || '') + x.org + x.summary + x.type).toLowerCase().includes(q)));
-
-    return `<div class="row" style="margin-top:0"><h1>해킹·유출 사건 현황</h1>${regionSeg()}</div>
-    <section class="top" aria-label="주요 사건">${top.map(x => `<article class="feature">
-      <div class="meta"><span class="tag hot">주요 사건</span><span>${when(x.date)}</span><span>보도 ${x.articles}건</span></div>
-      <h3>${esc(x.title)}</h3>${ko(x)}<div class="meta">${x.type}</div><div class="scale">${esc(x.scale)}</div>${sources(x)}</article>`).join('')}</section>
-    <div class="row"><h2>요약</h2></div>
+    return `    <div class="row"><h2>요약</h2>${regionSeg()}</div>
     <section class="stats">
       <div class="card"><span>최근 7일 새 사건</span><b>${week.length.toLocaleString()}</b></div>
       <div class="card"><span>최근 7일 관련 보도</span><b>${sum(week).toLocaleString()}</b></div>
@@ -68,7 +60,19 @@
       <div class="card"><div class="row" style="margin-top:0"><h2>일별 새 사건 (30일)</h2><button class="link" data-set="table" data-v="${state.table ? '' : 1}">${state.table ? '그래프로 보기' : '표로 보기'}</button></div>${dailyChart(rows)}</div>
       <div class="card types"><h2>유형별 사건 (30일)</h2>${counts.map(([t, n]) => `<button data-set="type" data-v="${state.type === t ? '' : t}" class="${state.type === t ? 'on' : ''}">
         <span>${t}</span><span class="track"><i style="width:${n / max * 100}%"></i></span><em>${n}</em></button>`).join('')}</div>
-    </section>
+    </section>`;
+  }
+
+  function home() {
+    const rows = inRegion();
+    const top = rows.filter(x => ago(x.date) < 3).sort((a, b) => b.articles - a.articles).slice(0, 3);
+    const q = state.q.trim().toLowerCase();
+    const found = rows.filter(x => (!state.type || x.type === state.type) && (!q || (x.title + (x.title_ko || '') + x.org + x.summary + x.type).toLowerCase().includes(q)));
+
+    return `<div class="row" style="margin-top:0"><h1>해킹·유출 사건 현황</h1>${regionSeg()}</div>
+    <section class="top" aria-label="주요 사건">${top.map(x => `<article class="feature">
+      <div class="meta"><span class="tag hot">주요 사건</span><span>${when(x.date)}</span><span>보도 ${x.articles}건</span></div>
+      <h3>${esc(x.title)}</h3>${ko(x)}<div class="meta">${x.type}</div><div class="scale">${esc(x.scale)}</div>${sources(x)}</article>`).join('')}</section>
     <div class="row"><h2>${q ? `‘${esc(state.q)}’ 검색 결과` : '최근 사건'} <span class="meta" style="display:inline">${found.length}건</span></h2></div>
     <div class="chips">${['', ...TYPES].map(t => `<button class="chip ${state.type === t ? 'on' : ''}" data-set="type" data-v="${t}">${t || '전체'}</button>`).join('')}</div>
     <div class="list">${found.slice(0, state.limit).map(item).join('') || '<div class="empty">해당하는 사건이 없습니다.</div>'}</div>
@@ -90,6 +94,8 @@
       (weeks[d.toISOString().slice(0, 10)] ||= []).push(x);
     });
     return `<h1>주간 리포트</h1><p class="lead">한 주 동안 새로 보도된 사건을 정리합니다.</p>
+    ${summary()}
+    <div class="row"><h2>주별 사건</h2></div>
     <div class="weeks">${Object.keys(weeks).sort().reverse().map((start, i) => {
       const rows = weeks[start], end = new Date(Date.parse(start) + 6 * 864e5).toISOString().slice(0, 10);
       const top = [...rows].sort((a, b) => b.articles - a.articles).slice(0, 5);
@@ -144,6 +150,8 @@
       const k = b.dataset.set, v = b.dataset.v;
       state[k] = k === 'hot' ? Number(v) : k === 'table' ? !!v : v;
       if (k === 'type' || k === 'region') state.limit = 10;
+      // 주간 탭에서 유형을 누르면 그 유형의 사건 목록으로 간다
+      if (k === 'type' && route() === '#/weekly') location.hash = '#/';
     }
     render();
   });
