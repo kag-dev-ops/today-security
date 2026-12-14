@@ -89,3 +89,6 @@ footer{color:var(--mute);font-size:13px;padding-top:30px;padding-bottom:30px}
 }
 .points{margin:6px 0;padding-left:18px}
 .points li{margin:2px 0}
+.add{display:flex;gap:8px;margin:14px 0}
+.add input{flex:1;min-width:0}
+.add button{flex:none}
