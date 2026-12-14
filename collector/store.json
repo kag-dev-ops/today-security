@@ -1792,6 +1792,7 @@
    "source": "데일리시큐",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
    "inc": "b58ccebaa2"
   },
@@ -1802,6 +1803,7 @@
    "source": "보안뉴스",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
    "inc": "ea49b166b3"
   },
@@ -1812,8 +1814,10 @@
    "source": "보안뉴스",
    "lang": "ko",
    "cves": [],
-   "kind": "incident",
-   "inc": "9da8863834"
+   "ai": true,
+   "kind": "other",
+   "ko_title": "개인정보위, 플랫폼 기업 CEO와 AI 시대 유출 사전예방 간담회",
+   "summary": "플랫폼 5개사 CEO 간담회, 사후 대응에서 예방 중심 보호체계 전환 논의\n2027년 신규 예산 43억 원으로 고위험군 점검·개선 지원 계획\n쿠팡 하루 3억 7000만 원 투자 등 기업별 예방 투자 현황 공유"
   },
   "https://www.boannews.com/news/articleView.html?idxno=147979": {
    "url": "https://www.boannews.com/news/articleView.html?idxno=147979",
@@ -1822,6 +1826,7 @@
    "source": "보안뉴스",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
    "inc": "42b246e357"
   },
@@ -1832,8 +1837,10 @@
    "source": "보안뉴스",
    "lang": "ko",
    "cves": [],
-   "kind": "incident",
-   "inc": "726922947b"
+   "ai": true,
+   "kind": "other",
+   "ko_title": "섀도우 IT 노린 해킹 증가…자산 식별을 넘어 위협 검증 필요",
+   "summary": "관리되지 않는 자산과 외부 노출 서버가 주요 공격 경로로 악용\nCTEM 시장 성장, 자산 식별에서 공격 검증·대응까지 범위 확대"
   },
   "https://www.boannews.com/news/articleView.html?idxno=147897": {
    "url": "https://www.boannews.com/news/articleView.html?idxno=147897",
@@ -1842,6 +1849,7 @@
    "source": "보안뉴스",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
    "inc": "218df43cc5"
   },
@@ -1852,8 +1860,10 @@
    "source": "전자신문",
    "lang": "ko",
    "cves": [],
-   "kind": "incident",
-   "inc": "fc60a014f5"
+   "ai": true,
+   "kind": "other",
+   "ko_title": "AI발 암호 위협·개인정보 유출 우려에 보안주 강세, 엔키화이트햇 상한가",
+   "summary": "AI로 양자내성암호의 이론적 취약점 발견 발표가 보안주 강세 배경\n롯데온 회원 약 714만 명 개인정보 유출 사고도 함께 언급"
   },
   "https://www.chosun.com/national/national_general/2026/12/14/3VAIXA63YFFL3JNQ3IUGPOKARM/": {
    "url": "https://www.chosun.com/national/national_general/2026/12/14/3VAIXA63YFFL3JNQ3IUGPOKARM/",
@@ -1862,8 +1872,10 @@
    "source": "조선일보",
    "lang": "ko",
    "cves": [],
-   "kind": "incident",
-   "inc": "36fd9ec0e7"
+   "ai": true,
+   "kind": "other",
+   "ko_title": "개인정보위, 플랫폼 기업 CEO와 AI 시대 유출 사전예방 간담회",
+   "summary": "플랫폼 5개사 CEO 간담회, 사후 대응에서 예방 중심 보호체계 전환 논의\n2027년 신규 예산 43억 원으로 고위험군 점검·개선 지원 계획\n쿠팡 하루 3억 7000만 원 투자 등 기업별 예방 투자 현황 공유"
   },
   "https://www.chosun.com/economy/tech_it/2026/12/14/JAJG2GFLIJHRPJK7TQXS6XKB6M/": {
    "url": "https://www.chosun.com/economy/tech_it/2026/12/14/JAJG2GFLIJHRPJK7TQXS6XKB6M/",
@@ -1872,8 +1884,10 @@
    "source": "조선일보",
    "lang": "ko",
    "cves": [],
-   "kind": "incident",
-   "inc": "7f55a85490"
+   "ai": true,
+   "kind": "other",
+   "ko_title": "삼성전자 반도체 부문, 스마트 안경 사내 반입 제한…산업기밀 유출 우려",
+   "summary": ""
   },
   "https://www.chosun.com/economy/market_trend/2026/12/14/HEZTKYJSGU3DGZRVMUZWGMDCMY/": {
    "url": "https://www.chosun.com/economy/market_trend/2026/12/14/HEZTKYJSGU3DGZRVMUZWGMDCMY/",
@@ -1882,6 +1896,7 @@
    "source": "조선일보",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
    "inc": "b146aa4dac"
   },
@@ -1892,6 +1907,7 @@
    "source": "동아일보",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
    "inc": "b37135c6cb"
   },
@@ -1902,8 +1918,10 @@
    "source": "매일경제",
    "lang": "ko",
    "cves": [],
-   "kind": "incident",
-   "inc": "b37135c6cb"
+   "ai": true,
+   "kind": "other",
+   "ko_title": "은행권 보안인력 11% 증원에도 해킹 잇따라…보안 실효성 지적",
+   "summary": "5대 은행·인터넷은행 3곳 정보보호 인력 627.8명에서 698.5명으로 11.3% 증가\n9월 말 이후 신한·국민·하나은행 침해사고, 현대카드·한국예탁결제원 유출 사고 발생\n금융당국 점검 555곳 중 130곳 미흡 사항 적발(보안패치 미적용·관제 미구축 등)\n인터넷은행 IT 투자 대비 보안 지출 비중 2022년 17.8%에서 올해 상반기 11.1%로 하락"
   },
   "https://www.mt.co.kr/stock/2026/12/14/2026121411115874825": {
    "url": "https://www.mt.co.kr/stock/2026/12/14/2026121411115874825",
@@ -1912,6 +1930,7 @@
    "source": "머니투데이",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
    "inc": "a1c5de831f"
   },
@@ -1922,8 +1941,10 @@
    "source": "파이낸셜뉴스",
    "lang": "ko",
    "cves": [],
-   "kind": "incident",
-   "inc": "4a9ae2921c"
+   "ai": true,
+   "kind": "other",
+   "ko_title": "안랩 이명수 팀장, AI 사이버 공격 대응 공로로 KISA 원장 표창",
+   "summary": "AI 자율 침투 도구 '아르텍스' 위험성 규명 및 관련 IP 약 600개 추적\n국가배후 해킹조직과 건라 랜섬웨어 조직의 공통 인프라 분석 참여"
   },
   "https://www.ajunews.com/view/20261214093418569": {
    "url": "https://www.ajunews.com/view/20261214093418569",
@@ -1932,8 +1953,9 @@
    "source": "아주경제",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
-   "inc": "e7a33e94bd"
+   "inc": "c3ccebcacd"
   },
   "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73325": {
    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73325",
@@ -1950,9 +1972,10 @@
    "source": "데일리시큐",
    "lang": "ko",
    "cves": [],
-   "desc": "기업용 상담 및 인공지능(AI) 커뮤니케이션 솔루션 전문기업 스펙트라(Spectra)가 외부 해킹 공격을 받아 고객 개인정보가 유출됐을 가능성이 제기됐다. 사내",
    "manual": true,
-   "kind": "other"
+   "ai": true,
+   "kind": "incident",
+   "inc": "8664a5ee42"
   }
  },
  "incidents": {
@@ -2432,10 +2455,10 @@
   "ea49b166b3": {
    "id": "ea49b166b3",
    "region": "kr",
-   "type": "개인정보 유출",
+   "type": "해킹·침해",
    "org": "LG CNS",
-   "title": "LG CNS·LG에너지솔루션·LG전자 사이버 침해…민관 합동조사단 구성",
-   "summary": "LG 계열사 3곳, 6~8일 사이버 침해 사고 발생해 KISA 등에 신고\nLG에너지솔루션 6개국 생산 시설 15곳 가동 중단 후 9일 전체 정상화\n과기정통부, 중대 사고로 판단해 민관 합동조사단 구성·조사 착수",
+   "title": "LG CNS·LG에너지솔루션·LG전자 사이버 침해…개인정보 유출 가능성",
+   "summary": "7일 일부 LG계열사 VDI 환경에서 사이버 침해 의심 정황 확인\n전·현직 구성원·협력사 직원의 사번·이름·VM 관련 정보 유출 가능성\n실제 유출 여부와 영향 범위는 접속기록·보안 로그 분석 중, 미확정\n과기정통부 민관합동조사단 구성, 해당 시스템 즉시 차단",
    "scale": "생산 시설 15곳 가동 중단(6개국 12개 생산법인)",
    "date": "2026-12-11",
    "urls": [
@@ -2512,8 +2535,7 @@
    "scale": "",
    "date": "2026-12-13",
    "urls": [
-    "https://www.dailysecu.com/news/articleView.html?idxno=210204",
-    "https://www.ajunews.com/view/20261214093418569"
+    "https://www.dailysecu.com/news/articleView.html?idxno=210204"
    ],
    "title_ko": ""
   },
@@ -2669,8 +2691,35 @@
    "scale": "업무 문서 수천 건, 수십 GB 추정",
    "date": "2026-12-11",
    "urls": [
-    "https://it.chosun.com/news/articleView.html?idxno=3000000003183",
-    "https://www.chosun.com/economy/tech_it/2026/12/14/JAJG2GFLIJHRPJK7TQXS6XKB6M/"
+    "https://it.chosun.com/news/articleView.html?idxno=3000000003183"
+   ],
+   "title_ko": ""
+  },
+  "b37135c6cb": {
+   "id": "b37135c6cb",
+   "region": "global",
+   "type": "해킹·침해",
+   "org": "해킹에",
+   "title": "호주 해킹 피해 확산…온라인 쇼핑·전력·은행 서비스 차질",
+   "summary": "온라인 쇼핑 서비스 중단, 전력·은행 분야까지 피해 발생 (제목 기준, 본문 미확인)",
+   "scale": "",
+   "date": "2026-12-14",
+   "urls": [
+    "https://www.donga.com/news/Economy/article/all/20261214/135194445/1"
+   ],
+   "title_ko": ""
+  },
+  "8664a5ee42": {
+   "id": "8664a5ee42",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "스펙트라(Spectra)",
+   "title": "기업용 상담 솔루션 스펙트라 해킹…고객 개인정보 유출 가능성",
+   "summary": "11월 30일~12월 2일 사이 사내 서버·구독 서비스 운영 서버 침해 추정\n이메일 등 상담 이용자 연락처 유출 가능성, 실제 유출 여부 미확정\n400곳 이상 고객사 대상 추가 피해 여부 조사 중\nKISA 신고 후 접근 경로 차단, 계정·비밀번호 일괄 변경",
+   "scale": "",
+   "date": "2026-12-03",
+   "urls": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=209942"
    ],
    "title_ko": ""
   },
@@ -2680,117 +2729,55 @@
    "type": "개인정보 유출",
    "org": "라라스윗",
    "title": "라라스윗 개인정보 유출…배송지 주소·공동현관 출입 비밀번호까지 노출",
-   "summary": "",
-   "scale": "",
+   "summary": "고객 문의 답변 중 개인정보 파일 링크를 다른 고객 1명에게 잘못 발송\n수령인 이름·휴대전화·배송지·주문내역·배송메시지 유출, 일부 공동현관 비밀번호 포함\n11월 10일~12월 10일 공식몰 주문 수령인 대상, 전체 피해 인원 미공개\n파일 링크 차단, KISA 신고, 피해 고객에 1만원 적립금 지급",
+   "scale": "전체 피해 인원 미공개",
    "date": "2026-12-14",
    "urls": [
     "https://www.dailysecu.com/news/articleView.html?idxno=210217"
-   ]
-  },
-  "9da8863834": {
-   "id": "9da8863834",
-   "region": "kr",
-   "type": "개인정보 유출",
-   "org": "개인정보위원장",
-   "title": "개인정보위원장, 쿠팡 등 플랫폼 대표 만나... “AI 시대 개인정보 유출 사전예방 논의”",
-   "summary": "",
-   "scale": "",
-   "date": "2026-12-14",
-   "urls": [
-    "https://www.boannews.com/news/articleView.html?idxno=147980"
-   ]
+   ],
+   "title_ko": ""
   },
   "42b246e357": {
    "id": "42b246e357",
    "region": "kr",
    "type": "개인정보 유출",
-   "org": "",
-   "title": "12월14일 현황... 대성건설·한국나가세·대우에스티 등 3곳 유출 의심",
-   "summary": "",
+   "org": "더존비즈온",
+   "title": "더존비즈온 침해사고 여파, 대성건설·한국나가세·대우에스티 유출 의심",
+   "summary": "더존비즈온 APO 백업 서버 침해로 고객사 개인정보 유출 가능성 확산\n한국나가세: 암호화 데이터 외부 반출 정황, 주민번호·계좌번호 등 항목 포함 가능\n대성건설·대우에스티: 백업 데이터 접근 여부 조사 중, 유출 여부 미확정\n더존비즈온 측 확산 방지 및 해외 IP 차단 조치 진행 중",
    "scale": "",
    "date": "2026-12-14",
    "urls": [
     "https://www.boannews.com/news/articleView.html?idxno=147979"
-   ]
-  },
-  "726922947b": {
-   "id": "726922947b",
-   "region": "kr",
-   "type": "해킹·침해",
-   "org": "섀도우",
-   "title": "‘섀도우 IT’에서 시작되는 요즘 해킹... “자산 식별 넘어 위협 검증까지 필요”",
-   "summary": "",
-   "scale": "",
-   "date": "2026-12-14",
-   "urls": [
-    "https://www.boannews.com/news/articleView.html?idxno=147919"
-   ]
+   ],
+   "title_ko": ""
   },
   "218df43cc5": {
    "id": "218df43cc5",
    "region": "global",
    "type": "개인정보 유출",
-   "org": "사흘간",
-   "title": "사흘간 이어진 공격에 접수 양식 뚫려... 일본 국민민주당, 최대 924명 개인정보 유출",
-   "summary": "",
-   "scale": "924명",
+   "org": "일본 국민민주당",
+   "title": "일본 국민민주당, 사흘간 접수 양식 공격으로 당원·서포터 정보 유출",
+   "summary": "3~5일 사흘간 당원·서포터 관리 시스템 종합 접수 양식 무단 접근\n유출 확인 879명, 유출 가능성 45명 (이름·주소·연락처·이메일 등)\n신용카드·마이넘버·마이페이지 비밀번호는 유출 항목에 포함되지 않음\n5일 새벽 해당 양식 차단, 피해자 개별 안내 및 사칭 사기 주의 당부",
+   "scale": "유출 확인 879명, 가능성 45명",
    "date": "2026-12-14",
    "urls": [
     "https://www.boannews.com/news/articleView.html?idxno=147897"
-   ]
-  },
-  "fc60a014f5": {
-   "id": "fc60a014f5",
-   "region": "kr",
-   "type": "개인정보 유출",
-   "org": "AI발",
-   "title": "AI발 보안 위협에 개인정보 유출까지… 엔키화이트햇 상한가, 보안주 '들썩'",
-   "summary": "",
-   "scale": "",
-   "date": "2026-12-14",
-   "urls": [
-    "https://www.etnews.com/20261214000209"
-   ]
-  },
-  "36fd9ec0e7": {
-   "id": "36fd9ec0e7",
-   "region": "kr",
-   "type": "개인정보 유출",
-   "org": "개보위",
-   "title": "개보위, 플랫폼 5사 불러 유출 예방 당부… 쿠팡 “하루 3억7000만원 투자”",
-   "summary": "",
-   "scale": "",
-   "date": "2026-12-14",
-   "urls": [
-    "https://www.chosun.com/national/national_general/2026/12/14/3VAIXA63YFFL3JNQ3IUGPOKARM/"
-   ]
+   ],
+   "title_ko": ""
   },
   "b146aa4dac": {
    "id": "b146aa4dac",
    "region": "kr",
    "type": "랜섬웨어",
-   "org": "본죽",
-   "title": "‘본죽’ 운영하는 본그룹, 랜섬웨어 공격받아… 일부 매장 운영 차질",
-   "summary": "",
+   "org": "본그룹(본죽·본도시락)",
+   "title": "‘본죽’ 운영 본그룹 랜섬웨어 공격…일부 가맹점 운영 차질",
+   "summary": "12일 오후 11시쯤 외부 랜섬웨어 공격 확인\n관련 서버 전면 차단 및 관계 기관 신고 완료\n외식 프랜차이즈 사업 일부 가맹점 운영 차질 발생",
    "scale": "",
    "date": "2026-12-14",
    "urls": [
     "https://www.chosun.com/economy/market_trend/2026/12/14/HEZTKYJSGU3DGZRVMUZWGMDCMY/"
-   ]
-  },
-  "b37135c6cb": {
-   "id": "b37135c6cb",
-   "region": "global",
-   "type": "해킹·침해",
-   "org": "해킹에",
-   "title": "해킹에 얼어붙은 호주…온라인 쇼핑 막히고 전력·은행까지 피해",
-   "summary": "",
-   "scale": "",
-   "date": "2026-12-14",
-   "urls": [
-    "https://www.donga.com/news/Economy/article/all/20261214/135194445/1",
-    "https://www.mk.co.kr/news/economy/12233495"
-   ]
+   ],
+   "title_ko": ""
   },
   "a1c5de831f": {
    "id": "a1c5de831f",
@@ -2798,25 +2785,27 @@
    "type": "해킹·침해",
    "org": "다올투자증권",
    "title": "다올투자증권 해킹 시도에 홈페이지 서비스 중단",
-   "summary": "",
+   "summary": "13일부터 홈페이지 중단, 복구 시까지 연동 서비스 중지\n계좌개설·서비스 신청 등 인증 서비스와 해외 IP 이용 시 전 매체 이용 중단\nFi PRO·트레이딩뷰·MCP 등 이용 불가\n회사 측 '현재까지 고객정보 유출 없음' 주장",
    "scale": "",
    "date": "2026-12-14",
    "urls": [
     "https://www.mt.co.kr/stock/2026/12/14/2026121411115874825"
-   ]
+   ],
+   "title_ko": ""
   },
-  "4a9ae2921c": {
-   "id": "4a9ae2921c",
+  "c3ccebcacd": {
+   "id": "c3ccebcacd",
    "region": "kr",
-   "type": "해킹·침해",
-   "org": "진화하는",
-   "title": "진화하는 해킹 위협에 맞선 안랩…이명수 팀장 KISA원장 표창",
-   "summary": "",
+   "type": "개인정보 유출",
+   "org": "언론중재위원회",
+   "title": "언론중재위원회 전자신청시스템 해킹…조정신청서·신분증 사본 유출 가능성",
+   "summary": "10일 해킹 의심, 11일 OS 취약점 악용 무단 접속·DB 조회 정황 확인\n성명·생년월일·연락처·이메일·주소 등 신청인·대리인·피신청인 정보 유출 가능성\n일부 신청자 제출 신분증 사본까지 유출 대상에 포함될 수 있음\n이메일·우편·구술 접수 사건은 사고 대상에서 제외",
    "scale": "",
    "date": "2026-12-14",
    "urls": [
-    "https://www.fnnews.com/news/202612140939139636"
-   ]
+    "https://www.ajunews.com/view/20261214093418569"
+   ],
+   "title_ko": ""
   }
  },
  "since": "2026-12-12",
@@ -4648,7 +4637,9 @@
   "CVE-2026-96951",
   "CVE-2026-97229"
  ],
- "collected_at": "2026-12-14 12:39",
- "summarized_at": "2026-12-14 09:16",
- "down": []
+ "collected_at": "2026-12-14 12:41",
+ "summarized_at": "2026-12-14 12:43",
+ "down": [
+  "rss.donga.com"
+ ]
 }
