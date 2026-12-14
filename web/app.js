@@ -113,13 +113,28 @@
       ${link(p.url, '원문 보기')}</article>`).join('') || '<div class="empty">해당하는 소식이 없습니다.</div>'}</div>`;
   }
 
-  const pages = { '#/': home, '#/hot': hot, '#/weekly': weekly, '#/patches': patchPage };
+  // 정적 페이지라 직접 저장하지 못한다. 미리 채운 GitHub 이슈를 열면 배포 작업이 받아서 넣는다
+  function addPage() {
+    return '<h1>기사 추가</h1><p class="lead">놓친 기사의 주소를 넣으면 목록에 추가하고 AI 요약을 붙입니다.</p>' +
+      '<form class="card add" data-add><input type="url" name="url" required placeholder="https://" aria-label="기사 주소"><button class="chip on">추가</button></form>' +
+      '<ul class="points"><li>새로 열리는 GitHub 창에서 Create 버튼을 눌러야 등록됩니다</li><li>목록 반영은 1~2분, AI 요약은 10분 안팎 뒤에 새로고침해서 확인합니다</li><li>저장소 주인 계정으로 등록한 것만 반영됩니다</li></ul>';
+  }
+
+  const pages = { '#/add': addPage, '#/': home, '#/hot': hot, '#/weekly': weekly, '#/patches': patchPage };
   const route = () => pages[location.hash] ? location.hash : '#/';
   function render() {
     tip.hidden = true;
     app.innerHTML = pages[route()]();
     document.querySelectorAll('#nav a').forEach(a => a.classList.toggle('on', a.getAttribute('href') === route()));
   }
+
+  app.addEventListener('submit', e => {
+    if (!e.target.matches('[data-add]')) return;
+    e.preventDefault();
+    const url = new FormData(e.target).get('url').trim();
+    if (!/^https?:\/\//.test(url)) return;
+    open('https://github.com/kag-dev-ops/today-security/issues/new?title=' + encodeURIComponent('[기사 추가] ' + url) + '&body=' + encodeURIComponent(url), '_blank', 'noopener');
+  });
 
   app.addEventListener('click', e => {
     const b = e.target.closest('[data-set],[data-more]');
