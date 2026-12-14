@@ -13,6 +13,7 @@ import os
 import re
 import sys
 import time
+import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
@@ -44,6 +45,7 @@ FEEDS = [
     ('동아일보', 'https://rss.donga.com/national.xml', 'ko'),
     ('동아일보', 'https://rss.donga.com/economy.xml', 'ko'),
     ('동아일보', 'https://rss.donga.com/science.xml', 'ko'),
+    ('IT동아', 'https://it.donga.com/feeds/rss/', 'ko'),
     ('경향신문', 'https://www.khan.co.kr/rss/rssdata/society_news.xml', 'ko'),
     ('경향신문', 'https://www.khan.co.kr/rss/rssdata/economy_news.xml', 'ko'),
     ('경향신문', 'https://www.khan.co.kr/rss/rssdata/it_news.xml', 'ko'),
@@ -126,8 +128,11 @@ def save(path, text):
 
 def gather(store):
     """새 글을 store 에 넣고, 실패한 출처를 돌려준다. 기사 설명은 저장하지 않는다."""
-    failed = []
+    failed, down = [], set()
     for name, url, lang in FEEDS:
+        host = urllib.parse.urlsplit(url).netloc
+        if host in down:  # 시간 초과가 난 서버는 다시 시도하지 않고 이번 실행에서 뺀다
+            continue
         try:
             for title, link, date, desc in read_feed(url):
                 if link in store['articles'] or not rules.is_relevant(title, lang):
@@ -138,6 +143,9 @@ def gather(store):
                 }
         except Exception as error:  # 한 출처가 실패해도 나머지는 계속
             failed.append(f'{name}: {error}')
+            if 'timed out' in str(error):
+                down.add(host)
+    store['down'] = sorted(down)
 
     try:
         for title, link, date, _ in read_feed(BOHO):
