@@ -1784,6 +1784,164 @@
    "ai": true,
    "kind": "incident",
    "inc": "ab90aa177c"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210217": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210217",
+   "title": "라라스윗 개인정보 유출…배송지 주소·공동현관 출입 비밀번호까지 노출",
+   "date": "2026-12-14",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "b58ccebaa2"
+  },
+  "https://www.boannews.com/news/articleView.html?idxno=147981": {
+   "url": "https://www.boannews.com/news/articleView.html?idxno=147981",
+   "title": "LG CNS, 개인정보 유출 가능성... VM 관련 정보 유출 의심",
+   "date": "2026-12-14",
+   "source": "보안뉴스",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "ea49b166b3"
+  },
+  "https://www.boannews.com/news/articleView.html?idxno=147980": {
+   "url": "https://www.boannews.com/news/articleView.html?idxno=147980",
+   "title": "개인정보위원장, 쿠팡 등 플랫폼 대표 만나... “AI 시대 개인정보 유출 사전예방 논의”",
+   "date": "2026-12-14",
+   "source": "보안뉴스",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "9da8863834"
+  },
+  "https://www.boannews.com/news/articleView.html?idxno=147979": {
+   "url": "https://www.boannews.com/news/articleView.html?idxno=147979",
+   "title": "[더존비즈온 사태] 12월14일 현황... 대성건설·한국나가세·대우에스티 등 3곳 유출 의심",
+   "date": "2026-12-14",
+   "source": "보안뉴스",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "42b246e357"
+  },
+  "https://www.boannews.com/news/articleView.html?idxno=147919": {
+   "url": "https://www.boannews.com/news/articleView.html?idxno=147919",
+   "title": "‘섀도우 IT’에서 시작되는 요즘 해킹... “자산 식별 넘어 위협 검증까지 필요”",
+   "date": "2026-12-14",
+   "source": "보안뉴스",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "726922947b"
+  },
+  "https://www.boannews.com/news/articleView.html?idxno=147897": {
+   "url": "https://www.boannews.com/news/articleView.html?idxno=147897",
+   "title": "사흘간 이어진 공격에 접수 양식 뚫려... 일본 국민민주당, 최대 924명 개인정보 유출",
+   "date": "2026-12-14",
+   "source": "보안뉴스",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "218df43cc5"
+  },
+  "https://www.etnews.com/20261214000209": {
+   "url": "https://www.etnews.com/20261214000209",
+   "title": "[ET특징주] AI발 보안 위협에 개인정보 유출까지… 엔키화이트햇 상한가, 보안주 '들썩'",
+   "date": "2026-12-14",
+   "source": "전자신문",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "fc60a014f5"
+  },
+  "https://www.chosun.com/national/national_general/2026/12/14/3VAIXA63YFFL3JNQ3IUGPOKARM/": {
+   "url": "https://www.chosun.com/national/national_general/2026/12/14/3VAIXA63YFFL3JNQ3IUGPOKARM/",
+   "title": "개보위, 플랫폼 5사 불러 유출 예방 당부… 쿠팡 “하루 3억7000만원 투자”",
+   "date": "2026-12-14",
+   "source": "조선일보",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "36fd9ec0e7"
+  },
+  "https://www.chosun.com/economy/tech_it/2026/12/14/JAJG2GFLIJHRPJK7TQXS6XKB6M/": {
+   "url": "https://www.chosun.com/economy/tech_it/2026/12/14/JAJG2GFLIJHRPJK7TQXS6XKB6M/",
+   "title": "삼성전자 반도체 부문, 스마트 안경 사내 반입 제한…산업기밀 유출 우려",
+   "date": "2026-12-14",
+   "source": "조선일보",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "7f55a85490"
+  },
+  "https://www.chosun.com/economy/market_trend/2026/12/14/HEZTKYJSGU3DGZRVMUZWGMDCMY/": {
+   "url": "https://www.chosun.com/economy/market_trend/2026/12/14/HEZTKYJSGU3DGZRVMUZWGMDCMY/",
+   "title": "‘본죽’ 운영하는 본그룹, 랜섬웨어 공격받아… 일부 매장 운영 차질",
+   "date": "2026-12-14",
+   "source": "조선일보",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "b146aa4dac"
+  },
+  "https://www.donga.com/news/Economy/article/all/20261214/135194445/1": {
+   "url": "https://www.donga.com/news/Economy/article/all/20261214/135194445/1",
+   "title": "해킹에 얼어붙은 호주…온라인 쇼핑 막히고 전력·은행까지 피해",
+   "date": "2026-12-14",
+   "source": "동아일보",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "b37135c6cb"
+  },
+  "https://www.mk.co.kr/news/economy/12233495": {
+   "url": "https://www.mk.co.kr/news/economy/12233495",
+   "title": "[단독] 보안인력 반년 새 11% 늘렸는데도…해킹에 뚫린 은행권",
+   "date": "2026-12-14",
+   "source": "매일경제",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "b37135c6cb"
+  },
+  "https://www.mt.co.kr/stock/2026/12/14/2026121411115874825": {
+   "url": "https://www.mt.co.kr/stock/2026/12/14/2026121411115874825",
+   "title": "다올투자증권 해킹 시도에 홈페이지 서비스 중단",
+   "date": "2026-12-14",
+   "source": "머니투데이",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "a1c5de831f"
+  },
+  "https://www.fnnews.com/news/202612140939139636": {
+   "url": "https://www.fnnews.com/news/202612140939139636",
+   "title": "진화하는 해킹 위협에 맞선 안랩…이명수 팀장 KISA원장 표창",
+   "date": "2026-12-14",
+   "source": "파이낸셜뉴스",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "4a9ae2921c"
+  },
+  "https://www.ajunews.com/view/20261214093418569": {
+   "url": "https://www.ajunews.com/view/20261214093418569",
+   "title": "언론중재위원회 해킹 공격…조정신청서·신분증 사본 유출 가능성",
+   "date": "2026-12-14",
+   "source": "아주경제",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "e7a33e94bd"
+  },
+  "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73325": {
+   "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73325",
+   "title": "최근 침해사고 급증에 따른 기업 보안점검 권고",
+   "date": "2026-12-14",
+   "source": "보호나라",
+   "lang": "ko",
+   "cves": []
   }
  },
  "incidents": {
@@ -2272,7 +2430,8 @@
    "urls": [
     "https://www.boannews.com/news/articleView.html?idxno=147941",
     "https://www.kmib.co.kr/article/20261210502401",
-    "https://www.donga.com/news/Economy/article/all/20261214/135192415/2"
+    "https://www.donga.com/news/Economy/article/all/20261214/135192415/2",
+    "https://www.boannews.com/news/articleView.html?idxno=147981"
    ],
    "title_ko": ""
   },
@@ -2342,7 +2501,8 @@
    "scale": "",
    "date": "2026-12-13",
    "urls": [
-    "https://www.dailysecu.com/news/articleView.html?idxno=210204"
+    "https://www.dailysecu.com/news/articleView.html?idxno=210204",
+    "https://www.ajunews.com/view/20261214093418569"
    ],
    "title_ko": ""
   },
@@ -2498,9 +2658,154 @@
    "scale": "업무 문서 수천 건, 수십 GB 추정",
    "date": "2026-12-11",
    "urls": [
-    "https://it.chosun.com/news/articleView.html?idxno=3000000003183"
+    "https://it.chosun.com/news/articleView.html?idxno=3000000003183",
+    "https://www.chosun.com/economy/tech_it/2026/12/14/JAJG2GFLIJHRPJK7TQXS6XKB6M/"
    ],
    "title_ko": ""
+  },
+  "b58ccebaa2": {
+   "id": "b58ccebaa2",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "라라스윗",
+   "title": "라라스윗 개인정보 유출…배송지 주소·공동현관 출입 비밀번호까지 노출",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-14",
+   "urls": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210217"
+   ]
+  },
+  "9da8863834": {
+   "id": "9da8863834",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "개인정보위원장",
+   "title": "개인정보위원장, 쿠팡 등 플랫폼 대표 만나... “AI 시대 개인정보 유출 사전예방 논의”",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-14",
+   "urls": [
+    "https://www.boannews.com/news/articleView.html?idxno=147980"
+   ]
+  },
+  "42b246e357": {
+   "id": "42b246e357",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "",
+   "title": "12월14일 현황... 대성건설·한국나가세·대우에스티 등 3곳 유출 의심",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-14",
+   "urls": [
+    "https://www.boannews.com/news/articleView.html?idxno=147979"
+   ]
+  },
+  "726922947b": {
+   "id": "726922947b",
+   "region": "kr",
+   "type": "해킹·침해",
+   "org": "섀도우",
+   "title": "‘섀도우 IT’에서 시작되는 요즘 해킹... “자산 식별 넘어 위협 검증까지 필요”",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-14",
+   "urls": [
+    "https://www.boannews.com/news/articleView.html?idxno=147919"
+   ]
+  },
+  "218df43cc5": {
+   "id": "218df43cc5",
+   "region": "global",
+   "type": "개인정보 유출",
+   "org": "사흘간",
+   "title": "사흘간 이어진 공격에 접수 양식 뚫려... 일본 국민민주당, 최대 924명 개인정보 유출",
+   "summary": "",
+   "scale": "924명",
+   "date": "2026-12-14",
+   "urls": [
+    "https://www.boannews.com/news/articleView.html?idxno=147897"
+   ]
+  },
+  "fc60a014f5": {
+   "id": "fc60a014f5",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "AI발",
+   "title": "AI발 보안 위협에 개인정보 유출까지… 엔키화이트햇 상한가, 보안주 '들썩'",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-14",
+   "urls": [
+    "https://www.etnews.com/20261214000209"
+   ]
+  },
+  "36fd9ec0e7": {
+   "id": "36fd9ec0e7",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "개보위",
+   "title": "개보위, 플랫폼 5사 불러 유출 예방 당부… 쿠팡 “하루 3억7000만원 투자”",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-14",
+   "urls": [
+    "https://www.chosun.com/national/national_general/2026/12/14/3VAIXA63YFFL3JNQ3IUGPOKARM/"
+   ]
+  },
+  "b146aa4dac": {
+   "id": "b146aa4dac",
+   "region": "kr",
+   "type": "랜섬웨어",
+   "org": "본죽",
+   "title": "‘본죽’ 운영하는 본그룹, 랜섬웨어 공격받아… 일부 매장 운영 차질",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-14",
+   "urls": [
+    "https://www.chosun.com/economy/market_trend/2026/12/14/HEZTKYJSGU3DGZRVMUZWGMDCMY/"
+   ]
+  },
+  "b37135c6cb": {
+   "id": "b37135c6cb",
+   "region": "global",
+   "type": "해킹·침해",
+   "org": "해킹에",
+   "title": "해킹에 얼어붙은 호주…온라인 쇼핑 막히고 전력·은행까지 피해",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-14",
+   "urls": [
+    "https://www.donga.com/news/Economy/article/all/20261214/135194445/1",
+    "https://www.mk.co.kr/news/economy/12233495"
+   ]
+  },
+  "a1c5de831f": {
+   "id": "a1c5de831f",
+   "region": "kr",
+   "type": "해킹·침해",
+   "org": "다올투자증권",
+   "title": "다올투자증권 해킹 시도에 홈페이지 서비스 중단",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-14",
+   "urls": [
+    "https://www.mt.co.kr/stock/2026/12/14/2026121411115874825"
+   ]
+  },
+  "4a9ae2921c": {
+   "id": "4a9ae2921c",
+   "region": "kr",
+   "type": "해킹·침해",
+   "org": "진화하는",
+   "title": "진화하는 해킹 위협에 맞선 안랩…이명수 팀장 KISA원장 표창",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-14",
+   "urls": [
+    "https://www.fnnews.com/news/202612140939139636"
+   ]
   }
  },
  "since": "2026-12-12",
@@ -4332,6 +4637,7 @@
   "CVE-2026-96951",
   "CVE-2026-97229"
  ],
- "collected_at": "2026-12-14 09:12",
- "summarized_at": "2026-12-14 09:16"
+ "collected_at": "2026-12-14 12:25",
+ "summarized_at": "2026-12-14 09:16",
+ "down": []
 }
