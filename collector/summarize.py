@@ -29,8 +29,9 @@ def article_id(url):
 def waiting(store):
     since = (datetime.now(collect.KST).date() - timedelta(days=7)).isoformat()
     rows = [a for a in store['articles'].values()
-            if not a.get('ai') and a['source'] != '보호나라' and a['date'] >= since]
-    return sorted(rows, key=lambda a: a['date'], reverse=True)[:LIMIT]
+            if not a.get('ai') and a['source'] != '보호나라' and (a.get('manual') or a['date'] >= since)]
+    # 직접 등록한 글은 날짜가 오래돼도 먼저 요약한다
+    return sorted(rows, key=lambda a: (a.get('manual', False), a['date']), reverse=True)[:LIMIT]
 
 
 class Paragraphs(HTMLParser):
@@ -79,17 +80,24 @@ def pending():
     store = collect.load_store()
     rows = waiting(store)
     descriptions = {}
+    down = set(store.get('down', []))  # 시간 초과가 난 서버는 다시 읽지 않는다
     for _, url, _ in collect.FEEDS:  # 설명은 저장해 두지 않으므로 다시 읽는다
+        host = urllib.parse.urlsplit(url).netloc
+        if host in down:
+            continue
         try:
             for _, link, _, desc in collect.read_feed(url):
                 descriptions[link] = desc[:500]
         except Exception as error:
             print(f'설명을 못 읽음: {url} ({error})', file=sys.stderr)
+            if 'timed out' in str(error):
+                down.add(host)
     known = [{'id': x['id'], 'title': x['title'], 'org': x.get('org', '')}
              for x in store['incidents'].values()
              if any(store['articles'].get(u, {}).get('ai') for u in x['urls'])][-150:]
     articles = [{'id': article_id(a['url']), 'title': a['title'], 'date': a['date'], 'source': a['source'],
-                 'description': descriptions.get(a['url'], ''), 'body': read_article(a['url'])} for a in rows]
+                 'description': descriptions.get(a['url']) or a.get('desc', ''), 'body': read_article(a['url']),
+                 'manual': a.get('manual', False)} for a in rows]
     WORK.mkdir(exist_ok=True)
     collect.save(WORK / 'pending.json',
                  json.dumps({'known_incidents': known, 'articles': articles}, ensure_ascii=False, indent=1))
@@ -150,6 +158,7 @@ def merge(store, groups):
         key = group.get('existing_id') if group.get('existing_id') in store['incidents'] else None
         for n, article in enumerate(members):
             article['ai'] = True
+            article.pop('desc', None)  # 직접 등록한 글의 설명은 요약할 때까지만 둔다
             if group['kind'] == 'incident':
                 fields = {k: group.get(k, '') for k in ('region', 'type', 'org', 'title', 'summary', 'scale')}
                 collect.add_to_incident(store, article, {'id': key, **fields})
