@@ -7,8 +7,9 @@
    "source": "IT조선",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
-   "inc": "41ff157c16"
+   "inc": "7f55a85490"
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210202": {
    "url": "https://www.dailysecu.com/news/articleView.html?idxno=210202",
@@ -1735,8 +1736,9 @@
    "source": "동아일보",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
-   "inc": "41ff157c16"
+   "inc": "ea49b166b3"
   },
   "https://www.donga.com/news/Economy/article/all/20261214/135192392/2": {
    "url": "https://www.donga.com/news/Economy/article/all/20261214/135192392/2",
@@ -1745,8 +1747,10 @@
    "source": "동아일보",
    "lang": "ko",
    "cves": [],
-   "kind": "incident",
-   "inc": "5ed32c7e98"
+   "ai": true,
+   "kind": "other",
+   "ko_title": "텔레그램 ‘채팅방이 이전됩니다’ 메시지 피싱 주의보",
+   "summary": ""
   },
   "https://www.donga.com/news/Inter/article/all/20261214/135192413/2": {
    "url": "https://www.donga.com/news/Inter/article/all/20261214/135192413/2",
@@ -1755,6 +1759,7 @@
    "source": "동아일보",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
    "inc": "cfb95efcb7"
   },
@@ -1765,6 +1770,7 @@
    "source": "IT조선",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
    "inc": "505fc7fffa"
   },
@@ -1775,6 +1781,7 @@
    "source": "IT조선",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
    "inc": "ab90aa177c"
   }
@@ -1905,7 +1912,7 @@
    "type": "개인정보 유출",
    "org": "풀무원",
    "title": "풀무원 고객 약 57만 명 개인정보 유출…공동현관 비밀번호 포함",
-   "summary": "9일 오후 8시 32분경 외부 공격자가 시스템에 불법 접근해 고객정보 무단 조회\n유출 정보에 이름·전화번호·성별·주소와 공동현관 비밀번호 포함\n12일 홈페이지·문자 공지, 공동현관 비밀번호 변경 당부",
+   "summary": "9일 외부 세력의 시스템 불법 접근, 개인정보 무단 조회 시도 확인\n이름·전화번호·주소와 공동현관 비밀번호 유출 확인\n공동현관 비밀번호 변경 권고, 스미싱·보이스피싱 주의 당부\n침해 경로 차단·신규 서버 구성 등 긴급 보안 조치, 관계 기관 신고 완료",
    "scale": "약 57만 명",
    "date": "2026-12-12",
    "urls": [
@@ -2256,15 +2263,16 @@
   "ea49b166b3": {
    "id": "ea49b166b3",
    "region": "kr",
-   "type": "해킹·침해",
-   "org": "LG CNS·LG에너지솔루션·LG전자",
+   "type": "개인정보 유출",
+   "org": "LG CNS",
    "title": "LG CNS·LG에너지솔루션·LG전자 사이버 침해…민관 합동조사단 구성",
    "summary": "LG 계열사 3곳, 6~8일 사이버 침해 사고 발생해 KISA 등에 신고\nLG에너지솔루션 6개국 생산 시설 15곳 가동 중단 후 9일 전체 정상화\n과기정통부, 중대 사고로 판단해 민관 합동조사단 구성·조사 착수",
    "scale": "생산 시설 15곳 가동 중단(6개국 12개 생산법인)",
    "date": "2026-12-11",
    "urls": [
     "https://www.boannews.com/news/articleView.html?idxno=147941",
-    "https://www.kmib.co.kr/article/20261210502401"
+    "https://www.kmib.co.kr/article/20261210502401",
+    "https://www.donga.com/news/Economy/article/all/20261214/135192415/2"
    ],
    "title_ko": ""
   },
@@ -2466,45 +2474,33 @@
    ],
    "title_ko": ""
   },
-  "41ff157c16": {
-   "id": "41ff157c16",
-   "region": "kr",
-   "type": "개인정보 유출",
-   "org": "클라우드",
-   "title": "‘클라우드 운영’ LG CNS, 임직원 정보 유출 가능성",
-   "summary": "",
-   "scale": "",
-   "date": "2026-12-11",
-   "urls": [
-    "https://www.donga.com/news/Economy/article/all/20261214/135192415/2",
-    "https://it.chosun.com/news/articleView.html?idxno=3000000003183"
-   ]
-  },
-  "5ed32c7e98": {
-   "id": "5ed32c7e98",
-   "region": "kr",
-   "type": "피싱·스미싱",
-   "org": "채팅방이",
-   "title": "‘채팅방이 이전됩니다’ 텔레그램 피싱 주의보",
-   "summary": "",
-   "scale": "",
-   "date": "2026-12-14",
-   "urls": [
-    "https://www.donga.com/news/Economy/article/all/20261214/135192392/2"
-   ]
-  },
   "505fc7fffa": {
    "id": "505fc7fffa",
    "region": "kr",
-   "type": "해킹·침해",
-   "org": "신약엔",
-   "title": "“신약엔 수천억, 보안 인력은 한 자릿수”… K제약바이오 해킹 경고등",
-   "summary": "",
+   "type": "개인정보 유출",
+   "org": "대웅그룹",
+   "title": "대웅그룹 비인가 접근·개인정보 유출 가능성, 제약바이오 보안 경고등",
+   "summary": "대웅그룹 일부 전산 시스템에서 비인가 접근 정황 발견\n임직원 계정·인사정보, 협력사·거래처 관계자 개인정보 유출 가능성\n개인정보보호위원회 신고 후 침입 경로·피해 범위 조사 중\n국내 제약사 5곳 정보보호 투자 80억 원, 2022년 대비 105.9% 증가 반면 전담인력은 감소",
    "scale": "",
    "date": "2026-12-13",
    "urls": [
     "https://it.chosun.com/news/articleView.html?idxno=3000000003129"
-   ]
+   ],
+   "title_ko": ""
+  },
+  "7f55a85490": {
+   "id": "7f55a85490",
+   "region": "kr",
+   "type": "해킹·침해",
+   "org": "삼성전자",
+   "title": "삼성전자 클라우드 업무 시스템 해킹 정황…협력사 경유 침입",
+   "summary": "삼성전자 클라우드 업무 시스템에서 업무용 문서 수천 건 외부 유출 정황\n유출 규모 수십 GB 추정, 삼성전자 공식 확인 내용은 기사에 없음\n외주 협력사를 해킹한 뒤 삼성전자 클라우드 시스템에 침입한 것으로 알려짐\n앞서 LG 계열사 3곳 클라우드 침해 발생, 과기정통부 민관합동조사단 조사 중",
+   "scale": "업무 문서 수천 건, 수십 GB 추정",
+   "date": "2026-12-11",
+   "urls": [
+    "https://it.chosun.com/news/articleView.html?idxno=3000000003183"
+   ],
+   "title_ko": ""
   }
  },
  "since": "2026-12-12",
@@ -4336,6 +4332,6 @@
   "CVE-2026-96951",
   "CVE-2026-97229"
  ],
- "collected_at": "2026-12-14 09:05",
- "summarized_at": "2026-12-14 07:50"
+ "collected_at": "2026-12-14 09:12",
+ "summarized_at": "2026-12-14 09:16"
 }
