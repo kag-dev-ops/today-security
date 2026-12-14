@@ -2795,6 +2795,75 @@
    "kind": "patch",
    "ko_title": "fastcore 치명적 경로 순회 취약점, 공개 후 5개월째 미패치",
    "summary": "대상: Python 라이브러리 fastcore의 fastcore.xtras 압축 해제 기능 (CVE-2026-65320)\n영향: 조작된 TAR 아카이브로 추출 경로 밖에 파일 작성, 코드 실행·서비스 거부 가능\n악용 여부: 연구자가 PoC 코드 공개, 최신 2.3.20 버전도 동일 구현으로 취약하다고 주장\n조치: 12월 14일 기준 패치 없음, 월간 다운로드 1900만 건 이상의 라이브러리 (Colab·Kaggle 등 의존)"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210240": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210240",
+   "title": "힐리언스 선마을 ERP 시스템 해킹…임직원·협력사 개인정보 유출 가능성",
+   "date": "2026-12-15",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "9f0e9a16e7"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210239": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210239",
+   "title": "한미약품 해킹으로 개인정보 유출…주민등록번호·계좌번호·건강 및 의료정보 포함",
+   "date": "2026-12-15",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "5e034d41c2"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210238": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210238",
+   "title": "법무부 출입국 관련 홈페이지 3곳 해킹 공격…외국인 약 1만2천명 개인정보 유출 추정",
+   "date": "2026-12-15",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "edf49c0eb9"
+  },
+  "https://www.etnews.com/20261215000024": {
+   "url": "https://www.etnews.com/20261215000024",
+   "title": "금감원, '디지털금융보안국' 신설 추진…AI 해킹·보안 취약점 전담",
+   "date": "2026-12-15",
+   "source": "전자신문",
+   "lang": "ko",
+   "cves": [],
+   "kind": "patch"
+  },
+  "https://www.segye.com/newsView/20261215503122": {
+   "url": "https://www.segye.com/newsView/20261215503122",
+   "title": "AI 해킹 공포에 다시 뜨는 금… “온스당 7850달러까지 오를 수도”",
+   "date": "2026-12-15",
+   "source": "세계일보",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "844041698c"
+  },
+  "https://www.segye.com/newsView/20261214515202": {
+   "url": "https://www.segye.com/newsView/20261214515202",
+   "title": "“핵심기술·기밀 유출될라”… 반도체 공장 ‘스마트안경’ 봉쇄령",
+   "date": "2026-12-15",
+   "source": "세계일보",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "360aeac6ce"
+  },
+  "https://www.edaily.co.kr/News/Read?newsId=01964726645678848": {
+   "url": "https://www.edaily.co.kr/News/Read?newsId=01964726645678848",
+   "title": "“내 대화 엿듣나”…애플, 사생활 침해 논란에 애플워치 AI 기능 무기한 연기",
+   "date": "2026-12-15",
+   "source": "이데일리",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "568fb22bb1"
   }
  },
  "incidents": {
@@ -3677,7 +3746,8 @@
     "https://www.khan.co.kr/article/202612142018001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
     "https://www.kmib.co.kr/article/20261214501942",
     "https://www.mk.co.kr/news/society/12233979",
-    "https://www.segye.com/newsView/20261214519121"
+    "https://www.segye.com/newsView/20261214519121",
+    "https://www.dailysecu.com/news/articleView.html?idxno=210238"
    ],
    "title_ko": ""
   },
@@ -3779,6 +3849,71 @@
     "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/"
    ],
    "title_ko": "Mailbird 공식 설치파일 변조, 악성코드 배포"
+  },
+  "9f0e9a16e7": {
+   "id": "9f0e9a16e7",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "힐리언스",
+   "title": "힐리언스 선마을 ERP 시스템 해킹…임직원·협력사 개인정보 유출 가능성",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-15",
+   "urls": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210240"
+   ]
+  },
+  "5e034d41c2": {
+   "id": "5e034d41c2",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "한미약품",
+   "title": "한미약품 해킹으로 개인정보 유출…주민등록번호·계좌번호·건강 및 의료정보 포함",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-15",
+   "urls": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210239"
+   ]
+  },
+  "844041698c": {
+   "id": "844041698c",
+   "region": "kr",
+   "type": "해킹·침해",
+   "org": "",
+   "title": "AI 해킹 공포에 다시 뜨는 금… “온스당 7850달러까지 오를 수도”",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-15",
+   "urls": [
+    "https://www.segye.com/newsView/20261215503122"
+   ]
+  },
+  "360aeac6ce": {
+   "id": "360aeac6ce",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "핵심기술",
+   "title": "“핵심기술·기밀 유출될라”… 반도체 공장 ‘스마트안경’ 봉쇄령",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-15",
+   "urls": [
+    "https://www.segye.com/newsView/20261214515202"
+   ]
+  },
+  "568fb22bb1": {
+   "id": "568fb22bb1",
+   "region": "kr",
+   "type": "해킹·침해",
+   "org": "",
+   "title": "“내 대화 엿듣나”…애플, 사생활 침해 논란에 애플워치 AI 기능 무기한 연기",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-15",
+   "urls": [
+    "https://www.edaily.co.kr/News/Read?newsId=01964726645678848"
+   ]
   }
  },
  "since": "2026-12-12",
@@ -5610,7 +5745,7 @@
   "CVE-2026-96951",
   "CVE-2026-97229"
  ],
- "collected_at": "2026-12-15 07:47",
+ "collected_at": "2026-12-15 08:56",
  "summarized_at": "2026-12-15 07:49",
  "down": [
   "rss.donga.com"
