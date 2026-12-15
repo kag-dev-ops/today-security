@@ -3884,6 +3884,36 @@
    "ai": true,
    "kind": "incident",
    "inc": "6ffc6b38cf"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210269": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210269",
+   "title": "일본 트렌드마이크로, IIS 서버 침해로 파트너 포털 비밀번호 유출",
+   "date": "2026-12-16",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "12f98cfede"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210268": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210268",
+   "title": "CJ대한통운 오네 챗봇 개인정보 유출 확인…당초 제외했던 휴대전화번호도 유출 가능성",
+   "date": "2026-12-16",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "2ae6061740"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210267": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210267",
+   "title": "솔트웨어 핏클라우드 해킹…고객사 AWS 계정 무단 접근·개인정보 유출 확인",
+   "date": "2026-12-16",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "91b1ce075c"
   }
  },
  "incidents": {
@@ -5108,6 +5138,45 @@
     "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/"
    ],
    "title_ko": "스페인 결제사 Redsys 해킹, 카드 정보 약 50만 건 노출 가능성"
+  },
+  "12f98cfede": {
+   "id": "12f98cfede",
+   "region": "global",
+   "type": "개인정보 유출",
+   "org": "",
+   "title": "일본 트렌드마이크로, IIS 서버 침해로 파트너 포털 비밀번호 유출",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-16",
+   "urls": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210269"
+   ]
+  },
+  "2ae6061740": {
+   "id": "2ae6061740",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "CJ대한통운",
+   "title": "CJ대한통운 오네 챗봇 개인정보 유출 확인…당초 제외했던 휴대전화번호도 유출 가능성",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-16",
+   "urls": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210268"
+   ]
+  },
+  "91b1ce075c": {
+   "id": "91b1ce075c",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "솔트웨어",
+   "title": "솔트웨어 핏클라우드 해킹…고객사 AWS 계정 무단 접근·개인정보 유출 확인",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-16",
+   "urls": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210267"
+   ]
   }
  },
  "since": "2026-12-12",
@@ -6941,9 +7010,7 @@
   "CVE-2026-96951",
   "CVE-2026-97229"
  ],
- "collected_at": "2026-12-16 07:47",
+ "collected_at": "2026-12-16 08:58",
  "summarized_at": "2026-12-16 07:50",
- "down": [
-  "rss.donga.com"
- ]
+ "down": []
 }
