@@ -3759,6 +3759,75 @@
    "ai": true,
    "kind": "incident",
    "inc": "1fab50e6e5"
+  },
+  "https://www.donga.com/news/It/article/all/20261215/135205230/2": {
+   "url": "https://www.donga.com/news/It/article/all/20261215/135205230/2",
+   "title": "가상자산 해킹 12조 원 ‘사상 최대’…북한이 피해액 83% 차지 추정",
+   "date": "2026-12-15",
+   "source": "동아일보",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "42bd13af7a"
+  },
+  "https://www.donga.com/news/Economy/article/all/20261215/135207627/1": {
+   "url": "https://www.donga.com/news/Economy/article/all/20261215/135207627/1",
+   "title": "인천공항 보안 자회사 랜섬웨어 감염…임직원 개인정보 유출 가능성",
+   "date": "2026-12-15",
+   "source": "동아일보",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "24c1e6074b"
+  },
+  "https://www.donga.com/news/It/article/all/20261215/135204734/2": {
+   "url": "https://www.donga.com/news/It/article/all/20261215/135204734/2",
+   "title": "AI 해킹 늦출 뜻밖의 무기?…‘테트리스’ 넣으니 공격 시간 2.7배↑",
+   "date": "2026-12-15",
+   "source": "동아일보",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "50b9281f0b"
+  },
+  "https://www.donga.com/news/It/article/all/20261215/135202501/2": {
+   "url": "https://www.donga.com/news/It/article/all/20261215/135202501/2",
+   "title": "美 NASA·핵 연구소까지 AI 해킹 피해…‘MS 취약점’ 하나로 80곳 표적",
+   "date": "2026-12-15",
+   "source": "동아일보",
+   "lang": "ko",
+   "cves": [],
+   "kind": "patch"
+  },
+  "https://www.donga.com/news/Society/article/all/20261215/135200020/2": {
+   "url": "https://www.donga.com/news/Society/article/all/20261215/135200020/2",
+   "title": "법무부 해킹 당해 외국인 1만2000명 정보 유출",
+   "date": "2026-12-15",
+   "source": "동아일보",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "edf49c0eb9"
+  },
+  "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/": {
+   "url": "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/",
+   "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
+   "date": "2026-12-16",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "cves": [],
+   "kind": "incident",
+   "inc": "5ba57fb401"
+  },
+  "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/": {
+   "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
+   "title": "Trend Micro discloses data breach after NemesIIS attacks",
+   "date": "2026-12-16",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "cves": [],
+   "kind": "incident",
+   "inc": "af19ba0e8c"
   }
  },
  "incidents": {
@@ -4652,7 +4721,8 @@
     "https://www.mk.co.kr/news/society/12233979",
     "https://www.segye.com/newsView/20261214519121",
     "https://www.dailysecu.com/news/articleView.html?idxno=210238",
-    "https://www.boannews.com/news/articleView.html?idxno=147996"
+    "https://www.boannews.com/news/articleView.html?idxno=147996",
+    "https://www.donga.com/news/Society/article/all/20261215/135200020/2"
    ],
    "title_ko": ""
   },
@@ -4906,7 +4976,8 @@
     "https://www.sedaily.com/article/20127153",
     "https://view.asiae.co.kr/article/2026121521563054760",
     "https://biz.heraldcorp.com/article/10970494",
-    "https://www.edaily.co.kr/News/Read?newsId=04788806645678848"
+    "https://www.edaily.co.kr/News/Read?newsId=04788806645678848",
+    "https://www.donga.com/news/Economy/article/all/20261215/135207627/1"
    ],
    "title_ko": ""
   },
@@ -4937,6 +5008,58 @@
     "https://view.asiae.co.kr/article/2026121516520495017"
    ],
    "title_ko": ""
+  },
+  "42bd13af7a": {
+   "id": "42bd13af7a",
+   "region": "kr",
+   "type": "해킹·침해",
+   "org": "가상자산",
+   "title": "가상자산 해킹 12조 원 ‘사상 최대’…북한이 피해액 83% 차지 추정",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-15",
+   "urls": [
+    "https://www.donga.com/news/It/article/all/20261215/135205230/2"
+   ]
+  },
+  "50b9281f0b": {
+   "id": "50b9281f0b",
+   "region": "kr",
+   "type": "해킹·침해",
+   "org": "",
+   "title": "AI 해킹 늦출 뜻밖의 무기?…‘테트리스’ 넣으니 공격 시간 2.7배↑",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-15",
+   "urls": [
+    "https://www.donga.com/news/It/article/all/20261215/135204734/2"
+   ]
+  },
+  "5ba57fb401": {
+   "id": "5ba57fb401",
+   "region": "global",
+   "type": "피싱·스미싱",
+   "org": "",
+   "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-16",
+   "urls": [
+    "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/"
+   ]
+  },
+  "af19ba0e8c": {
+   "id": "af19ba0e8c",
+   "region": "global",
+   "type": "개인정보 유출",
+   "org": "",
+   "title": "Trend Micro discloses data breach after NemesIIS attacks",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-16",
+   "urls": [
+    "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/"
+   ]
   }
  },
  "since": "2026-12-12",
@@ -6768,9 +6891,7 @@
   "CVE-2026-96951",
   "CVE-2026-97229"
  ],
- "collected_at": "2026-12-16 00:47",
+ "collected_at": "2026-12-16 02:08",
  "summarized_at": "2026-12-16 00:51",
- "down": [
-  "rss.donga.com"
- ]
+ "down": []
 }
