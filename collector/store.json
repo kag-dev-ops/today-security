@@ -3419,8 +3419,10 @@
    "source": "보안뉴스",
    "lang": "ko",
    "cves": [],
-   "kind": "incident",
-   "inc": "b9491159fe"
+   "ai": true,
+   "kind": "other",
+   "ko_title": "AI발 해킹 시대, 개인정보보호법이 예방 성과를 어떻게 읽을지",
+   "summary": "AI가 공격 대상 탐색·취약점 발견·공격 도구 제작 비용을 낮춰 비용 구도 변화\n방어는 서비스 중단 협의와 레거시 시스템 수정 등 조직 비용 부담이 큼\n공격 속도는 AI로 빨라지는데 방어는 조직 속도에 묶여 사고 증가 우려"
   },
   "https://www.boannews.com/news/articleView.html?idxno=148001": {
    "url": "https://www.boannews.com/news/articleView.html?idxno=148001",
@@ -3429,8 +3431,9 @@
    "source": "보안뉴스",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
-   "inc": "ea6679582b"
+   "inc": "8b4c150c76"
   },
   "https://www.boannews.com/news/articleView.html?idxno=147999": {
    "url": "https://www.boannews.com/news/articleView.html?idxno=147999",
@@ -3439,6 +3442,7 @@
    "source": "보안뉴스",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
    "inc": "fec5f59a71"
   },
@@ -3449,8 +3453,10 @@
    "source": "전자신문",
    "lang": "ko",
    "cves": [],
-   "kind": "incident",
-   "inc": "940516a853"
+   "ai": true,
+   "kind": "other",
+   "ko_title": "정부, 450억 원 규모 사이버보안 AI 학습 데이터 사업 특혜 우려 해소 나서",
+   "summary": "2027년 사이버보안 데이터 확보·공급 지원사업, 450억 원 규모\n구축 데이터 특정 기업 독점 제공 없이 누구에게나 공개, 참여 기업 데이터 권리 유지\n지난 9월 네이버클라우드 컨소시엄 지원에 이은 후속 사업"
   },
   "https://zdnet.co.kr/view/?no=20261215165038": {
    "url": "https://zdnet.co.kr/view/?no=20261215165038",
@@ -3459,8 +3465,10 @@
    "source": "ZDNet Korea",
    "lang": "ko",
    "cves": [],
-   "kind": "incident",
-   "inc": "767fe4ec72"
+   "ai": true,
+   "kind": "other",
+   "ko_title": "펜타시큐리티, CTA·스팀슨센터 사이버 공격 주체 식별 국제 기준 연구 참여",
+   "summary": "CTA·스팀슨센터 공동 추진 연구에 펜타시큐리티 참여\n민간 보안 기업의 공격 배후 추적 분석 절차·방법론 점검, 모범 사례 도출\n사이버 위협 분석 신뢰성·일관성 향상과 국제 공통 기준 토대 마련 목적"
   },
   "https://www.mk.co.kr/news/economy/12234902": {
    "url": "https://www.mk.co.kr/news/economy/12234902",
@@ -3469,8 +3477,10 @@
    "source": "매일경제",
    "lang": "ko",
    "cves": [],
-   "kind": "incident",
-   "inc": "f4a7e5a83e"
+   "ai": true,
+   "kind": "other",
+   "ko_title": "금감원, 금융권 해킹 대응 전담부서 '디지털금융보안국' 신설 추진",
+   "summary": "금감원, 잇단 금융권 해킹사고 대응 위해 '디지털금융보안국(가칭)' 신설 추진\n금융위·금감원 조직개편안에 포함, 15일 금융당국 확인"
   },
   "https://www.sedaily.com/article/20127050": {
    "url": "https://www.sedaily.com/article/20127050",
@@ -3479,6 +3489,7 @@
    "source": "서울경제",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
    "inc": "58190e096d"
   },
@@ -3489,8 +3500,9 @@
    "source": "머니투데이",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
-   "inc": "def3fc514f"
+   "inc": "1fab50e6e5"
   },
   "https://www.mt.co.kr/living/2026/12/15/2026121516513927884": {
    "url": "https://www.mt.co.kr/living/2026/12/15/2026121516513927884",
@@ -3499,8 +3511,10 @@
    "source": "머니투데이",
    "lang": "ko",
    "cves": [],
-   "kind": "incident",
-   "inc": "f50e59f9be"
+   "ai": true,
+   "kind": "other",
+   "ko_title": "세라젬, 협력사 기술자료 중국 계열사 제공 논란…중기부 고발 요청",
+   "summary": "중기부, 협력사 기술자료를 중국 계열사에 넘긴 혐의로 공정위에 세라젬 고발 요청\n공정위는 시정명령·과징금 4억3200만 원 처분 후 형사고발은 하지 않기로 했던 사안\n세라젬, 금형 도면은 계약에 따라 설계비 지급해 확보, 외부 제공 부인하고 처분 취소소송 중"
   },
   "https://view.asiae.co.kr/article/2026121516520495017": {
    "url": "https://view.asiae.co.kr/article/2026121516520495017",
@@ -3509,6 +3523,7 @@
    "source": "아시아경제",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
    "inc": "8d7daeea4e"
   },
@@ -3519,8 +3534,10 @@
    "source": "이데일리",
    "lang": "ko",
    "cves": [],
-   "kind": "incident",
-   "inc": "b37135c6cb"
+   "ai": true,
+   "kind": "other",
+   "ko_title": "AI발 해킹 대응, 정부 'AI 방패' 보급에 1200억 원 투입",
+   "summary": ""
   },
   "https://www.edaily.co.kr/News/Read?newsId=04332886645678848": {
    "url": "https://www.edaily.co.kr/News/Read?newsId=04332886645678848",
@@ -3529,8 +3546,10 @@
    "source": "이데일리",
    "lang": "ko",
    "cves": [],
-   "kind": "incident",
-   "inc": "f50e59f9be"
+   "ai": true,
+   "kind": "other",
+   "ko_title": "세라젬, 협력사 기술자료 중국 계열사 제공 논란…중기부 고발 요청",
+   "summary": "중기부, 협력사 기술자료를 중국 계열사에 넘긴 혐의로 공정위에 세라젬 고발 요청\n공정위는 시정명령·과징금 4억3200만 원 처분 후 형사고발은 하지 않기로 했던 사안\n세라젬, 금형 도면은 계약에 따라 설계비 지급해 확보, 외부 제공 부인하고 처분 취소소송 중"
   },
   "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html": {
    "url": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
@@ -3541,7 +3560,205 @@
    "cves": [
     "CVE-2026-142748"
    ],
-   "kind": "patch"
+   "ai": true,
+   "kind": "incident",
+   "inc": "8eab858f0e"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210265": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210265",
+   "title": "인천공항 자회사 잇단 해킹 피해…더존비즈온 클라우드 보안 도마 위",
+   "date": "2026-12-15",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "24c1e6074b"
+  },
+  "https://www.etnews.com/20261215000455": {
+   "url": "https://www.etnews.com/20261215000455",
+   "title": "[포토] 해킹 실시간 모니터링 하는 보안 업계",
+   "date": "2026-12-15",
+   "source": "전자신문",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "해킹 실시간 모니터링하는 국내 보안 업계 (사진)",
+   "summary": ""
+  },
+  "https://www.etnews.com/20261215000454": {
+   "url": "https://www.etnews.com/20261215000454",
+   "title": "[포토] 해킹 실시간 모니터링 하는 보안 업계",
+   "date": "2026-12-15",
+   "source": "전자신문",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "해킹 실시간 모니터링하는 국내 보안 업계 (사진)",
+   "summary": ""
+  },
+  "https://www.khan.co.kr/article/202612152024025/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news": {
+   "url": "https://www.khan.co.kr/article/202612152024025/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+   "title": "NASA 까지…전 세계·전방위 해킹 “AI 퍼펙트 스톰”",
+   "date": "2026-12-16",
+   "source": "경향신문",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "2e505ed61f"
+  },
+  "https://www.kmib.co.kr/article/20261215502161": {
+   "url": "https://www.kmib.co.kr/article/20261215502161",
+   "title": "NASA·핵시설 등 美기관 80여곳 무더기 해킹",
+   "date": "2026-12-16",
+   "source": "국민일보",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "2e505ed61f"
+  },
+  "https://www.kmib.co.kr/article/20261215502159": {
+   "url": "https://www.kmib.co.kr/article/20261215502159",
+   "title": "[단독] 올해 개인정보 유출 제재 89건⋯ 지난해보다 2배 늘어",
+   "date": "2026-12-16",
+   "source": "국민일보",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "올해 해킹 개인정보 유출 제재 89건, 과징금 5489억 원으로 급증",
+   "summary": "올 1~11월 해킹 개인정보 유출 제재 89건, 지난해 45건의 2배 가까움\n해킹 유출 개인정보 4895만 건, 과징금 5489억 원으로 지난해의 3.8배"
+  },
+  "https://www.kmib.co.kr/article/20261215501408": {
+   "url": "https://www.kmib.co.kr/article/20261215501408",
+   "title": "[단독] 해킹 유출 개인정보 5000만건 육박⋯ 올해 과징금 4배 뛴 ‘5489억’",
+   "date": "2026-12-15",
+   "source": "국민일보",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "올해 해킹 개인정보 유출 제재 89건, 과징금 5489억 원으로 급증",
+   "summary": "올 1~11월 해킹 개인정보 유출 제재 89건, 지난해 45건의 2배 가까움\n해킹 유출 개인정보 4895만 건, 과징금 5489억 원으로 지난해의 3.8배"
+  },
+  "https://www.kmib.co.kr/article/20261215501507": {
+   "url": "https://www.kmib.co.kr/article/20261215501507",
+   "title": "‘스테로이드 맞은 기술’ AI의 공급⋯ MS 사장 “국가급 해킹을 개인이 실행”",
+   "date": "2026-12-15",
+   "source": "국민일보",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "2e505ed61f"
+  },
+  "https://www.seoul.co.kr/news/newsView.php?id=20261215500236": {
+   "url": "https://www.seoul.co.kr/news/newsView.php?id=20261215500236",
+   "title": "공항 보안도 뚫렸나…인천공항 보안 자회사 랜섬웨어 감염",
+   "date": "2026-12-15",
+   "source": "서울신문",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "24c1e6074b"
+  },
+  "https://www.sedaily.com/article/20127153": {
+   "url": "https://www.sedaily.com/article/20127153",
+   "title": "인천공항 보안 자회사, 랜섬웨어 감염…직원 정보유출 가능성",
+   "date": "2026-12-15",
+   "source": "서울경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "24c1e6074b"
+  },
+  "https://www.sedaily.com/article/20127151": {
+   "url": "https://www.sedaily.com/article/20127151",
+   "title": "개인 물병 쓴 시진핑, 생체정보 유출 우려했나…G20에서 무슨 일이",
+   "date": "2026-12-15",
+   "source": "서울경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "시진핑 주석, G20 회의서 개인 보온병 사용…생체정보 우려 해석 제기",
+   "summary": "G20 전체회의에서 주최 측 생수 대신 개인용 보온병으로 물을 마심\n생체정보 유출 우려 해석과 중국 생활 습관이라는 SCMP 설명이 엇갈림"
+  },
+  "https://www.sedaily.com/article/20127145": {
+   "url": "https://www.sedaily.com/article/20127145",
+   "title": "중기부, 공정위에 세라젬 고발 요청…“중소기업 기술 탈취”",
+   "date": "2026-12-15",
+   "source": "서울경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "세라젬, 협력사 기술자료 중국 계열사 제공 논란…중기부 고발 요청",
+   "summary": "중기부, 협력사 기술자료를 중국 계열사에 넘긴 혐의로 공정위에 세라젬 고발 요청\n공정위는 시정명령·과징금 4억3200만 원 처분 후 형사고발은 하지 않기로 했던 사안\n세라젬, 금형 도면은 계약에 따라 설계비 지급해 확보, 외부 제공 부인하고 처분 취소소송 중"
+  },
+  "https://view.asiae.co.kr/article/2026121521563054760": {
+   "url": "https://view.asiae.co.kr/article/2026121521563054760",
+   "title": "인천공항 자회사 서버 랜섬웨어 감염…임직원 개인정보 유출 우려",
+   "date": "2026-12-15",
+   "source": "아시아경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "24c1e6074b"
+  },
+  "https://biz.heraldcorp.com/article/10970494": {
+   "url": "https://biz.heraldcorp.com/article/10970494",
+   "title": "공항도 뚫렸나…인천공항 보안 자회사 랜섬웨어 감염, ‘개인정보 유출 우려’",
+   "date": "2026-12-15",
+   "source": "헤럴드경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "24c1e6074b"
+  },
+  "https://www.edaily.co.kr/News/Read?newsId=04788806645678848": {
+   "url": "https://www.edaily.co.kr/News/Read?newsId=04788806645678848",
+   "title": "인천공항 보안 자회사 랜섬웨어 감염…임직원 개인정보 유출 우려",
+   "date": "2026-12-15",
+   "source": "이데일리",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "24c1e6074b"
+  },
+  "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html": {
+   "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
+   "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
+   "date": "2026-12-15",
+   "source": "The Hacker News",
+   "lang": "en",
+   "cves": [
+    "CVE-2026-141110"
+   ],
+   "ai": true,
+   "kind": "patch",
+   "ko_title": "Citrix NetScaler SVM 치명적 취약점, AI 에이전트 추정 공격에 악용",
+   "summary": "대상 제품은 Citrix NetScaler Service Virtual Machine(SVM)\nCVE-2026-141110(CVSS 9.4), 인증 우회로 제한 리소스 접근 가능\nAI 에이전트로 추정되는 공격자가 6시간 동안 설정 정보 탈취, 악용 확인\n신규 보안 패치 배포 상태, 적용 필요"
+  },
+  "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/": {
+   "url": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
+   "title": "Woolworths reports $180 million sales loss after cyberattacks",
+   "date": "2026-12-15",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "1fab50e6e5"
   }
  },
  "incidents": {
@@ -3941,14 +4158,15 @@
    "region": "kr",
    "type": "해킹·침해",
    "org": "마이크로소프트",
-   "title": "NemesIIS 공격으로 MS 웹서버 3,395대 피해…국내 제약기업 자료 유출 정황",
-   "summary": "닷넷 ASP.NET 원격 코드 실행 취약점 NemesIIS 악용, 패치 공개 나흘 만에 3,395대 피해 관측\nAI 기반 공격 자동화 도구로 침투하고 랜섬웨어 감염까지 확인\n국내 제약기업 기밀문서 약 5.5GB 탈취 정황, 해외 보안기업 분석으로 드러남\nMS 보안 패치 8일 공개, CISA 9일 실제 악용 취약점 목록 등재",
+   "title": "NemesIIS 웜, ASP.NET 원격코드실행 취약점으로 IIS 서버 감염 확산",
+   "summary": "ESET 확인, 신규 패치된 CVE-2026-142748(CVSS 9.8) 취약점 악용\n인증 없이 원격 코드 실행 가능, 웜 이름은 'NemesIIS Autohunt'\n인터넷에 노출된 IIS·ASP.NET 서버를 자동 탐색·침입·보고",
    "scale": "3,395대 서버",
    "date": "2026-12-11",
    "urls": [
     "https://www.dailysecu.com/news/articleView.html?idxno=210159",
     "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
-    "https://www.dailysecu.com/news/articleView.html?idxno=210215"
+    "https://www.dailysecu.com/news/articleView.html?idxno=210215",
+    "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html"
    ],
    "title_ko": ""
   },
@@ -4190,12 +4408,14 @@
    "region": "global",
    "type": "해킹·침해",
    "org": "울워스그룹(Woolworths)",
-   "title": "울워스, 사이버 공격으로 일부 매장 식료품 공급 차질…온라인몰 중단",
-   "summary": "고객 정보 DB 약 1,400만 명분 접근 후 8일 두 번째 공격 조사를 위해 온라인몰 중단\n7일 고객 추정 일부 데이터 온라인 공개, 진위는 미확인\n일부 시스템 중단으로 물류창고 수작업 전환, 퀸즐랜드·빅토리아 등 매장 진열대 부족\n추가 물량 배송 중이라 밝혔으나 온라인몰 닷새째 중단, 재개 시점 미정",
-   "scale": "고객 정보 DB 약 1,400만 명분 접근 (유출 확인 전)",
+   "title": "울워스 사이버 공격 여파로 호주·뉴질랜드 식품 공급 차질",
+   "summary": "지난 4일·8일 두 차례 공격으로 고객 약 1400만 명 개인정보 유출\n온라인 쇼핑 중단, 매출 손실 1억8000만 달러\n납품 차질 닭고기 공급업체 최대 2000만 호주달러 손실 예상\n뉴질랜드 당국, 최소 3일분 식량·식수 비축 권고",
+   "scale": "고객 약 1400만 명, 매출 손실 1억8000만 달러",
    "date": "2026-12-13",
    "urls": [
-    "https://zdnet.co.kr/view/?no=20261213110815"
+    "https://zdnet.co.kr/view/?no=20261213110815",
+    "https://www.mt.co.kr/world/2026/12/15/2026121517463531536",
+    "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/"
    ],
    "title_ko": ""
   },
@@ -4280,8 +4500,7 @@
    "scale": "",
    "date": "2026-12-14",
    "urls": [
-    "https://www.donga.com/news/Economy/article/all/20261214/135194445/1",
-    "https://www.edaily.co.kr/News/Read?newsId=04382086645678848"
+    "https://www.donga.com/news/Economy/article/all/20261214/135194445/1"
    ],
    "title_ko": ""
   },
@@ -4457,15 +4676,18 @@
    "type": "해킹·침해",
    "org": "마이크로소프트 IIS",
    "title": "MS IIS 취약점 노린 AI 해킹, 미국 정부 기관 80여 곳 침해",
-   "summary": "패치 배포 다음 날 AI 해킹 도구로 공격해 13시간 안에 정부 서버 81대 침투\n연방법원·NASA·에너지부·미 특허청 등 정부 기관 도메인 포함, 서버 31대에서 최고 권한 장악 흔적\n미 특허청은 피해가 매우 제한적이라고 밝혔고 MS는 암호키 교체를 권고",
-   "scale": "정부 서버 81대 (보도 기준)",
+   "summary": "NASA·에너지부·특허청 등 미 연방·주 기관 80여 곳 공격 피해\nMS 인터넷 정보 서비스(IIS) 취약점 악용, AI 활용 공격\n공격 목적은 미확인, 국정원 공공분야 사이버 위기경보 상향",
+   "scale": "미 기관 80여 곳",
    "date": "2026-12-14",
    "urls": [
     "https://www.edaily.co.kr/News/Read?newsId=04080326645678520",
     "https://www.boannews.com/news/articleView.html?idxno=148011",
     "https://zdnet.co.kr/view/?no=20261215102447",
     "https://www.etnews.com/20261215000292",
-    "https://www.hankyung.com/article/2026121504537"
+    "https://www.hankyung.com/article/2026121504537",
+    "https://www.kmib.co.kr/article/20261215501507",
+    "https://www.khan.co.kr/article/202612152024025/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+    "https://www.kmib.co.kr/article/20261215502161"
    ],
    "title_ko": ""
   },
@@ -4533,14 +4755,15 @@
    "region": "global",
    "type": "악성코드",
    "org": "Mailbird (메일 클라이언트)",
-   "title": "Official Windows Mailbird installer compromised to push malware",
-   "summary": "Mailbird Next 4.38.2 Windows x64 설치·업데이트 패키지 변조로 악성코드 배포\n버전 번호가 같아 직접 다운로드·인앱 업데이트 모두 감염 가능, 일부 설치본만 해당\n악성코드는 공격자에게 원격 접근 권한 제공, 실제 정보 탈취 여부는 확인되지 않음\n조치: 4.39.1 업데이트와 내장 스캐너 사용, 중요 데이터 사용자는 OS 재설치 권고",
-   "scale": "일부 사용자 (등록 사용자 약 330만 명)",
+   "title": "메일버드 넥스트 윈도용 설치 파일 변조, 악성코드 배포",
+   "summary": "윈도 64비트용 4.38.2 버전 설치 파일과 앱 내 업데이트 일부에 악성코드 삽입\n11월 19일 배포된 4.38.2 버전, 버전 번호로는 변조 파일 구별 불가\n맥·모바일 이용자 피해 없음, 피해 이용자 수는 비공개\n12월 14일 보안 공지로 변조 사실 공개",
+   "scale": "일부 이용자, 수치 비공개",
    "date": "2026-12-15",
    "urls": [
-    "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/"
+    "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
+    "https://www.boannews.com/news/articleView.html?idxno=148001"
    ],
-   "title_ko": "Mailbird 공식 설치파일 변조, 악성코드 배포"
+   "title_ko": ""
   },
   "9f0e9a16e7": {
    "id": "9f0e9a16e7",
@@ -4654,136 +4877,66 @@
    ],
    "title_ko": "반스앤노블, 서비스 업체 해킹으로 고객 정보 노출"
   },
-  "b9491159fe": {
-   "id": "b9491159fe",
-   "region": "kr",
-   "type": "개인정보 유출",
-   "org": "AI발",
-   "title": "AI발 해킹 시대, 개인정보보호법이 예방의 성과를 읽어내려면",
-   "summary": "",
-   "scale": "",
-   "date": "2026-12-15",
-   "urls": [
-    "https://www.boannews.com/news/articleView.html?idxno=148020"
-   ]
-  },
-  "ea6679582b": {
-   "id": "ea6679582b",
-   "region": "kr",
-   "type": "악성코드",
-   "org": "공식",
-   "title": "공식 설치 파일에 악성코드가... 이메일 앱 메일버드 넥스트, 윈도용 파일 일부 변조",
-   "summary": "",
-   "scale": "",
-   "date": "2026-12-15",
-   "urls": [
-    "https://www.boannews.com/news/articleView.html?idxno=148001"
-   ]
-  },
   "fec5f59a71": {
    "id": "fec5f59a71",
    "region": "global",
    "type": "해킹·침해",
-   "org": "러시아",
-   "title": "러시아 국가 차원 대영국 사이버 공격 첫 확인... 영국, 에너지 부문 노린 FSB 16센터 제재",
-   "summary": "",
+   "org": "",
+   "title": "러시아 FSB 16센터, 영국 에너지 부문 사이버 공격 배후로 제재",
+   "summary": "영국 정부, 러시아 FSB 산하 16센터를 6월 에너지 부문 공격 배후로 지목\n영국·폴란드 정보기관 공조 평가, 폴란드 전력망 공격 배후도 16센터로 지목\n피해는 제한적이었고 공격 대상 기업은 비공개",
    "scale": "",
    "date": "2026-12-15",
    "urls": [
     "https://www.boannews.com/news/articleView.html?idxno=147999"
-   ]
+   ],
+   "title_ko": ""
   },
-  "940516a853": {
-   "id": "940516a853",
+  "24c1e6074b": {
+   "id": "24c1e6074b",
    "region": "kr",
-   "type": "개인정보 유출",
-   "org": "",
-   "title": "AI 보안 데이터 사업…정부, 특혜·자산 유출 우려 불식 나서",
-   "summary": "",
-   "scale": "",
+   "type": "랜섬웨어",
+   "org": "인천국제공항보안",
+   "title": "인천공항 보안 자회사 ERP 서버 랜섬웨어 감염, 임직원 개인정보 유출 우려",
+   "summary": "지난 10일 오후 10시께 더존비즈온 클라우드센터 위탁 운영 ERP 애플리케이션 서버 감염\n감염 서버 격리·외부 통신 차단, KISA 등에 신고, 12일 임직원 안내\n전·현직 임직원 주민등록번호·급여·건강정보 등 유출 가능성, 실제 유출 여부 미확인\n임직원에게 비밀번호 변경과 사칭 문자·이메일 주의 당부",
+   "scale": "피해 규모 미확인",
    "date": "2026-12-15",
    "urls": [
-    "https://www.etnews.com/20261215000415"
-   ]
-  },
-  "767fe4ec72": {
-   "id": "767fe4ec72",
-   "region": "kr",
-   "type": "해킹·침해",
-   "org": "펜타시큐리티",
-   "title": "펜타시큐리티, '사이버 공격 식별 국제 기준' 마련 참여",
-   "summary": "",
-   "scale": "",
-   "date": "2026-12-15",
-   "urls": [
-    "https://zdnet.co.kr/view/?no=20261215165038"
-   ]
+    "https://www.dailysecu.com/news/articleView.html?idxno=210265",
+    "https://www.seoul.co.kr/news/newsView.php?id=20261215500236",
+    "https://www.sedaily.com/article/20127153",
+    "https://view.asiae.co.kr/article/2026121521563054760",
+    "https://biz.heraldcorp.com/article/10970494",
+    "https://www.edaily.co.kr/News/Read?newsId=04788806645678848"
+   ],
+   "title_ko": ""
   },
   "58190e096d": {
    "id": "58190e096d",
    "region": "kr",
    "type": "개인정보 유출",
-   "org": "정보사",
-   "title": "‘정보사 요원 명단 유출’ 문상호 징역 2년",
-   "summary": "",
+   "org": "",
+   "title": "정보사 공작요원 명단 민간인 유출, 문상호 항소심도 징역 2년",
+   "summary": "12·3 비상계엄 당시 부정선거 의혹 수사 목적으로 공작요원 명단 민간인 유출 혐의\n서울고법, 군기누설·개인정보보호법 위반 1심과 같은 징역 2년 선고, 공범 원심 유지\n유출 명단은 군사기밀·개인정보로 판단, 상관 명령도 위법성 배제 사유 아님",
    "scale": "",
    "date": "2026-12-15",
    "urls": [
     "https://www.sedaily.com/article/20127050"
-   ]
-  },
-  "def3fc514f": {
-   "id": "def3fc514f",
-   "region": "global",
-   "type": "해킹·침해",
-   "org": "호주",
-   "title": "호주 울워스 사이버 공격에 식품 유통망 마비…인프라 위협 현실로",
-   "summary": "",
-   "scale": "",
-   "date": "2026-12-15",
-   "urls": [
-    "https://www.mt.co.kr/world/2026/12/15/2026121517463531536"
-   ]
-  },
-  "f50e59f9be": {
-   "id": "f50e59f9be",
-   "region": "kr",
-   "type": "개인정보 유출",
-   "org": "세라젬",
-   "title": "세라젬, 협력사 기술 中 유출 논란에 \"계약 따른 것…외부 제공 없었다\"",
-   "summary": "",
-   "scale": "",
-   "date": "2026-12-15",
-   "urls": [
-    "https://www.mt.co.kr/living/2026/12/15/2026121516513927884",
-    "https://www.edaily.co.kr/News/Read?newsId=04332886645678848"
-   ]
+   ],
+   "title_ko": ""
   },
   "8d7daeea4e": {
    "id": "8d7daeea4e",
    "region": "kr",
    "type": "피싱·스미싱",
    "org": "",
-   "title": "경찰 '셀프 감금' 피싱 피해자…열차 이동 중 극적 구조",
-   "summary": "",
-   "scale": "",
+   "title": "보이스피싱 '셀프 감금' 20대 피해자, 열차 이동 중 경찰 구조",
+   "summary": "수사기관 사칭 조직 지시로 3일간 셀프 감금 상태였던 20대 피해자\n대전역에서 열차 이동 중 발견·구조, 추가 2400만 원 피해 예방\n서울경찰청 보이스피싱 수사팀, 반복된 의심 송금 확인 후 집 방문",
+   "scale": "추가 피해 2400만 원 예방",
    "date": "2026-12-15",
    "urls": [
     "https://view.asiae.co.kr/article/2026121516520495017"
-   ]
-  },
-  "f4a7e5a83e": {
-   "id": "f4a7e5a83e",
-   "region": "kr",
-   "type": "해킹·침해",
-   "org": "금융권",
-   "title": "금융권 해킹 대응 위해 금감원, 전담부서 신설",
-   "summary": "",
-   "scale": "",
-   "date": "2026-12-16",
-   "urls": [
-    "https://www.mk.co.kr/news/economy/12234902"
-   ]
+   ],
+   "title_ko": ""
   }
  },
  "since": "2026-12-12",
@@ -6615,8 +6768,8 @@
   "CVE-2026-96951",
   "CVE-2026-97229"
  ],
- "collected_at": "2026-12-15 18:46",
- "summarized_at": "2026-12-15 16:53",
+ "collected_at": "2026-12-16 00:47",
+ "summarized_at": "2026-12-16 00:51",
  "down": [
   "rss.donga.com"
  ]
