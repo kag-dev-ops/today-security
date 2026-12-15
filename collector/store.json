@@ -3767,8 +3767,10 @@
    "source": "동아일보",
    "lang": "ko",
    "cves": [],
-   "kind": "incident",
-   "inc": "42bd13af7a"
+   "ai": true,
+   "kind": "other",
+   "ko_title": "가상자산 해킹 피해 12조 원 사상 최대…북한 추정 비중 83%",
+   "summary": ""
   },
   "https://www.donga.com/news/Economy/article/all/20261215/135207627/1": {
    "url": "https://www.donga.com/news/Economy/article/all/20261215/135207627/1",
@@ -3777,6 +3779,7 @@
    "source": "동아일보",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
    "inc": "24c1e6074b"
   },
@@ -3787,8 +3790,10 @@
    "source": "동아일보",
    "lang": "ko",
    "cves": [],
-   "kind": "incident",
-   "inc": "50b9281f0b"
+   "ai": true,
+   "kind": "other",
+   "ko_title": "AI 해킹 늦출 뜻밖의 무기?…'테트리스' 넣으니 공격 시간 2.7배 증가",
+   "summary": ""
   },
   "https://www.donga.com/news/It/article/all/20261215/135202501/2": {
    "url": "https://www.donga.com/news/It/article/all/20261215/135202501/2",
@@ -3797,7 +3802,9 @@
    "source": "동아일보",
    "lang": "ko",
    "cves": [],
-   "kind": "patch"
+   "ai": true,
+   "kind": "incident",
+   "inc": "2e505ed61f"
   },
   "https://www.donga.com/news/Society/article/all/20261215/135200020/2": {
    "url": "https://www.donga.com/news/Society/article/all/20261215/135200020/2",
@@ -3806,6 +3813,7 @@
    "source": "동아일보",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
    "inc": "edf49c0eb9"
   },
@@ -3816,6 +3824,7 @@
    "source": "BleepingComputer",
    "lang": "en",
    "cves": [],
+   "ai": true,
    "kind": "incident",
    "inc": "5ba57fb401"
   },
@@ -3826,8 +3835,55 @@
    "source": "BleepingComputer",
    "lang": "en",
    "cves": [],
+   "ai": true,
    "kind": "incident",
    "inc": "af19ba0e8c"
+  },
+  "https://www.chosun.com/economy/science/2026/12/16/MRTDKYRSHBTDKZDCMUYWIMBVHE/": {
+   "url": "https://www.chosun.com/economy/science/2026/12/16/MRTDKYRSHBTDKZDCMUYWIMBVHE/",
+   "title": "2027년 해킹 확산하고 물리학은 혁명, 병 주고 약 주는 AI",
+   "date": "2026-12-16",
+   "source": "조선일보",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "2e505ed61f"
+  },
+  "https://www.sedaily.com/article/20126957": {
+   "url": "https://www.sedaily.com/article/20126957",
+   "title": "한미·대웅 뚫리고 의약품 출하 차질까지…제약업계 해킹 비상",
+   "date": "2026-12-16",
+   "source": "서울경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "한미·대웅 뚫리고 의약품 출하 차질까지…제약업계 해킹 비상",
+   "summary": "MS 웹서버 취약점 악용 공격으로 국내 제약기업 내부 자료 약 5.5GB 반출 정황\n보령바이오파마 9월 랜섬웨어 감염으로 의약품 유통 업무 차질\n루닛, 외부 IT 업체 해킹으로 과거 ERP 백업 데이터 유출 의심 범위에 포함 통보"
+  },
+  "https://view.asiae.co.kr/article/2026121606042339456": {
+   "url": "https://view.asiae.co.kr/article/2026121606042339456",
+   "title": "美의회, AI칩 中우회 유출 조사…韓 등 10개국 수출자료 요구",
+   "date": "2026-12-16",
+   "source": "아시아경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "美 의회, AI칩 중국 우회 유출 조사…한국 등 10개국 수출 자료 요구",
+   "summary": "워런 상원의원, 상무부에 한국·대만·베트남 등 10개국 수출 예외 규정 적용 자료 요구\n엔비디아 AI 반도체의 중국 우회 유출 의혹, 싱가포르 메가스피드 공급 문제 제기\n자료 제출 시한 14일, 17일 러트닉 장관 청문회 앞두고 기존 수출허가 정지 촉구"
+  },
+  "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/": {
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
+   "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
+   "date": "2026-12-16",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "6ffc6b38cf"
   }
  },
  "incidents": {
@@ -4757,7 +4813,9 @@
     "https://www.hankyung.com/article/2026121504537",
     "https://www.kmib.co.kr/article/20261215501507",
     "https://www.khan.co.kr/article/202612152024025/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-    "https://www.kmib.co.kr/article/20261215502161"
+    "https://www.kmib.co.kr/article/20261215502161",
+    "https://www.donga.com/news/It/article/all/20261215/135202501/2",
+    "https://www.chosun.com/economy/science/2026/12/16/MRTDKYRSHBTDKZDCMUYWIMBVHE/"
    ],
    "title_ko": ""
   },
@@ -5009,57 +5067,47 @@
    ],
    "title_ko": ""
   },
-  "42bd13af7a": {
-   "id": "42bd13af7a",
-   "region": "kr",
-   "type": "해킹·침해",
-   "org": "가상자산",
-   "title": "가상자산 해킹 12조 원 ‘사상 최대’…북한이 피해액 83% 차지 추정",
-   "summary": "",
-   "scale": "",
-   "date": "2026-12-15",
-   "urls": [
-    "https://www.donga.com/news/It/article/all/20261215/135205230/2"
-   ]
-  },
-  "50b9281f0b": {
-   "id": "50b9281f0b",
-   "region": "kr",
-   "type": "해킹·침해",
-   "org": "",
-   "title": "AI 해킹 늦출 뜻밖의 무기?…‘테트리스’ 넣으니 공격 시간 2.7배↑",
-   "summary": "",
-   "scale": "",
-   "date": "2026-12-15",
-   "urls": [
-    "https://www.donga.com/news/It/article/all/20261215/135204734/2"
-   ]
-  },
   "5ba57fb401": {
    "id": "5ba57fb401",
    "region": "global",
    "type": "피싱·스미싱",
    "org": "",
    "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
-   "summary": "",
-   "scale": "",
+   "summary": "정상 Microsoft 로그인 화면을 모방한 AitM 피싱, MFA 승인 후 토큰까지 탈취\n공격자 명의 TOTP 인증기 'NO_DEVICE' 등록, 비밀번호 재설정 후에도 접근 유지\n침해된 거래처 이메일 위장과 SendGrid 등 정상 서비스 경유 링크로 탐지 회피\nHuntress 9월 탐지, 활동은 2월부터 이어졌을 가능성 제기",
+   "scale": "265개 조직, 계정 2,800여 개",
    "date": "2026-12-16",
    "urls": [
     "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/"
-   ]
+   ],
+   "title_ko": "Hostile Harbor 피싱 키트, Microsoft 365 계정 2,800여 개 탈취"
   },
   "af19ba0e8c": {
    "id": "af19ba0e8c",
    "region": "global",
    "type": "개인정보 유출",
-   "org": "",
+   "org": "트렌드마이크로(Trend Micro)",
    "title": "Trend Micro discloses data breach after NemesIIS attacks",
-   "summary": "",
-   "scale": "",
+   "summary": "IIS 취약점 NemesIIS(CVE-2026-142748) 악용 공격으로 일본용 리소스 서버 침해\n파트너 포털 이용자의 이름·회사명·이메일·아이디·로그인 비밀번호 노출\n비밀번호 초기화 완료, 유출 정보로 인한 비인가 로그인은 확인되지 않음\n그룹 내 잠재 영향 자산 5만여 개 파악 후 방어 조치 진행",
+   "scale": "일본 리소스 서버 1곳",
    "date": "2026-12-16",
    "urls": [
     "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/"
-   ]
+   ],
+   "title_ko": "트렌드마이크로, NemesIIS 취약점 공격으로 파트너 포털 정보 유출"
+  },
+  "6ffc6b38cf": {
+   "id": "6ffc6b38cf",
+   "region": "global",
+   "type": "해킹·침해",
+   "org": "Redsys",
+   "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
+   "summary": "전자상거래 결제 게이트웨이 일부 침해, 11월 말 공격으로 파악\n카드번호·만료일 등 노출, 카드 정보를 직접 입력한 구매자만 영향\n초기 보도 300만 장은 정정, 운영 결제수단의 0.34% 수준으로 발표\nGDPR 규정에 따라 공개 지연, 금융·개인정보·사이버 당국에 신고 완료",
+   "scale": "카드 약 50만 건 노출 가능성",
+   "date": "2026-12-16",
+   "urls": [
+    "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/"
+   ],
+   "title_ko": "스페인 결제사 Redsys 해킹, 카드 정보 약 50만 건 노출 가능성"
   }
  },
  "since": "2026-12-12",
@@ -6679,6 +6727,7 @@
   "CVE-2026-123158",
   "CVE-2026-123218",
   "CVE-2026-123890",
+  "CVE-2026-123903",
   "CVE-2026-124194",
   "CVE-2026-125160",
   "CVE-2026-125350",
@@ -6703,6 +6752,7 @@
   "CVE-2026-136858",
   "CVE-2026-139934",
   "CVE-2026-140097",
+  "CVE-2026-142119",
   "CVE-2026-142748",
   "CVE-2026-144435",
   "CVE-2026-145693",
@@ -6891,7 +6941,9 @@
   "CVE-2026-96951",
   "CVE-2026-97229"
  ],
- "collected_at": "2026-12-16 02:08",
- "summarized_at": "2026-12-16 00:51",
- "down": []
+ "collected_at": "2026-12-16 07:47",
+ "summarized_at": "2026-12-16 07:50",
+ "down": [
+  "rss.donga.com"
+ ]
 }
