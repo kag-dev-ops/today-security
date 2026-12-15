@@ -3411,6 +3411,137 @@
    "ai": true,
    "kind": "incident",
    "inc": "4941ee6ec4"
+  },
+  "https://www.boannews.com/news/articleView.html?idxno=148020": {
+   "url": "https://www.boannews.com/news/articleView.html?idxno=148020",
+   "title": "[전승재의 Law & Privacy] AI발 해킹 시대, 개인정보보호법이 예방의 성과를 읽어내려면",
+   "date": "2026-12-15",
+   "source": "보안뉴스",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "b9491159fe"
+  },
+  "https://www.boannews.com/news/articleView.html?idxno=148001": {
+   "url": "https://www.boannews.com/news/articleView.html?idxno=148001",
+   "title": "공식 설치 파일에 악성코드가... 이메일 앱 메일버드 넥스트, 윈도용 파일 일부 변조",
+   "date": "2026-12-15",
+   "source": "보안뉴스",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "ea6679582b"
+  },
+  "https://www.boannews.com/news/articleView.html?idxno=147999": {
+   "url": "https://www.boannews.com/news/articleView.html?idxno=147999",
+   "title": "러시아 국가 차원 대영국 사이버 공격 첫 확인... 영국, 에너지 부문 노린 FSB 16센터 제재",
+   "date": "2026-12-15",
+   "source": "보안뉴스",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "fec5f59a71"
+  },
+  "https://www.etnews.com/20261215000415": {
+   "url": "https://www.etnews.com/20261215000415",
+   "title": "AI 보안 데이터 사업…정부, 특혜·자산 유출 우려 불식 나서",
+   "date": "2026-12-15",
+   "source": "전자신문",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "940516a853"
+  },
+  "https://zdnet.co.kr/view/?no=20261215165038": {
+   "url": "https://zdnet.co.kr/view/?no=20261215165038",
+   "title": "펜타시큐리티, '사이버 공격 식별 국제 기준' 마련 참여",
+   "date": "2026-12-15",
+   "source": "ZDNet Korea",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "767fe4ec72"
+  },
+  "https://www.mk.co.kr/news/economy/12234902": {
+   "url": "https://www.mk.co.kr/news/economy/12234902",
+   "title": "금융권 해킹 대응 위해 금감원, 전담부서 신설",
+   "date": "2026-12-16",
+   "source": "매일경제",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "f4a7e5a83e"
+  },
+  "https://www.sedaily.com/article/20127050": {
+   "url": "https://www.sedaily.com/article/20127050",
+   "title": "‘정보사 요원 명단 유출’ 문상호 징역 2년",
+   "date": "2026-12-15",
+   "source": "서울경제",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "58190e096d"
+  },
+  "https://www.mt.co.kr/world/2026/12/15/2026121517463531536": {
+   "url": "https://www.mt.co.kr/world/2026/12/15/2026121517463531536",
+   "title": "호주 울워스 사이버 공격에 식품 유통망 마비…인프라 위협 현실로",
+   "date": "2026-12-15",
+   "source": "머니투데이",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "def3fc514f"
+  },
+  "https://www.mt.co.kr/living/2026/12/15/2026121516513927884": {
+   "url": "https://www.mt.co.kr/living/2026/12/15/2026121516513927884",
+   "title": "세라젬, 협력사 기술 中 유출 논란에 \"계약 따른 것…외부 제공 없었다\"",
+   "date": "2026-12-15",
+   "source": "머니투데이",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "f50e59f9be"
+  },
+  "https://view.asiae.co.kr/article/2026121516520495017": {
+   "url": "https://view.asiae.co.kr/article/2026121516520495017",
+   "title": "경찰 '셀프 감금' 피싱 피해자…열차 이동 중 극적 구조",
+   "date": "2026-12-15",
+   "source": "아시아경제",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "8d7daeea4e"
+  },
+  "https://www.edaily.co.kr/News/Read?newsId=04382086645678848": {
+   "url": "https://www.edaily.co.kr/News/Read?newsId=04382086645678848",
+   "title": "AI發 해킹에 속수무책…정부, ‘AI 방패’ 보급에 1200억원",
+   "date": "2026-12-15",
+   "source": "이데일리",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "b37135c6cb"
+  },
+  "https://www.edaily.co.kr/News/Read?newsId=04332886645678848": {
+   "url": "https://www.edaily.co.kr/News/Read?newsId=04332886645678848",
+   "title": "협력업체 기술 탈취한 세라젬...중기부, 공정위에 중수청 고발 요청",
+   "date": "2026-12-15",
+   "source": "이데일리",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "f50e59f9be"
+  },
+  "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html": {
+   "url": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
+   "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
+   "date": "2026-12-15",
+   "source": "The Hacker News",
+   "lang": "en",
+   "cves": [
+    "CVE-2026-142748"
+   ],
+   "kind": "patch"
   }
  },
  "incidents": {
@@ -4149,7 +4280,8 @@
    "scale": "",
    "date": "2026-12-14",
    "urls": [
-    "https://www.donga.com/news/Economy/article/all/20261214/135194445/1"
+    "https://www.donga.com/news/Economy/article/all/20261214/135194445/1",
+    "https://www.edaily.co.kr/News/Read?newsId=04382086645678848"
    ],
    "title_ko": ""
   },
@@ -4521,6 +4653,137 @@
     "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/"
    ],
    "title_ko": "반스앤노블, 서비스 업체 해킹으로 고객 정보 노출"
+  },
+  "b9491159fe": {
+   "id": "b9491159fe",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "AI발",
+   "title": "AI발 해킹 시대, 개인정보보호법이 예방의 성과를 읽어내려면",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-15",
+   "urls": [
+    "https://www.boannews.com/news/articleView.html?idxno=148020"
+   ]
+  },
+  "ea6679582b": {
+   "id": "ea6679582b",
+   "region": "kr",
+   "type": "악성코드",
+   "org": "공식",
+   "title": "공식 설치 파일에 악성코드가... 이메일 앱 메일버드 넥스트, 윈도용 파일 일부 변조",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-15",
+   "urls": [
+    "https://www.boannews.com/news/articleView.html?idxno=148001"
+   ]
+  },
+  "fec5f59a71": {
+   "id": "fec5f59a71",
+   "region": "global",
+   "type": "해킹·침해",
+   "org": "러시아",
+   "title": "러시아 국가 차원 대영국 사이버 공격 첫 확인... 영국, 에너지 부문 노린 FSB 16센터 제재",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-15",
+   "urls": [
+    "https://www.boannews.com/news/articleView.html?idxno=147999"
+   ]
+  },
+  "940516a853": {
+   "id": "940516a853",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "",
+   "title": "AI 보안 데이터 사업…정부, 특혜·자산 유출 우려 불식 나서",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-15",
+   "urls": [
+    "https://www.etnews.com/20261215000415"
+   ]
+  },
+  "767fe4ec72": {
+   "id": "767fe4ec72",
+   "region": "kr",
+   "type": "해킹·침해",
+   "org": "펜타시큐리티",
+   "title": "펜타시큐리티, '사이버 공격 식별 국제 기준' 마련 참여",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-15",
+   "urls": [
+    "https://zdnet.co.kr/view/?no=20261215165038"
+   ]
+  },
+  "58190e096d": {
+   "id": "58190e096d",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "정보사",
+   "title": "‘정보사 요원 명단 유출’ 문상호 징역 2년",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-15",
+   "urls": [
+    "https://www.sedaily.com/article/20127050"
+   ]
+  },
+  "def3fc514f": {
+   "id": "def3fc514f",
+   "region": "global",
+   "type": "해킹·침해",
+   "org": "호주",
+   "title": "호주 울워스 사이버 공격에 식품 유통망 마비…인프라 위협 현실로",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-15",
+   "urls": [
+    "https://www.mt.co.kr/world/2026/12/15/2026121517463531536"
+   ]
+  },
+  "f50e59f9be": {
+   "id": "f50e59f9be",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "세라젬",
+   "title": "세라젬, 협력사 기술 中 유출 논란에 \"계약 따른 것…외부 제공 없었다\"",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-15",
+   "urls": [
+    "https://www.mt.co.kr/living/2026/12/15/2026121516513927884",
+    "https://www.edaily.co.kr/News/Read?newsId=04332886645678848"
+   ]
+  },
+  "8d7daeea4e": {
+   "id": "8d7daeea4e",
+   "region": "kr",
+   "type": "피싱·스미싱",
+   "org": "",
+   "title": "경찰 '셀프 감금' 피싱 피해자…열차 이동 중 극적 구조",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-15",
+   "urls": [
+    "https://view.asiae.co.kr/article/2026121516520495017"
+   ]
+  },
+  "f4a7e5a83e": {
+   "id": "f4a7e5a83e",
+   "region": "kr",
+   "type": "해킹·침해",
+   "org": "금융권",
+   "title": "금융권 해킹 대응 위해 금감원, 전담부서 신설",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-16",
+   "urls": [
+    "https://www.mk.co.kr/news/economy/12234902"
+   ]
   }
  },
  "since": "2026-12-12",
@@ -6352,7 +6615,7 @@
   "CVE-2026-96951",
   "CVE-2026-97229"
  ],
- "collected_at": "2026-12-15 16:47",
+ "collected_at": "2026-12-15 18:46",
  "summarized_at": "2026-12-15 16:53",
  "down": [
   "rss.donga.com"
