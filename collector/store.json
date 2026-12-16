@@ -4449,8 +4449,10 @@
    "source": "보안뉴스",
    "lang": "ko",
    "cves": [],
-   "kind": "incident",
-   "inc": "8ee34c7d49"
+   "ai": true,
+   "kind": "other",
+   "ko_title": "MS 365 노린 피싱 도구 ‘호스타일 하버’ 발견",
+   "summary": "피싱 메일 링크로 로그인하면 최단 18초 만에 공격자 인증 수단이 계정에 등록\n헌트리스 확인: 협력 조직 265곳 계정 286개에서 2890회 넘는 공격자 로그인\n비밀번호를 바꿔도 재접속 우려"
   },
   "https://www.boannews.com/news/articleView.html?idxno=148049": {
    "url": "https://www.boannews.com/news/articleView.html?idxno=148049",
@@ -4461,7 +4463,10 @@
    "cves": [
     "CVE-2026-127507"
    ],
-   "kind": "patch"
+   "ai": true,
+   "kind": "patch",
+   "ko_title": "오라클 DB 24년 잠복 치명적 취약점…인증 없이 원격 코드 실행",
+   "summary": "기본 설정에서 인증 없이 원격 코드 실행 가능한 치명적 취약점(CVSS 9.8)\n2002년 출시 구버전(9.2.0.1)부터 최신 버전까지 24년간 발견되지 않음\n국내 보안기업 티오리 진트 연구팀이 발견해 공개"
   },
   "https://www.boannews.com/news/articleView.html?idxno=148051": {
    "url": "https://www.boannews.com/news/articleView.html?idxno=148051",
@@ -4470,8 +4475,10 @@
    "source": "보안뉴스",
    "lang": "ko",
    "cves": [],
-   "kind": "incident",
-   "inc": "730c270495"
+   "ai": true,
+   "kind": "other",
+   "ko_title": "사전 설치 악성코드 감염 안드로이드 기기 급증…월간 탐지 2배 이상",
+   "summary": "2025년 11월~2026년 10월 사전 설치 악성코드 감염 안드로이드 기기 월간 탐지 2배 이상 증가\n스마트폰·태블릿·TV 셋톱박스·차량 단말·어린이용 스마트워치에서 발견\n제조·SW 개발 공급망을 통해 출고 단계에서 악성코드 유입"
   },
   "https://www.etnews.com/20261216000393": {
    "url": "https://www.etnews.com/20261216000393",
@@ -4480,8 +4487,10 @@
    "source": "전자신문",
    "lang": "ko",
    "cves": [],
-   "kind": "incident",
-   "inc": "9c60e248ba"
+   "ai": true,
+   "kind": "other",
+   "ko_title": "사전 설치 악성코드 감염 안드로이드 기기 급증…월간 탐지 2배 이상",
+   "summary": "2025년 11월~2026년 10월 사전 설치 악성코드 감염 안드로이드 기기 월간 탐지 2배 이상 증가\n스마트폰·태블릿·TV 셋톱박스·차량 단말·어린이용 스마트워치에서 발견\n제조·SW 개발 공급망을 통해 출고 단계에서 악성코드 유입"
   },
   "https://www.donga.com/news/It/article/all/20261216/135212309/2": {
    "url": "https://www.donga.com/news/It/article/all/20261216/135212309/2",
@@ -4490,7 +4499,10 @@
    "source": "동아일보",
    "lang": "ko",
    "cves": [],
-   "kind": "patch"
+   "ai": true,
+   "kind": "other",
+   "ko_title": "오라클 DB 24년 잠복 치명적 취약점…인증 없이 원격 코드 실행",
+   "summary": "기본 설정에서 인증 없이 원격 코드 실행 가능한 치명적 취약점(CVSS 9.8)\n2002년 출시 구버전(9.2.0.1)부터 최신 버전까지 24년간 발견되지 않음\n국내 보안기업 티오리 진트 연구팀이 발견해 공개"
   },
   "https://www.donga.com/news/Economy/article/all/20261216/135210300/1": {
    "url": "https://www.donga.com/news/Economy/article/all/20261216/135210300/1",
@@ -4499,6 +4511,7 @@
    "source": "동아일보",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
    "inc": "24c1e6074b"
   },
@@ -4509,8 +4522,10 @@
    "source": "세계일보",
    "lang": "ko",
    "cves": [],
-   "kind": "incident",
-   "inc": "369984a03e"
+   "ai": true,
+   "kind": "other",
+   "ko_title": "금감원, AI 해킹 대응 디지털금융보안국 신설",
+   "summary": "AI 해킹·정보유출 사고 대응을 위해 디지털금융보안국 신설\n포용금융실, 온라인투자연계금융업팀 등 신규 부서 설치\n신규 부서장 22명 승진, 여성 부서장 6명 역대 최다 발탁"
   },
   "https://www.hankyung.com/article/202612164296i": {
    "url": "https://www.hankyung.com/article/202612164296i",
@@ -4519,7 +4534,10 @@
    "source": "한국경제",
    "lang": "ko",
    "cves": [],
-   "kind": "patch"
+   "ai": true,
+   "kind": "other",
+   "ko_title": "해킹 소요 25시간→13분…AI로 취약점 뚫리는 속도 빨라져",
+   "summary": ""
   },
   "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/": {
    "url": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
@@ -4528,8 +4546,187 @@
    "source": "BleepingComputer",
    "lang": "en",
    "cves": [],
+   "ai": true,
+   "kind": "patch",
+   "ko_title": "VMware Tools 인증 우회 취약점, 랜섬웨어 조직이 악용 중",
+   "summary": "VMware Tools 인증 우회 취약점을 랜섬웨어 조직이 실제 악용 중\nCISA 경고 발표, 피해 규모는 기사에 없음"
+  },
+  "https://www.etnews.com/20261216000434": {
+   "url": "https://www.etnews.com/20261216000434",
+   "title": "스마일게이트, 개인정보 6953건 유출…“결제정보·주민등록번호 포함 안 돼”",
+   "date": "2026-12-16",
+   "source": "전자신문",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
    "kind": "incident",
-   "inc": "cebddd228a"
+   "inc": "d34e9c5c33"
+  },
+  "https://zdnet.co.kr/view/?no=20261216191653": {
+   "url": "https://zdnet.co.kr/view/?no=20261216191653",
+   "title": "영국 총리 \"AI 해킹에 은행 인출 막힐 수도\"",
+   "date": "2026-12-16",
+   "source": "ZDNet Korea",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "영국 총리 “AI 사이버 공격에 은행 인출 막힐 수도” 경고",
+   "summary": "버넘 총리, AI 활용 사이버 공격으로 예금 인출 불가 사태 가능성 경고\n영국 지난달 AI 활용 공격 신고가 그 전 반년치를 넘어섬\n구체적 공격 임박 정보는 없다고 설명, 내년 G20서 AI 안전 국제합의 추진"
+  },
+  "https://it.chosun.com/news/articleView.html?idxno=3000000003559": {
+   "url": "https://it.chosun.com/news/articleView.html?idxno=3000000003559",
+   "title": "‘본죽’ 본아이에프, 랜섬웨어 공격에 고객·임직원 개인정보 유출 우려",
+   "date": "2026-12-16",
+   "source": "IT조선",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "b146aa4dac"
+  },
+  "https://www.kmib.co.kr/article/20261216502169": {
+   "url": "https://www.kmib.co.kr/article/20261216502169",
+   "title": "지역사랑상품권 ‘온통대전’ 시스템에 해킹 공격",
+   "date": "2026-12-17",
+   "source": "국민일보",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "abf4a7595c"
+  },
+  "https://www.segye.com/newsView/20261216516445": {
+   "url": "https://www.segye.com/newsView/20261216516445",
+   "title": "해킹 피해 産銀, 100억 들여 사이버 보안관제 용역",
+   "date": "2026-12-16",
+   "source": "세계일보",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "산업은행, 98억 원대 사이버 보안관제 용역 발주",
+   "summary": "나라장터에 사이버 보안관제 용역 입찰 공고, 사업 규모 98억 5000만 원\n직전 계약보다 사업비 1.5배 증가\n예산 확대만으로 AI 고도화 해킹을 막을 수 있는지 지적"
+  },
+  "https://www.sedaily.com/article/20127665": {
+   "url": "https://www.sedaily.com/article/20127665",
+   "title": "‘반도체 기술 유출 제보’ 韓기술자에…中, 징역 8년 선고",
+   "date": "2026-12-16",
+   "source": "서울경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "반도체 기술 유출 제보 한국인 기술자, 중국서 징역 8년 선고",
+   "summary": "중국 법원, CXMT 근무 한국인 기술자에 징역 8년·벌금 10만 위안 선고\n조직도·직원 명단 정보를 한국 정보기관 관계자에게 넘긴 혐의로 판단\n개정 반간첩법 적용 첫 한국인 사례, 외교부 영사조력 지속"
+  },
+  "https://www.mt.co.kr/politics/2026/12/16/2026121623383696623": {
+   "url": "https://www.mt.co.kr/politics/2026/12/16/2026121623383696623",
+   "title": "中, '반도체 기술 유출' 국정원에 알린 韓기술자에 징역 8년 선고",
+   "date": "2026-12-16",
+   "source": "머니투데이",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "반도체 기술 유출 제보 한국인 기술자, 중국서 징역 8년 선고",
+   "summary": "중국 법원, CXMT 근무 한국인 기술자에 징역 8년·벌금 10만 위안 선고\n조직도·직원 명단 정보를 한국 정보기관 관계자에게 넘긴 혐의로 판단\n개정 반간첩법 적용 첫 한국인 사례, 외교부 영사조력 지속"
+  },
+  "https://view.asiae.co.kr/article/2026121617310789622": {
+   "url": "https://view.asiae.co.kr/article/2026121617310789622",
+   "title": "'본죽' 본아이에프, 랜섬웨어 공격…개인정보 유출 가능성",
+   "date": "2026-12-16",
+   "source": "아시아경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "b146aa4dac"
+  },
+  "https://biz.heraldcorp.com/article/10971776": {
+   "url": "https://biz.heraldcorp.com/article/10971776",
+   "title": "스마일게이트, 개인정보 7000건 유출…“결제정보·주민번호 미포함”",
+   "date": "2026-12-16",
+   "source": "헤럴드경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "d34e9c5c33"
+  },
+  "https://www.edaily.co.kr/News/Read?newsId=01082406645679504": {
+   "url": "https://www.edaily.co.kr/News/Read?newsId=01082406645679504",
+   "title": "[美특징주]올스테이트, 사이버 공격 의심 사건 조사 소식에 약세",
+   "date": "2026-12-17",
+   "source": "이데일리",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "a8fd15d0d4"
+  },
+  "https://www.ajunews.com/view/20261216193059473": {
+   "url": "https://www.ajunews.com/view/20261216193059473",
+   "title": "'삼성바이오 영업비밀 유출' 전 직원, 2심서 형량 늘어…국가핵심기술 인정",
+   "date": "2026-12-16",
+   "source": "아주경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "삼성바이오 영업비밀 유출 전 직원, 항소심서 형량 늘어",
+   "summary": "롯데바이오로직스 직원, 영업비밀 유출 항소심 징역 2년 6개월·집행유예 4년\n일부 자료의 국가핵심기술 유출 혐의 인정, 1심보다 형량 가중\n사회봉사 160시간 명령"
+  },
+  "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html": {
+   "url": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
+   "title": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
+   "date": "2026-12-16",
+   "source": "The Hacker News",
+   "lang": "en",
+   "cves": [
+    "CVE-2026-151084"
+   ],
+   "ai": true,
+   "kind": "patch",
+   "ko_title": "GitLab, Image::ExifTool 치명적 취약점 패치…악성 이미지로 코드 실행 가능",
+   "summary": "GitLab CE·EE, Image::ExifTool 치명적 취약점 보안 업데이트 배포\n조작된 이미지 처리 시 임의 Perl 코드 실행 가능, 영향 버전 13.20 이상 13.68 미만\n악용 사례 확인 여부는 기사에 없음"
+  },
+  "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html": {
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
+   "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
+   "date": "2026-12-16",
+   "source": "The Hacker News",
+   "lang": "en",
+   "cves": [
+    "CVE-2026-120017"
+   ],
+   "ai": true,
+   "kind": "patch",
+   "ko_title": "SAP NetWeaver 인증 누락 취약점(CVSS 10.0) 악용 중…특권 계정 노려",
+   "summary": "SAP NetWeaver AS ABAP·ABAP Platform 인증 누락 취약점(CVSS 10.0), 지난달 패치 배포\nOnapsis에 따르면 패치된 취약점을 공격자가 실제 악용 중\n공격 대상은 특권 계정"
+  },
+  "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/": {
+   "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
+   "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
+   "date": "2026-12-17",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "cves": [],
+   "ai": true,
+   "kind": "patch",
+   "ko_title": "VMware vCenter Server 치명적 취약점 공격 악용…CISA 경고",
+   "summary": "VMware vCenter Server·ONLYOFFICE Workspace 치명적 취약점 2건 실제 공격에 악용\n인증 없이 접근해 임의 명령 실행 가능\nCISA 경고, 피해 규모와 패치 현황은 기사에 없음"
+  },
+  "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/": {
+   "url": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/",
+   "title": "Allstate blames service disruptions on AI-driven cyberattacks",
+   "date": "2026-12-16",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "a8fd15d0d4"
   }
  },
  "incidents": {
@@ -4679,11 +4876,11 @@
   "abf4a7595c": {
    "id": "abf4a7595c",
    "region": "kr",
-   "type": "개인정보 유출",
+   "type": "해킹·침해",
    "org": "나이스정보통신",
    "title": "온통대전 지역사랑상품권 시스템 해킹…카드정보 1만3516건 유출 가능성",
-   "summary": "12일 지역화폐 관리 시스템 비정상 접근, 내부 서버에서 카드정보 압축파일 발견\n7개 지자체 카드정보 1만3516건 대상, 카드번호·유효기간·CVC 포함\n외부 전송 흔적과 금융 피해는 확인되지 않았으며 위험 이용자 328명 재발급 권고",
-   "scale": "1만3516건",
+   "summary": "12일 오후 10시쯤 지역사랑상품권 시스템에 해킹 공격 발생, 계정과 접근 경로 차단\n조사 대상 카드 정보 1만3516건 중 온통대전 관련 1만2259건\n카드번호 1만1931건, 유효기간 포함 286건, 보안코드 포함 42건 기록\n외부 전송 흔적은 없으나 유출 가능성 배제 못함, 유효기간 등 포함 이용자 328명에 카드 재발급 권고",
+   "scale": "카드 정보 1만3516건 조사 대상(온통대전 1만2259건)",
    "date": "2026-12-12",
    "urls": [
     "https://www.etnews.com/20261212000034",
@@ -4692,7 +4889,8 @@
     "https://www.kmib.co.kr/article/20261216500944",
     "https://www.seoul.co.kr/news/newsView.php?id=20261216500157",
     "https://www.mk.co.kr/news/society/12235461",
-    "https://www.fnnews.com/news/202612161017011788"
+    "https://www.fnnews.com/news/202612161017011788",
+    "https://www.kmib.co.kr/article/20261216502169"
    ],
    "title_ko": ""
   },
@@ -5340,15 +5538,17 @@
    "id": "b146aa4dac",
    "region": "kr",
    "type": "랜섬웨어",
-   "org": "본그룹(본죽·본도시락)",
-   "title": "본그룹 랜섬웨어 공격…주문·결제 시스템 장애",
-   "summary": "12월 12일 오후 11시경 랜섬웨어 공격 확인, 관련 서버 전면 차단\n자체 주문 앱 '본오더' 주문 중단, 일부 매장 키오스크·포스 이용 차질\n관계기관 신고 후 공격 경위와 피해 범위 조사 및 복구 작업 진행 중",
+   "org": "본아이에프(본죽·본도시락)",
+   "title": "본그룹 랜섬웨어 공격…주문·결제 시스템 장애, 개인정보 유출 우려",
+   "summary": "12일 오후 11시 1분경 서버 랜섬웨어 공격, 주문·결제 시스템 장애 발생\n사고 24분 만에 관제업체 통보를 받고 공격자 접속 차단, 서버 비밀번호 변경\n유출 우려 항목은 이름·생년월일·ID·휴대전화·이메일·주소, 임직원 암호화 주민번호\n실제 유출 여부와 피해 규모는 미확인",
    "scale": "",
    "date": "2026-12-14",
    "urls": [
     "https://www.chosun.com/economy/market_trend/2026/12/14/HEZTKYJSGU3DGZRVMUZWGMDCMY/",
     "https://www.dailysecu.com/news/articleView.html?idxno=210233",
-    "https://www.ajunews.com/view/20261214141757011"
+    "https://www.ajunews.com/view/20261214141757011",
+    "https://it.chosun.com/news/articleView.html?idxno=3000000003559",
+    "https://view.asiae.co.kr/article/2026121617310789622"
    ],
    "title_ko": ""
   },
@@ -5680,8 +5880,8 @@
    "region": "kr",
    "type": "랜섬웨어",
    "org": "인천국제공항보안",
-   "title": "인천공항보안 ERP 서버 랜섬웨어 감염…개인정보 유출 가능성",
-   "summary": "더존비즈온 위탁 운영 ERP 애플리케이션 서버 랜섬웨어 감염(12월 10일)\n개인정보 DB 서버는 미감염이나 AP 서버와 연동돼 유출 가능성 존재\n회사 측 항공 운항·여객 정보는 분리 보관돼 유출되지 않았다고 설명",
+   "title": "인천공항보안 ERP 서버 랜섬웨어 감염…회사 “유출 정황 없다”",
+   "summary": "ERP 서버 랜섬웨어 감염 확인\n회사 측, 유출 정황 없고 여객 개인정보와 무관하다고 밝힘",
    "scale": "피해 규모 미확인",
    "date": "2026-12-15",
    "urls": [
@@ -5779,8 +5979,8 @@
    "type": "개인정보 유출",
    "org": "스마일게이트",
    "title": "스마일게이트 내부 시스템 침입…이용자 이메일·회원번호 6953건 유출",
-   "summary": "외부인이 내부 시스템에 무단 접근해 일부 이용자 정보 조회 확인\n유출 항목은 이메일 주소·회원번호 6953건, 결제 정보·주민번호 제외\n대부분 입점사·회원 계정·고객센터 이용자 이메일로 파악\n공격 IP 차단 및 외부 접근 차단, 추가 보안 점검 진행",
-   "scale": "6953건",
+   "summary": "13일 외부인이 내부 시스템에 접근해 일부 이용자 개인정보를 조회한 사실 확인\n유출 항목은 이메일 주소와 회원번호, 대부분 입점사·회원·고객센터 이용자\n결제정보와 주민등록번호는 유출 항목에서 제외, 피해 접수 사례 없음\n추가 피해 방지를 위한 보안 점검 착수",
+   "scale": "개인정보 6953건(이메일 주소·회원번호)",
    "date": "2026-12-16",
    "urls": [
     "https://www.dailysecu.com/news/articleView.html?idxno=210283",
@@ -5789,7 +5989,9 @@
     "https://it.chosun.com/news/articleView.html?idxno=3000000003518",
     "https://www.chosun.com/economy/tech_it/2026/12/16/ME2WIMBRHFQWKMDEGFQWMZTCMM/",
     "https://www.mt.co.kr/tech/2026/12/16/2026121616222623848",
-    "https://www.fnnews.com/news/202612161627252505"
+    "https://www.fnnews.com/news/202612161627252505",
+    "https://www.etnews.com/20261216000434",
+    "https://biz.heraldcorp.com/article/10971776"
    ],
    "title_ko": ""
   },
@@ -5891,70 +6093,20 @@
    ],
    "title_ko": "보험사 MetLife, 그룹 혜택 포털 침해 공개…일부 시스템 가동 중단"
   },
-  "8ee34c7d49": {
-   "id": "8ee34c7d49",
-   "region": "kr",
-   "type": "피싱·스미싱",
-   "org": "MS",
-   "title": "MS 365 노린 피싱 도구 ‘호스타일 하버’ 발견... 비밀번호 바꿔도 재접속 우려",
-   "summary": "",
-   "scale": "",
-   "date": "2026-12-16",
-   "urls": [
-    "https://www.boannews.com/news/articleView.html?idxno=148029"
-   ]
-  },
-  "730c270495": {
-   "id": "730c270495",
-   "region": "kr",
-   "type": "악성코드",
-   "org": "",
-   "title": "악성코드 심어진 채 판매되는 안드로이드폰... “사전설치 악성코드 2배 증가”",
-   "summary": "",
-   "scale": "",
-   "date": "2026-12-16",
-   "urls": [
-    "https://www.boannews.com/news/articleView.html?idxno=148051"
-   ]
-  },
-  "9c60e248ba": {
-   "id": "9c60e248ba",
-   "region": "kr",
-   "type": "악성코드",
-   "org": "",
-   "title": "새 스마트폰에도 악성코드가…안드로이드 사전 감염 기기 2.5배로",
-   "summary": "",
-   "scale": "",
-   "date": "2026-12-16",
-   "urls": [
-    "https://www.etnews.com/20261216000393"
-   ]
-  },
-  "369984a03e": {
-   "id": "369984a03e",
-   "region": "kr",
-   "type": "해킹·침해",
-   "org": "금감원",
-   "title": "금감원, ‘AI 해킹 대응’ 디지털금융보안국 신설…포용금융실도 출범",
-   "summary": "",
-   "scale": "",
-   "date": "2026-12-16",
-   "urls": [
-    "https://www.segye.com/newsView/20261216517418"
-   ]
-  },
-  "cebddd228a": {
-   "id": "cebddd228a",
+  "a8fd15d0d4": {
+   "id": "a8fd15d0d4",
    "region": "global",
-   "type": "랜섬웨어",
-   "org": "",
-   "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
-   "summary": "",
+   "type": "해킹·침해",
+   "org": "올스테이트(Allstate)",
+   "title": "올스테이트, AI 기반 사이버 공격 주장…11월 중순부터 서비스 장애",
+   "summary": "11월 중순부터 서비스 장애 발생, 회사는 AI 기반 사이버 공격 탓으로 설명\n11월 18일부터 IT 시스템 의심 활동 확인, 공격 여부 조사 중\nAI 활용 추정 공격의 피해 범위와 개인정보 유출 여부는 기사에 없음",
    "scale": "",
    "date": "2026-12-16",
    "urls": [
-    "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/"
-   ]
+    "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/",
+    "https://www.edaily.co.kr/News/Read?newsId=01082406645679504"
+   ],
+   "title_ko": ""
   }
  },
  "since": "2026-12-12",
@@ -7788,9 +7940,10 @@
   "CVE-2026-96951",
   "CVE-2026-97229"
  ],
- "collected_at": "2026-12-16 17:40",
- "summarized_at": "2026-12-16 16:56",
+ "collected_at": "2026-12-17 00:48",
+ "summarized_at": "2026-12-17 00:51",
  "down": [
-  "www.ajunews.com"
+  "it.donga.com",
+  "rss.donga.com"
  ]
 }
