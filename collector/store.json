@@ -4727,6 +4727,126 @@
    "ai": true,
    "kind": "incident",
    "inc": "a8fd15d0d4"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210289": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210289",
+   "title": "[긴급] 시스코 VPN 최고 위험도 취약점 CVSS 10.0…국내 기업·기관 긴급 패치 및 조사 필요",
+   "date": "2026-12-17",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [
+    "CVE-2026-131524"
+   ],
+   "ai": true,
+   "kind": "patch",
+   "ko_title": "시스코 ASA·FTD 방화벽 VPN 최고 위험 취약점 CVE-2026-131524 악용 확인",
+   "summary": "ASA·FTD 방화벽 VPN 웹서버의 원격 코드 실행 취약점, CVSS 10.0, 인증 없이 공격 가능\n11월부터 실제 공격에 악용된 사실 확인, 공격 주체와 피해 규모는 미공개\n9월 16일 배포된 보안 업데이트로 해결, 함께 공개된 VPN 취약점 4종은 별도 업데이트 필요\n패치 이전 외부에 노출된 장비는 VPN 접속 기록과 관리자 설정 변경 이력 점검 필요"
+  },
+  "https://www.sedaily.com/article/20127459": {
+   "url": "https://www.sedaily.com/article/20127459",
+   "title": "연구는 미국서, 상용화는 중국서…美 과학인재 유출 가속",
+   "date": "2026-12-17",
+   "source": "서울경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "연구는 미국서, 상용화는 중국서…미국 과학인재 중국 복귀 가속",
+   "summary": "해외에서 중국으로 복귀한 주요 논문 저자 과학자가 2004년 31명에서 2022년 1409명으로 증가\n중국의 제조 경쟁력과 내수 시장, 빠른 기술 상용화가 귀국 요인으로 부상\n미국의 대중국 견제 정책도 인재 유출을 부추기는 요인으로 지목"
+  },
+  "https://www.edaily.co.kr/News/Read?newsId=01371046645679504": {
+   "url": "https://www.edaily.co.kr/News/Read?newsId=01371046645679504",
+   "title": "[美특징주]프린시펄파이낸셜그룹, AI 활용 사이버 공격 정황 확인…주가 하락 마감",
+   "date": "2026-12-17",
+   "source": "이데일리",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "679c4d7d96"
+  },
+  "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html": {
+   "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+   "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+   "date": "2026-12-17",
+   "source": "The Hacker News",
+   "lang": "en",
+   "cves": [
+    "CVE-2026-131524"
+   ],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "시스코 ASA·FTD 방화벽 VPN 최고 위험 취약점 CVE-2026-131524 악용 확인",
+   "summary": "ASA·FTD 방화벽 VPN 웹서버의 원격 코드 실행 취약점, CVSS 10.0, 인증 없이 공격 가능\n11월부터 실제 공격에 악용된 사실 확인, 공격 주체와 피해 규모는 미공개\n9월 16일 배포된 보안 업데이트로 해결, 함께 공개된 VPN 취약점 4종은 별도 업데이트 필요\n패치 이전 외부에 노출된 장비는 VPN 접속 기록과 관리자 설정 변경 이력 점검 필요"
+  },
+  "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html": {
+   "url": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
+   "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
+   "date": "2026-12-17",
+   "source": "The Hacker News",
+   "lang": "en",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "6d181fbae6"
+  },
+  "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/": {
+   "url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
+   "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
+   "date": "2026-12-17",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "fe64bcefc2"
+  },
+  "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/": {
+   "url": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
+   "title": "Hostelworld data breach exposes guest bookings, contact details",
+   "date": "2026-12-17",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "0e570f4b2e"
+  },
+  "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/": {
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
+   "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
+   "date": "2026-12-17",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "cves": [],
+   "ai": true,
+   "kind": "patch",
+   "ko_title": "포티웹(FortiWeb) 인증 우회 취약점 CVE-2026-142383 공격 시도 확인",
+   "summary": "FortiWeb 관리 GUI 경로 탐색 취약점(CVSS 9.8)으로 인증 우회 후 관리자 권한 실행 가능\n포티넷은 12월 9일 패치 배포, 12월 13일경 공개 PoC 확산\n보안업체 허니팟에서 12월 15일부터 관리자 계정 생성 시도 관측, 포티넷 공지에는 악용 언급 없음\n패치 후에도 남는 악성 관리자 계정과 설정 백업 노출 여부 점검 필요"
+  },
+  "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/": {
+   "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
+   "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+   "date": "2026-12-17",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "시스코 ASA·FTD 방화벽 VPN 최고 위험 취약점 CVE-2026-131524 악용 확인",
+   "summary": "ASA·FTD 방화벽 VPN 웹서버의 원격 코드 실행 취약점, CVSS 10.0, 인증 없이 공격 가능\n11월부터 실제 공격에 악용된 사실 확인, 공격 주체와 피해 규모는 미공개\n9월 16일 배포된 보안 업데이트로 해결, 함께 공개된 VPN 취약점 4종은 별도 업데이트 필요\n패치 이전 외부에 노출된 장비는 VPN 접속 기록과 관리자 설정 변경 이력 점검 필요"
+  },
+  "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/": {
+   "url": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
+   "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
+   "date": "2026-12-17",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "cves": [],
+   "ai": true,
+   "kind": "patch",
+   "ko_title": "오라클 DB 'Oracle24Shell' 취약점 CVE-2026-127507, 24년간 방치된 원격 코드 실행",
+   "summary": "Oracle XML DB 취약점(CVSS 9.8), 인증 없이 원격에서 공격 가능\n2002년 공개된 9.2.0.1 버전부터 현재 버전까지 기본 설정에 존재, 8080·1521 포트 노출 시 위험\n연구진 시연에서 oracle 계정 권한으로 OS 명령 실행 확인\n10월 28일 ZDI를 통해 제보, 12월 16일 수정 배포로 최신 패치 적용 필요"
   }
  },
  "incidents": {
@@ -6107,6 +6227,62 @@
     "https://www.edaily.co.kr/News/Read?newsId=01082406645679504"
    ],
    "title_ko": ""
+  },
+  "679c4d7d96": {
+   "id": "679c4d7d96",
+   "region": "global",
+   "type": "해킹·침해",
+   "org": "프린시펄파이낸셜그룹(PFG)",
+   "title": "미국 프린시펄파이낸셜그룹 전산 장애, 사이버 공격으로 확인",
+   "summary": "약 12일간 이어진 전산 장애가 사이버 공격에 따른 것이라고 CEO가 밝힘\nCEO는 CNBC 인터뷰에서 AI를 활용한 공격 정황을 언급, 피해 범위와 유출 여부는 기사에서 확인되지 않음\n16일 주가는 전일 대비 0.87% 하락한 92.41달러로 마감",
+   "scale": "",
+   "date": "2026-12-17",
+   "urls": [
+    "https://www.edaily.co.kr/News/Read?newsId=01371046645679504"
+   ],
+   "title_ko": ""
+  },
+  "6d181fbae6": {
+   "id": "6d181fbae6",
+   "region": "global",
+   "type": "해킹·침해",
+   "org": "줄리아(Julia) 프로젝트",
+   "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
+   "summary": "CI 시스템에서 AWS 액세스 키 4개와 PyPI 배포 토큰 2개 등 실시간 비밀값 탈취\n5월 사고로 노출된 CI 봉인 키가 생태계 비밀값에 재사용되어 다시 유출\n악성 배포물은 확인되지 않았으나 패키지 서버 접근 로그 유출 가능성은 배제 불가\n탈취된 키는 폐기 처리, 사용자 조치는 불필요하다고 밝힘",
+   "scale": "AWS 액세스 키 4개, PyPI 토큰 2개",
+   "date": "2026-12-17",
+   "urls": [
+    "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html"
+   ],
+   "title_ko": "줄리아(Julia) 언어 CI 시스템 침해, AWS 키와 PyPI 토큰 탈취"
+  },
+  "fe64bcefc2": {
+   "id": "fe64bcefc2",
+   "region": "global",
+   "type": "개인정보 유출",
+   "org": "오메가(OMEGA, 스와치그룹)",
+   "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
+   "summary": "서드파티 모듈 취약점을 통해 온라인 스토어 고객 개인정보 접근\n2017~2021년 주문 고객 정보가 대상이며 결제 카드·계좌·비밀번호는 유출되지 않았다고 밝힘\n피해 고객 수와 발생 시점, 공격 주체는 미공개\n피싱 위험 경고, 온라인 스토어 중단 후 취약점 수정 및 MyOmega 비밀번호 변경 권고",
+   "scale": "",
+   "date": "2026-12-17",
+   "urls": [
+    "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/"
+   ],
+   "title_ko": "스와치그룹 오메가 온라인몰 개인정보 유출, 서드파티 모듈 취약점 악용"
+  },
+  "0e570f4b2e": {
+   "id": "0e570f4b2e",
+   "region": "global",
+   "type": "개인정보 유출",
+   "org": "호스텔월드(Hostelworld)",
+   "title": "Hostelworld data breach exposes guest bookings, contact details",
+   "summary": "12월 10일 IT 시스템 취약점 악용으로 투숙 예약 정보와 연락처 노출\n12월 12일부터 여행 일정을 노린 WhatsApp 피싱 메시지와 결제 정보 요구 확인\n비밀번호·결제·은행 정보는 노출되지 않았다고 밝힘, 피해 규모는 미공개\n취약점은 발견 후 몇 시간 내 수정, 아일랜드 개인정보 감독기구에 신고",
+   "scale": "",
+   "date": "2026-12-17",
+   "urls": [
+    "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/"
+   ],
+   "title_ko": "호스텔월드 예약 정보 유출, 투숙객 연락처 노출"
   }
  },
  "since": "2026-12-12",
@@ -7033,6 +7209,7 @@
   "CVE-2021-45382",
   "CVE-2022-0028",
   "CVE-2022-0185",
+  "CVE-2022-0342",
   "CVE-2022-0492",
   "CVE-2022-0543",
   "CVE-2022-0609",
@@ -7095,6 +7272,7 @@
   "CVE-2022-26486",
   "CVE-2022-26500",
   "CVE-2022-26501",
+  "CVE-2022-26771",
   "CVE-2022-26871",
   "CVE-2022-26904",
   "CVE-2022-26923",
@@ -7116,6 +7294,7 @@
   "CVE-2022-3075",
   "CVE-2022-31199",
   "CVE-2022-3236",
+  "CVE-2022-32793",
   "CVE-2022-32893",
   "CVE-2022-32894",
   "CVE-2022-32917",
@@ -7304,6 +7483,7 @@
   "CVE-2023-44221",
   "CVE-2023-44487",
   "CVE-2023-45249",
+  "CVE-2023-45648",
   "CVE-2023-45727",
   "CVE-2023-46604",
   "CVE-2023-46747",
@@ -7373,6 +7553,7 @@
   "CVE-2024-23692",
   "CVE-2024-23897",
   "CVE-2024-24919",
+  "CVE-2024-25608",
   "CVE-2024-26169",
   "CVE-2024-27198",
   "CVE-2024-27199",
@@ -7390,6 +7571,7 @@
   "CVE-2024-30040",
   "CVE-2024-30051",
   "CVE-2024-30088",
+  "CVE-2024-3157",
   "CVE-2024-32113",
   "CVE-2024-3272",
   "CVE-2024-3273",
@@ -7402,6 +7584,7 @@
   "CVE-2024-36971",
   "CVE-2024-37079",
   "CVE-2024-37085",
+  "CVE-2024-37152",
   "CVE-2024-37383",
   "CVE-2024-38014",
   "CVE-2024-38080",
@@ -7415,6 +7598,7 @@
   "CVE-2024-38213",
   "CVE-2024-38217",
   "CVE-2024-38226",
+  "CVE-2024-38474",
   "CVE-2024-38475",
   "CVE-2024-38812",
   "CVE-2024-38813",
@@ -7569,6 +7753,7 @@
   "CVE-2025-27920",
   "CVE-2025-29635",
   "CVE-2025-29824",
+  "CVE-2025-29927",
   "CVE-2025-30066",
   "CVE-2025-30154",
   "CVE-2025-30397",
@@ -7605,6 +7790,7 @@
   "CVE-2025-40536",
   "CVE-2025-40551",
   "CVE-2025-40602",
+  "CVE-2025-4123",
   "CVE-2025-41244",
   "CVE-2025-41450",
   "CVE-2025-42599",
@@ -7615,9 +7801,12 @@
   "CVE-2025-43510",
   "CVE-2025-43520",
   "CVE-2025-43529",
+  "CVE-2025-4388",
   "CVE-2025-4427",
   "CVE-2025-4428",
+  "CVE-2025-4576",
   "CVE-2025-4632",
+  "CVE-2025-46337",
   "CVE-2025-47729",
   "CVE-2025-47812",
   "CVE-2025-47813",
@@ -7642,6 +7831,7 @@
   "CVE-2025-54068",
   "CVE-2025-5419",
   "CVE-2025-54236",
+  "CVE-2025-54249",
   "CVE-2025-54253",
   "CVE-2025-54309",
   "CVE-2025-54313",
@@ -7721,6 +7911,7 @@
   "CVE-2026-116779",
   "CVE-2026-118527",
   "CVE-2026-119977",
+  "CVE-2026-120017",
   "CVE-2026-120705",
   "CVE-2026-123039",
   "CVE-2026-123158",
@@ -7734,6 +7925,7 @@
   "CVE-2026-1281",
   "CVE-2026-129243",
   "CVE-2026-129448",
+  "CVE-2026-131524",
   "CVE-2026-131530",
   "CVE-2026-131914",
   "CVE-2026-132165",
@@ -7752,9 +7944,11 @@
   "CVE-2026-139934",
   "CVE-2026-140097",
   "CVE-2026-142119",
+  "CVE-2026-142383",
   "CVE-2026-142748",
   "CVE-2026-144435",
   "CVE-2026-145693",
+  "CVE-2026-145705",
   "CVE-2026-145717",
   "CVE-2026-147577",
   "CVE-2026-15409",
@@ -7831,6 +8025,7 @@
   "CVE-2026-39987",
   "CVE-2026-40217",
   "CVE-2026-41091",
+  "CVE-2026-41225",
   "CVE-2026-41709",
   "CVE-2026-41940",
   "CVE-2026-42016",
@@ -7868,6 +8063,8 @@
   "CVE-2026-56164",
   "CVE-2026-56290",
   "CVE-2026-56291",
+  "CVE-2026-58072",
+  "CVE-2026-58073",
   "CVE-2026-58644",
   "CVE-2026-58704",
   "CVE-2026-59310",
@@ -7917,6 +8114,7 @@
   "CVE-2026-85880",
   "CVE-2026-86060",
   "CVE-2026-86218",
+  "CVE-2026-86934",
   "CVE-2026-86950",
   "CVE-2026-87491",
   "CVE-2026-87886",
@@ -7940,7 +8138,10 @@
   "CVE-2026-96951",
   "CVE-2026-97229"
  ],
- "collected_at": "2026-12-17 01:19",
- "summarized_at": "2026-12-17 00:51",
- "down": []
+ "collected_at": "2026-12-17 07:47",
+ "summarized_at": "2026-12-17 07:49",
+ "down": [
+  "it.donga.com",
+  "rss.donga.com"
+ ]
 }
