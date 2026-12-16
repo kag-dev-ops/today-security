@@ -4441,6 +4441,95 @@
    "source": "보호나라",
    "lang": "ko",
    "cves": []
+  },
+  "https://www.boannews.com/news/articleView.html?idxno=148029": {
+   "url": "https://www.boannews.com/news/articleView.html?idxno=148029",
+   "title": "MS 365 노린 피싱 도구 ‘호스타일 하버’ 발견... 비밀번호 바꿔도 재접속 우려",
+   "date": "2026-12-16",
+   "source": "보안뉴스",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "8ee34c7d49"
+  },
+  "https://www.boannews.com/news/articleView.html?idxno=148049": {
+   "url": "https://www.boannews.com/news/articleView.html?idxno=148049",
+   "title": "티오리 ‘진트’ 팀, 오라클 DB서 24년 간 잠복한 치명적 취약점 발견",
+   "date": "2026-12-16",
+   "source": "보안뉴스",
+   "lang": "ko",
+   "cves": [
+    "CVE-2026-127507"
+   ],
+   "kind": "patch"
+  },
+  "https://www.boannews.com/news/articleView.html?idxno=148051": {
+   "url": "https://www.boannews.com/news/articleView.html?idxno=148051",
+   "title": "악성코드 심어진 채 판매되는 안드로이드폰... “사전설치 악성코드 2배 증가”",
+   "date": "2026-12-16",
+   "source": "보안뉴스",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "730c270495"
+  },
+  "https://www.etnews.com/20261216000393": {
+   "url": "https://www.etnews.com/20261216000393",
+   "title": "새 스마트폰에도 악성코드가…안드로이드 사전 감염 기기 2.5배로",
+   "date": "2026-12-16",
+   "source": "전자신문",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "9c60e248ba"
+  },
+  "https://www.donga.com/news/It/article/all/20261216/135212309/2": {
+   "url": "https://www.donga.com/news/It/article/all/20261216/135212309/2",
+   "title": "오라클 DB에 24년간 숨은 치명적 취약점…韓 보안 기업이 찾아냈다",
+   "date": "2026-12-16",
+   "source": "동아일보",
+   "lang": "ko",
+   "cves": [],
+   "kind": "patch"
+  },
+  "https://www.donga.com/news/Economy/article/all/20261216/135210300/1": {
+   "url": "https://www.donga.com/news/Economy/article/all/20261216/135210300/1",
+   "title": "‘랜섬웨어 감염’ 인천국제공항보안 “유출 정황 없고, 여객 개인정보와 무관”",
+   "date": "2026-12-16",
+   "source": "동아일보",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "24c1e6074b"
+  },
+  "https://www.segye.com/newsView/20261216517418": {
+   "url": "https://www.segye.com/newsView/20261216517418",
+   "title": "금감원, ‘AI 해킹 대응’ 디지털금융보안국 신설…포용금융실도 출범",
+   "date": "2026-12-16",
+   "source": "세계일보",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "369984a03e"
+  },
+  "https://www.hankyung.com/article/202612164296i": {
+   "url": "https://www.hankyung.com/article/202612164296i",
+   "title": "25시간 걸리던 해킹 13분 만에…AI 때문에 취약점 뚫린다",
+   "date": "2026-12-16",
+   "source": "한국경제",
+   "lang": "ko",
+   "cves": [],
+   "kind": "patch"
+  },
+  "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/": {
+   "url": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
+   "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
+   "date": "2026-12-16",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "cves": [],
+   "kind": "incident",
+   "inc": "cebddd228a"
   }
  },
  "incidents": {
@@ -5604,7 +5693,8 @@
     "https://www.edaily.co.kr/News/Read?newsId=04788806645678848",
     "https://www.donga.com/news/Economy/article/all/20261215/135207627/1",
     "https://www.boannews.com/news/articleView.html?idxno=148035",
-    "https://www.khan.co.kr/article/202612161359001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news"
+    "https://www.khan.co.kr/article/202612161359001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+    "https://www.donga.com/news/Economy/article/all/20261216/135210300/1"
    ],
    "title_ko": ""
   },
@@ -5800,6 +5890,71 @@
     "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/"
    ],
    "title_ko": "보험사 MetLife, 그룹 혜택 포털 침해 공개…일부 시스템 가동 중단"
+  },
+  "8ee34c7d49": {
+   "id": "8ee34c7d49",
+   "region": "kr",
+   "type": "피싱·스미싱",
+   "org": "MS",
+   "title": "MS 365 노린 피싱 도구 ‘호스타일 하버’ 발견... 비밀번호 바꿔도 재접속 우려",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-16",
+   "urls": [
+    "https://www.boannews.com/news/articleView.html?idxno=148029"
+   ]
+  },
+  "730c270495": {
+   "id": "730c270495",
+   "region": "kr",
+   "type": "악성코드",
+   "org": "",
+   "title": "악성코드 심어진 채 판매되는 안드로이드폰... “사전설치 악성코드 2배 증가”",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-16",
+   "urls": [
+    "https://www.boannews.com/news/articleView.html?idxno=148051"
+   ]
+  },
+  "9c60e248ba": {
+   "id": "9c60e248ba",
+   "region": "kr",
+   "type": "악성코드",
+   "org": "",
+   "title": "새 스마트폰에도 악성코드가…안드로이드 사전 감염 기기 2.5배로",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-16",
+   "urls": [
+    "https://www.etnews.com/20261216000393"
+   ]
+  },
+  "369984a03e": {
+   "id": "369984a03e",
+   "region": "kr",
+   "type": "해킹·침해",
+   "org": "금감원",
+   "title": "금감원, ‘AI 해킹 대응’ 디지털금융보안국 신설…포용금융실도 출범",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-16",
+   "urls": [
+    "https://www.segye.com/newsView/20261216517418"
+   ]
+  },
+  "cebddd228a": {
+   "id": "cebddd228a",
+   "region": "global",
+   "type": "랜섬웨어",
+   "org": "",
+   "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-16",
+   "urls": [
+    "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/"
+   ]
   }
  },
  "since": "2026-12-12",
@@ -7633,9 +7788,9 @@
   "CVE-2026-96951",
   "CVE-2026-97229"
  ],
- "collected_at": "2026-12-16 16:47",
+ "collected_at": "2026-12-16 17:40",
  "summarized_at": "2026-12-16 16:56",
  "down": [
-  "rss.donga.com"
+  "www.ajunews.com"
  ]
 }
