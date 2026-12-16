@@ -7940,10 +7940,7 @@
   "CVE-2026-96951",
   "CVE-2026-97229"
  ],
- "collected_at": "2026-12-17 00:48",
+ "collected_at": "2026-12-17 01:19",
  "summarized_at": "2026-12-17 00:51",
- "down": [
-  "it.donga.com",
-  "rss.donga.com"
- ]
+ "down": []
 }
