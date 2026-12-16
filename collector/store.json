@@ -4847,6 +4847,36 @@
    "kind": "patch",
    "ko_title": "오라클 DB 'Oracle24Shell' 취약점 CVE-2026-127507, 24년간 방치된 원격 코드 실행",
    "summary": "Oracle XML DB 취약점(CVSS 9.8), 인증 없이 원격에서 공격 가능\n2002년 공개된 9.2.0.1 버전부터 현재 버전까지 기본 설정에 존재, 8080·1521 포트 노출 시 위험\n연구진 시연에서 oracle 계정 권한으로 OS 명령 실행 확인\n10월 28일 ZDI를 통해 제보, 12월 16일 수정 배포로 최신 패치 적용 필요"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210290": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210290",
+   "title": "기업 교육 플랫폼 겟스마트 해킹…외부 클라우드 접근 키 유출로 회원정보 탈취",
+   "date": "2026-12-17",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "4e9e72752a"
+  },
+  "https://www.donga.com/news/Inter/article/all/20261217/135215133/2": {
+   "url": "https://www.donga.com/news/Inter/article/all/20261217/135215133/2",
+   "title": "‘반도체 기술유출’ 제보한 한국인, 中서 징역 8년 선고",
+   "date": "2026-12-17",
+   "source": "동아일보",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "ec79f772d5"
+  },
+  "https://www.donga.com/news/Inter/article/all/20261217/135214681/2": {
+   "url": "https://www.donga.com/news/Inter/article/all/20261217/135214681/2",
+   "title": "美의회 “AI칩 中유출 조사”… 韓도 대상에",
+   "date": "2026-12-17",
+   "source": "동아일보",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "43203c0457"
   }
  },
  "incidents": {
@@ -6283,6 +6313,45 @@
     "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/"
    ],
    "title_ko": "호스텔월드 예약 정보 유출, 투숙객 연락처 노출"
+  },
+  "4e9e72752a": {
+   "id": "4e9e72752a",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "",
+   "title": "기업 교육 플랫폼 겟스마트 해킹…외부 클라우드 접근 키 유출로 회원정보 탈취",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-17",
+   "urls": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210290"
+   ]
+  },
+  "ec79f772d5": {
+   "id": "ec79f772d5",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "반도체",
+   "title": "‘반도체 기술유출’ 제보한 한국인, 中서 징역 8년 선고",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-17",
+   "urls": [
+    "https://www.donga.com/news/Inter/article/all/20261217/135215133/2"
+   ]
+  },
+  "43203c0457": {
+   "id": "43203c0457",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "美의회",
+   "title": "美의회 “AI칩 中유출 조사”… 韓도 대상에",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-17",
+   "urls": [
+    "https://www.donga.com/news/Inter/article/all/20261217/135214681/2"
+   ]
   }
  },
  "since": "2026-12-12",
@@ -8138,10 +8207,7 @@
   "CVE-2026-96951",
   "CVE-2026-97229"
  ],
- "collected_at": "2026-12-17 07:47",
+ "collected_at": "2026-12-17 08:16",
  "summarized_at": "2026-12-17 07:49",
- "down": [
-  "it.donga.com",
-  "rss.donga.com"
- ]
+ "down": []
 }
