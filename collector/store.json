@@ -5526,6 +5526,7 @@
    "source": "데일리시큐",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
    "inc": "2910cc7512"
   },
@@ -5536,6 +5537,7 @@
    "source": "데일리시큐",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
    "inc": "9835ec477d"
   },
@@ -5546,8 +5548,10 @@
    "source": "전자신문",
    "lang": "ko",
    "cves": [],
-   "kind": "incident",
-   "inc": "4774165c72"
+   "ai": true,
+   "kind": "other",
+   "ko_title": "시큐어링크 SL-Guard, GS인증 1등급 획득",
+   "summary": "화면·출력물 정보유출방지 솔루션 SL-Guard v1.0 GS인증 1등급 획득\n업무 PC 화면 촬영과 문서 출력 반출 방지·추적 기능"
   },
   "https://www.donga.com/news/Economy/article/all/20261217/135218203/2": {
    "url": "https://www.donga.com/news/Economy/article/all/20261217/135218203/2",
@@ -5556,6 +5560,7 @@
    "source": "동아일보",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
    "inc": "9826c3f51a"
   },
@@ -5566,6 +5571,7 @@
    "source": "동아일보",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
    "inc": "9826c3f51a"
   },
@@ -5576,6 +5582,7 @@
    "source": "동아일보",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
    "inc": "ea49b166b3"
   },
@@ -5586,8 +5593,9 @@
    "source": "매일경제",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
-   "inc": "b37135c6cb"
+   "inc": "9826c3f51a"
   },
   "https://www.mk.co.kr/news/it/12236864": {
    "url": "https://www.mk.co.kr/news/it/12236864",
@@ -5596,8 +5604,10 @@
    "source": "매일경제",
    "lang": "ko",
    "cves": [],
-   "kind": "incident",
-   "inc": "bcf7123bc4"
+   "ai": true,
+   "kind": "other",
+   "ko_title": "금융권 AI 시대 사이버보안 공동 대응 세미나",
+   "summary": "한국경영연구원 세미나, 금융권 공동 보안체계와 위협정보 공유 강조\n경영진과 보안 현장 단절이 해킹 허점의 원인이라는 진단"
   },
   "https://www.sedaily.com/article/20127965": {
    "url": "https://www.sedaily.com/article/20127965",
@@ -5606,8 +5616,10 @@
    "source": "서울경제",
    "lang": "ko",
    "cves": [],
-   "kind": "incident",
-   "inc": "ce8845610c"
+   "ai": true,
+   "kind": "other",
+   "ko_title": "금융위 보이스피싱 피해금 815억 원 사전 차단 공무원 시상",
+   "summary": "보이스피싱 피해금 815억 원 사전 차단 성과 공무원 8명 시상\n하반기 적극행정 우수공무원 선정, 우수상 6명·장려상 2명"
   },
   "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html": {
    "url": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
@@ -5616,8 +5628,351 @@
    "source": "The Hacker News",
    "lang": "en",
    "cves": [],
+   "ai": true,
    "kind": "incident",
-   "inc": "13cb8a387c"
+   "inc": "f3900a41c1"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210332": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210332",
+   "title": "랜섬웨어보다 무서운 데이터 파괴 공격…이스라엘 기업 노린 ‘랜드리퍼’",
+   "date": "2026-12-17",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "d705d5bb65"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210331": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210331",
+   "title": "미국 대형 보험사 잇따라 해킹…메트라이프·애신·올스테이트 침해사고 공개",
+   "date": "2026-12-17",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "a8fd15d0d4"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210330": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210330",
+   "title": "스위스 명품 시계 브랜드 오메가 미국 법인 해킹…고객 이름·전화번호·구매금액 유출 정황",
+   "date": "2026-12-17",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "fe64bcefc2"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210329": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210329",
+   "title": "SAP 넷위버 최고 위험도 취약점 실제 악용…기업 ERP 관리자 계정 탈취 위협",
+   "date": "2026-12-17",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [
+    "CVE-2026-120017"
+   ],
+   "ai": true,
+   "kind": "patch",
+   "ko_title": "SAP 넷위버 최고 위험도 인증 우회 취약점 실제 악용",
+   "summary": "넷위버 인증 우회 취약점으로 정상 사용자 가장해 업무시스템 접근 가능\n12월 둘째 주부터 자동화된 악용 공격 관측(오나프시스)\nSAP 기반 ERP 운영 기업의 각별한 주의 요구"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210328": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210328",
+   "title": "포티넷 포티웹 인증 우회 취약점 실제 악용…관리자 계정 생성·인증정보 탈취",
+   "date": "2026-12-17",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [
+    "CVE-2026-142383"
+   ],
+   "ai": true,
+   "kind": "patch",
+   "ko_title": "포티넷 포티웹 인증 우회 취약점 실제 악용",
+   "summary": "포티웹 인증 우회 취약점(CVE-2026-142383, CVSS 9.8) 악용 관측\n비인가 관리자 계정 생성과 설정 정보·인증서 개인키 탈취\n포티넷 9일 보안 패치 공개, 운영 기관의 신속한 대응 요구"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210327": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210327",
+   "title": "MS 윈도우 서버 ‘IIS2Bleed’ 취약점 실제 공격에 악용…보안 패치 서둘러야",
+   "date": "2026-12-17",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [
+    "CVE-2026-145705"
+   ],
+   "ai": true,
+   "kind": "patch",
+   "ko_title": "윈도우 IIS2Bleed 정보 노출 취약점 실제 공격에 악용",
+   "summary": "윈도우 HTTP.sys 커널 드라이버 정보 노출 취약점 악용 확인\nCISA 16일 실제 악용 취약점 목록(KEV) 등재\nNemesIIS와 별개 취약점, IIS 웹서버 추가 점검 요구"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210326": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210326",
+   "title": "미국 법무부도 뚫렸다…AI 해킹 도구 ‘아르텍스’에 긴급통신 시스템 침해",
+   "date": "2026-12-17",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "f3900a41c1"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210325": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210325",
+   "title": "KISA, 시스코 방화벽 취약점 2종 보안 업데이트 권고…실제 공격 악용 확인",
+   "date": "2026-12-17",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "patch",
+   "ko_title": "시스코 시큐어 방화벽 취약점 2종 보안 업데이트 권고",
+   "summary": "ASA·FTD 방화벽 취약점 2종 대상, 보안 업데이트 권고\n인증 없이 원격 코드 실행 가능한 치명적 취약점 포함, 실제 공격에 악용 확인\nKISA 보호나라 보안공지로 17일 안내"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210324": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210324",
+   "title": "KISA, 아파치 톰캣 보안 취약점 17개 패치 권고…인증 우회·민감정보 노출 위험",
+   "date": "2026-12-17",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "patch",
+   "ko_title": "아파치 톰캣 취약점 17건 보안 업데이트 권고",
+   "summary": "인증 우회·민감정보 노출·HTTP 요청 처리 오류 등 17개 취약점\nKISA 보호나라 보안공지로 17일 안내\n해당 제품 사용 기업·기관의 신속한 업데이트 요구"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210322": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210322",
+   "title": "금융위, 잇따른 은행권 해킹에 5대 금융지주·은행 소집…보안 대책 재점검",
+   "date": "2026-12-17",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "금융위, 은행권 해킹 대응 점검 위해 5대 금융지주 소집",
+   "summary": "22일 5대 금융지주·은행 관계자 비공개 회의 개최\n은행권 잇단 개인정보 유출 대응 현황과 보안 대책 보완 논의"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210320": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210320",
+   "title": "KISA·현대해상, 중소기업 해킹 예방부터 피해 보상까지 지원…사이버보험 연계",
+   "date": "2026-12-17",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "KISA·현대해상, 중소기업 사이버 침해 예방·보험 연계 협약",
+   "summary": "중소기업 보안 역량 강화와 사이버보안 보험 가입 지원 업무협약\n침해 예방 기술 지원부터 피해 보상까지 연계 추진"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210319": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210319",
+   "title": "개인정보위, AI 해킹·양자컴퓨팅 위협 대응 강화…내년 기술개발 예산 182억원",
+   "date": "2026-12-17",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "개인정보위, 2027년 개인정보 보호 기술 R&D 예산 182억 원 편성",
+   "summary": "AI 해킹·양자컴퓨팅 대응 R&D 예산 133억 원에서 182억 원으로 36.7% 증액\n개인정보 유출 사전 차단 기술 개발 확대"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210318": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210318",
+   "title": "패스트뷰 콘텐츠 유통 플랫폼 ‘뷰어스’ 해킹…파트너사 관리자 계정정보 유출",
+   "date": "2026-12-17",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "87754d86e2"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210317": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210317",
+   "title": "스마트 사료관리 플랫폼 마이피드 해킹…회원·사전등록자 개인정보 유출",
+   "date": "2026-12-17",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "71bc007d23"
+  },
+  "https://www.boannews.com/news/articleView.html?idxno=148056": {
+   "url": "https://www.boannews.com/news/articleView.html?idxno=148056",
+   "title": "보험 상담도 신규 가입도 차질 빚은 올스테이트... 원인으로 AI 사이버 공격 지목",
+   "date": "2026-12-17",
+   "source": "보안뉴스",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "a8fd15d0d4"
+  },
+  "https://www.khan.co.kr/article/202612172101015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news": {
+   "url": "https://www.khan.co.kr/article/202612172101015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
+   "title": "조희대 측 “소추권 남용 중점적 검토”…판사들은 “독립 침해 유감” 반발 지속",
+   "date": "2026-12-18",
+   "source": "경향신문",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "조희대 대법원장 탄핵심판, 헌재 첫 정기 평의 진행",
+   "summary": "헌재 정기 평의 개최, 탄핵 논의는 이뤄지지 않음\n재판관들 21일 재소집 예정"
+  },
+  "https://www.kmib.co.kr/article/20261217502149": {
+   "url": "https://www.kmib.co.kr/article/20261217502149",
+   "title": "우리은행도 AI 해킹에 뚫렸다⋯ 두 달 새 4대 은행 모두 당해",
+   "date": "2026-12-18",
+   "source": "국민일보",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "9826c3f51a"
+  },
+  "https://www.segye.com/newsView/20261217517800": {
+   "url": "https://www.segye.com/newsView/20261217517800",
+   "title": "우리은행장 \"AI 악용 해킹, 2차 인증까지 우회…원점서 재점검\"",
+   "date": "2026-12-17",
+   "source": "세계일보",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "9826c3f51a"
+  },
+  "https://www.hankyung.com/article/2026121771421": {
+   "url": "https://www.hankyung.com/article/2026121771421",
+   "title": "티머니모빌리티 정보 유출…결제내역 6만3000건 털려",
+   "date": "2026-12-17",
+   "source": "한국경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "2910cc7512"
+  },
+  "https://www.sedaily.com/article/20128172": {
+   "url": "https://www.sedaily.com/article/20128172",
+   "title": "“AI 해킹 맞서 위협정보 공유…금융권 공동 대응 강화해야”",
+   "date": "2026-12-17",
+   "source": "서울경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "금융권 AI 시대 사이버보안 공동 대응 세미나",
+   "summary": "한국경영연구원 세미나, 금융권 공동 보안체계와 위협정보 공유 강조\n경영진과 보안 현장 단절이 해킹 허점의 원인이라는 진단"
+  },
+  "https://www.fnnews.com/news/202612171827537825": {
+   "url": "https://www.fnnews.com/news/202612171827537825",
+   "title": "티머니모빌리티 해킹… 결제내역 8만6000건 유출",
+   "date": "2026-12-17",
+   "source": "파이낸셜뉴스",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "2910cc7512"
+  },
+  "https://www.edaily.co.kr/News/Read?newsId=01092246645679832": {
+   "url": "https://www.edaily.co.kr/News/Read?newsId=01092246645679832",
+   "title": "러트닉 \"앨리스 황 곧 기소될 것\"…칩 유출 추궁엔 \"가짜뉴스\"",
+   "date": "2026-12-18",
+   "source": "이데일리",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "러트닉 상무부 장관, 엔비디아 칩 중국 유출 의혹 청문회 답변",
+   "summary": "상원 청문회에서 수출통제 부실 추궁에 가짜뉴스 반박과 리쇼어링 강조\n앨리스 황 기소 임박 발언(장관 주장)"
+  },
+  "https://www.edaily.co.kr/News/Read?newsId=04949526645679504": {
+   "url": "https://www.edaily.co.kr/News/Read?newsId=04949526645679504",
+   "title": "9·11 꺼낸 러트닉 \"안보에 약하단 말 못참아\"…칩 유출 추궁엔 '리쇼어링' 맞불",
+   "date": "2026-12-17",
+   "source": "이데일리",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "러트닉 상무부 장관, 엔비디아 칩 중국 유출 의혹 청문회 답변",
+   "summary": "상원 청문회에서 수출통제 부실 추궁에 가짜뉴스 반박과 리쇼어링 강조\n앨리스 황 기소 임박 발언(장관 주장)"
+  },
+  "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html": {
+   "url": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
+   "title": "PHP Patches Five Critical Flaws, Including Two Decades-Old Apache Command Execution Bugs",
+   "date": "2026-12-17",
+   "source": "The Hacker News",
+   "lang": "en",
+   "cves": [],
+   "ai": true,
+   "kind": "patch",
+   "ko_title": "PHP 보안 결함 15건 수정, 치명적 5건 포함",
+   "summary": "전 지원 버전의 보안 결함 15건 수정\n치명적 5건 중 2건은 2003·2005년부터 Apache 모듈에 존재한 명령 실행 결함"
+  },
+  "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html": {
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
+   "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
+   "date": "2026-12-17",
+   "source": "The Hacker News",
+   "lang": "en",
+   "cves": [],
+   "ai": true,
+   "kind": "patch",
+   "ko_title": "바라쿠다 이메일 보안 게이트웨이 치명적 취약점 악용",
+   "summary": "ESG 어플라이언스 치명적 취약점으로 root 권한 탈취\n지속성 악성 파일 설치와 로그 기록 삭제 확인"
+  },
+  "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html": {
+   "url": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
+   "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
+   "date": "2026-12-17",
+   "source": "The Hacker News",
+   "lang": "en",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "TA393, 걸프 지역 전략 분야 겨냥 표적 자격 증명 피싱",
+   "summary": "UAE·사우디 정부·투자·에너지 기관과 자문사 대상 저빈도 표적 피싱\n고용형 해킹 그룹 활동으로 평가, 2025년 11월~2026년 9월 관측"
+  },
+  "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/": {
+   "url": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
+   "title": "NemesIIS exploitation: From reconnaissance to ransomware",
+   "date": "2026-12-18",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "8eab858f0e"
+  },
+  "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/": {
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
+   "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
+   "date": "2026-12-17",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "SAP 넷위버 최고 위험도 인증 우회 취약점 실제 악용",
+   "summary": "넷위버 인증 우회 취약점으로 정상 사용자 가장해 업무시스템 접근 가능\n12월 둘째 주부터 자동화된 악용 공격 관측(오나프시스)\nSAP 기반 ERP 운영 기업의 각별한 주의 요구"
+  },
+  "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/": {
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
+   "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
+   "date": "2026-12-17",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "윈도우 IIS2Bleed 정보 노출 취약점 실제 공격에 악용",
+   "summary": "윈도우 HTTP.sys 커널 드라이버 정보 노출 취약점 악용 확인\nCISA 16일 실제 악용 취약점 목록(KEV) 등재\nNemesIIS와 별개 취약점, IIS 웹서버 추가 점검 요구"
   }
  },
  "incidents": {
@@ -6023,18 +6378,19 @@
   },
   "8eab858f0e": {
    "id": "8eab858f0e",
-   "region": "kr",
+   "region": "global",
    "type": "해킹·침해",
    "org": "마이크로소프트",
-   "title": "NemesIIS 웜, ASP.NET 원격코드실행 취약점으로 IIS 서버 감염 확산",
-   "summary": "ESET 확인, 신규 패치된 CVE-2026-142748(CVSS 9.8) 취약점 악용\n인증 없이 원격 코드 실행 가능, 웜 이름은 'NemesIIS Autohunt'\n인터넷에 노출된 IIS·ASP.NET 서버를 자동 탐색·침입·보고",
+   "title": "NemesIIS 웜, 정찰 단계에서 랜섬웨어 배포로 확대",
+   "summary": "NemesIIS 공격이 정찰에서 랜섬웨어 배포 단계로 확대\n침해된 IIS 서버를 다시 운영 전환할 때 위험 지적",
    "scale": "3,395대 서버",
    "date": "2026-12-11",
    "urls": [
     "https://www.dailysecu.com/news/articleView.html?idxno=210159",
     "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
     "https://www.dailysecu.com/news/articleView.html?idxno=210215",
-    "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html"
+    "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
+    "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/"
    ],
    "title_ko": ""
   },
@@ -6115,8 +6471,8 @@
    "region": "kr",
    "type": "개인정보 유출",
    "org": "LG CNS",
-   "title": "LG 4개 계열사 임직원 포털 ID 유출…개인정보위 신고",
-   "summary": "LG CNS 관리 클라우드PC 침해를 조사하던 중 임직원 포털 ID 유출 확인\nLG전자·LG화학·LG에너지솔루션·LG CNS 4개사가 개인정보위에 신고\n비밀번호·연락처·고객정보는 유출되지 않았다고 설명",
+   "title": "LG 4개 계열사 임직원 포털 ID 유출, 개인정보위 신고",
+   "summary": "LG 계열사 4곳 임직원 포털 ID 유출, 개인정보보호위원회에 신고\nLG CNS 클라우드PC 침해와 연관된 것으로 보도",
    "scale": "생산 시설 15곳 가동 중단(6개국 12개 생산법인)",
    "date": "2026-12-11",
    "urls": [
@@ -6371,8 +6727,7 @@
    "scale": "",
    "date": "2026-12-14",
    "urls": [
-    "https://www.donga.com/news/Economy/article/all/20261214/135194445/1",
-    "https://www.mk.co.kr/news/economy/12236870"
+    "https://www.donga.com/news/Economy/article/all/20261214/135194445/1"
    ],
    "title_ko": ""
   },
@@ -6997,13 +7352,15 @@
    "region": "global",
    "type": "해킹·침해",
    "org": "올스테이트(Allstate)",
-   "title": "올스테이트, AI 기반 사이버 공격 주장…11월 중순부터 서비스 장애",
-   "summary": "11월 중순부터 서비스 장애 발생, 회사는 AI 기반 사이버 공격 탓으로 설명\n11월 18일부터 IT 시스템 의심 활동 확인, 공격 여부 조사 중\nAI 활용 추정 공격의 피해 범위와 개인정보 유출 여부는 기사에 없음",
+   "title": "올스테이트, AI 기반 사이버 공격으로 보험 서비스 차질",
+   "summary": "11월 18일 이후 전산망 수상 활동 탐지, AI 기반 사이버 공격으로 보고 있다고 공시\n애플리케이션 중단으로 고객 상담과 신규 보험 판매 차질\n공격자 데이터 접근 여부 미공개, 조사 진행",
    "scale": "",
    "date": "2026-12-16",
    "urls": [
     "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/",
-    "https://www.edaily.co.kr/News/Read?newsId=01082406645679504"
+    "https://www.edaily.co.kr/News/Read?newsId=01082406645679504",
+    "https://www.dailysecu.com/news/articleView.html?idxno=210331",
+    "https://www.boannews.com/news/articleView.html?idxno=148056"
    ],
    "title_ko": ""
   },
@@ -7040,14 +7397,15 @@
    "region": "global",
    "type": "개인정보 유출",
    "org": "오메가(OMEGA, 스와치그룹)",
-   "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
-   "summary": "서드파티 모듈 취약점을 통해 온라인 스토어 고객 개인정보 접근\n2017~2021년 주문 고객 정보가 대상이며 결제 카드·계좌·비밀번호는 유출되지 않았다고 밝힘\n피해 고객 수와 발생 시점, 공격 주체는 미공개\n피싱 위험 경고, 온라인 스토어 중단 후 취약점 수정 및 MyOmega 비밀번호 변경 권고",
+   "title": "오메가 미국 온라인몰 해킹, 고객 개인정보 노출",
+   "summary": "11월 27~29일 쇼핑몰 결제 연동 모듈 취약점 악용해 고객정보 접근\n2017~2021년 구매 고객 이름·이메일·전화번호·구매금액 노출 가능성\n카드·계좌·비밀번호 미포함 주장, 국내 고객 피해 여부 미확인",
    "scale": "",
    "date": "2026-12-17",
    "urls": [
-    "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/"
+    "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
+    "https://www.dailysecu.com/news/articleView.html?idxno=210330"
    ],
-   "title_ko": "스와치그룹 오메가 온라인몰 개인정보 유출, 서드파티 모듈 취약점 악용"
+   "title_ko": ""
   },
   "0e570f4b2e": {
    "id": "0e570f4b2e",
@@ -7068,8 +7426,8 @@
    "region": "kr",
    "type": "개인정보 유출",
    "org": "우리은행",
-   "title": "우리은행, 제휴서비스 시스템 해킹…개인정보 1만4000건 유출",
-   "summary": "외부 제휴서비스 신청 시스템 해킹으로 개인정보 1만4175건 유출\n유출 규모는 은행 직원 1만3437건, 제휴 서비스 신청인 738건\n유출 항목은 이름·사용자 ID·전화번호·이메일이며 주민번호·금융정보는 제외\nAI 기술을 활용한 공격으로 알려졌으며 공격 IP는 남미·유럽 소재로 파악",
+   "title": "우리은행 제휴서비스 시스템 해킹, 개인정보 1만4175건 유출",
+   "summary": "제휴서비스 신청 시스템 AI 활용 해킹, 개인정보 1만4175건 유출\n피해 정보 대부분 직원 정보\n2차 인증 우회 방식으로 파악, 사이트 폐쇄·긴급 점검 착수",
    "scale": "1만4175건",
    "date": "2026-12-17",
    "urls": [
@@ -7085,7 +7443,10 @@
     "https://www.chosun.com/economy/economy_general/2026/12/17/7QPBN7KIG5B7BIHDIC64HWN7CQ/",
     "https://www.mk.co.kr/news/economy/12236638",
     "https://www.donga.com/news/Economy/article/all/20261217/135218203/2",
-    "https://www.donga.com/news/Society/article/all/20261217/135218034/1"
+    "https://www.donga.com/news/Society/article/all/20261217/135218034/1",
+    "https://www.segye.com/newsView/20261217517800",
+    "https://www.mk.co.kr/news/economy/12236870",
+    "https://www.kmib.co.kr/article/20261217502149"
    ],
    "title_ko": ""
   },
@@ -7142,13 +7503,15 @@
    "region": "global",
    "type": "해킹·침해",
    "org": "미국 법무부",
-   "title": "미 법무부, NemesIIS 취약점 노린 AI 활용 공격으로 시스템 침해",
-   "summary": "비상 알림에 쓰이던 구형 시스템 운영 중단, 현재 조사 진행\n보안업체 갬빗시큐리티는 MS 플랫폼 NemesIIS 취약점 악용과 AI 활용 정황 분석\n데이터베이스 파일 복사 정황이 있으나 법무부는 유출 여부를 확인하지 않음\n복사된 기록 건수와 영향받은 직원 수는 공개되지 않음",
+   "title": "미 법무부 긴급통신 시스템 침해, AI 도구 아르텍스 공격 정황",
+   "summary": "폐기 예정 노후 긴급통신 시스템 침해, 현재 중대한 서비스 장애 없음\n직원 전화번호·문자 통신 내용 관련 파일 복사 흔적 확인\nAI 기반 해킹 도구 아르텍스 이용 공격으로 추정, 피해 규모 미공개",
    "scale": "",
    "date": "2026-12-17",
    "urls": [
     "https://www.boannews.com/news/articleView.html?idxno=148053",
-    "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/"
+    "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+    "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
+    "https://www.dailysecu.com/news/articleView.html?idxno=210326"
    ],
    "title_ko": ""
   },
@@ -7157,16 +7520,18 @@
    "region": "kr",
    "type": "개인정보 유출",
    "org": "티머니모빌리티",
-   "title": "티머니모빌리티 PG 시스템 해킹…결제내역 8만6000여건 유출",
-   "summary": "14일 PG 관리자 웹에 비정상 시스템 호출로 불법 로그인 발생\n결제내역 8만6734건과 가맹점 정보 256건 유출, 중복 제거 시 감소\n카드번호·휴대폰번호 등 암호화·마스킹 정보와 가맹점 정산 정보 포함\nPG 계약 업체 10여 곳으로 피해 범위가 확대될 가능성 제기",
-   "scale": "결제내역 8만6734건",
+   "title": "티머니모빌리티 PG 시스템 해킹, 결제내역 8만6734건 유출",
+   "summary": "PG 관리자웹 외부 침해 인지 후 접근 차단과 시스템 운영 중지\n결제내역 8만6734건과 가맹점·임직원 정보 유출 확인(일부 6만3000건 보도)\nPG 계약사 카카오모빌리티 등 10여 곳으로 피해 확대 가능성",
+   "scale": "8만6734건",
    "date": "2026-12-17",
    "urls": [
     "https://zdnet.co.kr/view/?no=20261217155740",
     "https://www.chosun.com/economy/tech_it/2026/12/17/MM2DGM3DHFRDGMBXGIZWKN3GMU/",
     "https://www.fnnews.com/news/202612171342538145",
     "https://www.hankyung.com/article/2026121766697",
-    "https://www.dailysecu.com/news/articleView.html?idxno=210315"
+    "https://www.dailysecu.com/news/articleView.html?idxno=210315",
+    "https://www.hankyung.com/article/2026121771421",
+    "https://www.fnnews.com/news/202612171827537825"
    ],
    "title_ko": ""
   },
@@ -7202,66 +7567,57 @@
    "id": "9835ec477d",
    "region": "kr",
    "type": "개인정보 유출",
-   "org": "",
-   "title": "AI 학습 플랫폼 콴다 해킹…9,490명 개인정보 유출, AI 튜터 대화 내용까지 노출",
-   "summary": "",
-   "scale": "9,490명",
+   "org": "매스프레소(콴다)",
+   "title": "AI 학습 플랫폼 콴다 해킹, 회원 9490명 개인정보 유출",
+   "summary": "5~14일 시스템 보안 취약점 악용해 회원 개인정보 조회\n시험 대비 서비스 6261명 정보 최다, 시험지 이미지·AI 튜터 대화 노출\n접근권한 검증 결함과 인증 우회 취약점 악용 확인",
+   "scale": "9490명",
    "date": "2026-12-17",
    "urls": [
     "https://www.dailysecu.com/news/articleView.html?idxno=210314"
-   ]
+   ],
+   "title_ko": ""
   },
-  "4774165c72": {
-   "id": "4774165c72",
+  "d705d5bb65": {
+   "id": "d705d5bb65",
+   "region": "global",
+   "type": "악성코드",
+   "org": "이스라엘 건설·장비 제조기업",
+   "title": "이스라엘 건설·장비 기업 노린 와이퍼 악성코드 랜드리퍼",
+   "summary": "지난 3월 말 이스라엘 건설·장비 기업 내부 PC에 배포 확인\nUEFI 부팅 단계에서 실행, 저장장치 데이터 무작위 덮어쓰기\nCHKDSK 화면으로 위장, 이란 연계 추정 조직 러스티 부츠 지목",
+   "scale": "",
+   "date": "2026-12-17",
+   "urls": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210332"
+   ],
+   "title_ko": ""
+  },
+  "87754d86e2": {
+   "id": "87754d86e2",
    "region": "kr",
    "type": "개인정보 유출",
-   "org": "시큐어링크",
-   "title": "시큐어링크, 개인정보 유출 사각지대 잡는다…'SL-Guard' GS인증 1등급 획득",
-   "summary": "",
+   "org": "패스트뷰(뷰어스)",
+   "title": "콘텐츠 유통 플랫폼 뷰어스 해킹, 파트너사 관리자 계정정보 유출",
+   "summary": "12월 8일 36분간 외부 접근으로 CP 관리자 시스템 회원정보 조회\n이메일·회원번호·계정 권한·소속 파트너사 정보 유출\n담당자 연락처·정산 계좌·비밀번호는 조회 흔적 미확인",
    "scale": "",
    "date": "2026-12-17",
    "urls": [
-    "https://www.etnews.com/20261217000452"
-   ]
+    "https://www.dailysecu.com/news/articleView.html?idxno=210318"
+   ],
+   "title_ko": ""
   },
-  "ce8845610c": {
-   "id": "ce8845610c",
+  "71bc007d23": {
+   "id": "71bc007d23",
    "region": "kr",
-   "type": "피싱·스미싱",
-   "org": "보이스피싱",
-   "title": "보이스피싱 피해 815억 사전 차단…금융위, 적극행정 우수공무원 8명 시상",
-   "summary": "",
-   "scale": "8명",
-   "date": "2026-12-17",
-   "urls": [
-    "https://www.sedaily.com/article/20127965"
-   ]
-  },
-  "13cb8a387c": {
-   "id": "13cb8a387c",
-   "region": "global",
-   "type": "해킹·침해",
-   "org": "",
-   "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
-   "summary": "",
+   "type": "개인정보 유출",
+   "org": "에임비랩(마이피드)",
+   "title": "스마트 사료관리 플랫폼 마이피드 해킹, 회원·사전등록자 개인정보 유출",
+   "summary": "12월 10일 약 2시간 45분간 자동화 도구로 비정상 접근\n회원·사전등록자 이름·휴대폰·주소·이메일·서비스 아이디 유출\n주민번호·비밀번호 미유출, 일부 계정 무단 로그인 확인",
    "scale": "",
    "date": "2026-12-17",
    "urls": [
-    "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html"
-   ]
-  },
-  "bcf7123bc4": {
-   "id": "bcf7123bc4",
-   "region": "kr",
-   "type": "해킹·침해",
-   "org": "금융권",
-   "title": "“금융권 해킹, 기본부터 뚫렸다…경영진·현장 단절이 문제”",
-   "summary": "",
-   "scale": "",
-   "date": "2026-12-18",
-   "urls": [
-    "https://www.mk.co.kr/news/it/12236864"
-   ]
+    "https://www.dailysecu.com/news/articleView.html?idxno=210317"
+   ],
+   "title_ko": ""
   }
  },
  "since": "2026-12-12",
@@ -9117,7 +9473,9 @@
   "CVE-2026-96951",
   "CVE-2026-97229"
  ],
- "collected_at": "2026-12-17 17:35",
- "summarized_at": "2026-12-17 16:52",
- "down": []
+ "collected_at": "2026-12-18 00:46",
+ "summarized_at": "2026-12-18 00:53",
+ "down": [
+  "rss.donga.com"
+ ]
 }
