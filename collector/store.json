@@ -6099,6 +6099,26 @@
    "kind": "patch",
    "ko_title": "PHP, Apache mod_php 치명적 원격 코드 실행 취약점 2건 패치",
    "summary": "대상: Apache 웹서버에서 mod_php로 동작하는 PHP\n인증 없이 원격 코드 실행 가능한 치명적 취약점 2건 포함, 보안 업데이트 배포"
+  },
+  "https://www.donga.com/news/Economy/article/all/20261218/135222655/2": {
+   "url": "https://www.donga.com/news/Economy/article/all/20261218/135222655/2",
+   "title": "우리銀도 해킹에 1만3000명 정보 유출… 4대은행 다 뚫렸다",
+   "date": "2026-12-18",
+   "source": "동아일보",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "b37135c6cb"
+  },
+  "https://view.asiae.co.kr/article/2026121808054343141": {
+   "url": "https://view.asiae.co.kr/article/2026121808054343141",
+   "title": "LG 4개 계열사 임직원 포털ID 유출 정황 확인…개보위 신고",
+   "date": "2026-12-18",
+   "source": "아시아경제",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "ea49b166b3"
   }
  },
  "incidents": {
@@ -6608,7 +6628,8 @@
     "https://www.boannews.com/news/articleView.html?idxno=147981",
     "https://it.chosun.com/news/articleView.html?idxno=3000000003608",
     "https://www.donga.com/news/Economy/article/all/20261217/135216214/1",
-    "https://www.donga.com/news/Economy/article/all/20261217/135221461/2"
+    "https://www.donga.com/news/Economy/article/all/20261217/135221461/2",
+    "https://view.asiae.co.kr/article/2026121808054343141"
    ],
    "title_ko": ""
   },
@@ -6851,10 +6872,11 @@
    "org": "해킹에",
    "title": "호주 해킹 피해 확산…온라인 쇼핑·전력·은행 서비스 차질",
    "summary": "온라인 쇼핑 서비스 중단, 전력·은행 분야까지 피해 발생 (제목 기준, 본문 미확인)",
-   "scale": "",
+   "scale": "1만3000명",
    "date": "2026-12-14",
    "urls": [
-    "https://www.donga.com/news/Economy/article/all/20261214/135194445/1"
+    "https://www.donga.com/news/Economy/article/all/20261214/135194445/1",
+    "https://www.donga.com/news/Economy/article/all/20261218/135222655/2"
    ],
    "title_ko": ""
   },
@@ -9660,9 +9682,7 @@
   "CVE-2026-96951",
   "CVE-2026-97229"
  ],
- "collected_at": "2026-12-18 07:47",
+ "collected_at": "2026-12-18 08:15",
  "summarized_at": "2026-12-18 07:49",
- "down": [
-  "rss.donga.com"
- ]
+ "down": []
 }
