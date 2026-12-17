@@ -5973,6 +5973,26 @@
    "kind": "other",
    "ko_title": "윈도우 IIS2Bleed 정보 노출 취약점 실제 공격에 악용",
    "summary": "윈도우 HTTP.sys 커널 드라이버 정보 노출 취약점 악용 확인\nCISA 16일 실제 악용 취약점 목록(KEV) 등재\nNemesIIS와 별개 취약점, IIS 웹서버 추가 점검 요구"
+  },
+  "https://www.donga.com/news/Economy/article/all/20261217/135221469/2": {
+   "url": "https://www.donga.com/news/Economy/article/all/20261217/135221469/2",
+   "title": "AI해킹 전면전 나선 오픈AI “한국 보안인력 1000명 양성”",
+   "date": "2026-12-18",
+   "source": "동아일보",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "26ed90e0c5"
+  },
+  "https://www.donga.com/news/Economy/article/all/20261217/135221461/2": {
+   "url": "https://www.donga.com/news/Economy/article/all/20261217/135221461/2",
+   "title": "[단독]LG 계열사 4곳서 임직원 포털 아이디 유출",
+   "date": "2026-12-18",
+   "source": "동아일보",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "839de38dfc"
   }
  },
  "incidents": {
@@ -7618,6 +7638,32 @@
     "https://www.dailysecu.com/news/articleView.html?idxno=210317"
    ],
    "title_ko": ""
+  },
+  "26ed90e0c5": {
+   "id": "26ed90e0c5",
+   "region": "kr",
+   "type": "해킹·침해",
+   "org": "AI해킹",
+   "title": "AI해킹 전면전 나선 오픈AI “한국 보안인력 1000명 양성”",
+   "summary": "",
+   "scale": "1000명",
+   "date": "2026-12-18",
+   "urls": [
+    "https://www.donga.com/news/Economy/article/all/20261217/135221469/2"
+   ]
+  },
+  "839de38dfc": {
+   "id": "839de38dfc",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "LG",
+   "title": "LG 계열사 4곳서 임직원 포털 아이디 유출",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-18",
+   "urls": [
+    "https://www.donga.com/news/Economy/article/all/20261217/135221461/2"
+   ]
   }
  },
  "since": "2026-12-12",
@@ -9473,9 +9519,7 @@
   "CVE-2026-96951",
   "CVE-2026-97229"
  ],
- "collected_at": "2026-12-18 00:46",
+ "collected_at": "2026-12-18 01:25",
  "summarized_at": "2026-12-18 00:53",
- "down": [
-  "rss.donga.com"
- ]
+ "down": []
 }
