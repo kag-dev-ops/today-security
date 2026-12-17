@@ -5518,6 +5518,106 @@
     "CVE-2026-140028",
     "CVE-2026-94232"
    ]
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210315": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210315",
+   "title": "티머니모빌리티도 해킹…결제내역 8만6,734건·가맹점·임직원 정보 유출",
+   "date": "2026-12-17",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "2910cc7512"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210314": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210314",
+   "title": "AI 학습 플랫폼 콴다 해킹…9,490명 개인정보 유출, AI 튜터 대화 내용까지 노출",
+   "date": "2026-12-17",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "9835ec477d"
+  },
+  "https://www.etnews.com/20261217000452": {
+   "url": "https://www.etnews.com/20261217000452",
+   "title": "시큐어링크, 개인정보 유출 사각지대 잡는다…'SL-Guard' GS인증 1등급 획득",
+   "date": "2026-12-17",
+   "source": "전자신문",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "4774165c72"
+  },
+  "https://www.donga.com/news/Economy/article/all/20261217/135218203/2": {
+   "url": "https://www.donga.com/news/Economy/article/all/20261217/135218203/2",
+   "title": "우리은행 해킹, 개인정보 1만4175건 유출…대부분 직원 정보",
+   "date": "2026-12-17",
+   "source": "동아일보",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "9826c3f51a"
+  },
+  "https://www.donga.com/news/Society/article/all/20261217/135218034/1": {
+   "url": "https://www.donga.com/news/Society/article/all/20261217/135218034/1",
+   "title": "[속보]우리은행, 제휴서비스 시스템 해킹…개인정보 1만4000건 유출",
+   "date": "2026-12-17",
+   "source": "동아일보",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "9826c3f51a"
+  },
+  "https://www.donga.com/news/Economy/article/all/20261217/135216214/1": {
+   "url": "https://www.donga.com/news/Economy/article/all/20261217/135216214/1",
+   "title": "[단독]LG 4개 계열사 임직원 포털 ID 유출…개인정보위 신고",
+   "date": "2026-12-17",
+   "source": "동아일보",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "ea49b166b3"
+  },
+  "https://www.mk.co.kr/news/economy/12236870": {
+   "url": "https://www.mk.co.kr/news/economy/12236870",
+   "title": "4대銀, 석달새 AI 해킹에 다 뚫렸다",
+   "date": "2026-12-18",
+   "source": "매일경제",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "b37135c6cb"
+  },
+  "https://www.mk.co.kr/news/it/12236864": {
+   "url": "https://www.mk.co.kr/news/it/12236864",
+   "title": "“금융권 해킹, 기본부터 뚫렸다…경영진·현장 단절이 문제”",
+   "date": "2026-12-18",
+   "source": "매일경제",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "bcf7123bc4"
+  },
+  "https://www.sedaily.com/article/20127965": {
+   "url": "https://www.sedaily.com/article/20127965",
+   "title": "보이스피싱 피해 815억 사전 차단…금융위, 적극행정 우수공무원 8명 시상",
+   "date": "2026-12-17",
+   "source": "서울경제",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "ce8845610c"
+  },
+  "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html": {
+   "url": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
+   "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
+   "date": "2026-12-17",
+   "source": "The Hacker News",
+   "lang": "en",
+   "cves": [],
+   "kind": "incident",
+   "inc": "13cb8a387c"
   }
  },
  "incidents": {
@@ -6024,7 +6124,8 @@
     "https://www.kmib.co.kr/article/20261210502401",
     "https://www.donga.com/news/Economy/article/all/20261214/135192415/2",
     "https://www.boannews.com/news/articleView.html?idxno=147981",
-    "https://it.chosun.com/news/articleView.html?idxno=3000000003608"
+    "https://it.chosun.com/news/articleView.html?idxno=3000000003608",
+    "https://www.donga.com/news/Economy/article/all/20261217/135216214/1"
    ],
    "title_ko": ""
   },
@@ -6270,7 +6371,8 @@
    "scale": "",
    "date": "2026-12-14",
    "urls": [
-    "https://www.donga.com/news/Economy/article/all/20261214/135194445/1"
+    "https://www.donga.com/news/Economy/article/all/20261214/135194445/1",
+    "https://www.mk.co.kr/news/economy/12236870"
    ],
    "title_ko": ""
   },
@@ -6981,7 +7083,9 @@
     "https://www.khan.co.kr/article/202612171416001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
     "https://www.kmib.co.kr/article/20261217500851",
     "https://www.chosun.com/economy/economy_general/2026/12/17/7QPBN7KIG5B7BIHDIC64HWN7CQ/",
-    "https://www.mk.co.kr/news/economy/12236638"
+    "https://www.mk.co.kr/news/economy/12236638",
+    "https://www.donga.com/news/Economy/article/all/20261217/135218203/2",
+    "https://www.donga.com/news/Society/article/all/20261217/135218034/1"
    ],
    "title_ko": ""
   },
@@ -7061,7 +7165,8 @@
     "https://zdnet.co.kr/view/?no=20261217155740",
     "https://www.chosun.com/economy/tech_it/2026/12/17/MM2DGM3DHFRDGMBXGIZWKN3GMU/",
     "https://www.fnnews.com/news/202612171342538145",
-    "https://www.hankyung.com/article/2026121766697"
+    "https://www.hankyung.com/article/2026121766697",
+    "https://www.dailysecu.com/news/articleView.html?idxno=210315"
    ],
    "title_ko": ""
   },
@@ -7092,6 +7197,71 @@
     "https://www.boannews.com/news/articleView.html?idxno=148059"
    ],
    "title_ko": ""
+  },
+  "9835ec477d": {
+   "id": "9835ec477d",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "",
+   "title": "AI 학습 플랫폼 콴다 해킹…9,490명 개인정보 유출, AI 튜터 대화 내용까지 노출",
+   "summary": "",
+   "scale": "9,490명",
+   "date": "2026-12-17",
+   "urls": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210314"
+   ]
+  },
+  "4774165c72": {
+   "id": "4774165c72",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "시큐어링크",
+   "title": "시큐어링크, 개인정보 유출 사각지대 잡는다…'SL-Guard' GS인증 1등급 획득",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-17",
+   "urls": [
+    "https://www.etnews.com/20261217000452"
+   ]
+  },
+  "ce8845610c": {
+   "id": "ce8845610c",
+   "region": "kr",
+   "type": "피싱·스미싱",
+   "org": "보이스피싱",
+   "title": "보이스피싱 피해 815억 사전 차단…금융위, 적극행정 우수공무원 8명 시상",
+   "summary": "",
+   "scale": "8명",
+   "date": "2026-12-17",
+   "urls": [
+    "https://www.sedaily.com/article/20127965"
+   ]
+  },
+  "13cb8a387c": {
+   "id": "13cb8a387c",
+   "region": "global",
+   "type": "해킹·침해",
+   "org": "",
+   "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-17",
+   "urls": [
+    "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html"
+   ]
+  },
+  "bcf7123bc4": {
+   "id": "bcf7123bc4",
+   "region": "kr",
+   "type": "해킹·침해",
+   "org": "금융권",
+   "title": "“금융권 해킹, 기본부터 뚫렸다…경영진·현장 단절이 문제”",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-18",
+   "urls": [
+    "https://www.mk.co.kr/news/it/12236864"
+   ]
   }
  },
  "since": "2026-12-12",
@@ -8947,9 +9117,7 @@
   "CVE-2026-96951",
   "CVE-2026-97229"
  ],
- "collected_at": "2026-12-17 16:46",
+ "collected_at": "2026-12-17 17:35",
  "summarized_at": "2026-12-17 16:52",
- "down": [
-  "rss.donga.com"
- ]
+ "down": []
 }
