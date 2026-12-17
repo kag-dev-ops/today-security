@@ -4855,6 +4855,7 @@
    "source": "데일리시큐",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
    "inc": "4e9e72752a"
   },
@@ -4865,8 +4866,10 @@
    "source": "동아일보",
    "lang": "ko",
    "cves": [],
-   "kind": "incident",
-   "inc": "ec79f772d5"
+   "ai": true,
+   "kind": "other",
+   "ko_title": "반도체 기술유출 제보한 한국인, 중국서 징역 8년 선고",
+   "summary": ""
   },
   "https://www.donga.com/news/Inter/article/all/20261217/135214681/2": {
    "url": "https://www.donga.com/news/Inter/article/all/20261217/135214681/2",
@@ -4875,8 +4878,646 @@
    "source": "동아일보",
    "lang": "ko",
    "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "美 의회 “AI칩 中 유출 조사”…한국도 대상에",
+   "summary": ""
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210305": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210305",
+   "title": "[오픈AI 패널토론] AI 해킹 시대 생존 전략…선제적 취약점 점검부터 사이버 회복탄력성까지",
+   "date": "2026-12-17",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "오픈AI, ‘코리아 사이버 액션 플랜 2.0’ 발표…보안 인재 1000명 양성",
+   "summary": "내년 1년간 실무자와 전문가 포함 사이버보안 인재 1000명 교육 계획\nAI로 취약점을 먼저 찾는 ‘방어자의 시간’ 확보가 중요하다고 강조\n공격 비용이 거의 0원에 수렴해 2027년 공격 양상 다양화 전망(오픈AI CSO)\n예산과 커리큘럼 등 세부 사항은 추후 공개 예정"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210301": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210301",
+   "title": "그룹아이비, 13개국 아키라 랜섬웨어 합동 수사 지원...서버 300개 차단",
+   "date": "2026-12-17",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
    "kind": "incident",
-   "inc": "43203c0457"
+   "inc": "898ba13ce5"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210299": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210299",
+   "title": "SK쉴더스, \"올해 국내 침해사고 190건 분석...공급망·웹취약점 등 보안 기본기 흔들\"",
+   "date": "2026-12-17",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "SK쉴더스 “올해 국내 침해사고 190건 분석…공급망·웹 취약점 기본기 흔들”",
+   "summary": "2026년 1월~12월 9일 국내 공개 침해사고와 개인정보 유출 190건 분석\n공급망·위탁업체 침해 39건으로 가장 많고 웹서버 취약점 악용 36건\n금융 39건, 공공·정부 29건 순으로 피해 집중, 나머지 75건은 경위 조사 중"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210298": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210298",
+   "title": "나이스정보통신 해킹 여파로 공주페이 이용자 622명 카드정보 유출 의심",
+   "date": "2026-12-17",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "abf4a7595c"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210297": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210297",
+   "title": "나이스정보통신 해킹 여파…온통대전 카드정보 1만2259건 유출 가능성",
+   "date": "2026-12-17",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "abf4a7595c"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210296": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210296",
+   "title": "광안이앤씨 해킹 사고 발생…주민등록번호·계좌번호 등 개인정보 유출 가능성",
+   "date": "2026-12-17",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "65f933dca1"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210294": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210294",
+   "title": "VMware Tools 인증 우회 취약점, 랜섬웨어 공격에도 악용…가상머신 보안 주의",
+   "date": "2026-12-17",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [
+    "CVE-2023-20867"
+   ],
+   "ai": true,
+   "kind": "patch",
+   "ko_title": "VMware Tools 인증 우회 취약점, 랜섬웨어 공격에도 악용",
+   "summary": "CVE-2023-20867 인증 우회 취약점, CISA가 실제 악용 목록에 등재\n사이버 첩보 활동에 이어 랜섬웨어 캠페인에도 악용된 것으로 확인\nESXi 호스트 root 권한을 확보한 공격자가 가상머신에서 인증 우회 가능"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210293": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210293",
+   "title": "8년간 숨어 있던 리눅스 커널 취약점…일반 사용자도 최고 관리자 권한 획득 가능",
+   "date": "2026-12-17",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [
+    "CVE-2026-145930"
+   ],
+   "ai": true,
+   "kind": "patch",
+   "ko_title": "리눅스 커널 kTLS 취약점 ‘더티 랩’, 일반 사용자도 root 권한 획득 가능",
+   "summary": "CVE-2026-145930, CVSS 7.8, kTLS 모듈의 메모리 데이터 변조 결함\n읽기 권한만 있는 파일을 변조해 권한 통제 우회 가능\n커널 4.20 이후 약 8년간 존재, 컨테이너 격리 경계 위협 보고\n배포판별 보안 패치 반영 여부에 따라 노출 여부 달라짐"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210292": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210292",
+   "title": "VMware v센터 인증 우회 취약점 실제 악용…공격자, 관리자 계정 만들고 서명키 탈취",
+   "date": "2026-12-17",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [
+    "CVE-2026-123903"
+   ],
+   "ai": true,
+   "kind": "patch",
+   "ko_title": "VMware vCenter 인증 우회 취약점 실제 악용…관리자 계정 생성·서명키 탈취",
+   "summary": "CVE-2026-123903, CVSS 9.8, 통합인증 디렉터리 서비스 인증 우회\n11월 29일 미패치 장비에서 공격 관측, CISA 실제 악용 목록 등재\n공격자가 관리자 계정을 만들고 인증 토큰 서명 개인키 탈취 확인\nvCenter 8.0 U3m, 9.0.2.0300, 9.1.2 수정판 적용 필요"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210291": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210291",
+   "title": "구글, 사이버보안 AI ‘제미나이 티타늄’ 공개…48시간 만에 제로데이 100건 이상 발견",
+   "date": "2026-12-17",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "구글, 보안 특화 AI ‘제미나이 티타늄’ 공개…취약점 100여 건 발견",
+   "summary": "취약점 탐지·악용 가능성 검증·패치까지 지원하는 사이버보안 특화 모델\n승인된 보안 파트너에게만 제공, 신설된 ‘페어윈드 비컨’ 등급으로 접근 통제\n초기 실전 테스트에서 48시간 만에 제로데이 100여 건 발견(구글 발표)"
+  },
+  "https://www.boannews.com/news/articleView.html?idxno=148072": {
+   "url": "https://www.boannews.com/news/articleView.html?idxno=148072",
+   "title": "또 발생한 공급망 사고... 기업교육 플랫폼 ‘겟스마트’ 개인정보 유출",
+   "date": "2026-12-17",
+   "source": "보안뉴스",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "4e9e72752a"
+  },
+  "https://www.boannews.com/news/articleView.html?idxno=148059": {
+   "url": "https://www.boannews.com/news/articleView.html?idxno=148059",
+   "title": "태블릿에 갑자기 뜬 정부의 경고창... 독일, 악성코드 감염 직접 알린다",
+   "date": "2026-12-17",
+   "source": "보안뉴스",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "59318d57af"
+  },
+  "https://www.boannews.com/news/articleView.html?idxno=148067": {
+   "url": "https://www.boannews.com/news/articleView.html?idxno=148067",
+   "title": "우리은행, 개인정보 1만4000건 유출... 제휴서비스 신청 시스템 해킹",
+   "date": "2026-12-17",
+   "source": "보안뉴스",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "9826c3f51a"
+  },
+  "https://www.boannews.com/news/articleView.html?idxno=148068": {
+   "url": "https://www.boannews.com/news/articleView.html?idxno=148068",
+   "title": "SC제일은행 고객 정보 236명 유출... 인터넷뱅킹 부가서비스 노린 해킹",
+   "date": "2026-12-17",
+   "source": "보안뉴스",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "4e2a954cc1"
+  },
+  "https://www.boannews.com/news/articleView.html?idxno=148060": {
+   "url": "https://www.boannews.com/news/articleView.html?idxno=148060",
+   "title": "성탄절 장보기 덮친 사이버 공격... 호주 울워스 온라인 쇼핑, 새해 전엔 못 연다",
+   "date": "2026-12-17",
+   "source": "보안뉴스",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "1fab50e6e5"
+  },
+  "https://www.boannews.com/news/articleView.html?idxno=148053": {
+   "url": "https://www.boannews.com/news/articleView.html?idxno=148053",
+   "title": "미국 법무부, 사이버 공격에 운영 중단하고 조사",
+   "date": "2026-12-17",
+   "source": "보안뉴스",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "f3900a41c1"
+  },
+  "https://zdnet.co.kr/view/?no=20261217155740": {
+   "url": "https://zdnet.co.kr/view/?no=20261217155740",
+   "title": "티머니모빌리티 PG 서비스 뚫려…결제내역 8만6000건 유출",
+   "date": "2026-12-17",
+   "source": "ZDNet Korea",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "2910cc7512"
+  },
+  "https://zdnet.co.kr/view/?no=20261217153155": {
+   "url": "https://zdnet.co.kr/view/?no=20261217153155",
+   "title": "오픈AI \"해킹 방어, AI 적극 활용을...한국서 보안 인재 1000명 양성\"",
+   "date": "2026-12-17",
+   "source": "ZDNet Korea",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "오픈AI, ‘코리아 사이버 액션 플랜 2.0’ 발표…보안 인재 1000명 양성",
+   "summary": "내년 1년간 실무자와 전문가 포함 사이버보안 인재 1000명 교육 계획\nAI로 취약점을 먼저 찾는 ‘방어자의 시간’ 확보가 중요하다고 강조\n공격 비용이 거의 0원에 수렴해 2027년 공격 양상 다양화 전망(오픈AI CSO)\n예산과 커리큘럼 등 세부 사항은 추후 공개 예정"
+  },
+  "https://it.chosun.com/news/articleView.html?idxno=3000000003641": {
+   "url": "https://it.chosun.com/news/articleView.html?idxno=3000000003641",
+   "title": "5000여명 개인정보 유출된 카카오워크… 본사 이관 잠정 연기",
+   "date": "2026-12-17",
+   "source": "IT조선",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "bd0fa3b0da"
+  },
+  "https://it.chosun.com/news/articleView.html?idxno=3000000003636": {
+   "url": "https://it.chosun.com/news/articleView.html?idxno=3000000003636",
+   "title": "숨은 보안 취약점까지 찾는다…구글, ‘제미나이 티타늄’ 공개",
+   "date": "2026-12-17",
+   "source": "IT조선",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "구글, 보안 특화 AI ‘제미나이 티타늄’ 공개…취약점 100여 건 발견",
+   "summary": "취약점 탐지·악용 가능성 검증·패치까지 지원하는 사이버보안 특화 모델\n승인된 보안 파트너에게만 제공, 신설된 ‘페어윈드 비컨’ 등급으로 접근 통제\n초기 실전 테스트에서 48시간 만에 제로데이 100여 건 발견(구글 발표)"
+  },
+  "https://it.chosun.com/news/articleView.html?idxno=3000000003608": {
+   "url": "https://it.chosun.com/news/articleView.html?idxno=3000000003608",
+   "title": "LG 4개 계열사 임직원 포털 ID 유출…개보위에 신고",
+   "date": "2026-12-17",
+   "source": "IT조선",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "ea49b166b3"
+  },
+  "https://it.chosun.com/news/articleView.html?idxno=3000000003615": {
+   "url": "https://it.chosun.com/news/articleView.html?idxno=3000000003615",
+   "title": "AI로 빨라진 사이버 공격…오픈AI “방어자의 시간 놓쳐선 안 돼”",
+   "date": "2026-12-17",
+   "source": "IT조선",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "오픈AI, ‘코리아 사이버 액션 플랜 2.0’ 발표…보안 인재 1000명 양성",
+   "summary": "내년 1년간 실무자와 전문가 포함 사이버보안 인재 1000명 교육 계획\nAI로 취약점을 먼저 찾는 ‘방어자의 시간’ 확보가 중요하다고 강조\n공격 비용이 거의 0원에 수렴해 2027년 공격 양상 다양화 전망(오픈AI CSO)\n예산과 커리큘럼 등 세부 사항은 추후 공개 예정"
+  },
+  "https://it.chosun.com/news/articleView.html?idxno=3000000003618": {
+   "url": "https://it.chosun.com/news/articleView.html?idxno=3000000003618",
+   "title": "SC제일은행, 인터넷뱅킹 부가서비스 해킹… 고객 236명 정보 유출",
+   "date": "2026-12-17",
+   "source": "IT조선",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "4e2a954cc1"
+  },
+  "https://it.chosun.com/news/articleView.html?idxno=3000000003617": {
+   "url": "https://it.chosun.com/news/articleView.html?idxno=3000000003617",
+   "title": "우리은행 제휴서비스 해킹… 개인정보 1만4천건 유출",
+   "date": "2026-12-17",
+   "source": "IT조선",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "9826c3f51a"
+  },
+  "https://www.chosun.com/economy/tech_it/2026/12/17/GY3WMOJWGRSTIZTBGAYDQMLFME/": {
+   "url": "https://www.chosun.com/economy/tech_it/2026/12/17/GY3WMOJWGRSTIZTBGAYDQMLFME/",
+   "title": "애저·아웃룩 먹통, 웹서버 해킹… 한 달 내내 진땀 뺀 마이크로소프트",
+   "date": "2026-12-17",
+   "source": "조선일보",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "애저·아웃룩 장애에 웹서버 결함까지…마이크로소프트 한 달간 잇단 사고",
+   "summary": "지난달 아웃룩과 팀즈가 약 24시간 중단\n이달 웹서버 소프트웨어 보안 결함이 드러나 해커 표적이 됨\n애저 클라우드 장애가 11시간 넘게 이어짐"
+  },
+  "https://www.chosun.com/economy/tech_it/2026/12/17/MM2DGM3DHFRDGMBXGIZWKN3GMU/": {
+   "url": "https://www.chosun.com/economy/tech_it/2026/12/17/MM2DGM3DHFRDGMBXGIZWKN3GMU/",
+   "title": "티머니모빌리티 해킹으로 결제내역 8만6000여건 유출",
+   "date": "2026-12-17",
+   "source": "조선일보",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "2910cc7512"
+  },
+  "https://www.chosun.com/economy/economy_general/2026/12/17/7QPBN7KIG5B7BIHDIC64HWN7CQ/": {
+   "url": "https://www.chosun.com/economy/economy_general/2026/12/17/7QPBN7KIG5B7BIHDIC64HWN7CQ/",
+   "title": "우리은행마저 뚫렸다…4대 은행 모두 해킹 피해, SC제일은행도 개인정보 유출",
+   "date": "2026-12-17",
+   "source": "조선일보",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "9826c3f51a"
+  },
+  "https://www.chosun.com/economy/stock-finance/2026/12/17/GA2WGZRSGRSTGZDCGM3WKNJQME/": {
+   "url": "https://www.chosun.com/economy/stock-finance/2026/12/17/GA2WGZRSGRSTGZDCGM3WKNJQME/",
+   "title": "SC제일은행 해킹… 인터넷뱅킹 이용 고객 236명 정보 유출",
+   "date": "2026-12-17",
+   "source": "조선일보",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "4e2a954cc1"
+  },
+  "https://www.chosun.com/economy/stock-finance/2026/12/17/GFRDKMJRGZRGIYRZHA2DSNLFGU/": {
+   "url": "https://www.chosun.com/economy/stock-finance/2026/12/17/GFRDKMJRGZRGIYRZHA2DSNLFGU/",
+   "title": "우리은행, 제휴 서비스 해킹으로 개인 정보 1만4175건 유출",
+   "date": "2026-12-17",
+   "source": "조선일보",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "9826c3f51a"
+  },
+  "https://www.chosun.com/economy/tech_it/2026/12/17/2HBKWSHDTVEDZJH6AO4HL47OZI/": {
+   "url": "https://www.chosun.com/economy/tech_it/2026/12/17/2HBKWSHDTVEDZJH6AO4HL47OZI/",
+   "title": "구글 해킹 막으려 ‘AI 해커’ 개발...먼저 해킹해 보안 허점 찾아낸다",
+   "date": "2026-12-17",
+   "source": "조선일보",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "구글, 해킹 막으려 ‘AI 해커’ 개발…먼저 해킹해 허점 찾아",
+   "summary": ""
+  },
+  "https://www.khan.co.kr/article/202612171416001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news": {
+   "url": "https://www.khan.co.kr/article/202612171416001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+   "title": "우리은행, 직원 등 1만4000건 정보 유출…SC제일은행도 해킹",
+   "date": "2026-12-17",
+   "source": "경향신문",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "9826c3f51a"
+  },
+  "https://www.kmib.co.kr/article/20261217500676": {
+   "url": "https://www.kmib.co.kr/article/20261217500676",
+   "title": "춘천지법 판사들 “대법원장 탄핵 부당, 재판 독립 침해 우려”",
+   "date": "2026-12-17",
+   "source": "국민일보",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "춘천지법 판사들, 대법원장 탄핵소추에 “재판 독립 침해” 입장문",
+   "summary": "춘천지법 전체 판사회의를 거쳐 17일 공식 입장문 발표\n탄핵 제도가 법치주의와 삼권분립을 위협하는 도구로 쓰여선 안 된다고 주장"
+  },
+  "https://www.kmib.co.kr/article/20261217500851": {
+   "url": "https://www.kmib.co.kr/article/20261217500851",
+   "title": "끝없는 금융권 AI발 해킹…우리은행·SC제일은행도 뚫렸다",
+   "date": "2026-12-17",
+   "source": "국민일보",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "9826c3f51a"
+  },
+  "https://www.kmib.co.kr/article/20261217500422": {
+   "url": "https://www.kmib.co.kr/article/20261217500422",
+   "title": "‘공주페이’에 AI 추정 공격…개인정보 유출 여부 파악 중",
+   "date": "2026-12-17",
+   "source": "국민일보",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "abf4a7595c"
+  },
+  "https://www.mk.co.kr/news/society/12236771": {
+   "url": "https://www.mk.co.kr/news/society/12236771",
+   "title": "춘천지법 판사들, 대법원장 탄핵소추에 “사법권·재판 독립 침해”",
+   "date": "2026-12-18",
+   "source": "매일경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "춘천지법 판사들, 대법원장 탄핵소추에 “재판 독립 침해” 입장문",
+   "summary": "춘천지법 전체 판사회의를 거쳐 17일 공식 입장문 발표\n탄핵 제도가 법치주의와 삼권분립을 위협하는 도구로 쓰여선 안 된다고 주장"
+  },
+  "https://www.mk.co.kr/news/society/12236683": {
+   "url": "https://www.mk.co.kr/news/society/12236683",
+   "title": "조선대 의대 시험서 또 부정행위…문제 유출에 인터넷 검색까지",
+   "date": "2026-12-18",
+   "source": "매일경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "조선대 의대 CBT 시험 부정행위 재발…인터넷 검색 적발",
+   "summary": "CBT 시험 중 일부 학생이 인터넷에 접속한 부정행위 확인\n담당 교수가 제보와 자진 신고를 토대로 부정행위자 확인\n규정에 따라 해당 과목 F학점과 유급 처리 방침"
+  },
+  "https://www.mk.co.kr/news/economy/12236638": {
+   "url": "https://www.mk.co.kr/news/economy/12236638",
+   "title": "우리은행마저…4대은행, 단 3개월만에 AI 해킹에 뚫렸다",
+   "date": "2026-12-17",
+   "source": "매일경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "9826c3f51a"
+  },
+  "https://www.mk.co.kr/news/economy/12236583": {
+   "url": "https://www.mk.co.kr/news/economy/12236583",
+   "title": "[속보] SC제일은행 “인터넷뱅킹 부가서비스에서 고객 236명 정보유출”",
+   "date": "2026-12-17",
+   "source": "매일경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "4e2a954cc1"
+  },
+  "https://www.mk.co.kr/news/economy/12236575": {
+   "url": "https://www.mk.co.kr/news/economy/12236575",
+   "title": "우리은행, 제휴서비스 시스템 해킹…개인정보 1만4000건 유출",
+   "date": "2026-12-17",
+   "source": "매일경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "9826c3f51a"
+  },
+  "https://www.hankyung.com/article/2026121766697": {
+   "url": "https://www.hankyung.com/article/2026121766697",
+   "title": "티머니모빌리티, 개인정보 유출…결제내역 8만6000여건",
+   "date": "2026-12-17",
+   "source": "한국경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "2910cc7512"
+  },
+  "https://www.hankyung.com/article/2026121762207": {
+   "url": "https://www.hankyung.com/article/2026121762207",
+   "title": "SC제일은행도 뚫렸다…고객 236명 계좌번호 유출",
+   "date": "2026-12-17",
+   "source": "한국경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "4e2a954cc1"
+  },
+  "https://www.hankyung.com/article/2026121761847": {
+   "url": "https://www.hankyung.com/article/2026121761847",
+   "title": "[속보] 우리은행, 제휴서비스 시스템 해킹…개인정보 1만4000건 유출",
+   "date": "2026-12-17",
+   "source": "한국경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "9826c3f51a"
+  },
+  "https://www.sedaily.com/article/20128070": {
+   "url": "https://www.sedaily.com/article/20128070",
+   "title": "우리은행도 AI에 털렸다…개인정보 1만 4000건 유출",
+   "date": "2026-12-17",
+   "source": "서울경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "9826c3f51a"
+  },
+  "https://www.sedaily.com/article/20127921": {
+   "url": "https://www.sedaily.com/article/20127921",
+   "title": "SC제일은행, 고객 236명 개인정보 유출…계좌번호 등 노출",
+   "date": "2026-12-17",
+   "source": "서울경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "4e2a954cc1"
+  },
+  "https://www.sedaily.com/article/20127900": {
+   "url": "https://www.sedaily.com/article/20127900",
+   "title": "[단독] 우리은행도 뚫렸다…직원 이름·행번·연락처 유출",
+   "date": "2026-12-17",
+   "source": "서울경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "9826c3f51a"
+  },
+  "https://www.fnnews.com/news/202612171030419296": {
+   "url": "https://www.fnnews.com/news/202612171030419296",
+   "title": "구글, 보안 특화 AI '제미나이 티타늄' 공개…취약점 100건 발견",
+   "date": "2026-12-17",
+   "source": "파이낸셜뉴스",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "구글, 보안 특화 AI ‘제미나이 티타늄’ 공개…취약점 100여 건 발견",
+   "summary": "취약점 탐지·악용 가능성 검증·패치까지 지원하는 사이버보안 특화 모델\n승인된 보안 파트너에게만 제공, 신설된 ‘페어윈드 비컨’ 등급으로 접근 통제\n초기 실전 테스트에서 48시간 만에 제로데이 100여 건 발견(구글 발표)"
+  },
+  "https://www.fnnews.com/news/202612170952464418": {
+   "url": "https://www.fnnews.com/news/202612170952464418",
+   "title": "KISA, 중소기업용 해킹 보험 만들고 보험 가입도 지원한다",
+   "date": "2026-12-17",
+   "source": "파이낸셜뉴스",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "KISA, 현대해상과 손잡고 중소기업 사이버보안 보험 가입 지원",
+   "summary": "부산·울산·경남 중소기업 10곳 대상 정보보호 기술 지원과 보험 연계 시범사업\n보험 지원모델 발굴, 가입 지원, 보안 수준 진단과 취약점 개선 병행\n시범사업 효과를 분석해 전국 단위 확대 검토"
+  },
+  "https://www.fnnews.com/news/202612171342538145": {
+   "url": "https://www.fnnews.com/news/202612171342538145",
+   "title": "[단독]티머니모빌리티 해킹으로 개인정보 유출…결제내역 8만6000여건 털려",
+   "date": "2026-12-17",
+   "source": "파이낸셜뉴스",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "2910cc7512"
+  },
+  "https://biz.heraldcorp.com/article/10972542": {
+   "url": "https://biz.heraldcorp.com/article/10972542",
+   "title": "기업은 먹잇감, 괴물이 된 AI…‘비용 0원’ 사이버공격, 더 거세진다 [엣지 케이스]",
+   "date": "2026-12-17",
+   "source": "헤럴드경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "오픈AI, ‘코리아 사이버 액션 플랜 2.0’ 발표…보안 인재 1000명 양성",
+   "summary": "내년 1년간 실무자와 전문가 포함 사이버보안 인재 1000명 교육 계획\nAI로 취약점을 먼저 찾는 ‘방어자의 시간’ 확보가 중요하다고 강조\n공격 비용이 거의 0원에 수렴해 2027년 공격 양상 다양화 전망(오픈AI CSO)\n예산과 커리큘럼 등 세부 사항은 추후 공개 예정"
+  },
+  "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html": {
+   "url": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
+   "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
+   "date": "2026-12-17",
+   "source": "The Hacker News",
+   "lang": "en",
+   "cves": [],
+   "ai": true,
+   "kind": "patch",
+   "ko_title": "드루팔 코어 JSON:API 치명적 취약점 실제 악용…제한 데이터 노출",
+   "summary": "JSON:API 모듈이 설치된 사이트만 영향, 제한된 사이트 데이터 노출 가능\n3개 지원 버전과 지원 종료된 Drupal 10 예외 수정판 배포\nDrupal 10 사이트 포함 즉시 업데이트 권고"
+  },
+  "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html": {
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
+   "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
+   "date": "2026-12-17",
+   "source": "The Hacker News",
+   "lang": "en",
+   "cves": [
+    "CVE-2026-142383"
+   ],
+   "ai": true,
+   "kind": "patch",
+   "ko_title": "FortiWeb 치명적 취약점 실제 악용…패치 후에도 남는 관리자 백도어",
+   "summary": "CVE-2026-142383, CVSS 9.8, GUI 경로 순회 취약점\n원격 미인증 공격자가 인증을 우회해 관리자 권한 요청 실행 가능\n패치 후에도 남는 관리자 백도어 설치 시도 확인\n지난주 수정 패치 배포, 즉시 적용 필요"
+  },
+  "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/": {
+   "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+   "title": "US Justice Department confirms cyberattack amid AI hacking wave",
+   "date": "2026-12-17",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "f3900a41c1"
+  },
+  "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73331": {
+   "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73331",
+   "title": "Cisco 제품 보안 업데이트 권고",
+   "date": "2026-12-17",
+   "source": "보호나라",
+   "lang": "ko",
+   "cves": [
+    "CVE-2026-131524",
+    "CVE-2026-131525"
+   ]
+  },
+  "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73330": {
+   "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73330",
+   "title": "Apache 제품 보안 업데이트 권고",
+   "date": "2026-12-17",
+   "source": "보호나라",
+   "lang": "ko",
+   "cves": [
+    "CVE-2026-118580",
+    "CVE-2026-132614",
+    "CVE-2026-133325",
+    "CVE-2026-133868",
+    "CVE-2026-135103",
+    "CVE-2026-135281",
+    "CVE-2026-135329",
+    "CVE-2026-135902",
+    "CVE-2026-136450",
+    "CVE-2026-136767",
+    "CVE-2026-136989",
+    "CVE-2026-137115",
+    "CVE-2026-137599",
+    "CVE-2026-137918",
+    "CVE-2026-138046",
+    "CVE-2026-140028",
+    "CVE-2026-94232"
+   ]
   }
  },
  "incidents": {
@@ -5026,11 +5667,11 @@
   "abf4a7595c": {
    "id": "abf4a7595c",
    "region": "kr",
-   "type": "해킹·침해",
+   "type": "개인정보 유출",
    "org": "나이스정보통신",
-   "title": "온통대전 지역사랑상품권 시스템 해킹…카드정보 1만3516건 유출 가능성",
-   "summary": "12일 오후 10시쯤 지역사랑상품권 시스템에 해킹 공격 발생, 계정과 접근 경로 차단\n조사 대상 카드 정보 1만3516건 중 온통대전 관련 1만2259건\n카드번호 1만1931건, 유효기간 포함 286건, 보안코드 포함 42건 기록\n외부 전송 흔적은 없으나 유출 가능성 배제 못함, 유효기간 등 포함 이용자 328명에 카드 재발급 권고",
-   "scale": "카드 정보 1만3516건 조사 대상(온통대전 1만2259건)",
+   "title": "나이스정보통신 해킹, 온통대전·공주페이 카드정보 유출 가능성",
+   "summary": "지역사랑상품권 운영 시스템에 AI 추정 비정상 접근, 12일 확인\n온통대전 카드정보 1만2259건 등 유출 가능성, 카드번호·CVC 포함\n카드번호 압축파일이 내부 서버에서 발견, 외부 전송 흔적은 없음\n공주페이 이용자 약 622명 카드정보 노출 의심, 카드 재발급 안내",
+   "scale": "온통대전 카드정보 1만2259건",
    "date": "2026-12-12",
    "urls": [
     "https://www.etnews.com/20261212000034",
@@ -5040,7 +5681,10 @@
     "https://www.seoul.co.kr/news/newsView.php?id=20261216500157",
     "https://www.mk.co.kr/news/society/12235461",
     "https://www.fnnews.com/news/202612161017011788",
-    "https://www.kmib.co.kr/article/20261216502169"
+    "https://www.kmib.co.kr/article/20261216502169",
+    "https://www.dailysecu.com/news/articleView.html?idxno=210298",
+    "https://www.dailysecu.com/news/articleView.html?idxno=210297",
+    "https://www.kmib.co.kr/article/20261217500422"
    ],
    "title_ko": ""
   },
@@ -5369,17 +6013,18 @@
   "ea49b166b3": {
    "id": "ea49b166b3",
    "region": "kr",
-   "type": "해킹·침해",
+   "type": "개인정보 유출",
    "org": "LG CNS",
-   "title": "LG CNS·LG에너지솔루션·LG전자 사이버 침해…개인정보 유출 가능성",
-   "summary": "7일 일부 LG계열사 VDI 환경에서 사이버 침해 의심 정황 확인\n전·현직 구성원·협력사 직원의 사번·이름·VM 관련 정보 유출 가능성\n실제 유출 여부와 영향 범위는 접속기록·보안 로그 분석 중, 미확정\n과기정통부 민관합동조사단 구성, 해당 시스템 즉시 차단",
+   "title": "LG 4개 계열사 임직원 포털 ID 유출…개인정보위 신고",
+   "summary": "LG CNS 관리 클라우드PC 침해를 조사하던 중 임직원 포털 ID 유출 확인\nLG전자·LG화학·LG에너지솔루션·LG CNS 4개사가 개인정보위에 신고\n비밀번호·연락처·고객정보는 유출되지 않았다고 설명",
    "scale": "생산 시설 15곳 가동 중단(6개국 12개 생산법인)",
    "date": "2026-12-11",
    "urls": [
     "https://www.boannews.com/news/articleView.html?idxno=147941",
     "https://www.kmib.co.kr/article/20261210502401",
     "https://www.donga.com/news/Economy/article/all/20261214/135192415/2",
-    "https://www.boannews.com/news/articleView.html?idxno=147981"
+    "https://www.boannews.com/news/articleView.html?idxno=147981",
+    "https://it.chosun.com/news/articleView.html?idxno=3000000003608"
    ],
    "title_ko": ""
   },
@@ -5531,15 +6176,16 @@
    "id": "1fab50e6e5",
    "region": "global",
    "type": "해킹·침해",
-   "org": "울워스그룹(Woolworths)",
-   "title": "울워스 사이버 공격 여파로 호주·뉴질랜드 식품 공급 차질",
-   "summary": "지난 4일·8일 두 차례 공격으로 고객 약 1400만 명 개인정보 유출\n온라인 쇼핑 중단, 매출 손실 1억8000만 달러\n납품 차질 닭고기 공급업체 최대 2000만 호주달러 손실 예상\n뉴질랜드 당국, 최소 3일분 식량·식수 비축 권고",
+   "org": "울워스그룹",
+   "title": "울워스 사이버 공격…온라인 쇼핑 새해 전 재개 어려워",
+   "summary": "12월 초 공격으로 멤버십 앱과 온라인 주문 중단, 시스템 차단 조치\n호주·뉴질랜드 매장은 영업, 일부 상품 부족으로 수작업 병행\n호주 고객의 이름·이메일·전화번호·주소·생년월일·멤버십 카드번호 접근\n신용카드 정보는 접근되지 않았으며 안전 확인된 서비스부터 순차 재개",
    "scale": "고객 약 1400만 명, 매출 손실 1억8000만 달러",
    "date": "2026-12-13",
    "urls": [
     "https://zdnet.co.kr/view/?no=20261213110815",
     "https://www.mt.co.kr/world/2026/12/15/2026121517463531536",
-    "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/"
+    "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
+    "https://www.boannews.com/news/articleView.html?idxno=148060"
    ],
    "title_ko": ""
   },
@@ -5857,7 +6503,7 @@
    "type": "랜섬웨어",
    "org": "",
    "title": "아키라 랜섬웨어 인프라 무력화…13개국 '디스토피아 작전'",
-   "summary": "유로폴 주도 13개국 합동 작전으로 서버·도메인 300여 개 압수·무력화\n루마니아에서 용의자 1명 체포, 암호화폐·현금 300만 유로 이상 압수\n무력화 이후에도 정보 협박 활동이 이어지고 있음",
+   "summary": "13개국 수사기관이 참여한 국제 공조 작전을 지난 9일 실시\n루마니아에서 불법 호스팅 제공 혐의자 체포, 서버·도메인 300개 이상 차단\n암호화폐와 법정화폐 합계 300만 유로 이상 자산 압수\n그룹아이비가 2023년부터 추적한 공격자 위협 정보를 수사기관에 제공",
    "scale": "피해 조직 약 1만2000곳, 갈취액 약 €3억5500만 추정",
    "date": "2026-12-15",
    "urls": [
@@ -5865,7 +6511,8 @@
     "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
     "https://www.dailysecu.com/news/articleView.html?idxno=210242",
     "https://www.boannews.com/news/articleView.html?idxno=148046",
-    "https://www.boannews.com/news/articleView.html?idxno=147995"
+    "https://www.boannews.com/news/articleView.html?idxno=147995",
+    "https://www.dailysecu.com/news/articleView.html?idxno=210301"
    ],
    "title_ko": ""
   },
@@ -6314,44 +6961,137 @@
    ],
    "title_ko": "호스텔월드 예약 정보 유출, 투숙객 연락처 노출"
   },
+  "9826c3f51a": {
+   "id": "9826c3f51a",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "우리은행",
+   "title": "우리은행, 제휴서비스 시스템 해킹…개인정보 1만4000건 유출",
+   "summary": "외부 제휴서비스 신청 시스템 해킹으로 개인정보 1만4175건 유출\n유출 규모는 은행 직원 1만3437건, 제휴 서비스 신청인 738건\n유출 항목은 이름·사용자 ID·전화번호·이메일이며 주민번호·금융정보는 제외\nAI 기술을 활용한 공격으로 알려졌으며 공격 IP는 남미·유럽 소재로 파악",
+   "scale": "1만4175건",
+   "date": "2026-12-17",
+   "urls": [
+    "https://www.boannews.com/news/articleView.html?idxno=148067",
+    "https://it.chosun.com/news/articleView.html?idxno=3000000003617",
+    "https://www.chosun.com/economy/stock-finance/2026/12/17/GFRDKMJRGZRGIYRZHA2DSNLFGU/",
+    "https://www.mk.co.kr/news/economy/12236575",
+    "https://www.sedaily.com/article/20128070",
+    "https://www.sedaily.com/article/20127900",
+    "https://www.hankyung.com/article/2026121761847",
+    "https://www.khan.co.kr/article/202612171416001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+    "https://www.kmib.co.kr/article/20261217500851",
+    "https://www.chosun.com/economy/economy_general/2026/12/17/7QPBN7KIG5B7BIHDIC64HWN7CQ/",
+    "https://www.mk.co.kr/news/economy/12236638"
+   ],
+   "title_ko": ""
+  },
+  "4e2a954cc1": {
+   "id": "4e2a954cc1",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "SC제일은행",
+   "title": "SC제일은행, 인터넷뱅킹 부가서비스 해킹…고객 236명 정보 유출",
+   "summary": "13일 인터넷뱅킹 부가서비스에 비정상 조회 시도, 14일 사고 인지\n유출 항목은 인터넷뱅킹 이용자 번호와 입출금 계좌번호, 고객 236명\n서비스 중단·의심 IP 차단·보안 정책 신규 적용 등 긴급 조치 완료\n유출 정보의 외부 악용이나 금융거래 이용 정황은 확인되지 않음",
+   "scale": "236명",
+   "date": "2026-12-17",
+   "urls": [
+    "https://www.boannews.com/news/articleView.html?idxno=148068",
+    "https://it.chosun.com/news/articleView.html?idxno=3000000003618",
+    "https://www.chosun.com/economy/stock-finance/2026/12/17/GA2WGZRSGRSTGZDCGM3WKNJQME/",
+    "https://www.mk.co.kr/news/economy/12236583",
+    "https://www.sedaily.com/article/20127921",
+    "https://www.hankyung.com/article/2026121762207"
+   ],
+   "title_ko": ""
+  },
   "4e9e72752a": {
    "id": "4e9e72752a",
    "region": "kr",
    "type": "개인정보 유출",
+   "org": "겟스마트",
+   "title": "겟스마트 해킹…외부 클라우드 접근 키 유출로 회원정보 탈취",
+   "summary": "관리자 사이트 취약점 이용, 12월 13~14일 약 11시간 무단 접근\n외부 클라우드 관리 서비스에서 유출된 접근 키가 공격에 악용\n회원과 기업 고객사 임직원 정보 유출, 개인정보위·KISA 신고 완료\n고객사 및 제휴·위탁 연계 서비스로 피해가 번질지 주목",
+   "scale": "",
+   "date": "2026-12-17",
+   "urls": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210290",
+    "https://www.boannews.com/news/articleView.html?idxno=148072"
+   ],
+   "title_ko": ""
+  },
+  "65f933dca1": {
+   "id": "65f933dca1",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "광안이앤씨",
+   "title": "광안이앤씨 해킹…주민등록번호·계좌번호 유출 가능성",
+   "summary": "8일 홈페이지와 업무 시스템에 대한 외부 불법 접근 정황 확인\n유출 가능 항목은 성명·주민등록번호·계좌번호·연락처·이메일\n실제 유출 여부와 피해 인원, 침입 경로는 조사 중\n침입 경로 차단과 관계기관 신고 완료, 동일 비밀번호 변경 권고",
+   "scale": "",
+   "date": "2026-12-17",
+   "urls": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210296"
+   ],
+   "title_ko": ""
+  },
+  "f3900a41c1": {
+   "id": "f3900a41c1",
+   "region": "global",
+   "type": "해킹·침해",
+   "org": "미국 법무부",
+   "title": "미 법무부, NemesIIS 취약점 노린 AI 활용 공격으로 시스템 침해",
+   "summary": "비상 알림에 쓰이던 구형 시스템 운영 중단, 현재 조사 진행\n보안업체 갬빗시큐리티는 MS 플랫폼 NemesIIS 취약점 악용과 AI 활용 정황 분석\n데이터베이스 파일 복사 정황이 있으나 법무부는 유출 여부를 확인하지 않음\n복사된 기록 건수와 영향받은 직원 수는 공개되지 않음",
+   "scale": "",
+   "date": "2026-12-17",
+   "urls": [
+    "https://www.boannews.com/news/articleView.html?idxno=148053",
+    "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/"
+   ],
+   "title_ko": ""
+  },
+  "2910cc7512": {
+   "id": "2910cc7512",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "티머니모빌리티",
+   "title": "티머니모빌리티 PG 시스템 해킹…결제내역 8만6000여건 유출",
+   "summary": "14일 PG 관리자 웹에 비정상 시스템 호출로 불법 로그인 발생\n결제내역 8만6734건과 가맹점 정보 256건 유출, 중복 제거 시 감소\n카드번호·휴대폰번호 등 암호화·마스킹 정보와 가맹점 정산 정보 포함\nPG 계약 업체 10여 곳으로 피해 범위가 확대될 가능성 제기",
+   "scale": "결제내역 8만6734건",
+   "date": "2026-12-17",
+   "urls": [
+    "https://zdnet.co.kr/view/?no=20261217155740",
+    "https://www.chosun.com/economy/tech_it/2026/12/17/MM2DGM3DHFRDGMBXGIZWKN3GMU/",
+    "https://www.fnnews.com/news/202612171342538145",
+    "https://www.hankyung.com/article/2026121766697"
+   ],
+   "title_ko": ""
+  },
+  "bd0fa3b0da": {
+   "id": "bd0fa3b0da",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "카카오워크",
+   "title": "카카오워크 해킹 개인정보 유출…카카오 본사 이관 잠정 연기",
+   "summary": "11월 9일 외부 해킹으로 고객사 44곳 이용자 5000여 명 개인정보 유출\n운영사 디케이테크인이 보안 점검을 마친 뒤 계약 상대방 복귀 예정\n카카오의 본사 이관은 잠정 연기, 운영·개인정보 관리는 디케이테크인 담당",
+   "scale": "이용자 5000여명",
+   "date": "2026-12-17",
+   "urls": [
+    "https://it.chosun.com/news/articleView.html?idxno=3000000003641"
+   ],
+   "title_ko": ""
+  },
+  "59318d57af": {
+   "id": "59318d57af",
+   "region": "global",
+   "type": "악성코드",
    "org": "",
-   "title": "기업 교육 플랫폼 겟스마트 해킹…외부 클라우드 접근 키 유출로 회원정보 탈취",
-   "summary": "",
+   "title": "독일 BSI, 악성코드 ‘키나두’ 감염 안드로이드 기기에 직접 경고창 표시",
+   "summary": "저가 안드로이드 태블릿에 판매 전부터 깔린 악성코드 키나두 감염 기기 대상\n감염 기기의 명령 서버 통신을 BSI 서버로 돌리는 싱크홀 방식으로 차단\n추가 악성코드 설치와 기기 조종은 막혔으며 기기 데이터는 접근하지 않음\n감염 제거를 위해 이용자가 기기를 직접 점검해야 함",
    "scale": "",
    "date": "2026-12-17",
    "urls": [
-    "https://www.dailysecu.com/news/articleView.html?idxno=210290"
-   ]
-  },
-  "ec79f772d5": {
-   "id": "ec79f772d5",
-   "region": "kr",
-   "type": "개인정보 유출",
-   "org": "반도체",
-   "title": "‘반도체 기술유출’ 제보한 한국인, 中서 징역 8년 선고",
-   "summary": "",
-   "scale": "",
-   "date": "2026-12-17",
-   "urls": [
-    "https://www.donga.com/news/Inter/article/all/20261217/135215133/2"
-   ]
-  },
-  "43203c0457": {
-   "id": "43203c0457",
-   "region": "kr",
-   "type": "개인정보 유출",
-   "org": "美의회",
-   "title": "美의회 “AI칩 中유출 조사”… 韓도 대상에",
-   "summary": "",
-   "scale": "",
-   "date": "2026-12-17",
-   "urls": [
-    "https://www.donga.com/news/Inter/article/all/20261217/135214681/2"
-   ]
+    "https://www.boannews.com/news/articleView.html?idxno=148059"
+   ],
+   "title_ko": ""
   }
  },
  "since": "2026-12-12",
@@ -8207,7 +8947,9 @@
   "CVE-2026-96951",
   "CVE-2026-97229"
  ],
- "collected_at": "2026-12-17 08:16",
- "summarized_at": "2026-12-17 07:49",
- "down": []
+ "collected_at": "2026-12-17 16:46",
+ "summarized_at": "2026-12-17 16:52",
+ "down": [
+  "rss.donga.com"
+ ]
 }
