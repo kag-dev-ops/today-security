@@ -7376,6 +7376,7 @@
    "source": "보안뉴스",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
    "inc": "e1948dab3a"
   },
@@ -7386,8 +7387,10 @@
    "source": "동아일보",
    "lang": "ko",
    "cves": [],
-   "kind": "incident",
-   "inc": "ba153182a0"
+   "ai": true,
+   "kind": "other",
+   "ko_title": "AI 활용 해킹 법정형, 징역 5년에서 최대 20년으로 상향 추진",
+   "summary": "AI 활용 해킹의 법정형 상한을 징역 5년에서 최대 20년으로 높이는 방안"
   },
   "https://www.donga.com/news/Economy/article/all/20261218/135226029/1": {
    "url": "https://www.donga.com/news/Economy/article/all/20261218/135226029/1",
@@ -7396,8 +7399,10 @@
    "source": "동아일보",
    "lang": "ko",
    "cves": [],
-   "kind": "incident",
-   "inc": "b2b5c5fe54"
+   "ai": true,
+   "kind": "other",
+   "ko_title": "국가유공자 어르신 대상 보이스피싱 예방·AI 활용 교육",
+   "summary": ""
   },
   "https://www.donga.com/news/It/article/all/20261218/135225895/1": {
    "url": "https://www.donga.com/news/It/article/all/20261218/135225895/1",
@@ -7406,8 +7411,10 @@
    "source": "동아일보",
    "lang": "ko",
    "cves": [],
-   "kind": "incident",
-   "inc": "b117d722f9"
+   "ai": true,
+   "kind": "other",
+   "ko_title": "올해 디지털자산 해킹 피해 역대 최대 수준",
+   "summary": ""
   },
   "https://www.donga.com/news/It/article/all/20261218/135224879/1": {
    "url": "https://www.donga.com/news/It/article/all/20261218/135224879/1",
@@ -7416,8 +7423,92 @@
    "source": "동아일보",
    "lang": "ko",
    "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "올해 개인정보 유출 신고 1,508건, 작년 전체의 3.37배",
+   "summary": "11월까지 개인정보 유출 신고 1,508건으로 집계, 작년 전체 건수의 3.37배"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210356": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210356",
+   "title": "저축은행중앙회 광고심의시스템 해킹…회원사 임직원 개인정보 유출",
+   "date": "2026-12-19",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
    "kind": "incident",
-   "inc": "dcd35228f3"
+   "inc": "1df3414008"
+  },
+  "https://it.chosun.com/news/articleView.html?idxno=3000000003789": {
+   "url": "https://it.chosun.com/news/articleView.html?idxno=3000000003789",
+   "title": "저축은행중앙회 광고심의시스템 해킹… 직원 개인정보 유출",
+   "date": "2026-12-18",
+   "source": "IT조선",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "1df3414008"
+  },
+  "https://www.kmib.co.kr/article/20261218500424": {
+   "url": "https://www.kmib.co.kr/article/20261218500424",
+   "title": "北, 올해 암호화폐 11조 털어갔다… 세계 해킹 피해의 86%",
+   "date": "2026-12-18",
+   "source": "국민일보",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "북한 연계 해커, 올해 암호화폐 약 80억 달러 탈취…세계 해킹 피해의 86%",
+   "summary": "올해 1월부터 이달 초까지 북한 연계 해커의 암호화폐 탈취액 약 80억 달러 추정, 역대 최대\n세계 암호화폐 해킹 피해액 중 북한 비중은 2021년 15%에서 올해 86%로 증가\n10월 바이낸스 공격으로 64억 달러 탈취, FBI가 북한 배후 지목\n탈취 자금 이동 시간 단축과 자동화 기술 동원 등 자금 동결 회피 정황 포착"
+  },
+  "https://www.sedaily.com/article/20128558": {
+   "url": "https://www.sedaily.com/article/20128558",
+   "title": "잇단 은행권 해킹에 들썩이는 보안株…다우데이타 상한가[코주부]",
+   "date": "2026-12-19",
+   "source": "서울경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "은행권 해킹 잇따르자 보안주 강세…다우데이타 상한가",
+   "summary": "올해 9월 말 이후 해킹으로 정보 유출 피해를 본 은행 10곳으로 증가\n우리은행 제휴 신청시스템 개인정보 1만4175건, SC제일은행 고객 236명 정보 유출"
+  },
+  "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html": {
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+   "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+   "date": "2026-12-19",
+   "source": "The Hacker News",
+   "lang": "en",
+   "cves": [
+    "CVE-2026-146888"
+   ],
+   "ai": true,
+   "kind": "patch",
+   "ko_title": "Mitel MiCollab·MiVoice 취약점 8건 악용 확인…원격 명령 실행 위험",
+   "summary": "MiCollab, MiVoice Business SVI 제품 취약점 8건 실제 악용 확인\n명령 주입 취약점 다수 포함, CVSS 9.0 등급 취약점 존재\n공격 흔적으로 회의 자료 폴더에 웹셸 설치 시도 확인(보안업체 Lupovis 분석)\n최신 버전 업데이트, 80·443 포트 AMW 차단, /slides/ 폴더 비정상 파일 점검"
+  },
+  "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/": {
+   "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+   "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+   "date": "2026-12-19",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "f2bf7c7ca8"
+  },
+  "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/": {
+   "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+   "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+   "date": "2026-12-19",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "cd80a6870f"
   }
  },
  "incidents": {
@@ -9073,14 +9164,15 @@
   "cd80a6870f": {
    "id": "cd80a6870f",
    "region": "global",
-   "type": "랜섬웨어",
+   "type": "해킹·침해",
    "org": "오를렌(Orlen)",
-   "title": "오를렌, 사이버 공격으로 IT 시스템 동결…가스 거래 중단",
-   "summary": "폴란드 국영 정유·가스 기업 오를렌, 사이버 공격으로 일부 IT 시스템 동결\n가스 도매 거래 중단, 일부 주유소 카드 결제 차질로 현금 결제 거론\n랜섬웨어 공격 정황 포착, 소규모 거점 통한 침투 관측 제기\n리투아니아·체코 역내 사업망 영향 확산, 물리 생산·발전 가동은 유지",
+   "title": "오를렌·타우론 사이버 공격…주유소 결제 차질, 고객정보 유출 가능성",
+   "summary": "오를렌 인프라 공격으로 주유소 카드 결제 차질, 정유·발전 설비는 정상 가동\n공격 약 8시간 뒤 일부 연료 출하 재개, 전자 시스템 복구는 점진 진행\n러시아를 유력 배후로 지목했다는 보도, 공식 귀속은 미확정\n타우론 영업 자회사 IT 시스템 무단 접근, 고객센터 중단, 두 공격의 연관성은 확인되지 않음",
    "scale": "",
    "date": "2026-12-18",
    "urls": [
-    "https://zdnet.co.kr/view/?no=20261218010401"
+    "https://zdnet.co.kr/view/?no=20261218010401",
+    "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/"
    ],
    "title_ko": ""
   },
@@ -9360,12 +9452,14 @@
    "region": "kr",
    "type": "개인정보 유출",
    "org": "저축은행중앙회",
-   "title": "저축은행중앙회 광고심의시스템 해킹…회원 개인정보 유출",
-   "summary": "지난달 28일 외부 공격자가 광고심의시스템을 해킹해 등록 회원 정보 조회\n유출 항목은 소속 저축은행·이름·부서·직함·아이디·이메일·전화번호, 비밀번호는 제외\n시스템 유지·관리는 외주업체가 맡아 왔으며 유출 규모는 확인 중",
+   "title": "저축은행중앙회 광고심의시스템 해킹…회원사 임직원 개인정보 유출",
+   "summary": "11월 28일 광고심의시스템 해킹, 외부 위탁업체가 관리하던 시스템\n회원 계정 탈취 후 비인가 로그인, 해외 IP 접근은 차단\n유출 항목은 저축은행명·성명·부서·직함·ID·이메일·전화번호 등이며 비밀번호는 제외\n12월 18일 회원사 통지, 금융당국과 KISA 신고, 2차 스피어피싱 주의 필요",
    "scale": "",
    "date": "2026-12-18",
    "urls": [
-    "https://www.sedaily.com/article/20128678"
+    "https://www.sedaily.com/article/20128678",
+    "https://it.chosun.com/news/articleView.html?idxno=3000000003789",
+    "https://www.dailysecu.com/news/articleView.html?idxno=210356"
    ],
    "title_ko": ""
   },
@@ -9383,70 +9477,33 @@
    ],
    "title_ko": ""
   },
-  "ba153182a0": {
-   "id": "ba153182a0",
-   "region": "kr",
-   "type": "해킹·침해",
-   "org": "",
-   "title": "AI 해킹 법정형, 징역 5년에서 최대 20년으로 높인다",
-   "summary": "",
-   "scale": "",
-   "date": "2026-12-18",
-   "urls": [
-    "https://www.donga.com/news/Society/article/all/20261218/135225741/1"
-   ]
-  },
-  "b2b5c5fe54": {
-   "id": "b2b5c5fe54",
-   "region": "kr",
-   "type": "피싱·스미싱",
-   "org": "KT",
-   "title": "KT, 국가유공자 어르신 대상 ‘보이스피싱 예방·AI 활용’ 교육",
-   "summary": "",
-   "scale": "",
-   "date": "2026-12-18",
-   "urls": [
-    "https://www.donga.com/news/Economy/article/all/20261218/135226029/1"
-   ]
-  },
-  "b117d722f9": {
-   "id": "b117d722f9",
-   "region": "kr",
-   "type": "해킹·침해",
-   "org": "",
-   "title": "올해 디지털자산 해킹 피해 역대 최대 外",
-   "summary": "",
-   "scale": "",
-   "date": "2026-12-18",
-   "urls": [
-    "https://www.donga.com/news/It/article/all/20261218/135225895/1"
-   ]
-  },
-  "dcd35228f3": {
-   "id": "dcd35228f3",
-   "region": "kr",
-   "type": "개인정보 유출",
-   "org": "",
-   "title": "올해 개인정보 유출 신고 1508건…11월까지 작년 전체의 3.37배",
-   "summary": "",
-   "scale": "1508건",
-   "date": "2026-12-18",
-   "urls": [
-    "https://www.donga.com/news/It/article/all/20261218/135224879/1"
-   ]
-  },
   "e1948dab3a": {
    "id": "e1948dab3a",
    "region": "kr",
-   "type": "랜섬웨어",
+   "type": "개인정보 유출",
    "org": "동성제약",
-   "title": "동성제약, 개인정보 유출... 랜섬웨어 감염 조사하다 8개월 전 유출도 확인",
-   "summary": "",
+   "title": "동성제약, 랜섬웨어 조사 중 고객 개인정보 유출 확인",
+   "summary": "12월 14일 사내 파일서버 랜섬웨어 감염 확인\n로그 분석 결과 약 8개월 전(4월 21일경) 외부 무단 접속 후 고객 정보 파일 내려받기 확인\n유출 항목은 이름·전화번호·안심번호·이메일·주소 등 5개\n감염 서버 격리, 업무 PC 전수 점검, KISA·개인정보위 신고 진행",
    "scale": "",
    "date": "2026-12-19",
    "urls": [
     "https://www.boannews.com/news/articleView.html?idxno=148110"
-   ]
+   ],
+   "title_ko": ""
+  },
+  "f2bf7c7ca8": {
+   "id": "f2bf7c7ca8",
+   "region": "global",
+   "type": "개인정보 유출",
+   "org": "Quest Diagnostics",
+   "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+   "summary": "10월 21일 검사 주문·결과 조회 플랫폼 Quanum LSM 무단 접근 확인\n환자 개인정보와 검사 정보 노출, 영향 대상 약 245만 명\n대상자에게 우편 통지, 규제 당국 신고, Kroll 신원 모니터링 제공\n회사 측은 사업 운영에 중대한 영향은 없다고 밝힘",
+   "scale": "약 245만 명",
+   "date": "2026-12-19",
+   "urls": [
+    "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/"
+   ],
+   "title_ko": "퀘스트 다이어그노스틱스 해킹, 환자 약 245만 명 의료정보 노출"
   }
  },
  "since": "2026-12-12",
@@ -11115,11 +11172,21 @@
   "CVE-2026-145693",
   "CVE-2026-145705",
   "CVE-2026-145717",
+  "CVE-2026-146857",
+  "CVE-2026-146859",
+  "CVE-2026-146868",
+  "CVE-2026-146879",
+  "CVE-2026-146888",
   "CVE-2026-147577",
   "CVE-2026-151754",
+  "CVE-2026-152070",
+  "CVE-2026-152079",
   "CVE-2026-15409",
   "CVE-2026-15410",
   "CVE-2026-154269",
+  "CVE-2026-155111",
+  "CVE-2026-155112",
+  "CVE-2026-155117",
   "CVE-2026-1603",
   "CVE-2026-16232",
   "CVE-2026-16812",
@@ -11263,8 +11330,6 @@
   "CVE-2026-76466",
   "CVE-2026-76504",
   "CVE-2026-76519",
-  "CVE-2026-80325",
-  "CVE-2026-80326",
   "CVE-2026-8037",
   "CVE-2026-81578",
   "CVE-2026-81963",
@@ -11305,7 +11370,9 @@
   "CVE-2026-96951",
   "CVE-2026-97229"
  ],
- "collected_at": "2026-12-19 01:22",
- "summarized_at": "2026-12-19 00:51",
- "down": []
+ "collected_at": "2026-12-19 07:47",
+ "summarized_at": "2026-12-19 07:49",
+ "down": [
+  "rss.donga.com"
+ ]
 }
