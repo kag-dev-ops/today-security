@@ -6927,6 +6927,7 @@
    "source": "데일리시큐",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
    "inc": "a31b026ba2"
   },
@@ -6937,8 +6938,10 @@
    "source": "보안뉴스",
    "lang": "ko",
    "cves": [],
-   "kind": "incident",
-   "inc": "8aca380973"
+   "ai": true,
+   "kind": "other",
+   "ko_title": "협력사 해킹 연쇄 피해…공급망 연결 위험 분석",
+   "summary": "기사 기준 12월 초 8일간 국내 주요 기업 8곳 클라우드·외주 협력사 경유 연쇄 해킹 피해\n썸트렌드 빅데이터 분석에서 협력사해킹 연관어에 대기업·제조 키워드 다수 포함\n협력사 침해가 원청 생산·공장 운영으로 번지는 연결 위험 지적"
   },
   "https://www.mk.co.kr/news/politics/12237932": {
    "url": "https://www.mk.co.kr/news/politics/12237932",
@@ -6947,8 +6950,10 @@
    "source": "매일경제",
    "lang": "ko",
    "cves": [],
-   "kind": "incident",
-   "inc": "26c382f808"
+   "ai": true,
+   "kind": "other",
+   "ko_title": "대법원장 탄핵소추에 일선 법원 판사 반발…사법권 독립 침해 주장",
+   "summary": "서울남부·북부·인천지법 등 전체판사회의에서 깊은 유감 표명\n사법권과 재판 독립 침해 우려를 담은 입장문 채택\n국회 대법원장 탄핵소추안 가결 이후 경기 지역 법관 반발 확산"
   },
   "https://www.sedaily.com/article/20128572": {
    "url": "https://www.sedaily.com/article/20128572",
@@ -6957,6 +6962,7 @@
    "source": "서울경제",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
    "inc": "afefaaef16"
   },
@@ -6967,6 +6973,7 @@
    "source": "머니투데이",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
    "inc": "50e21f9d83"
   },
@@ -6977,8 +6984,10 @@
    "source": "파이낸셜뉴스",
    "lang": "ko",
    "cves": [],
-   "kind": "incident",
-   "inc": "ee7eb82f0c"
+   "ai": true,
+   "kind": "other",
+   "ko_title": "대법원장 탄핵소추에 일선 법원 판사 반발…사법권 독립 침해 주장",
+   "summary": "서울남부·북부·인천지법 등 전체판사회의에서 깊은 유감 표명\n사법권과 재판 독립 침해 우려를 담은 입장문 채택\n국회 대법원장 탄핵소추안 가결 이후 경기 지역 법관 반발 확산"
   },
   "https://www.fnnews.com/news/202612181710235674": {
    "url": "https://www.fnnews.com/news/202612181710235674",
@@ -6987,8 +6996,10 @@
    "source": "파이낸셜뉴스",
    "lang": "ko",
    "cves": [],
-   "kind": "incident",
-   "inc": "26c382f808"
+   "ai": true,
+   "kind": "other",
+   "ko_title": "대법원장 탄핵소추에 일선 법원 판사 반발…사법권 독립 침해 주장",
+   "summary": "서울남부·북부·인천지법 등 전체판사회의에서 깊은 유감 표명\n사법권과 재판 독립 침해 우려를 담은 입장문 채택\n국회 대법원장 탄핵소추안 가결 이후 경기 지역 법관 반발 확산"
   },
   "https://www.edaily.co.kr/News/Read?newsId=03801526645679832": {
    "url": "https://www.edaily.co.kr/News/Read?newsId=03801526645679832",
@@ -6997,8 +7008,10 @@
    "source": "이데일리",
    "lang": "ko",
    "cves": [],
-   "kind": "incident",
-   "inc": "26c382f808"
+   "ai": true,
+   "kind": "other",
+   "ko_title": "대법원장 탄핵소추에 일선 법원 판사 반발…사법권 독립 침해 주장",
+   "summary": "서울남부·북부·인천지법 등 전체판사회의에서 깊은 유감 표명\n사법권과 재판 독립 침해 우려를 담은 입장문 채택\n국회 대법원장 탄핵소추안 가결 이후 경기 지역 법관 반발 확산"
   },
   "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/": {
    "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
@@ -7007,8 +7020,354 @@
    "source": "BleepingComputer",
    "lang": "en",
    "cves": [],
+   "ai": true,
    "kind": "incident",
    "inc": "d188e5713e"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210355": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210355",
+   "title": "경희대 포털·인포21 개인정보 유출…주민등록번호·외국인등록번호도 유출 항목에",
+   "date": "2026-12-18",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "d45e12614b"
+  },
+  "https://www.etnews.com/20261218000446": {
+   "url": "https://www.etnews.com/20261218000446",
+   "title": "'AI 정부 실험실' 해킹에 개발과제 69개 유출…행안부 “보안 관리 강화”",
+   "date": "2026-12-18",
+   "source": "전자신문",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "f3ba6c3c8b"
+  },
+  "https://www.chosun.com/economy/market_trend/2026/12/18/HA2GGYZUGU2GKOBXMUYDINZSHE/": {
+   "url": "https://www.chosun.com/economy/market_trend/2026/12/18/HA2GGYZUGU2GKOBXMUYDINZSHE/",
+   "title": "라운드 일자부터 스코어까지… 골프존그룹, 개인정보 ‘릴레이’ 유출",
+   "date": "2026-12-18",
+   "source": "조선일보",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "8a8b88fa6e"
+  },
+  "https://www.chosun.com/economy/economy_general/2026/12/18/MD4W3I2VUJFMRCHC6THLI7ZTA4/": {
+   "url": "https://www.chosun.com/economy/economy_general/2026/12/18/MD4W3I2VUJFMRCHC6THLI7ZTA4/",
+   "title": "상상인플러스저축은행 해킹서 통장 비밀번호까지 유출",
+   "date": "2026-12-18",
+   "source": "조선일보",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "50e21f9d83"
+  },
+  "https://www.segye.com/newsView/20261218514506": {
+   "url": "https://www.segye.com/newsView/20261218514506",
+   "title": "계좌·비밀번호까지…상상인플러스저축은행, 고객 정보 유출 뒤늦게 확인",
+   "date": "2026-12-18",
+   "source": "세계일보",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "50e21f9d83"
+  },
+  "https://www.hankyung.com/article/2026121894951": {
+   "url": "https://www.hankyung.com/article/2026121894951",
+   "title": "'자고 일어나면 해킹' 초유의 상황…결국 '특단 카드' 꺼냈다",
+   "date": "2026-12-18",
+   "source": "한국경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "“자고 일어나면 해킹” 상황에 특단 카드 (기사 본문 확인 불가)",
+   "summary": ""
+  },
+  "https://www.hankyung.com/article/2026121895081": {
+   "url": "https://www.hankyung.com/article/2026121895081",
+   "title": "100억대 보이스피싱 자금세탁 조직 검거",
+   "date": "2026-12-18",
+   "source": "한국경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "100억대 보이스피싱 자금세탁 조직 검거",
+   "summary": ""
+  },
+  "https://www.hankyung.com/article/2026121894137": {
+   "url": "https://www.hankyung.com/article/2026121894137",
+   "title": "[속보] 서울남부지법 판사들 \"탄핵소추 사법권 독립 침해…깊은 유감\"",
+   "date": "2026-12-18",
+   "source": "한국경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "대법원장 탄핵소추에 일선 법원 판사 반발…사법권 독립 침해 주장",
+   "summary": "서울남부·북부·인천지법 등 전체판사회의에서 깊은 유감 표명\n사법권과 재판 독립 침해 우려를 담은 입장문 채택\n국회 대법원장 탄핵소추안 가결 이후 경기 지역 법관 반발 확산"
+  },
+  "https://www.hankyung.com/article/202612189194i": {
+   "url": "https://www.hankyung.com/article/202612189194i",
+   "title": "인천지법 부장판사들 “재판 독립 침해 깊은 유감”",
+   "date": "2026-12-18",
+   "source": "한국경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "대법원장 탄핵소추에 일선 법원 판사 반발…사법권 독립 침해 주장",
+   "summary": "서울남부·북부·인천지법 등 전체판사회의에서 깊은 유감 표명\n사법권과 재판 독립 침해 우려를 담은 입장문 채택\n국회 대법원장 탄핵소추안 가결 이후 경기 지역 법관 반발 확산"
+  },
+  "https://www.sedaily.com/article/20128674": {
+   "url": "https://www.sedaily.com/article/20128674",
+   "title": "경희대 포털서 개인정보 유출…주민번호·연락처도 털렸다",
+   "date": "2026-12-18",
+   "source": "서울경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "d45e12614b"
+  },
+  "https://www.sedaily.com/article/20128616": {
+   "url": "https://www.sedaily.com/article/20128616",
+   "title": "정부 ‘AI 실험실’도 뚫려…공공개발 과제 69개 유출",
+   "date": "2026-12-18",
+   "source": "서울경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "f3ba6c3c8b"
+  },
+  "https://www.sedaily.com/article/20128678": {
+   "url": "https://www.sedaily.com/article/20128678",
+   "title": "저축은행중앙회 광고심의시스템도 해킹 피해…개인정보 유출",
+   "date": "2026-12-18",
+   "source": "서울경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "1df3414008"
+  },
+  "https://www.mt.co.kr/society/2026/12/18/2026121820321988996": {
+   "url": "https://www.mt.co.kr/society/2026/12/18/2026121820321988996",
+   "title": "경희대, 전화번호·주민등록번호 등 개인정보 유출…경위·범위 조사 중",
+   "date": "2026-12-18",
+   "source": "머니투데이",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "d45e12614b"
+  },
+  "https://www.fnnews.com/news/202612181928380926": {
+   "url": "https://www.fnnews.com/news/202612181928380926",
+   "title": "\"사법 독립 침해\"…서울남부·북부지법 판사들, 曺 탄핵소추에 유감 표명 [초유의 대법원장 탄핵]",
+   "date": "2026-12-18",
+   "source": "파이낸셜뉴스",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "대법원장 탄핵소추에 일선 법원 판사 반발…사법권 독립 침해 주장",
+   "summary": "서울남부·북부·인천지법 등 전체판사회의에서 깊은 유감 표명\n사법권과 재판 독립 침해 우려를 담은 입장문 채택\n국회 대법원장 탄핵소추안 가결 이후 경기 지역 법관 반발 확산"
+  },
+  "https://view.asiae.co.kr/article/2026121818474027585": {
+   "url": "https://view.asiae.co.kr/article/2026121818474027585",
+   "title": "LF, 고객 개인정보 추가 유출…이름·연락처 등 7개 항목",
+   "date": "2026-12-18",
+   "source": "아시아경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "739c53f331"
+  },
+  "https://view.asiae.co.kr/article/2026121819421553056": {
+   "url": "https://view.asiae.co.kr/article/2026121819421553056",
+   "title": "[단독]\"주민번호도 털렸다\" 경희대 개인정보 유출…사고 일주일 만에 통지",
+   "date": "2026-12-18",
+   "source": "아시아경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "d45e12614b"
+  },
+  "https://view.asiae.co.kr/article/2026121817384000606": {
+   "url": "https://view.asiae.co.kr/article/2026121817384000606",
+   "title": "서울남부지법 판사들 \"대법원장 탄핵 소추, 사법권 독립 침해…깊은 유감\"(종합)",
+   "date": "2026-12-18",
+   "source": "아시아경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "대법원장 탄핵소추에 일선 법원 판사 반발…사법권 독립 침해 주장",
+   "summary": "서울남부·북부·인천지법 등 전체판사회의에서 깊은 유감 표명\n사법권과 재판 독립 침해 우려를 담은 입장문 채택\n국회 대법원장 탄핵소추안 가결 이후 경기 지역 법관 반발 확산"
+  },
+  "https://biz.heraldcorp.com/article/10973636": {
+   "url": "https://biz.heraldcorp.com/article/10973636",
+   "title": "“계속해, 넌 할 수 있어”…AI에 ‘해킹 외주’ 주는 해커들 [AI, 뭐래?]",
+   "date": "2026-12-18",
+   "source": "헤럴드경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "AI에 해킹 외주…공격 과정 자동화 확산",
+   "summary": "AI가 공격 코드를 작성하며 공격 과정 상당 부분을 맡기는 ‘해킹 외주화’ 현상 확인\nAI가 남긴 이모지·주석을 지우지 않고 공격에 그대로 활용하는 사례 등장\n해킹 진입 장벽이 낮아지면서 사이버 공격과 피해 급증 우려"
+  },
+  "https://biz.heraldcorp.com/article/10973525": {
+   "url": "https://biz.heraldcorp.com/article/10973525",
+   "title": "일상 파고드는 ‘해킹세’…사이버 보안 비용, 소비자 가격에 얹힌다 [엣지 케이스]",
+   "date": "2026-12-18",
+   "source": "헤럴드경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "해킹 피해 비용, 소비자 가격에 전가…‘해킹세’ 확산",
+   "summary": "ITRC 2026 기업 영향 보고서 기준 미국 해킹 피해 기업 44%가 가격 인상으로 복구 비용 충당\n기업의 보안 투자 비용이 상품·서비스 가격에 반영되는 현상 분석"
+  },
+  "https://www.edaily.co.kr/News/Read?newsId=04434566645679832": {
+   "url": "https://www.edaily.co.kr/News/Read?newsId=04434566645679832",
+   "title": "[TODAY엔비디아]중국 칩 우회 유출 의혹에도 투자의견 '매수'…\"펀더멘털 견고\"-레...",
+   "date": "2026-12-18",
+   "source": "이데일리",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "엔비디아, 중국 칩 우회 유출 의혹 속 ‘매수’ 유지",
+   "summary": "중국 칩 우회 유출 의혹 조사 부담에도 레이먼드 제임스 투자의견 매수 유지\n청문회에서 엔비디아 역할 관련 새로 밝혀진 내용은 없다고 분석"
+  },
+  "https://www.ajunews.com/view/20261218211909873": {
+   "url": "https://www.ajunews.com/view/20261218211909873",
+   "title": "경희대 학사·행정시스템 뚫렸다…주민등록번호 등 개인정보 유출",
+   "date": "2026-12-18",
+   "source": "아주경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "d45e12614b"
+  },
+  "https://www.ajunews.com/view/20261218174725583": {
+   "url": "https://www.ajunews.com/view/20261218174725583",
+   "title": "曺 탄핵에 서울남부지법도 &quot;사법권 독립 침해&quot;…판사회의서 현장 발의",
+   "date": "2026-12-18",
+   "source": "아주경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "대법원장 탄핵소추에 일선 법원 판사 반발…사법권 독립 침해 주장",
+   "summary": "서울남부·북부·인천지법 등 전체판사회의에서 깊은 유감 표명\n사법권과 재판 독립 침해 우려를 담은 입장문 채택\n국회 대법원장 탄핵소추안 가결 이후 경기 지역 법관 반발 확산"
+  },
+  "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html": {
+   "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+   "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+   "date": "2026-12-18",
+   "source": "The Hacker News",
+   "lang": "en",
+   "cves": [],
+   "ai": true,
+   "kind": "patch",
+   "ko_title": "LiteLLM 프록시 치명적 결함…관리자 권한 탈취·AI 공급사 API 키 유출 위험",
+   "summary": "유효한 키만 있으면 누구나 게이트웨이 관리자 권한 탈취 가능\nAI 공급사 API 키와 마스터 키 등 저장된 비밀 정보 노출 위험\n프로젝트 측 보안 권고 5건 공개, 실제 악용 여부는 기사에 없음"
+  },
+  "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html": {
+   "url": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
+   "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
+   "date": "2026-12-18",
+   "source": "The Hacker News",
+   "lang": "en",
+   "cves": [],
+   "ai": true,
+   "kind": "patch",
+   "ko_title": "Apache Traffic Server 취약점 39건 패치…CVSS 10.0 2건 포함",
+   "summary": "캐싱 프록시 Apache Traffic Server 보안 결함 39건 수정\n최고 심각도 CVSS 10.0 취약점 2건은 숨겨진 요청으로 프록시 통과 가능"
+  },
+  "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html": {
+   "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+   "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+   "date": "2026-12-18",
+   "source": "The Hacker News",
+   "lang": "en",
+   "cves": [
+    "CVE-2026-133146"
+   ],
+   "ai": true,
+   "kind": "patch",
+   "ko_title": "CISA, PingAM·Barracuda ESG·Drupal 취약점 3건 KEV 등재",
+   "summary": "실제 공격이 확인돼 known exploited vulnerabilities 목록에 3건 추가\n대상은 Ping Identity PingAM, Barracuda ESG, Drupal Core"
+  },
+  "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/": {
+   "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
+   "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+   "date": "2026-12-18",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "cves": [],
+   "ai": true,
+   "kind": "patch",
+   "ko_title": "Barracuda ESG 명령 주입 취약점 제로데이 공격 악용…보안 패치 배포",
+   "summary": "이메일 보안 게이트웨이 ESG의 명령 주입 취약점이 제로데이 공격에 악용\nBarracuda Networks가 취약점 수정 패치 배포"
+  },
+  "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/": {
+   "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
+   "title": "Deloitte data breach exposed info of nearly 390,000 employees",
+   "date": "2026-12-18",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "35d88e5af9"
+  },
+  "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/": {
+   "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
+   "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
+   "date": "2026-12-18",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "cves": [],
+   "ai": true,
+   "kind": "patch",
+   "ko_title": "SonicWall SMA1000 치명적 인증 우회 취약점 공격 표적화",
+   "summary": "목요일 패치된 SMA1000 치명적 인증 우회 취약점이 공격에 표적화\nSonicWall이 고객에게 공격 진행 상황을 경고"
+  },
+  "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73337": {
+   "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73337",
+   "title": "Node.js 제품 보안 업데이트 권고",
+   "date": "2026-12-18",
+   "source": "보호나라",
+   "lang": "ko",
+   "cves": [
+    "CVE-2026-143945"
+   ]
+  },
+  "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73336": {
+   "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73336",
+   "title": "SonicWall 제품 보안 업데이트 권고",
+   "date": "2026-12-18",
+   "source": "보호나라",
+   "lang": "ko",
+   "cves": [
+    "CVE-2026-152654"
+   ]
   }
  },
  "incidents": {
@@ -7982,13 +8341,14 @@
    "region": "global",
    "type": "개인정보 유출",
    "org": "딜로이트 미국 법인",
-   "title": "딜로이트 미국 법인 침해, 직원 급여자료 무단 접근 확인",
-   "summary": "9월 21일 무단 접근을 탐지해 차단하고 11월 12일 직원 개인정보 노출 가능성 확인\n이름·사회보장번호·생년월일·금융계좌·보수 정보가 사고 대상 파일에 포함\n고객 시스템은 영향 없음, 대상자에게 신용정보 보호 서비스 24개월 무료 제공",
-   "scale": "",
+   "title": "딜로이트 미국 법인, 직원 급여 데이터 약 39만 명분 유출",
+   "summary": "9월 공격으로 직원 급여 데이터 탈취 사실을 이번 주 공개\n영향 받은 직원은 약 39만 명",
+   "scale": "직원 약 39만 명",
    "date": "2026-12-14",
    "urls": [
     "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/",
-    "https://www.dailysecu.com/news/articleView.html?idxno=210245"
+    "https://www.dailysecu.com/news/articleView.html?idxno=210245",
+    "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/"
    ],
    "title_ko": ""
   },
@@ -8721,14 +9081,15 @@
    "id": "8a8b88fa6e",
    "region": "kr",
    "type": "개인정보 유출",
-   "org": "골프존카운티·골프존클라우드",
-   "title": "골프존카운티·골프존클라우드 잇단 해킹, 고객 연락처·라운드 정보 유출 우려",
-   "summary": "골프존카운티 자체 서버 침해(12월 1일) 후 외부 서비스 제공사 골프존클라우드 서버도 침해(12월 3일)\n이름·휴대전화번호·골프장 이용 일정·동반자·경기 스코어 노출 가능성\n관계기관 신고 후 정밀 조사 진행, 유출 여부 미확정",
+   "org": "골프존클라우드",
+   "title": "골프존클라우드 운영 서버 비정상 접근…개인정보 유출 가능성 통지",
+   "summary": "14일 골프존클라우드 운영 서버 비정상 접근 확인, 15일 유출 가능성 공지\n골프존카운티에 이어 계열사 연쇄 유출 우려 제기\n라운드 일자·스코어 등 이용 기록 유출 가능성 보도",
    "scale": "",
    "date": "2026-12-18",
    "urls": [
     "https://www.dailysecu.com/news/articleView.html?idxno=210350",
-    "https://www.boannews.com/news/articleView.html?idxno=148102"
+    "https://www.boannews.com/news/articleView.html?idxno=148102",
+    "https://www.chosun.com/economy/market_trend/2026/12/18/HA2GGYZUGU2GKOBXMUYDINZSHE/"
    ],
    "title_ko": ""
   },
@@ -8737,8 +9098,8 @@
    "region": "kr",
    "type": "개인정보 유출",
    "org": "상상인플러스저축은행",
-   "title": "상상인플러스저축은행 해킹, 고객 통장 비밀번호까지 유출",
-   "summary": "11월 30일 모바일 전자결재시스템 해킹, 초기에는 금융거래 인증정보 유출 부인\n12월 16일 성명·사용자 ID·계좌번호·통장 비밀번호(4자리) 유출 확인\n고객 비밀번호 변경 안내, 침입 경로 차단 및 접속 인증정보 전면 교체",
+   "title": "상상인플러스저축은행 전자결재시스템 해킹…통장 비밀번호까지 유출",
+   "summary": "지난 16일 내부 전자결재시스템 외부 불법 접근으로 고객 정보 유출 확인\n유출 항목은 성명·사용자 ID·계좌번호·통장 비밀번호 4자리\n피해 고객 수와 유출 규모 미확인, 은행 측은 무단 출금 어렵다고 설명",
    "scale": "계좌번호·통장 비밀번호(4자리) 포함",
    "date": "2026-12-18",
    "urls": [
@@ -8748,7 +9109,9 @@
     "https://www.etnews.com/20261218000416",
     "https://www.chosun.com/economy/stock-finance/2026/12/18/ME2TMM3BG4YWKNRZHFRGGMZVMM/",
     "https://www.sedaily.com/article/20128419",
-    "https://www.mt.co.kr/finance/2026/12/18/2026121816305958916"
+    "https://www.mt.co.kr/finance/2026/12/18/2026121816305958916",
+    "https://www.chosun.com/economy/economy_general/2026/12/18/MD4W3I2VUJFMRCHC6THLI7ZTA4/",
+    "https://www.segye.com/newsView/20261218514506"
    ],
    "title_ko": ""
   },
@@ -8757,8 +9120,8 @@
    "region": "kr",
    "type": "개인정보 유출",
    "org": "포스코이앤씨",
-   "title": "포스코이앤씨 더샵 홈페이지 개인정보 유출, 외부 해킹 의심",
-   "summary": "더샵 홈페이지 ID·이름·생년월일·휴대전화번호·암호화 비밀번호 유출\n개인정보위·KISA 신고, 시스템 점검으로 홈페이지 접속 불가\n보안업체 침해조사 진행 중이나 뚜렷한 결과는 아직 나오지 않음",
+   "title": "포스코이앤씨 더샵 홈페이지 회원 개인정보 유출 확인",
+   "summary": "회원 ID·이름·생년월일·휴대전화번호·암호화 비밀번호 5개 항목 유출 확인\n17일 유출 정황 인지 후 서버 점검, KISA 신고\n외부 해킹 가능성 두고 경로·대상 확인 중, 피해 규모 미공개\n출처 불분명 문자메시지 주의 안내",
    "scale": "",
    "date": "2026-12-18",
    "urls": [
@@ -8885,12 +9248,14 @@
    "region": "kr",
    "type": "해킹·침해",
    "org": "행정안전부",
-   "title": "행안부 'AI 정부 실험실' 공공 깃랩 해킹, 개발과제 70여 개 유출",
-   "summary": "10월 13~19일 공공 개발 산출물 저장소 '공공 깃랩' 외부 공격 발생\n개발과제 70여 개 외부 유출, 개인정보 일부 무단 조회 확인\n시범 운영 중인 'AI 정부 실험실' 산출물 저장소가 대상",
-   "scale": "개발과제 70여 개",
+   "title": "행안부 'AI 정부 실험실' 공공 깃랩 해킹…개발과제 69개 유출",
+   "summary": "10월 13~19일 외부인이 공공 깃랩에 관리자 권한으로 무단 접근\n최초 공격 22일 뒤 국가정보원 통해 피해 사실 뒤늦게 파악\n행정안전부 피해자 사과 및 보안 관리 강화 방침",
+   "scale": "개발과제 69개",
    "date": "2026-12-18",
    "urls": [
-    "https://view.asiae.co.kr/article/2026121814442634920"
+    "https://view.asiae.co.kr/article/2026121814442634920",
+    "https://www.etnews.com/20261218000446",
+    "https://www.sedaily.com/article/20128616"
    ],
    "title_ko": ""
   },
@@ -8898,68 +9263,75 @@
    "id": "a31b026ba2",
    "region": "kr",
    "type": "개인정보 유출",
-   "org": "자이닉스",
-   "title": "자이닉스 콘텐츠관리시스템 해킹…장로회신학대학교 개인정보 유출 피해",
-   "summary": "",
+   "org": "장로회신학대학교",
+   "title": "자이닉스 CMS 해킹…장로회신학대학교 이용자 개인정보 유출",
+   "summary": "자이닉스 콘텐츠관리시스템 소프트웨어 취약점 악용, 11월 16일~12월 2일 비인가 접근\n데이터베이스 사본 외부 반출, 12월 11일 침해 사실 확인\n유출 항목은 성명·아이디·이메일 3개, 대학 측은 비밀번호 미저장 설명",
    "scale": "",
    "date": "2026-12-18",
    "urls": [
     "https://www.dailysecu.com/news/articleView.html?idxno=210354"
-   ]
-  },
-  "8aca380973": {
-   "id": "8aca380973",
-   "region": "kr",
-   "type": "해킹·침해",
-   "org": "협력사",
-   "title": "협력사 해킹되면 줄줄이 무너지는 ‘연결 함정’",
-   "summary": "",
-   "scale": "",
-   "date": "2026-12-18",
-   "urls": [
-    "https://www.boannews.com/news/articleView.html?idxno=148106"
-   ]
-  },
-  "ee7eb82f0c": {
-   "id": "ee7eb82f0c",
-   "region": "kr",
-   "type": "해킹·침해",
-   "org": "인천지법",
-   "title": "인천지법 부장판사들도 \"재판 독립 심각한 침해\"[초유의 대법원장 탄핵]",
-   "summary": "",
-   "scale": "",
-   "date": "2026-12-18",
-   "urls": [
-    "https://www.fnnews.com/news/202612181708436043"
-   ]
-  },
-  "26c382f808": {
-   "id": "26c382f808",
-   "region": "kr",
-   "type": "해킹·침해",
-   "org": "서울남부지법",
-   "title": "서울남부지법 판사들 \"사법권 독립 침해…깊은 유감\"[초유의 대법원장 탄핵]",
-   "summary": "",
-   "scale": "",
-   "date": "2026-12-18",
-   "urls": [
-    "https://www.fnnews.com/news/202612181710235674",
-    "https://www.edaily.co.kr/News/Read?newsId=03801526645679832",
-    "https://www.mk.co.kr/news/politics/12237932"
-   ]
+   ],
+   "title_ko": ""
   },
   "d188e5713e": {
    "id": "d188e5713e",
    "region": "global",
    "type": "해킹·침해",
-   "org": "",
+   "org": "1Password",
    "title": "1password links November security breach to fake job interview",
-   "summary": "",
+   "summary": "개발자 개인 PC가 가짜 채용 면접을 통해 악성코드에 감염됨\n11월 침해에서 고객 데이터가 탈취된 경로로 확인",
    "scale": "",
    "date": "2026-12-18",
    "urls": [
     "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/"
-   ]
+   ],
+   "title_ko": "1Password, 11월 고객 데이터 침해 원인은 가짜 채용 면접 악성코드"
+  },
+  "d45e12614b": {
+   "id": "d45e12614b",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "경희대학교",
+   "title": "경희대 포털·인포21 해킹…주민등록번호 포함 개인정보 유출",
+   "summary": "12월 11일 17~23시 56분 외부인이 포털·인포21 시스템에 비정상 접근\n15일 유출 정황 확인, 성명·ID·암호화 비밀번호·주민·외국인등록번호 등 17종 유출\n재학생·졸업생·외국인 유학생 대상, 보도에 따르면 피해자 통지는 사고 일주일 뒤\n긴급조치 시행, 관계 기관 신고 및 경찰 수사 의뢰, 피해 인원 미공개",
+   "scale": "",
+   "date": "2026-12-18",
+   "urls": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210355",
+    "https://www.sedaily.com/article/20128674",
+    "https://www.mt.co.kr/society/2026/12/18/2026121820321988996",
+    "https://view.asiae.co.kr/article/2026121819421553056",
+    "https://www.ajunews.com/view/20261218211909873"
+   ],
+   "title_ko": ""
+  },
+  "1df3414008": {
+   "id": "1df3414008",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "저축은행중앙회",
+   "title": "저축은행중앙회 광고심의시스템 해킹…회원 개인정보 유출",
+   "summary": "지난달 28일 외부 공격자가 광고심의시스템을 해킹해 등록 회원 정보 조회\n유출 항목은 소속 저축은행·이름·부서·직함·아이디·이메일·전화번호, 비밀번호는 제외\n시스템 유지·관리는 외주업체가 맡아 왔으며 유출 규모는 확인 중",
+   "scale": "",
+   "date": "2026-12-18",
+   "urls": [
+    "https://www.sedaily.com/article/20128678"
+   ],
+   "title_ko": ""
+  },
+  "739c53f331": {
+   "id": "739c53f331",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "LF",
+   "title": "LF 고객 개인정보 추가 유출 확인",
+   "summary": "이달 4일 외부 제3자의 개인정보처리시스템 비인가 접근 발생\n후속 조사 중 15일 일부 고객 정보 추가 유출 확인\n유출 항목은 아이디·암호화 비밀번호·이름·생년월일 등 7개",
+   "scale": "",
+   "date": "2026-12-18",
+   "urls": [
+    "https://view.asiae.co.kr/article/2026121818474027585"
+   ],
+   "title_ko": ""
   }
  },
  "since": "2026-12-12",
@@ -10818,10 +11190,9 @@
   "CVE-2026-96951",
   "CVE-2026-97229"
  ],
- "collected_at": "2026-12-18 17:34",
- "summarized_at": "2026-12-18 16:56",
+ "collected_at": "2026-12-19 00:46",
+ "summarized_at": "2026-12-19 00:51",
  "down": [
-  "rss.donga.com",
-  "rss.etnews.com"
+  "rss.donga.com"
  ]
 }
