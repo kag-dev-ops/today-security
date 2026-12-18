@@ -7368,6 +7368,56 @@
    "cves": [
     "CVE-2026-152654"
    ]
+  },
+  "https://www.boannews.com/news/articleView.html?idxno=148110": {
+   "url": "https://www.boannews.com/news/articleView.html?idxno=148110",
+   "title": "동성제약, 개인정보 유출... 랜섬웨어 감염 조사하다 8개월 전 유출도 확인",
+   "date": "2026-12-19",
+   "source": "보안뉴스",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "e1948dab3a"
+  },
+  "https://www.donga.com/news/Society/article/all/20261218/135225741/1": {
+   "url": "https://www.donga.com/news/Society/article/all/20261218/135225741/1",
+   "title": "AI 해킹 법정형, 징역 5년에서 최대 20년으로 높인다",
+   "date": "2026-12-18",
+   "source": "동아일보",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "ba153182a0"
+  },
+  "https://www.donga.com/news/Economy/article/all/20261218/135226029/1": {
+   "url": "https://www.donga.com/news/Economy/article/all/20261218/135226029/1",
+   "title": "KT, 국가유공자 어르신 대상 ‘보이스피싱 예방·AI 활용’ 교육",
+   "date": "2026-12-18",
+   "source": "동아일보",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "b2b5c5fe54"
+  },
+  "https://www.donga.com/news/It/article/all/20261218/135225895/1": {
+   "url": "https://www.donga.com/news/It/article/all/20261218/135225895/1",
+   "title": "[위클리크립토] 올해 디지털자산 해킹 피해 역대 최대 外",
+   "date": "2026-12-18",
+   "source": "동아일보",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "b117d722f9"
+  },
+  "https://www.donga.com/news/It/article/all/20261218/135224879/1": {
+   "url": "https://www.donga.com/news/It/article/all/20261218/135224879/1",
+   "title": "올해 개인정보 유출 신고 1508건…11월까지 작년 전체의 3.37배",
+   "date": "2026-12-18",
+   "source": "동아일보",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "dcd35228f3"
   }
  },
  "incidents": {
@@ -9332,6 +9382,71 @@
     "https://view.asiae.co.kr/article/2026121818474027585"
    ],
    "title_ko": ""
+  },
+  "ba153182a0": {
+   "id": "ba153182a0",
+   "region": "kr",
+   "type": "해킹·침해",
+   "org": "",
+   "title": "AI 해킹 법정형, 징역 5년에서 최대 20년으로 높인다",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-18",
+   "urls": [
+    "https://www.donga.com/news/Society/article/all/20261218/135225741/1"
+   ]
+  },
+  "b2b5c5fe54": {
+   "id": "b2b5c5fe54",
+   "region": "kr",
+   "type": "피싱·스미싱",
+   "org": "KT",
+   "title": "KT, 국가유공자 어르신 대상 ‘보이스피싱 예방·AI 활용’ 교육",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-18",
+   "urls": [
+    "https://www.donga.com/news/Economy/article/all/20261218/135226029/1"
+   ]
+  },
+  "b117d722f9": {
+   "id": "b117d722f9",
+   "region": "kr",
+   "type": "해킹·침해",
+   "org": "",
+   "title": "올해 디지털자산 해킹 피해 역대 최대 外",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-18",
+   "urls": [
+    "https://www.donga.com/news/It/article/all/20261218/135225895/1"
+   ]
+  },
+  "dcd35228f3": {
+   "id": "dcd35228f3",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "",
+   "title": "올해 개인정보 유출 신고 1508건…11월까지 작년 전체의 3.37배",
+   "summary": "",
+   "scale": "1508건",
+   "date": "2026-12-18",
+   "urls": [
+    "https://www.donga.com/news/It/article/all/20261218/135224879/1"
+   ]
+  },
+  "e1948dab3a": {
+   "id": "e1948dab3a",
+   "region": "kr",
+   "type": "랜섬웨어",
+   "org": "동성제약",
+   "title": "동성제약, 개인정보 유출... 랜섬웨어 감염 조사하다 8개월 전 유출도 확인",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-19",
+   "urls": [
+    "https://www.boannews.com/news/articleView.html?idxno=148110"
+   ]
   }
  },
  "since": "2026-12-12",
@@ -11190,9 +11305,7 @@
   "CVE-2026-96951",
   "CVE-2026-97229"
  ],
- "collected_at": "2026-12-19 00:46",
+ "collected_at": "2026-12-19 01:22",
  "summarized_at": "2026-12-19 00:51",
- "down": [
-  "rss.donga.com"
- ]
+ "down": []
 }
