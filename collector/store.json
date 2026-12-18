@@ -6919,6 +6919,96 @@
     "CVE-2026-107105",
     "CVE-2026-13403"
    ]
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210354": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210354",
+   "title": "자이닉스 콘텐츠관리시스템 해킹…장로회신학대학교 개인정보 유출 피해",
+   "date": "2026-12-18",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "a31b026ba2"
+  },
+  "https://www.boannews.com/news/articleView.html?idxno=148106": {
+   "url": "https://www.boannews.com/news/articleView.html?idxno=148106",
+   "title": "[배종찬의 보안 빅데이터] 협력사 해킹되면 줄줄이 무너지는 ‘연결 함정’",
+   "date": "2026-12-18",
+   "source": "보안뉴스",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "8aca380973"
+  },
+  "https://www.mk.co.kr/news/politics/12237932": {
+   "url": "https://www.mk.co.kr/news/politics/12237932",
+   "title": "[속보] 서울남부지법 판사들 “탄핵소추 사법권 독립 침해…깊은 유감”",
+   "date": "2026-12-19",
+   "source": "매일경제",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "26c382f808"
+  },
+  "https://www.sedaily.com/article/20128572": {
+   "url": "https://www.sedaily.com/article/20128572",
+   "title": "포스코이앤씨 ‘더샵’ 회원 개인정보 유출…휴대전화 등 5개 항목",
+   "date": "2026-12-18",
+   "source": "서울경제",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "afefaaef16"
+  },
+  "https://www.mt.co.kr/finance/2026/12/18/2026121816305958916": {
+   "url": "https://www.mt.co.kr/finance/2026/12/18/2026121816305958916",
+   "title": "통장 비밀번호까지...한 달 만에 또 해킹당한 상상인플러스저축은행",
+   "date": "2026-12-18",
+   "source": "머니투데이",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "50e21f9d83"
+  },
+  "https://www.fnnews.com/news/202612181708436043": {
+   "url": "https://www.fnnews.com/news/202612181708436043",
+   "title": "인천지법 부장판사들도 \"재판 독립 심각한 침해\"[초유의 대법원장 탄핵]",
+   "date": "2026-12-18",
+   "source": "파이낸셜뉴스",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "ee7eb82f0c"
+  },
+  "https://www.fnnews.com/news/202612181710235674": {
+   "url": "https://www.fnnews.com/news/202612181710235674",
+   "title": "서울남부지법 판사들 \"사법권 독립 침해…깊은 유감\"[초유의 대법원장 탄핵]",
+   "date": "2026-12-18",
+   "source": "파이낸셜뉴스",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "26c382f808"
+  },
+  "https://www.edaily.co.kr/News/Read?newsId=03801526645679832": {
+   "url": "https://www.edaily.co.kr/News/Read?newsId=03801526645679832",
+   "title": "서울남부지법 판사들 “曺 탄핵, 사법권 독립 침해…깊은 유감”",
+   "date": "2026-12-18",
+   "source": "이데일리",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "26c382f808"
+  },
+  "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/": {
+   "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
+   "title": "1password links November security breach to fake job interview",
+   "date": "2026-12-18",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "cves": [],
+   "kind": "incident",
+   "inc": "d188e5713e"
   }
  },
  "incidents": {
@@ -8657,7 +8747,8 @@
     "https://zdnet.co.kr/view/?no=20261218135216",
     "https://www.etnews.com/20261218000416",
     "https://www.chosun.com/economy/stock-finance/2026/12/18/ME2TMM3BG4YWKNRZHFRGGMZVMM/",
-    "https://www.sedaily.com/article/20128419"
+    "https://www.sedaily.com/article/20128419",
+    "https://www.mt.co.kr/finance/2026/12/18/2026121816305958916"
    ],
    "title_ko": ""
   },
@@ -8672,7 +8763,8 @@
    "date": "2026-12-18",
    "urls": [
     "https://www.boannews.com/news/articleView.html?idxno=148090",
-    "https://www.edaily.co.kr/News/Read?newsId=03368566645679832"
+    "https://www.edaily.co.kr/News/Read?newsId=03368566645679832",
+    "https://www.sedaily.com/article/20128572"
    ],
    "title_ko": ""
   },
@@ -8801,6 +8893,73 @@
     "https://view.asiae.co.kr/article/2026121814442634920"
    ],
    "title_ko": ""
+  },
+  "a31b026ba2": {
+   "id": "a31b026ba2",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "자이닉스",
+   "title": "자이닉스 콘텐츠관리시스템 해킹…장로회신학대학교 개인정보 유출 피해",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-18",
+   "urls": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210354"
+   ]
+  },
+  "8aca380973": {
+   "id": "8aca380973",
+   "region": "kr",
+   "type": "해킹·침해",
+   "org": "협력사",
+   "title": "협력사 해킹되면 줄줄이 무너지는 ‘연결 함정’",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-18",
+   "urls": [
+    "https://www.boannews.com/news/articleView.html?idxno=148106"
+   ]
+  },
+  "ee7eb82f0c": {
+   "id": "ee7eb82f0c",
+   "region": "kr",
+   "type": "해킹·침해",
+   "org": "인천지법",
+   "title": "인천지법 부장판사들도 \"재판 독립 심각한 침해\"[초유의 대법원장 탄핵]",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-18",
+   "urls": [
+    "https://www.fnnews.com/news/202612181708436043"
+   ]
+  },
+  "26c382f808": {
+   "id": "26c382f808",
+   "region": "kr",
+   "type": "해킹·침해",
+   "org": "서울남부지법",
+   "title": "서울남부지법 판사들 \"사법권 독립 침해…깊은 유감\"[초유의 대법원장 탄핵]",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-18",
+   "urls": [
+    "https://www.fnnews.com/news/202612181710235674",
+    "https://www.edaily.co.kr/News/Read?newsId=03801526645679832",
+    "https://www.mk.co.kr/news/politics/12237932"
+   ]
+  },
+  "d188e5713e": {
+   "id": "d188e5713e",
+   "region": "global",
+   "type": "해킹·침해",
+   "org": "",
+   "title": "1password links November security breach to fake job interview",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-18",
+   "urls": [
+    "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/"
+   ]
   }
  },
  "since": "2026-12-12",
@@ -10659,7 +10818,10 @@
   "CVE-2026-96951",
   "CVE-2026-97229"
  ],
- "collected_at": "2026-12-18 16:47",
+ "collected_at": "2026-12-18 17:34",
  "summarized_at": "2026-12-18 16:56",
- "down": []
+ "down": [
+  "rss.donga.com",
+  "rss.etnews.com"
+ ]
 }
