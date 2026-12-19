@@ -7509,6 +7509,223 @@
    "ai": true,
    "kind": "incident",
    "inc": "cd80a6870f"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210363": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210363",
+   "title": "개인정보위, 스마트 글래스 개인정보 보호 안내서 첫 공개…AI 안경 사생활 침해 예방",
+   "date": "2026-12-19",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "개인정보위, 스마트 글래스 개인정보 보호 안내서 첫 공개",
+   "summary": "8대 기본 원칙 제시, AI 학습·전송·파기까지 생애주기별 보호 기준 포함\n제조사·서비스 제공자·도입 기업 대상, 법적 의무와 권고 사항 구분\n사생활 침해 예방을 위한 자율적 보호조치 이행 유도"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210362": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210362",
+   "title": "금감원, 금융권 해킹 일상화 경고…“고강도 실전훈련 정례화해야”",
+   "date": "2026-12-19",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "금감원, 금융권 해킹 일상화 경고…고강도 실전 훈련 정례화 주문",
+   "summary": "AI 기반 사이버 공격이 금융권 전반으로 확산하고 있다고 경고\n기본 보안 통제 강화와 고강도 실전 대응훈련 정례화 요구\n사고 이후 금융서비스 신속 정상화를 위한 사이버 복원력 확보 강조"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210361": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210361",
+   "title": "서울대 텝스(TEPS) 홈페이지 해킹…회원 개인정보 유출, 서비스 중단",
+   "date": "2026-12-19",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "3868db8760"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210360": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210360",
+   "title": "농협몰 해킹으로 고객 개인정보 유출…카드번호·CVC·계좌번호까지",
+   "date": "2026-12-19",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "4047676046"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210358": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210358",
+   "title": "한컴위드 해킹으로 개인정보 2만5,903건 유출…홈페이지·이메일 백업 서버 침해",
+   "date": "2026-12-19",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "3a5a85335a"
+  },
+  "https://www.boannews.com/news/articleView.html?idxno=148111": {
+   "url": "https://www.boannews.com/news/articleView.html?idxno=148111",
+   "title": "서울대 텝스(TEPS) 홈페이지 해킹... 개인정보 유출, 사이트 폐쇄",
+   "date": "2026-12-19",
+   "source": "보안뉴스",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "3868db8760"
+  },
+  "https://www.boannews.com/news/articleView.html?idxno=148087": {
+   "url": "https://www.boannews.com/news/articleView.html?idxno=148087",
+   "title": "투자하라더니 휴대폰 장악... 가짜 거래소가 퍼뜨린 악성코드 ‘고스트브로커’",
+   "date": "2026-12-19",
+   "source": "보안뉴스",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "가짜 투자 플랫폼 '오로라EX' 악성코드 고스트브로커 유포",
+   "summary": "가짜 투자 플랫폼 오로라EX 통해 안드로이드 악성코드 고스트브로커 유포\n아이폰 대상 악성코드 다크소드브로커도 함께 유포\n이셋, 돼지도살 투자 사기에 쓰인 것으로 판단"
+  },
+  "https://www.chosun.com/national/national_general/2026/12/19/Z64KOWCEEJABNABZ4HZA2HYAOY/": {
+   "url": "https://www.chosun.com/national/national_general/2026/12/19/Z64KOWCEEJABNABZ4HZA2HYAOY/",
+   "title": "서울대 텝스 홈페이지 해킹… 회원 이름·생년월일·전화번호 유출",
+   "date": "2026-12-19",
+   "source": "조선일보",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "3868db8760"
+  },
+  "https://www.khan.co.kr/article/202612191418001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news": {
+   "url": "https://www.khan.co.kr/article/202612191418001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
+   "title": "‘텝스’ 회원 개인정보 유출···최초 유출 87시간 만에 인지",
+   "date": "2026-12-19",
+   "source": "경향신문",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "3868db8760"
+  },
+  "https://www.kmib.co.kr/article/20261218500488": {
+   "url": "https://www.kmib.co.kr/article/20261218500488",
+   "title": "균형발전도, 기관 이전도, 지방 청년 유출 못 막았다",
+   "date": "2026-12-19",
+   "source": "국민일보",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "균형발전도, 기관 이전도, 지방 청년 유출 못 막았다",
+   "summary": "20여 년 지역균형발전 정책이 인프라 확충에 치중해 주민 삶 반영 미흡\n구미시 청년 순유출 인구의 90%가 여성, 필수의료 접근성 취약\n지역별 맞춤형 발전 정책 필요성 제기"
+  },
+  "https://www.mk.co.kr/news/economy/12238293": {
+   "url": "https://www.mk.co.kr/news/economy/12238293",
+   "title": "[단독] AI 대응 예산 3.5배로 늘렸는데…해킹에 뚫린 금융보안원",
+   "date": "2026-12-19",
+   "source": "매일경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "33e647c87e"
+  },
+  "https://www.hankyung.com/article/2026121902007": {
+   "url": "https://www.hankyung.com/article/2026121902007",
+   "title": "텝스 홈페이지 해킹, 생년월일·전화번호 등 유출…임시 폐쇄",
+   "date": "2026-12-19",
+   "source": "한국경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "3868db8760"
+  },
+  "https://www.sedaily.com/article/20128725": {
+   "url": "https://www.sedaily.com/article/20128725",
+   "title": "해킹범 징역 최대 20년…정부, 보안 AI 도입·해킹 처벌 강화",
+   "date": "2026-12-19",
+   "source": "서울경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "해킹범 징역 최대 20년…정부, 보안 AI 도입·해킹 처벌 강화",
+   "summary": "해킹 범죄 법정형 최대 20년으로 상향, 증거 은닉 기업은 매출액 3% 과징금\n올해 1~11월 개인정보 유출 신고 1508건으로 전년 대비 3배 이상 급증\n정보보호 투자를 적극 이행한 기업은 과징금 최대 40% 감경"
+  },
+  "https://www.mt.co.kr/society/2026/12/19/2026121915264942880": {
+   "url": "https://www.mt.co.kr/society/2026/12/19/2026121915264942880",
+   "title": "텝스 홈페이지 해킹으로 생년월일 등 개인정보 유출",
+   "date": "2026-12-19",
+   "source": "머니투데이",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "3868db8760"
+  },
+  "https://www.mt.co.kr/entertainment/2026/12/19/2026121910237270841": {
+   "url": "https://www.mt.co.kr/entertainment/2026/12/19/2026121910237270841",
+   "title": "'기프트' 김우빈, '선수 등급표' 유출에 위기...야구부 발칵",
+   "date": "2026-12-19",
+   "source": "머니투데이",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "'기프트' 김우빈, '선수 등급표' 유출에 위기",
+   "summary": ""
+  },
+  "https://view.asiae.co.kr/article/2026121713575617545": {
+   "url": "https://view.asiae.co.kr/article/2026121713575617545",
+   "title": "AI해킹 공포의 역설…오픈AI·앤스로픽 돈 벌고, 반도체 수요 확대[주末머니]",
+   "date": "2026-12-19",
+   "source": "아시아경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "AI 해킹 위협, 오히려 AI·반도체 수요 확대 요인 전망",
+   "summary": "KB증권, AI 보안 위협이 AI 산업 수익성과 반도체 수요를 키운다고 분석\nAI 기반 보안 투자 증가가 메모리 반도체 수요로 이어질 전망\nAI 해킹 정교화로 기존 암호체계 취약점이 드러나 보안 인프라 재편 요구 확대"
+  },
+  "https://view.asiae.co.kr/article/2026121911540725705": {
+   "url": "https://view.asiae.co.kr/article/2026121911540725705",
+   "title": "'영어시험 텝스' 홈페이지 회원 개인정보 유출 발생",
+   "date": "2026-12-19",
+   "source": "아시아경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "3868db8760"
+  },
+  "https://biz.heraldcorp.com/article/10974773": {
+   "url": "https://biz.heraldcorp.com/article/10974773",
+   "title": "‘영어시험’ 텝스 홈페이지 회원 개인정보 유출…성명·생년월일·휴대전화 번호 등[세상&]",
+   "date": "2026-12-19",
+   "source": "헤럴드경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "3868db8760"
+  },
+  "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html": {
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+   "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+   "date": "2026-12-19",
+   "source": "The Hacker News",
+   "lang": "en",
+   "cves": [],
+   "ai": true,
+   "kind": "patch",
+   "ko_title": "Acronis 백업 플러그인 취약점 2건 실제 악용…cPanel·WHM 서버 주의",
+   "summary": "대상: cPanel·WHM용 Acronis Backup 플러그인 1.9.3.1039 이전 버전\nCVE-2026-152070·152079: 로컬 권한 상승 취약점, CVSS 8.8\nCISA known exploited 목록 추가, 실제 악용 확인 (주체·방식 미확인)\n1.9.3 HF5 패치 배포, 1.9.4 사용 서버는 1.9.3으로 다운그레이드 권고"
   }
  },
  "incidents": {
@@ -9504,6 +9721,69 @@
     "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/"
    ],
    "title_ko": "퀘스트 다이어그노스틱스 해킹, 환자 약 245만 명 의료정보 노출"
+  },
+  "3868db8760": {
+   "id": "3868db8760",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "서울대 텝스관리위원회",
+   "title": "서울대 텝스(TEPS) 홈페이지 해킹, 회원 개인정보 유출",
+   "summary": "14일 0시 17분~16일 10시 30분 외부 비정상 접근으로 회원 개인정보 유출\n유출 항목: 아이디·성명·생년월일·휴대전화번호·가입 일시·내부 관리용 고유번호\n유출 종료 하루 뒤인 17일 오후 3시 침해 사고 인지\n홈페이지 접속 차단·일시 중단, 피해 회원 수와 공격 경로 미공개",
+   "scale": "피해 회원 수 미공개",
+   "date": "2026-12-19",
+   "urls": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210361",
+    "https://www.boannews.com/news/articleView.html?idxno=148111",
+    "https://www.chosun.com/national/national_general/2026/12/19/Z64KOWCEEJABNABZ4HZA2HYAOY/",
+    "https://www.khan.co.kr/article/202612191418001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
+    "https://www.hankyung.com/article/2026121902007",
+    "https://www.mt.co.kr/society/2026/12/19/2026121915264942880",
+    "https://view.asiae.co.kr/article/2026121911540725705",
+    "https://biz.heraldcorp.com/article/10974773"
+   ],
+   "title_ko": ""
+  },
+  "4047676046": {
+   "id": "4047676046",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "농협몰(NH싱씽몰)",
+   "title": "농협몰 해킹으로 고객 개인정보 유출, 카드 CVC·계좌번호 포함",
+   "summary": "12월 10일 오후 8시 10분 외부 해킹으로 고객 개인정보 유출\n유출 항목: 회원 기본정보, 카드번호·유효기간·CVC, 계좌번호, 농식품바우처 정보\n15일 홈페이지 사과문 게시로 유출 사실 공지\n공격 경로·악용 취약점·피해 고객 수 미공개",
+   "scale": "피해 고객 수 미공개",
+   "date": "2026-12-19",
+   "urls": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210360"
+   ],
+   "title_ko": ""
+  },
+  "3a5a85335a": {
+   "id": "3a5a85335a",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "한컴위드",
+   "title": "한컴위드 해킹, 이메일 백업·홈페이지 서버 개인정보 2만5,903건 유출",
+   "summary": "11월 25~27일 미사용 외부 이메일 백업 서버 침입, 일부 계정 백업 자료 탈취\n11월 26일~12월 8일 홈페이지 서버 제품 문의 개인정보 158건 유출\n추가 조사로 이메일 백업 서버 유출 건수 2만5,903건으로 확대\n18일 고객 대상 개별 통지 이메일 발송",
+   "scale": "이메일 백업 2만5,903건, 홈페이지 158건",
+   "date": "2026-12-19",
+   "urls": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210358"
+   ],
+   "title_ko": ""
+  },
+  "33e647c87e": {
+   "id": "33e647c87e",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "금융보안원",
+   "title": "금융보안원 상시평가 지원시스템 해킹, 금융회사 제출 자료 유출",
+   "summary": "11월 9일 외부 해킹 공격으로 상시평가 지원시스템 침해\n행정서식 약 200건, 개인정보 300여건, 시스템 이용자 정보 350여건 유출\n주민등록번호·개인신용정보는 유출되지 않았다고 설명\n자체 정보보호 조직·인력 확충 추진",
+   "scale": "행정서식 약 200건, 개인정보 300여건, 이용자 정보 350여건",
+   "date": "2026-12-19",
+   "urls": [
+    "https://www.mk.co.kr/news/economy/12238293"
+   ],
+   "title_ko": ""
   }
  },
  "since": "2026-12-12",
@@ -11370,7 +11650,9 @@
   "CVE-2026-96951",
   "CVE-2026-97229"
  ],
- "collected_at": "2026-12-19 08:15",
- "summarized_at": "2026-12-19 07:49",
- "down": []
+ "collected_at": "2026-12-19 16:46",
+ "summarized_at": "2026-12-19 16:49",
+ "down": [
+  "rss.donga.com"
+ ]
 }
