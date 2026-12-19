@@ -7726,6 +7726,45 @@
    "kind": "patch",
    "ko_title": "Acronis 백업 플러그인 취약점 2건 실제 악용…cPanel·WHM 서버 주의",
    "summary": "대상: cPanel·WHM용 Acronis Backup 플러그인 1.9.3.1039 이전 버전\nCVE-2026-152070·152079: 로컬 권한 상승 취약점, CVSS 8.8\nCISA known exploited 목록 추가, 실제 악용 확인 (주체·방식 미확인)\n1.9.3 HF5 패치 배포, 1.9.4 사용 서버는 1.9.3으로 다운그레이드 권고"
+  },
+  "https://zdnet.co.kr/view/?no=20261219164207": {
+   "url": "https://zdnet.co.kr/view/?no=20261219164207",
+   "title": "[김혁준 침해대응] 책임 없는 정책...무너지는 사이버보안",
+   "date": "2026-12-19",
+   "source": "ZDNet Korea",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "300f18f187"
+  },
+  "https://www.donga.com/news/Society/article/all/20261219/135230044/1": {
+   "url": "https://www.donga.com/news/Society/article/all/20261219/135230044/1",
+   "title": "서울대 텝스 개인정보 유출…홈페이지 일시 폐쇄, 시험 접수 연장",
+   "date": "2026-12-19",
+   "source": "동아일보",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "64a7af02d6"
+  },
+  "https://www.donga.com/news/Society/article/all/20261219/135230011/1": {
+   "url": "https://www.donga.com/news/Society/article/all/20261219/135230011/1",
+   "title": "서울대 텝스 개인정보 유출…홈페이지 일시 폐쇄, 시험 접수 연장",
+   "date": "2026-12-19",
+   "source": "동아일보",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "64a7af02d6"
+  },
+  "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html": {
+   "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+   "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
+   "date": "2026-12-19",
+   "source": "The Hacker News",
+   "lang": "en",
+   "cves": [],
+   "kind": "patch"
   }
  },
  "incidents": {
@@ -9784,6 +9823,33 @@
     "https://www.mk.co.kr/news/economy/12238293"
    ],
    "title_ko": ""
+  },
+  "300f18f187": {
+   "id": "300f18f187",
+   "region": "kr",
+   "type": "해킹·침해",
+   "org": "책임",
+   "title": "책임 없는 정책...무너지는 사이버보안",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-19",
+   "urls": [
+    "https://zdnet.co.kr/view/?no=20261219164207"
+   ]
+  },
+  "64a7af02d6": {
+   "id": "64a7af02d6",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "서울대",
+   "title": "서울대 텝스 개인정보 유출…홈페이지 일시 폐쇄, 시험 접수 연장",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-19",
+   "urls": [
+    "https://www.donga.com/news/Society/article/all/20261219/135230044/1",
+    "https://www.donga.com/news/Society/article/all/20261219/135230011/1"
+   ]
   }
  },
  "since": "2026-12-12",
@@ -11650,9 +11716,7 @@
   "CVE-2026-96951",
   "CVE-2026-97229"
  ],
- "collected_at": "2026-12-19 16:46",
+ "collected_at": "2026-12-19 17:24",
  "summarized_at": "2026-12-19 16:49",
- "down": [
-  "rss.donga.com"
- ]
+ "down": []
 }
