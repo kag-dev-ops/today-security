@@ -11972,9 +11972,10 @@
   "CVE-2026-96951",
   "CVE-2026-97229"
  ],
- "collected_at": "2026-12-20 07:47",
+ "collected_at": "2026-12-20 08:14",
  "summarized_at": "2026-12-20 07:48",
  "down": [
-  "rss.donga.com"
+  "rss.donga.com",
+  "rss.etnews.com"
  ]
 }
