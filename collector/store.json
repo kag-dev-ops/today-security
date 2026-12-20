@@ -8350,6 +8350,36 @@
    "kind": "other",
    "ko_title": "SK넥실리스, 유럽 동박 특허 침해 소송 1심 승소",
    "summary": "UPC 뮌헨 지역부, 18일 솔루스첨단소재 유럽 자회사의 동박 특허 침해 인정\n대상 특허 EP 3 309 881, 미국 평결에 이어 유럽에서도 승소\n솔루스첨단소재 항소·집행정지·특허무효소송으로 대응 방침"
+  },
+  "https://it.chosun.com/news/articleView.html?idxno=3000000003812": {
+   "url": "https://it.chosun.com/news/articleView.html?idxno=3000000003812",
+   "title": "웅진씽크빅, 개인정보 추가 유출…주민번호·계좌·아동 신상까지 털렸다",
+   "date": "2026-12-20",
+   "source": "IT조선",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "8db54dc232"
+  },
+  "https://www.chosun.com/economy/tech_it/2026/12/20/Q3OFRF5JXRFPPH7EPVV4YGUD2U/": {
+   "url": "https://www.chosun.com/economy/tech_it/2026/12/20/Q3OFRF5JXRFPPH7EPVV4YGUD2U/",
+   "title": "AI 해킹 시대…세계는 지금 ‘인터넷 없이 사는 법’ 다시 배운다",
+   "date": "2026-12-20",
+   "source": "조선일보",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "b69d77f03e"
+  },
+  "https://www.donga.com/news/Society/article/all/20261220/135231452/1": {
+   "url": "https://www.donga.com/news/Society/article/all/20261220/135231452/1",
+   "title": "준오헤어 고객정보 유출…이름·연락처·주문 내역 포함",
+   "date": "2026-12-20",
+   "source": "동아일보",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "3a17a0065f"
   }
  },
  "incidents": {
@@ -10628,9 +10658,36 @@
     "https://www.chosun.com/economy/market_trend/2026/12/20/HE3DAOJTGBRDMMJVGRRGINZVMM/",
     "https://www.kmib.co.kr/article/20261220500624",
     "https://www.mt.co.kr/living/2026/12/20/2026122015245241466",
-    "https://view.asiae.co.kr/article/2026122015014387080"
+    "https://view.asiae.co.kr/article/2026122015014387080",
+    "https://www.donga.com/news/Society/article/all/20261220/135231452/1"
    ],
    "title_ko": ""
+  },
+  "8db54dc232": {
+   "id": "8db54dc232",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "웅진씽크빅",
+   "title": "웅진씽크빅, 개인정보 추가 유출…주민번호·계좌·아동 신상까지 털렸다",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-20",
+   "urls": [
+    "https://it.chosun.com/news/articleView.html?idxno=3000000003812"
+   ]
+  },
+  "b69d77f03e": {
+   "id": "b69d77f03e",
+   "region": "kr",
+   "type": "해킹·침해",
+   "org": "",
+   "title": "AI 해킹 시대…세계는 지금 ‘인터넷 없이 사는 법’ 다시 배운다",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-20",
+   "urls": [
+    "https://www.chosun.com/economy/tech_it/2026/12/20/Q3OFRF5JXRFPPH7EPVV4YGUD2U/"
+   ]
   }
  },
  "since": "2026-12-12",
@@ -12497,9 +12554,7 @@
   "CVE-2026-96951",
   "CVE-2026-97229"
  ],
- "collected_at": "2026-12-20 16:46",
+ "collected_at": "2026-12-20 17:28",
  "summarized_at": "2026-12-20 16:52",
- "down": [
-  "rss.donga.com"
- ]
+ "down": []
 }
