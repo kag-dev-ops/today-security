@@ -8667,6 +8667,16 @@
    "ai": true,
    "kind": "incident",
    "inc": "72059fff69"
+  },
+  "https://www.chosun.com/national/labor/2026/12/21/SCMWGBL6PJABPLCPWUSCJM4OVY/": {
+   "url": "https://www.chosun.com/national/labor/2026/12/21/SCMWGBL6PJABPLCPWUSCJM4OVY/",
+   "title": "‘시험 부실관리’ 산업인력공단 8만명 정보 유출",
+   "date": "2026-12-21",
+   "source": "조선일보",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "cf00985292"
   }
  },
  "incidents": {
@@ -10993,6 +11003,19 @@
     "https://www.edaily.co.kr/News/Read?newsId=01886006645680488"
    ],
    "title_ko": ""
+  },
+  "cf00985292": {
+   "id": "cf00985292",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "시험",
+   "title": "‘시험 부실관리’ 산업인력공단 8만명 정보 유출",
+   "summary": "",
+   "scale": "8만명",
+   "date": "2026-12-21",
+   "urls": [
+    "https://www.chosun.com/national/labor/2026/12/21/SCMWGBL6PJABPLCPWUSCJM4OVY/"
+   ]
   }
  },
  "since": "2026-12-12",
@@ -12859,9 +12882,10 @@
   "CVE-2026-96951",
   "CVE-2026-97229"
  ],
- "collected_at": "2026-12-21 00:47",
+ "collected_at": "2026-12-21 01:40",
  "summarized_at": "2026-12-21 00:52",
  "down": [
-  "rss.donga.com"
+  "rss.donga.com",
+  "rss.etnews.com"
  ]
 }
