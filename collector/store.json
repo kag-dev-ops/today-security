@@ -8358,8 +8358,9 @@
    "source": "IT조선",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
-   "inc": "8db54dc232"
+   "inc": "ba61dbffd2"
   },
   "https://www.chosun.com/economy/tech_it/2026/12/20/Q3OFRF5JXRFPPH7EPVV4YGUD2U/": {
    "url": "https://www.chosun.com/economy/tech_it/2026/12/20/Q3OFRF5JXRFPPH7EPVV4YGUD2U/",
@@ -8368,8 +8369,10 @@
    "source": "조선일보",
    "lang": "ko",
    "cves": [],
-   "kind": "incident",
-   "inc": "b69d77f03e"
+   "ai": true,
+   "kind": "other",
+   "ko_title": "AI 해킹 시대…세계는 지금 ‘인터넷 없이 사는 법’ 다시 배운다",
+   "summary": ""
   },
   "https://www.donga.com/news/Society/article/all/20261220/135231452/1": {
    "url": "https://www.donga.com/news/Society/article/all/20261220/135231452/1",
@@ -8378,8 +8381,292 @@
    "source": "동아일보",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
    "inc": "3a17a0065f"
+  },
+  "https://www.boannews.com/news/articleView.html?idxno=148117": {
+   "url": "https://www.boannews.com/news/articleView.html?idxno=148117",
+   "title": "한수원, 시스템 침해로 임직원 1만7000명 정보 유출... 전자조달 시스템 인증 취약점 노려",
+   "date": "2026-12-20",
+   "source": "보안뉴스",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "72059fff69"
+  },
+  "https://www.etnews.com/20261220000106": {
+   "url": "https://www.etnews.com/20261220000106",
+   "title": "한수원, 해킹에 임직원 1만6993명 개인정보 유출…“원전 제어망 영향 없어”",
+   "date": "2026-12-20",
+   "source": "전자신문",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "72059fff69"
+  },
+  "https://it.chosun.com/news/articleView.html?idxno=3000000003814": {
+   "url": "https://it.chosun.com/news/articleView.html?idxno=3000000003814",
+   "title": "준오헤어, 개인정보 유출…연락처·주소·주문 내역 포함",
+   "date": "2026-12-20",
+   "source": "IT조선",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "3a17a0065f"
+  },
+  "https://www.chosun.com/national/labor/2026/12/20/NG3INMRMNFECBIC5TB3G2P7CN4/": {
+   "url": "https://www.chosun.com/national/labor/2026/12/20/NG3INMRMNFECBIC5TB3G2P7CN4/",
+   "title": "산업인력공단 해킹…8만여 명 이름·주소·전화번호 등 유출",
+   "date": "2026-12-20",
+   "source": "조선일보",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "0907a3d188"
+  },
+  "https://www.chosun.com/economy/tech_it/2026/12/21/P5DPVKFQJJHPXHCMOREVMJQ3DM/": {
+   "url": "https://www.chosun.com/economy/tech_it/2026/12/21/P5DPVKFQJJHPXHCMOREVMJQ3DM/",
+   "title": "AI 해킹 공포에… ‘인터넷 끊긴 일상’ 연습하는 지구촌",
+   "date": "2026-12-21",
+   "source": "조선일보",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "AI 해킹 공포에… ‘인터넷 끊긴 일상’ 연습하는 지구촌",
+   "summary": ""
+  },
+  "https://www.khan.co.kr/article/202612202126001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news": {
+   "url": "https://www.khan.co.kr/article/202612202126001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
+   "title": "‘국가자격시험 시행’ 산업인력공단서 8만여명 개인정보 유출",
+   "date": "2026-12-21",
+   "source": "경향신문",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "0907a3d188"
+  },
+  "https://www.kmib.co.kr/article/20261220501178": {
+   "url": "https://www.kmib.co.kr/article/20261220501178",
+   "title": "다시 종이 뽑는 기업들⋯ 동시다발 AI 해킹에 경영리스크 부상",
+   "date": "2026-12-21",
+   "source": "국민일보",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "AI 활용 해킹 급증…기업 경영 리스크로 부상",
+   "summary": "크라우드스트라이크 보고서, 지난달 AI 활용 침입 7월 대비 91배 관측\n비자·마스터카드·JP모건·네슬레 등 업종 가리지 않고 글로벌 기업 피해\n미국 40여 개 주 실업보험 시스템 영향, 일부 주 급여 지급 중단\n기업들 핵심 정보 종이 출력 보관 등 전산망 마비 대비 확산"
+  },
+  "https://www.kmib.co.kr/article/20261220500963": {
+   "url": "https://www.kmib.co.kr/article/20261220500963",
+   "title": "“핵심정보 종이로 뽑아두라”⋯ AI 해킹 91배 폭증에 떠는 기업들",
+   "date": "2026-12-20",
+   "source": "국민일보",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "AI 활용 해킹 급증…기업 경영 리스크로 부상",
+   "summary": "크라우드스트라이크 보고서, 지난달 AI 활용 침입 7월 대비 91배 관측\n비자·마스터카드·JP모건·네슬레 등 업종 가리지 않고 글로벌 기업 피해\n미국 40여 개 주 실업보험 시스템 영향, 일부 주 급여 지급 중단\n기업들 핵심 정보 종이 출력 보관 등 전산망 마비 대비 확산"
+  },
+  "https://www.segye.com/newsView/20261220509878": {
+   "url": "https://www.segye.com/newsView/20261220509878",
+   "title": "산업인력공단서도 8만 839명 개인정보 유출… 생년월일·전화번호 등",
+   "date": "2026-12-20",
+   "source": "세계일보",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "0907a3d188"
+  },
+  "https://www.segye.com/newsView/20261220508842": {
+   "url": "https://www.segye.com/newsView/20261220508842",
+   "title": "한수원 해킹에 임직원 1만7000명 개인정보 유출…“원전 제어망 이상 없어”",
+   "date": "2026-12-20",
+   "source": "세계일보",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "72059fff69"
+  },
+  "https://www.mk.co.kr/news/society/12238845": {
+   "url": "https://www.mk.co.kr/news/society/12238845",
+   "title": "조희대, ‘탄핵소추권 남용’ 답변서 21일 제출…“사법부 독립 침해”",
+   "date": "2026-12-21",
+   "source": "매일경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "조희대 대법원장, 탄핵소추권 남용 답변서 21일 헌재 제출",
+   "summary": "국회의 탄핵소추권 남용을 주장하는 답변서 21일 헌법재판소 제출 예정\n사법부 독립과 법치주의를 훼손한다는 입장 제시"
+  },
+  "https://www.mk.co.kr/news/it/12238835": {
+   "url": "https://www.mk.co.kr/news/it/12238835",
+   "title": "‘국가자격시험 주관’ 산업인력공단도 뚫렸다…8만여명 개인정보 유출",
+   "date": "2026-12-21",
+   "source": "매일경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "0907a3d188"
+  },
+  "https://www.hankyung.com/article/2026122012511": {
+   "url": "https://www.hankyung.com/article/2026122012511",
+   "title": "대기업 해킹 신고 1년새 10배 늘었다",
+   "date": "2026-12-20",
+   "source": "한국경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "대기업 해킹 신고 급증…이달 1~15일 68건, 전년 대비 10배",
+   "summary": "이달 1~15일 대기업 침해사고 신고 68건, 전년 동기 대비 약 10배 증가\n시스템 해킹이 63건으로 92.6% 차지, 악성코드 감염·유포는 5건\n정부, 중대 침해 사고 시 해커 무력화 협의체 구성해 공격자 추적 방침"
+  },
+  "https://www.sedaily.com/article/20129004": {
+   "url": "https://www.sedaily.com/article/20129004",
+   "title": "한수원 이어 산업인력공단도 뚫렸다…개인정보 9만 8000명 유출",
+   "date": "2026-12-20",
+   "source": "서울경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "0907a3d188"
+  },
+  "https://www.sedaily.com/article/20128991": {
+   "url": "https://www.sedaily.com/article/20128991",
+   "title": "산업인력공단 NCS 홈페이지 해킹…8만여 명 개인정보 유출",
+   "date": "2026-12-20",
+   "source": "서울경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "0907a3d188"
+  },
+  "https://www.sedaily.com/article/20128916": {
+   "url": "https://www.sedaily.com/article/20128916",
+   "title": "국민銀, AI로 보이스피싱 차단...올해 1832억 예방 ‘역대 최대’",
+   "date": "2026-12-20",
+   "source": "서울경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "KB국민은행, AI로 보이스피싱 1832억 원 예방…역대 최대",
+   "summary": "올해 12월 15일까지 보이스피싱 1만623건, 1832억 원 예방\n예방 금액 전년(1719억 원) 대비 6.6% 증가, 역대 최대 기록\nAI 이상거래 탐지와 검찰·지인·대출·투자 사기 유형별 피해 예측 모델 활용"
+  },
+  "https://www.sedaily.com/article/20128907": {
+   "url": "https://www.sedaily.com/article/20128907",
+   "title": "해외銀 절반 양자해킹 대비…韓은 구형 암호 그대로",
+   "date": "2026-12-20",
+   "source": "서울경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "해외 은행 절반 양자 해킹 대비…국내 은행은 구형 암호 유지",
+   "summary": "세계 100대 은행 97곳 중 53곳(54.6%)이 인터넷뱅킹 로그인에 양자내성암호 결합\n국내 5대 은행은 모두 양자내성암호 미적용, 기존 통신 보안 체계 유지\n국제표준 양자내성암호 도입을 위한 기초 작업 필요성 지적"
+  },
+  "https://www.sedaily.com/article/20128949": {
+   "url": "https://www.sedaily.com/article/20128949",
+   "title": "한수원도 뚫렸다…임직원 1만 7000명 개인정보 유출",
+   "date": "2026-12-20",
+   "source": "서울경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "72059fff69"
+  },
+  "https://www.mt.co.kr/society/2026/12/20/2026122021311141602": {
+   "url": "https://www.mt.co.kr/society/2026/12/20/2026122021311141602",
+   "title": "\"이름·생년월일·주소까지 털렸다\"…NCS·직무능력은행 8만명 정보 유출",
+   "date": "2026-12-20",
+   "source": "머니투데이",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "0907a3d188"
+  },
+  "https://www.fnnews.com/news/202612201828579339": {
+   "url": "https://www.fnnews.com/news/202612201828579339",
+   "title": "이달 보름새 대기업 해킹 68건.. 전년 동기대비 10배로 늘어나",
+   "date": "2026-12-20",
+   "source": "파이낸셜뉴스",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "대기업 해킹 신고 급증…이달 1~15일 68건, 전년 대비 10배",
+   "summary": "이달 1~15일 대기업 침해사고 신고 68건, 전년 동기 대비 약 10배 증가\n시스템 해킹이 63건으로 92.6% 차지, 악성코드 감염·유포는 5건\n정부, 중대 침해 사고 시 해커 무력화 협의체 구성해 공격자 추적 방침"
+  },
+  "https://www.fnnews.com/news/202612202127383400": {
+   "url": "https://www.fnnews.com/news/202612202127383400",
+   "title": "인증 절차 뚫린 산업인력공단…8만여명 개인정보 유출",
+   "date": "2026-12-20",
+   "source": "파이낸셜뉴스",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "0907a3d188"
+  },
+  "https://view.asiae.co.kr/article/2026122019502259825": {
+   "url": "https://view.asiae.co.kr/article/2026122019502259825",
+   "title": "한수원, 직원 정보 일부 유출…원전 제어망은 외부 분리돼 피해 無",
+   "date": "2026-12-20",
+   "source": "아시아경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "72059fff69"
+  },
+  "https://www.edaily.co.kr/News/Read?newsId=01987686645680488": {
+   "url": "https://www.edaily.co.kr/News/Read?newsId=01987686645680488",
+   "title": "산업인력공단 NCS 홈페이지 해킹…8만명 개인정보 유출",
+   "date": "2026-12-20",
+   "source": "이데일리",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "0907a3d188"
+  },
+  "https://www.edaily.co.kr/News/Read?newsId=01886006645680488": {
+   "url": "https://www.edaily.co.kr/News/Read?newsId=01886006645680488",
+   "title": "한수원 전·현직 1만7000명 개인정보 유출…\"원전 운영 영향 없어\"",
+   "date": "2026-12-20",
+   "source": "이데일리",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "72059fff69"
+  },
+  "https://www.ajunews.com/view/20261220195040717": {
+   "url": "https://www.ajunews.com/view/20261220195040717",
+   "title": "한수원, 임직원 1만7000명 개인정보 유출…원전 제어망은 피해 없어",
+   "date": "2026-12-20",
+   "source": "아주경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "72059fff69"
   }
  },
  "incidents": {
@@ -8453,15 +8740,16 @@
    "region": "kr",
    "type": "개인정보 유출",
    "org": "웅진씽크빅",
-   "title": "웅진씽크빅 해킹 피해 추가 확대…암호화 주민번호·계좌정보까지 유출",
-   "summary": "12월 19일 공지 수정, 10개 서비스·시스템에서 추가 유출 확인\n암호화된 주민등록번호·계좌정보·CI·DI 등 식별 정보 유출\n임직원 인사정보·고객 이메일 발송 이력 등 내부 데이터 포함\n보름 사이 수정 공지 6차례 이어짐",
+   "title": "웅진씽크빅 개인정보 유출 확대…저자·교사·임직원 정보까지",
+   "summary": "지난 3일 외부 공격 확인 뒤 공지 정정 반복, 유출 시스템 16개로 확대\n암호화된 주민등록번호·계좌정보 및 아동 이름·생년월일·연락처 노출\n임직원·교사의 주소·사번 등 인사정보까지 추가 유출\n외부인 조회 사실 확인까지 9일, 공지까지 약 69시간 지연 지적",
    "scale": "개인정보 5,441건",
    "date": "2026-12-11",
    "urls": [
     "https://www.dailysecu.com/news/articleView.html?idxno=210197",
     "https://www.ajunews.com/view/20261211192706735",
     "https://www.dailysecu.com/news/articleView.html?idxno=210374",
-    "https://www.boannews.com/news/articleView.html?idxno=148115"
+    "https://www.boannews.com/news/articleView.html?idxno=148115",
+    "https://it.chosun.com/news/articleView.html?idxno=3000000003812"
    ],
    "title_ko": ""
   },
@@ -10650,8 +10938,8 @@
    "region": "kr",
    "type": "개인정보 유출",
    "org": "준오뷰티(준오헤어)",
-   "title": "준오헤어 홈페이지 해킹…고객 개인정보·주문내역·문의 내용 유출",
-   "summary": "12월 16일 공식 홈페이지 외부 불법 접근, 고객 정보 유출 확인\n이름·로그인ID·휴대전화·이메일·생년월일·성별 등 회원 정보 유출\n온라인 주문 고객의 수령인·주소·주문내역·결제수단 등 추가 노출\n주민등록번호·카드정보 제외, 준오앱은 무관하다는 회사 설명",
+   "title": "준오헤어 해킹…고객 개인정보·주문 내역 유출",
+   "summary": "지난 16일 외부 불법 접근 시도 후 고객 개인정보 유출 확인\n이름·아이디·연락처·이메일·생년월일과 추천 매장·배송 요청 사항 유출\n주민등록번호·신용카드 정보와 준오앱은 유출 대상에서 제외\n회원 대상 문자 통지 및 사칭 문자·전화 주의 안내",
    "scale": "비공개",
    "date": "2026-12-20",
    "urls": [
@@ -10659,35 +10947,52 @@
     "https://www.kmib.co.kr/article/20261220500624",
     "https://www.mt.co.kr/living/2026/12/20/2026122015245241466",
     "https://view.asiae.co.kr/article/2026122015014387080",
-    "https://www.donga.com/news/Society/article/all/20261220/135231452/1"
+    "https://www.donga.com/news/Society/article/all/20261220/135231452/1",
+    "https://it.chosun.com/news/articleView.html?idxno=3000000003814"
    ],
    "title_ko": ""
   },
-  "8db54dc232": {
-   "id": "8db54dc232",
+  "0907a3d188": {
+   "id": "0907a3d188",
    "region": "kr",
    "type": "개인정보 유출",
-   "org": "웅진씽크빅",
-   "title": "웅진씽크빅, 개인정보 추가 유출…주민번호·계좌·아동 신상까지 털렸다",
-   "summary": "",
-   "scale": "",
+   "org": "한국산업인력공단",
+   "title": "산업인력공단 NCS 홈페이지 해킹…8만여 명 개인정보 유출",
+   "summary": "지난 18일 NCS·직무능력은행 누리집에 인증 없이 개인정보 접근 시도 확인\n이용자 8만839명의 성명·생년월일·주소·연락처 등 9개 항목 유출\n주민등록번호 등 고유식별정보와 민감정보는 유출되지 않은 것으로 파악\n공격자 IP·접속 경로 차단, 대상자 전원에게 문자·이메일 개별 통지",
+   "scale": "8만839명",
    "date": "2026-12-20",
    "urls": [
-    "https://it.chosun.com/news/articleView.html?idxno=3000000003812"
-   ]
+    "https://www.segye.com/newsView/20261220509878",
+    "https://www.mt.co.kr/society/2026/12/20/2026122021311141602",
+    "https://www.fnnews.com/news/202612202127383400",
+    "https://www.edaily.co.kr/News/Read?newsId=01987686645680488",
+    "https://www.sedaily.com/article/20129004",
+    "https://www.sedaily.com/article/20128991",
+    "https://www.chosun.com/national/labor/2026/12/20/NG3INMRMNFECBIC5TB3G2P7CN4/",
+    "https://www.khan.co.kr/article/202612202126001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
+    "https://www.mk.co.kr/news/it/12238835"
+   ],
+   "title_ko": ""
   },
-  "b69d77f03e": {
-   "id": "b69d77f03e",
+  "72059fff69": {
+   "id": "72059fff69",
    "region": "kr",
-   "type": "해킹·침해",
-   "org": "",
-   "title": "AI 해킹 시대…세계는 지금 ‘인터넷 없이 사는 법’ 다시 배운다",
-   "summary": "",
-   "scale": "",
+   "type": "개인정보 유출",
+   "org": "한국수력원자력",
+   "title": "한수원 해킹…임직원 1만7000명 개인정보 유출, 원전 제어망 영향 없어",
+   "summary": "지난 12일 웹페이지 인증 취약점으로 직원 정보 조회, 17일 확인\n전·현직 임직원 약 1만7000명의 이름·사번·소속 부서 유출\n주민등록번호·협력업체 정보·원전 기술정보는 유출되지 않은 것으로 파악\n피해 시스템은 인터넷망, 원전 제어망은 물리적으로 분리돼 영향 없다고 설명",
+   "scale": "임직원 약 1만7000명",
    "date": "2026-12-20",
    "urls": [
-    "https://www.chosun.com/economy/tech_it/2026/12/20/Q3OFRF5JXRFPPH7EPVV4YGUD2U/"
-   ]
+    "https://www.boannews.com/news/articleView.html?idxno=148117",
+    "https://www.etnews.com/20261220000106",
+    "https://www.segye.com/newsView/20261220508842",
+    "https://www.sedaily.com/article/20128949",
+    "https://view.asiae.co.kr/article/2026122019502259825",
+    "https://www.ajunews.com/view/20261220195040717",
+    "https://www.edaily.co.kr/News/Read?newsId=01886006645680488"
+   ],
+   "title_ko": ""
   }
  },
  "since": "2026-12-12",
@@ -12554,7 +12859,9 @@
   "CVE-2026-96951",
   "CVE-2026-97229"
  ],
- "collected_at": "2026-12-20 17:28",
- "summarized_at": "2026-12-20 16:52",
- "down": []
+ "collected_at": "2026-12-21 00:47",
+ "summarized_at": "2026-12-21 00:52",
+ "down": [
+  "rss.donga.com"
+ ]
 }
