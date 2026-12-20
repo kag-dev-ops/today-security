@@ -8749,6 +8749,46 @@
    "kind": "other",
    "ko_title": "AI 해킹 일상화에 정보보안 학과 인기…8개 대학 287명 규모",
    "summary": "정보보안 관련 학과에 수험생 관심 증가\n주요 8개 대학 정보보안 관련 학과 287명 규모\n해킹 사고 증가로 보안 인력 수급 변화 가능성 제기"
+  },
+  "https://www.donga.com/news/Society/article/all/20261220/135235253/2": {
+   "url": "https://www.donga.com/news/Society/article/all/20261220/135235253/2",
+   "title": "한수원 해킹… 직원 1만7000명 정보 유출",
+   "date": "2026-12-21",
+   "source": "동아일보",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "72059fff69"
+  },
+  "https://www.donga.com/news/Economy/article/all/20261220/135233968/1": {
+   "url": "https://www.donga.com/news/Economy/article/all/20261220/135233968/1",
+   "title": "한수원 임직원 1만7000명 개인정보 유출…7명은 개인 전화번호도",
+   "date": "2026-12-20",
+   "source": "동아일보",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "72059fff69"
+  },
+  "https://www.donga.com/news/Economy/article/all/20261220/135232547/1": {
+   "url": "https://www.donga.com/news/Economy/article/all/20261220/135232547/1",
+   "title": "호주서 해킹 대응 총괄 내무부, 해킹에 뚫려…일부 서비스 중단",
+   "date": "2026-12-20",
+   "source": "동아일보",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "b37135c6cb"
+  },
+  "https://www.donga.com/news/Society/article/all/20261220/135232658/1": {
+   "url": "https://www.donga.com/news/Society/article/all/20261220/135232658/1",
+   "title": "아이들 신상 정보도…웅진씽크빅 보름간 ‘정보 유출’ 공지 6번",
+   "date": "2026-12-20",
+   "source": "동아일보",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "c48874fc44"
   }
  },
  "incidents": {
@@ -9510,7 +9550,8 @@
    "scale": "1만3000명",
    "date": "2026-12-14",
    "urls": [
-    "https://www.donga.com/news/Economy/article/all/20261214/135194445/1"
+    "https://www.donga.com/news/Economy/article/all/20261214/135194445/1",
+    "https://www.donga.com/news/Economy/article/all/20261220/135232547/1"
    ],
    "title_ko": ""
   },
@@ -11074,9 +11115,24 @@
     "https://view.asiae.co.kr/article/2026122019502259825",
     "https://www.ajunews.com/view/20261220195040717",
     "https://www.edaily.co.kr/News/Read?newsId=01886006645680488",
-    "https://it.chosun.com/news/articleView.html?idxno=3000000003815"
+    "https://it.chosun.com/news/articleView.html?idxno=3000000003815",
+    "https://www.donga.com/news/Economy/article/all/20261220/135233968/1",
+    "https://www.donga.com/news/Society/article/all/20261220/135235253/2"
    ],
    "title_ko": ""
+  },
+  "c48874fc44": {
+   "id": "c48874fc44",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "아이들",
+   "title": "아이들 신상 정보도…웅진씽크빅 보름간 ‘정보 유출’ 공지 6번",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-20",
+   "urls": [
+    "https://www.donga.com/news/Society/article/all/20261220/135232658/1"
+   ]
   }
  },
  "since": "2026-12-12",
@@ -12943,9 +12999,7 @@
   "CVE-2026-96951",
   "CVE-2026-97229"
  ],
- "collected_at": "2026-12-21 07:46",
+ "collected_at": "2026-12-21 08:23",
  "summarized_at": "2026-12-21 07:48",
- "down": [
-  "rss.donga.com"
- ]
+ "down": []
 }
