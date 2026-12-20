@@ -8675,8 +8675,80 @@
    "source": "조선일보",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
-   "inc": "cf00985292"
+   "inc": "0907a3d188"
+  },
+  "https://www.etnews.com/20261221000001": {
+   "url": "https://www.etnews.com/20261221000001",
+   "title": "보안 점검용 AI 도구가 해킹 무기로…글로벌 보안업계 비상",
+   "date": "2026-12-21",
+   "source": "전자신문",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "보안 점검용 AI 도구 ‘아르텍스’, 해킹 무기로 확산",
+   "summary": "중국 보안업체 스렛북 개발 AI 침투 테스트 도구 ‘아르텍스’ 전 세계 공격에 활용 정황\n오픈소스 공개로 전문 해커가 아니어도 대규모 공격이 가능한 환경 조성"
+  },
+  "https://it.chosun.com/news/articleView.html?idxno=3000000003723": {
+   "url": "https://it.chosun.com/news/articleView.html?idxno=3000000003723",
+   "title": "AI가 낮춘 해킹 문턱…공급망·인증정보·API 노렸다",
+   "date": "2026-12-21",
+   "source": "IT조선",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "AI가 낮춘 해킹 문턱…침해사고 190건 분석, 공급망 공격 최다",
+   "summary": "SK쉴더스 탑서트, 올해 1월 1일~이달 9일 공개 침해 사고 190건 분석\n공급망·위탁업체 침해 39건, 웹서버 취약점 악용 36건, API 비정상 접근 16건 순\n생성형 AI로 공격 비용·시간이 줄어 보안 사각지대 노출\n관리자 계정 다중인증 미흡 등을 노린 인증정보 탈취 사례 두드러짐"
+  },
+  "https://it.chosun.com/news/articleView.html?idxno=3000000003815": {
+   "url": "https://it.chosun.com/news/articleView.html?idxno=3000000003815",
+   "title": "한수원도 해킹…임직원 1만7000명 개인정보 유출",
+   "date": "2026-12-20",
+   "source": "IT조선",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "72059fff69"
+  },
+  "https://www.kmib.co.kr/article/20261220501414": {
+   "url": "https://www.kmib.co.kr/article/20261220501414",
+   "title": "[AI와 인간, 분쟁이 시작됐다] “AI가 나를 평가? 인간 기본권 침해” 첫 신고",
+   "date": "2026-12-21",
+   "source": "국민일보",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "사람인 AI 채용 서비스, 개인정보보호위원회에 침해 신고 접수",
+   "summary": "지난달 중순 개인정보보호위원회에 사람인 AI 채용 서비스 관련 신고서 접수\n구직자 이력서 등 개인정보를 AI 채용 분석에 활용해 기본권 침해 주장\nAI 평가에 따른 불이익·차별 가능성 우려 제기\n분석 데이터 일부를 해외 AI 기업에 제공한 점도 논란"
+  },
+  "https://www.segye.com/newsView/20261220508342": {
+   "url": "https://www.segye.com/newsView/20261220508342",
+   "title": "“핵심기술 해외 유출 처벌 강화해야”",
+   "date": "2026-12-20",
+   "source": "세계일보",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "핵심기술 해외유출 처벌 강화 필요…기업 96.3% 찬성",
+   "summary": "경총, 주요 기업 34개사 산업보안 담당자 54명 대상 인식조사 결과 발표\n별도 경제안보 법체계 필요 응답 100%, 처벌 강화 필요 응답 96.3%\n영업비밀 해외유출 평균 선고 형량 1년8개월, 징역형 중 집행유예 48.8%\n산업스파이 처벌 특별법·형법 개정안 국회 계류 중"
+  },
+  "https://www.mk.co.kr/news/society/12238568": {
+   "url": "https://www.mk.co.kr/news/society/12238568",
+   "title": "일상화된 AI 해킹이 새 ‘돈벌이’ … 제2의 반도체 학과로 몸값 뛰는 곳",
+   "date": "2026-12-21",
+   "source": "매일경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "AI 해킹 일상화에 정보보안 학과 인기…8개 대학 287명 규모",
+   "summary": "정보보안 관련 학과에 수험생 관심 증가\n주요 8개 대학 정보보안 관련 학과 287명 규모\n해킹 사고 증가로 보안 인력 수급 변화 가능성 제기"
   }
  },
  "incidents": {
@@ -10969,7 +11041,7 @@
    "org": "한국산업인력공단",
    "title": "산업인력공단 NCS 홈페이지 해킹…8만여 명 개인정보 유출",
    "summary": "지난 18일 NCS·직무능력은행 누리집에 인증 없이 개인정보 접근 시도 확인\n이용자 8만839명의 성명·생년월일·주소·연락처 등 9개 항목 유출\n주민등록번호 등 고유식별정보와 민감정보는 유출되지 않은 것으로 파악\n공격자 IP·접속 경로 차단, 대상자 전원에게 문자·이메일 개별 통지",
-   "scale": "8만839명",
+   "scale": "8만여 명",
    "date": "2026-12-20",
    "urls": [
     "https://www.segye.com/newsView/20261220509878",
@@ -10980,7 +11052,8 @@
     "https://www.sedaily.com/article/20128991",
     "https://www.chosun.com/national/labor/2026/12/20/NG3INMRMNFECBIC5TB3G2P7CN4/",
     "https://www.khan.co.kr/article/202612202126001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
-    "https://www.mk.co.kr/news/it/12238835"
+    "https://www.mk.co.kr/news/it/12238835",
+    "https://www.chosun.com/national/labor/2026/12/21/SCMWGBL6PJABPLCPWUSCJM4OVY/"
    ],
    "title_ko": ""
   },
@@ -10990,8 +11063,8 @@
    "type": "개인정보 유출",
    "org": "한국수력원자력",
    "title": "한수원 해킹…임직원 1만7000명 개인정보 유출, 원전 제어망 영향 없어",
-   "summary": "지난 12일 웹페이지 인증 취약점으로 직원 정보 조회, 17일 확인\n전·현직 임직원 약 1만7000명의 이름·사번·소속 부서 유출\n주민등록번호·협력업체 정보·원전 기술정보는 유출되지 않은 것으로 파악\n피해 시스템은 인터넷망, 원전 제어망은 물리적으로 분리돼 영향 없다고 설명",
-   "scale": "임직원 약 1만7000명",
+   "summary": "웹페이지 인증 절차 취약점 악용해 임직원 개인정보 조회\n임직원 1만7000여 명 개인정보 유출 피해\n원전 제어망·핵심 기술정보·협력업체 자료는 유출 대상 제외 확인\n공격 IP 차단 및 관련 서비스 운영 중단 조치",
+   "scale": "임직원 1만7000여 명",
    "date": "2026-12-20",
    "urls": [
     "https://www.boannews.com/news/articleView.html?idxno=148117",
@@ -11000,22 +11073,10 @@
     "https://www.sedaily.com/article/20128949",
     "https://view.asiae.co.kr/article/2026122019502259825",
     "https://www.ajunews.com/view/20261220195040717",
-    "https://www.edaily.co.kr/News/Read?newsId=01886006645680488"
+    "https://www.edaily.co.kr/News/Read?newsId=01886006645680488",
+    "https://it.chosun.com/news/articleView.html?idxno=3000000003815"
    ],
    "title_ko": ""
-  },
-  "cf00985292": {
-   "id": "cf00985292",
-   "region": "kr",
-   "type": "개인정보 유출",
-   "org": "시험",
-   "title": "‘시험 부실관리’ 산업인력공단 8만명 정보 유출",
-   "summary": "",
-   "scale": "8만명",
-   "date": "2026-12-21",
-   "urls": [
-    "https://www.chosun.com/national/labor/2026/12/21/SCMWGBL6PJABPLCPWUSCJM4OVY/"
-   ]
   }
  },
  "since": "2026-12-12",
@@ -12882,10 +12943,9 @@
   "CVE-2026-96951",
   "CVE-2026-97229"
  ],
- "collected_at": "2026-12-21 01:40",
- "summarized_at": "2026-12-21 00:52",
+ "collected_at": "2026-12-21 07:46",
+ "summarized_at": "2026-12-21 07:48",
  "down": [
-  "rss.donga.com",
-  "rss.etnews.com"
+  "rss.donga.com"
  ]
 }
