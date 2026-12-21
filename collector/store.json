@@ -9741,8 +9741,133 @@
    "source": "BleepingComputer",
    "lang": "en",
    "cves": [],
+   "ai": true,
    "kind": "incident",
    "inc": "1467247adf"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210415": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210415",
+   "title": "랜섬웨어 조직 ‘엠페라도르’, 보안제품 무력화 도구 활용…글로벌 기업 60곳 이상 공격 주장",
+   "date": "2026-12-22",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "edd7a91831"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210414": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210414",
+   "title": "공유기·네트워크 장비 취약점 악용하는 ‘VShell’ 백도어 공격…5개국 기업·기관 표적",
+   "date": "2026-12-22",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "29a955bc81"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210413": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210413",
+   "title": "해커 조직 N0n, 아마존 관련 데이터 1억237만 건 탈취 주장…아마존 “침해 증거 없어”",
+   "date": "2026-12-22",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "0c74472af5"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210412": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210412",
+   "title": "유럽 고속철도 유로스타 해킹…승객 개인정보·여행 예약정보 유출 가능성",
+   "date": "2026-12-22",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "3be4202b51"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210411": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210411",
+   "title": "메가존 호스팅케이알 해킹…고객 이름·이메일·도메인 정보 유출",
+   "date": "2026-12-22",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "df0d433bcc"
+  },
+  "https://www.mt.co.kr/future/2026/12/22/2026120809075350021": {
+   "url": "https://www.mt.co.kr/future/2026/12/22/2026120809075350021",
+   "title": "\"온몸에 전선이 주렁주렁\"…이젠 패치 3개로 수면검사 끝낸다",
+   "date": "2026-12-22",
+   "source": "머니투데이",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "패치 3개로 집에서 수면 상태 분석하는 기술, 위스메디컬 창업 소개",
+   "summary": "이마·가슴·팔에 패치 3개를 붙여 가정에서 수면 상태를 분석하는 기술 개발\n기존 수면다원검사는 병원 하룻밤 검사와 단회 결과에 의존하는 한계 지적"
+  },
+  "https://www.mt.co.kr/tech/2026/12/22/2026122119452293598": {
+   "url": "https://www.mt.co.kr/tech/2026/12/22/2026122119452293598",
+   "title": "개인정보 유출신고 1년새 3.4배… 공공 61%는 업무과실",
+   "date": "2026-12-22",
+   "source": "머니투데이",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "개인정보 유출신고 1~11월 1,508건, 지난해 연간 건수의 약 3.4배",
+   "summary": "1~11월 유출신고 1,508건으로 지난해 연간 447건의 약 3.4배 수준\n민간 신고의 84%(970건)가 해킹, 공공 신고는 61%(218건)가 업무과실로 확인\n개인정보위, 12월부터 내년 2월까지 긴급대응체계 운영과 집중점검 요청"
+  },
+  "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html": {
+   "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
+   "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
+   "date": "2026-12-22",
+   "source": "The Hacker News",
+   "lang": "en",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "dfc95b7439"
+  },
+  "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html": {
+   "url": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
+   "title": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
+   "date": "2026-12-22",
+   "source": "The Hacker News",
+   "lang": "en",
+   "cves": [],
+   "ai": true,
+   "kind": "patch",
+   "ko_title": "구글 메시지 RCS 첨부파일 취약점, 사용자 조작 없이 코드 실행 연구 공개",
+   "summary": "RCS 첨부파일 저장 시 경로 문자 미제거로 파일이 임의 위치에 쓰이는 경로 순회 취약점\n백그라운드 자동 다운로드와 여러 약점을 연쇄해 앱 내 코드 실행 가능성 시연\n실제 악용 사례는 보고되지 않았으며 구글이 최신 빌드에서 파일명 처리와 구성요소 형식 차단으로 수정"
+  },
+  "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html": {
+   "url": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
+   "title": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
+   "date": "2026-12-22",
+   "source": "The Hacker News",
+   "lang": "en",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "31472bf1e9"
+  },
+  "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/": {
+   "url": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
+   "title": "Coinbase discloses vendor data breach exposing KYC verification info",
+   "date": "2026-12-22",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "cee293d629"
   }
  },
  "incidents": {
@@ -12162,13 +12287,14 @@
    "type": "개인정보 유출",
    "org": "코인베이스(Coinbase)",
    "title": "Coinbase data breach exposes customer KYC verification information",
-   "summary": "암호화폐 거래소 코인베이스 고객의 KYC 인증 정보 유출 확인\n공격 경로는 신원확인 업체 AU10TIX 해킹",
+   "summary": "신원확인 업체 AU10TIX가 해킹되어 고객 KYC 인증 정보 유출\n유출 항목: 이름, 신분증 번호와 생년월일, 신분증·사진 이미지 링크\n사회보장번호, 카드·계좌번호, 비밀번호 포함 증거는 없다고 밝힘\n현재까지 유출 정보의 악용 사례는 확인되지 않음",
    "scale": "",
    "date": "2026-12-22",
    "urls": [
-    "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/"
+    "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/",
+    "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/"
    ],
-   "title_ko": "코인베이스, 신원확인 업체 해킹으로 고객 KYC 정보 유출"
+   "title_ko": "코인베이스, 신원확인 업체 AU10TIX 해킹으로 고객 KYC 정보 유출"
   },
   "91754f3091": {
    "id": "91754f3091",
@@ -12245,27 +12371,113 @@
    "region": "global",
    "type": "개인정보 유출",
    "org": "유로스타(Eurostar)",
-   "title": "European railway operator Eurostar discloses data breach",
-   "summary": "해커가 고객 개인정보를 탈취한 사실을 공식 공개\n피해 고객 수는 공개되지 않음",
-   "scale": "",
+   "title": "유로스타, 외부 공급업체 시스템 침해로 승객 개인정보 노출 가능성",
+   "summary": "12월 17일 외부 공급업체 업무용 애플리케이션에서 비인가 접근 정황 발견\n노출 가능 정보: 이름, 연락처, 생년월일, 여행 일정, 예약번호, 좌석번호 등\n여권정보, 비밀번호, 결제정보는 침해되지 않은 것으로 설명\n긴급 차단 후 피해 범위 조사 중이며 전체 피해 고객 수는 미공개",
+   "scale": "피해 고객 수 미공개",
    "date": "2026-12-21",
    "urls": [
-    "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/"
+    "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
+    "https://www.dailysecu.com/news/articleView.html?idxno=210412"
    ],
-   "title_ko": "유로스타, 고객 정보 유출 사고 공개"
+   "title_ko": ""
   },
   "1467247adf": {
    "id": "1467247adf",
    "region": "global",
    "type": "피싱·스미싱",
-   "org": "",
+   "org": "LastPass",
    "title": "LastPass warns of new phishing attacks targeting master passwords",
-   "summary": "",
+   "summary": "보안 알림을 가장한 메시지로 마스터 비밀번호와 MFA 인증 코드 탈취 시도\n가짜 Cloudflare 확인 화면으로 봇 차단을 가장한 뒤 LastPass 로그인 페이지로 유도\n피싱 키트가 입력값을 실시간으로 정상 서비스에 중계하는 방식 확인",
    "scale": "",
    "date": "2026-12-22",
    "urls": [
     "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/"
-   ]
+   ],
+   "title_ko": "LastPass 사칭 피싱, 마스터 비밀번호와 MFA 코드 탈취 시도"
+  },
+  "edd7a91831": {
+   "id": "edd7a91831",
+   "region": "global",
+   "type": "랜섬웨어",
+   "org": "",
+   "title": "랜섬웨어 조직 엠페라도르, 정상 서명 드라이버로 보안제품 무력화 시도",
+   "summary": "정상 서명된 윈도우 드라이버를 악용하는 BYOVD 기법으로 보안 프로그램 무력화 시도 확인\n공격 대상 프로세스 중 보안업체 30여 곳 제품 관련 프로세스 포함, 실제 무력화는 실패\n60곳 이상 기업 공격은 공격자 주장이며 아시아 금융사에서 계열 제조사로 침해 확산 사례 확인",
+   "scale": "60곳 이상 (공격자 주장)",
+   "date": "2026-12-22",
+   "urls": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210415"
+   ],
+   "title_ko": ""
+  },
+  "29a955bc81": {
+   "id": "29a955bc81",
+   "region": "global",
+   "type": "악성코드",
+   "org": "",
+   "title": "네트워크 장비 취약점 노린 VShell 백도어, 5개국 기관·기업 표적",
+   "summary": "공유기·게이트웨이 취약점 CVE-2025-9387, CVE-2023-30135 악용해 원격제어 악성코드 설치\n10월부터 베트남·브라질·인도·남아프리카·인도네시아 5개국 대상 공격 관측\n정부기관·제조·의료·보안관제 업체 등이 공격 대상에 포함\n펌웨어 업데이트, 지원 종료 장비 교체, 관리자 페이지 외부 접근 차단 권고",
+   "scale": "",
+   "date": "2026-12-22",
+   "urls": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210414"
+   ],
+   "title_ko": ""
+  },
+  "0c74472af5": {
+   "id": "0c74472af5",
+   "region": "global",
+   "type": "해킹·침해",
+   "org": "아마존(Amazon)",
+   "title": "해커 조직 N0n, 아마존 관련 데이터 1억 건 탈취 주장…아마존은 침해 증거 부인",
+   "summary": "N0n이 아마존 관련 데이터 약 1억237만 건 탈취를 주장하고 12월 22일 공개 예고\n샘플 미제시로 데이터 성격·출처·확보 시점은 확인되지 않음\n아마존은 조사 중이며 자사 시스템 침해 정황은 현재까지 발견되지 않았다고 밝힘",
+   "scale": "약 1억237만 건 (공격자 주장)",
+   "date": "2026-12-22",
+   "urls": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210413"
+   ],
+   "title_ko": ""
+  },
+  "df0d433bcc": {
+   "id": "df0d433bcc",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "메가존 호스팅케이알(HostingKR)",
+   "title": "메가존 호스팅케이알 해킹, 고객 이름·이메일·도메인명 유출",
+   "summary": "12월 17일 외부 불법 접근 시도 후 도메인 소유자·관리자 변경 신청 고객 정보 유출 확인\n유출 항목은 이름, 이메일, 도메인명 3개이며 전화번호·계좌·비밀번호는 제외\n피해 고객 수와 침입 경로는 미공개, 고객에게 이메일로 개별 통지 중\n도메인 탈취나 DNS 설정 변조 발생 여부는 확인되지 않음",
+   "scale": "피해 고객 수 미공개",
+   "date": "2026-12-22",
+   "urls": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210411"
+   ],
+   "title_ko": ""
+  },
+  "dfc95b7439": {
+   "id": "dfc95b7439",
+   "region": "global",
+   "type": "해킹·침해",
+   "org": "아이반티(Ivanti)",
+   "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
+   "summary": "고객이 연동용으로 맡긴 자격증명 데이터베이스가 공격자에게 접근됨\n탈취된 자격증명이 일부 고객 환경에서 Microsoft 365 로그인에 악용된 것으로 확인\n클라우드 ITSM 서비스 일시 중단, 복구 시점은 미정\n전 세계 환경 잠금과 VPN 등 일부 서비스 중단으로 피해 확산 차단",
+   "scale": "일부 고객 환경",
+   "date": "2026-12-22",
+   "urls": [
+    "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html"
+   ],
+   "title_ko": "아이반티 클라우드 ITSM 침해, 고객 연동 자격증명 악용해 Microsoft 365 로그인 시도"
+  },
+  "31472bf1e9": {
+   "id": "31472bf1e9",
+   "region": "global",
+   "type": "악성코드",
+   "org": "",
+   "title": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
+   "summary": "중국 해커 조직 실버 폭스(중간 신뢰도 귀속)가 벨라루스 대상 ValleyRAT 원격제어 악성코드 배포\n10월 카스퍼스키 관측, 텔레그램에서 설치 파일을 가장한 피싱으로 감염 유도\n정보 탈취와 추가 모듈 다운로드, 텔레그램·QQ·브라우저 데이터 삭제 기능 포함\n중국 내에서도 유사한 다단계 감염 체계 확인",
+   "scale": "",
+   "date": "2026-12-22",
+   "urls": [
+    "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html"
+   ],
+   "title_ko": "실버 폭스, 텔레그램 피싱으로 벨라루스 대상 ValleyRAT 배포 확인"
   }
  },
  "since": "2026-12-12",
@@ -14132,7 +14344,9 @@
   "CVE-2026-96951",
   "CVE-2026-97229"
  ],
- "collected_at": "2026-12-22 01:30",
- "summarized_at": "2026-12-22 00:52",
- "down": []
+ "collected_at": "2026-12-22 07:47",
+ "summarized_at": "2026-12-22 07:49",
+ "down": [
+  "rss.donga.com"
+ ]
 }
