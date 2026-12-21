@@ -9733,6 +9733,16 @@
    "ai": true,
    "kind": "incident",
    "inc": "3be4202b51"
+  },
+  "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/": {
+   "url": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
+   "title": "LastPass warns of new phishing attacks targeting master passwords",
+   "date": "2026-12-22",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "cves": [],
+   "kind": "incident",
+   "inc": "1467247adf"
   }
  },
  "incidents": {
@@ -12243,6 +12253,19 @@
     "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/"
    ],
    "title_ko": "유로스타, 고객 정보 유출 사고 공개"
+  },
+  "1467247adf": {
+   "id": "1467247adf",
+   "region": "global",
+   "type": "피싱·스미싱",
+   "org": "",
+   "title": "LastPass warns of new phishing attacks targeting master passwords",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-22",
+   "urls": [
+    "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/"
+   ]
   }
  },
  "since": "2026-12-12",
@@ -14109,9 +14132,7 @@
   "CVE-2026-96951",
   "CVE-2026-97229"
  ],
- "collected_at": "2026-12-22 00:47",
+ "collected_at": "2026-12-22 01:30",
  "summarized_at": "2026-12-22 00:52",
- "down": [
-  "rss.donga.com"
- ]
+ "down": []
 }
