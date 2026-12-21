@@ -8757,6 +8757,7 @@
    "source": "동아일보",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
    "inc": "72059fff69"
   },
@@ -8767,6 +8768,7 @@
    "source": "동아일보",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
    "inc": "72059fff69"
   },
@@ -8777,8 +8779,9 @@
    "source": "동아일보",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
-   "inc": "b37135c6cb"
+   "inc": "3cd2a9322f"
   },
   "https://www.donga.com/news/Society/article/all/20261220/135232658/1": {
    "url": "https://www.donga.com/news/Society/article/all/20261220/135232658/1",
@@ -8787,8 +8790,598 @@
    "source": "동아일보",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
-   "inc": "c48874fc44"
+   "inc": "ba61dbffd2"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210406": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210406",
+   "title": "공공부문 해킹 신고 102건…개인정보위, 중앙행정기관 50곳 긴급 대응 강화",
+   "date": "2026-12-21",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "공공부문 해킹 신고 102건…개인정보위, 중앙행정기관 50곳 긴급 대응 강화",
+   "summary": ""
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210405": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210405",
+   "title": "산업부·과기정통부, 사이버침해 기술유출 대응 TF 출범…국가핵심기술 보유기업 집중 점검",
+   "date": "2026-12-21",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "산업부·과기정통부, 사이버침해 기술유출 대응 TF 출범…국가핵심기술 보유기업 집중 점검",
+   "summary": ""
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210404": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210404",
+   "title": "티머니모빌리티 해킹 여파…서울시 바로녹색결제 결제정보 유출",
+   "date": "2026-12-21",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "2910cc7512"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210398": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210398",
+   "title": "MS IIS 취약점 패치 공개 수시간 만에 대규모 공격…전 세계 1,000개 이상 조직 겨냥",
+   "date": "2026-12-21",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [
+    "CVE-2026-142748"
+   ],
+   "ai": true,
+   "kind": "patch",
+   "ko_title": "MS IIS 취약점 패치 직후 대규모 공격(NemesIIS)",
+   "summary": "IIS·.NET 환경에서 인증 없이 원격 코드 실행 가능한 CVE-2026-142748 취약점\n12월 8일 패치 공개 후 24시간 안에 자동화 공격 시작, 12월 9일 1,000여 조직 포착\n기업 이메일·문서 포털·원격 접속 웹 서버 대상, 관찰된 조직 모두 침해된 것은 아님\n패치 적용 공백을 노린 공격이므로 신속한 패치 적용 필요"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210396": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210396",
+   "title": "포티넷, 아르텍스·오픈AI 모델로 AI 해킹 실험…“기존 공격 도구 중심 탐지 한계”",
+   "date": "2026-12-21",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "포티넷, 아르텍스·오픈AI 모델로 AI 해킹 실험…“기존 공격 도구 중심 탐지 한계”",
+   "summary": ""
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210385": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210385",
+   "title": "한수원 1만7천명·산업인력공단 8만명 개인정보 유출…공공기관 해킹 잇따라",
+   "date": "2026-12-21",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "72059fff69"
+  },
+  "https://www.boannews.com/news/articleView.html?idxno=148138": {
+   "url": "https://www.boannews.com/news/articleView.html?idxno=148138",
+   "title": "공공 개인정보 유출 61%가 ‘업무과실’... 개인정보위, 50개 기관에 ‘긴급체계’ 주문",
+   "date": "2026-12-21",
+   "source": "보안뉴스",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "공공 개인정보 유출 61%가 ‘업무과실’... 개인정보위, 50개 기관에 ‘긴급체계’ 주문",
+   "summary": ""
+  },
+  "https://www.boannews.com/news/articleView.html?idxno=148140": {
+   "url": "https://www.boannews.com/news/articleView.html?idxno=148140",
+   "title": "현대차증권, 외부 해킹 시도로 개인정보 유출... 긴급 차단·보상 추진",
+   "date": "2026-12-21",
+   "source": "보안뉴스",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "827dd14ed8"
+  },
+  "https://www.boannews.com/news/articleView.html?idxno=148132": {
+   "url": "https://www.boannews.com/news/articleView.html?idxno=148132",
+   "title": "[단독] 여행 플랫폼 ‘투어비스’, 보안 취약점 악용 공격으로 고객 개인정보 유출",
+   "date": "2026-12-21",
+   "source": "보안뉴스",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "b3603af66b"
+  },
+  "https://www.boannews.com/news/articleView.html?idxno=148119": {
+   "url": "https://www.boannews.com/news/articleView.html?idxno=148119",
+   "title": "석유·가스 시설 노린 러시아 해킹 조직에 돈 댄 러시아인... 미국서 징역 100개월",
+   "date": "2026-12-21",
+   "source": "보안뉴스",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "938c002d51"
+  },
+  "https://www.etnews.com/20261221000211": {
+   "url": "https://www.etnews.com/20261221000211",
+   "title": "이찬진 금감원장 “해킹 반복 금융사 제재 검토…AI 민원엔 AI로 대응”",
+   "date": "2026-12-21",
+   "source": "전자신문",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "이찬진 금감원장 “해킹 반복 금융사 제재 검토…AI 민원엔 AI로 대응”",
+   "summary": ""
+  },
+  "https://www.etnews.com/20261221000167": {
+   "url": "https://www.etnews.com/20261221000167",
+   "title": "[ET단상] 신무기 AI 해킹, 이제 기술보다 '대응 체계'를 바꿔야",
+   "date": "2026-12-21",
+   "source": "전자신문",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "[ET단상] 신무기 AI 해킹, 이제 기술보다 '대응 체계'를 바꿔야",
+   "summary": ""
+  },
+  "https://zdnet.co.kr/view/?no=20261221142019": {
+   "url": "https://zdnet.co.kr/view/?no=20261221142019",
+   "title": "[영상] 모토로라 첫 와이드 폴더블폰 '레이저 플렉스 27' 실물 유출",
+   "date": "2026-12-21",
+   "source": "ZDNet Korea",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "[영상] 모토로라 첫 와이드 폴더블폰 '레이저 플렉스 27' 실물 유출",
+   "summary": ""
+  },
+  "https://it.chosun.com/news/articleView.html?idxno=3000000003877": {
+   "url": "https://it.chosun.com/news/articleView.html?idxno=3000000003877",
+   "title": "현대차증권 해킹에 고객 1만9225명 정보 유출",
+   "date": "2026-12-21",
+   "source": "IT조선",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "827dd14ed8"
+  },
+  "https://it.chosun.com/news/articleView.html?idxno=3000000003875": {
+   "url": "https://it.chosun.com/news/articleView.html?idxno=3000000003875",
+   "title": "금감원장 “금감원 지방 이전 반대… 해킹 반복 금융사 제재 검토”",
+   "date": "2026-12-21",
+   "source": "IT조선",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "금감원장 “금감원 지방 이전 반대… 해킹 반복 금융사 제재 검토”",
+   "summary": ""
+  },
+  "https://it.chosun.com/news/articleView.html?idxno=3000000003854": {
+   "url": "https://it.chosun.com/news/articleView.html?idxno=3000000003854",
+   "title": "정진완 우리은행장, 해킹 사고 사과… “고객 보호 최우선”",
+   "date": "2026-12-21",
+   "source": "IT조선",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "9826c3f51a"
+  },
+  "https://it.chosun.com/news/articleView.html?idxno=3000000003826": {
+   "url": "https://it.chosun.com/news/articleView.html?idxno=3000000003826",
+   "title": "공공기관 개인정보 유출 10건 중 6건은 '인재'",
+   "date": "2026-12-21",
+   "source": "IT조선",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "공공기관 개인정보 유출 10건 중 6건은 '인재'",
+   "summary": ""
+  },
+  "https://www.chosun.com/national/court_law/2026/12/21/YY7MZ3NKAZGN5M5PUHRBX4MOPI/": {
+   "url": "https://www.chosun.com/national/court_law/2026/12/21/YY7MZ3NKAZGN5M5PUHRBX4MOPI/",
+   "title": "‘사드 기밀 유출’ 정의용·정경두 선고유예... 法 “충돌 최소화 목적”",
+   "date": "2026-12-21",
+   "source": "조선일보",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "‘사드 기밀 유출’ 정의용·정경두 선고유예... 法 “충돌 최소화 목적”",
+   "summary": ""
+  },
+  "https://www.chosun.com/national/national_general/2026/12/21/SWQNNZOLVFDPJMQMOVMFS5DKDE/": {
+   "url": "https://www.chosun.com/national/national_general/2026/12/21/SWQNNZOLVFDPJMQMOVMFS5DKDE/",
+   "title": "광주중수청, ‘수사기밀 유출 의혹’ 완도해경 주거지 등 압수수색",
+   "date": "2026-12-21",
+   "source": "조선일보",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "광주중수청, ‘수사기밀 유출 의혹’ 완도해경 주거지 등 압수수색",
+   "summary": ""
+  },
+  "https://www.chosun.com/economy/tech_it/2026/12/21/MFSWGZJVMM2TQZLCGAYDGMBYGQ/": {
+   "url": "https://www.chosun.com/economy/tech_it/2026/12/21/MFSWGZJVMM2TQZLCGAYDGMBYGQ/",
+   "title": "라인야후, 日 플레이드 해킹에 이용자 등 정보 6만4000건 유출 우려",
+   "date": "2026-12-21",
+   "source": "조선일보",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "20dd5cae39"
+  },
+  "https://www.chosun.com/economy/stock-finance/2026/12/21/ME2TSNRZMVRDMYLGHBSDAZDBGU/": {
+   "url": "https://www.chosun.com/economy/stock-finance/2026/12/21/ME2TSNRZMVRDMYLGHBSDAZDBGU/",
+   "title": "현대차증권, 해킹 피해 발생…고객 1만9000여명 정보 유출",
+   "date": "2026-12-21",
+   "source": "조선일보",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "827dd14ed8"
+  },
+  "https://www.khan.co.kr/article/202612211557011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news": {
+   "url": "https://www.khan.co.kr/article/202612211557011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
+   "title": "‘사드 기밀 유출’ 정의용·정경두 1심 선고유예…서주석 징역형 집유",
+   "date": "2026-12-21",
+   "source": "경향신문",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "‘사드 기밀 유출’ 정의용·정경두 1심 선고유예…서주석 징역형 집유",
+   "summary": ""
+  },
+  "https://www.khan.co.kr/article/202612211409001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news": {
+   "url": "https://www.khan.co.kr/article/202612211409001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
+   "title": "[속보]검찰미래위 “서해 공무원 피격 사건 수사에 인권침해, 권한남용 확인”",
+   "date": "2026-12-21",
+   "source": "경향신문",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "[속보]검찰미래위 “서해 공무원 피격 사건 수사에 인권침해, 권한남용 확인”",
+   "summary": ""
+  },
+  "https://www.kmib.co.kr/article/20261221500822": {
+   "url": "https://www.kmib.co.kr/article/20261221500822",
+   "title": "완도해경 간부 ‘수사정보 유출’ 의혹, 광주중수청 강제수사",
+   "date": "2026-12-21",
+   "source": "국민일보",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "완도해경 간부 ‘수사정보 유출’ 의혹, 광주중수청 강제수사",
+   "summary": ""
+  },
+  "https://www.kmib.co.kr/article/20261221500216": {
+   "url": "https://www.kmib.co.kr/article/20261221500216",
+   "title": "지방 교육투자 10% 늘렸더니⋯수도권 인재 유출 되레 늘었다",
+   "date": "2026-12-21",
+   "source": "국민일보",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "지방 교육투자 10% 늘렸더니⋯수도권 인재 유출 되레 늘었다",
+   "summary": ""
+  },
+  "https://www.seoul.co.kr/news/newsView.php?id=20261221500198": {
+   "url": "https://www.seoul.co.kr/news/newsView.php?id=20261221500198",
+   "title": "광주중수청, ‘수사기밀 유출 의혹’ 완도해경 간부 압수수색",
+   "date": "2026-12-21",
+   "source": "서울신문",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "광주중수청, ‘수사기밀 유출 의혹’ 완도해경 간부 압수수색",
+   "summary": ""
+  },
+  "https://www.seoul.co.kr/news/newsView.php?id=20261221500192": {
+   "url": "https://www.seoul.co.kr/news/newsView.php?id=20261221500192",
+   "title": "전북도 9개 산하기관 공통업무시스템 해킹 당했다",
+   "date": "2026-12-21",
+   "source": "서울신문",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "41432e08ef"
+  },
+  "https://www.segye.com/newsView/20261221506131": {
+   "url": "https://www.segye.com/newsView/20261221506131",
+   "title": "2026년 공공 부문 개인정보 유출 10건 중 6건, ‘업무 과실’ 원인",
+   "date": "2026-12-21",
+   "source": "세계일보",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "2026년 공공 부문 개인정보 유출 10건 중 6건, ‘업무 과실’ 원인",
+   "summary": ""
+  },
+  "https://www.mk.co.kr/news/society/12239211": {
+   "url": "https://www.mk.co.kr/news/society/12239211",
+   "title": "[속보] ‘사드기밀 유출’ 정의용·정경두 1심 선고유예…서주석 집유",
+   "date": "2026-12-21",
+   "source": "매일경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "[속보] ‘사드기밀 유출’ 정의용·정경두 1심 선고유예…서주석 집유",
+   "summary": ""
+  },
+  "https://www.mk.co.kr/news/society/12239189": {
+   "url": "https://www.mk.co.kr/news/society/12239189",
+   "title": "[속보] 檢미래위 “서해피격사건 수사 과정 인권침해·권한남용 확인”",
+   "date": "2026-12-21",
+   "source": "매일경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "[속보] 檢미래위 “서해피격사건 수사 과정 인권침해·권한남용 확인”",
+   "summary": ""
+  },
+  "https://www.mk.co.kr/news/economy/12239097": {
+   "url": "https://www.mk.co.kr/news/economy/12239097",
+   "title": "“보이스피싱 막아라” 새마을금고, 앱 안 켜도 15분마다 악성앱 잡는다",
+   "date": "2026-12-21",
+   "source": "매일경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "“보이스피싱 막아라” 새마을금고, 앱 안 켜도 15분마다 악성앱 잡는다",
+   "summary": ""
+  },
+  "https://www.hankyung.com/article/2026122129337": {
+   "url": "https://www.hankyung.com/article/2026122129337",
+   "title": "[속보] '사드기밀 유출' 정의용·정경두, 1심 선고유예…서주석 집유",
+   "date": "2026-12-21",
+   "source": "한국경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "[속보] '사드기밀 유출' 정의용·정경두, 1심 선고유예…서주석 집유",
+   "summary": ""
+  },
+  "https://www.hankyung.com/article/2026122128207": {
+   "url": "https://www.hankyung.com/article/2026122128207",
+   "title": "[속보] 檢미래위 \"서해피격사건 수사 과정 인권침해·권한남용 확인\"",
+   "date": "2026-12-21",
+   "source": "한국경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "[속보] 檢미래위 \"서해피격사건 수사 과정 인권침해·권한남용 확인\"",
+   "summary": ""
+  },
+  "https://www.sedaily.com/article/20129220": {
+   "url": "https://www.sedaily.com/article/20129220",
+   "title": "조희대 대법원장 측 “재판 불만으로 탄핵소추…사법권 독립 침해”",
+   "date": "2026-12-21",
+   "source": "서울경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "조희대 대법원장 측 “재판 불만으로 탄핵소추…사법권 독립 침해”",
+   "summary": ""
+  },
+  "https://www.mt.co.kr/stock/2026/12/21/2026122116191958748": {
+   "url": "https://www.mt.co.kr/stock/2026/12/21/2026122116191958748",
+   "title": "현대차증권, 고객 1만9225명 계좌번호·주소 등 유출",
+   "date": "2026-12-21",
+   "source": "머니투데이",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "827dd14ed8"
+  },
+  "https://www.mt.co.kr/society/2026/12/21/2026122114324066892": {
+   "url": "https://www.mt.co.kr/society/2026/12/21/2026122114324066892",
+   "title": "'사드 기밀 유출 지시' 정의용·정경두 1심 선고유예…서주석 집행유예",
+   "date": "2026-12-21",
+   "source": "머니투데이",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "'사드 기밀 유출 지시' 정의용·정경두 1심 선고유예…서주석 집행유예",
+   "summary": ""
+  },
+  "https://www.mt.co.kr/stock/2026/12/21/2026122112263843884": {
+   "url": "https://www.mt.co.kr/stock/2026/12/21/2026122112263843884",
+   "title": "이찬진 \"보안 실패 두세 번 반복 땐 제재 검토\"…금융사 해킹 경고",
+   "date": "2026-12-21",
+   "source": "머니투데이",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "이찬진 \"보안 실패 두세 번 반복 땐 제재 검토\"…금융사 해킹 경고",
+   "summary": ""
+  },
+  "https://www.mt.co.kr/society/2026/12/21/2026122114452356020": {
+   "url": "https://www.mt.co.kr/society/2026/12/21/2026122114452356020",
+   "title": "검찰미래위 \"서해 공무원 피격 수사·기소에 인권침해·권한남용\"",
+   "date": "2026-12-21",
+   "source": "머니투데이",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "검찰미래위 \"서해 공무원 피격 수사·기소에 인권침해·권한남용\"",
+   "summary": ""
+  },
+  "https://www.fnnews.com/news/202612201946239047": {
+   "url": "https://www.fnnews.com/news/202612201946239047",
+   "title": "개인정보 유출 전부터 과징금 감경 준비…원 \"기업 자문 문의 늘어\"",
+   "date": "2026-12-21",
+   "source": "파이낸셜뉴스",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "개인정보 유출 전부터 과징금 감경 준비…원 \"기업 자문 문의 늘어\"",
+   "summary": ""
+  },
+  "https://www.fnnews.com/news/202612211442474152": {
+   "url": "https://www.fnnews.com/news/202612211442474152",
+   "title": "'사드기밀 유출' 文정부 안보라인 선고·집행유예...조작기소 특검도 주시",
+   "date": "2026-12-21",
+   "source": "파이낸셜뉴스",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "'사드기밀 유출' 文정부 안보라인 선고·집행유예...조작기소 특검도 주시",
+   "summary": ""
+  },
+  "https://view.asiae.co.kr/article/2026122114153508252": {
+   "url": "https://view.asiae.co.kr/article/2026122114153508252",
+   "title": "개인정보 유출 신고 3.4배 증가…50개 관계부처 대응 논의",
+   "date": "2026-12-21",
+   "source": "아시아경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "개인정보 유출 신고 3.4배 증가…50개 관계부처 대응 논의",
+   "summary": ""
+  },
+  "https://view.asiae.co.kr/article/2026122115043491708": {
+   "url": "https://view.asiae.co.kr/article/2026122115043491708",
+   "title": "檢미래위 \"서해 피격 사건 수사 과정서 인권침해·권한남용 확인\"",
+   "date": "2026-12-21",
+   "source": "아시아경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "檢미래위 \"서해 피격 사건 수사 과정서 인권침해·권한남용 확인\"",
+   "summary": ""
+  },
+  "https://view.asiae.co.kr/article/2026122109383432194": {
+   "url": "https://view.asiae.co.kr/article/2026122109383432194",
+   "title": "서울교육청 행정심판 청구 31% 증가…10건 중 8건 학폭·교권침해",
+   "date": "2026-12-21",
+   "source": "아시아경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "서울교육청 행정심판 청구 31% 증가…10건 중 8건 학폭·교권침해",
+   "summary": ""
+  },
+  "https://biz.heraldcorp.com/article/10976062": {
+   "url": "https://biz.heraldcorp.com/article/10976062",
+   "title": "한동훈 의혹 서울청 광수단이 직접 수사한다…‘김승원 자료 유출·딸 허위 스펙’ [세상&]",
+   "date": "2026-12-21",
+   "source": "헤럴드경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "한동훈 의혹 서울청 광수단이 직접 수사한다…‘김승원 자료 유출·딸 허위 스펙’ [세상&]",
+   "summary": ""
+  },
+  "https://www.edaily.co.kr/News/Read?newsId=02912646645680816": {
+   "url": "https://www.edaily.co.kr/News/Read?newsId=02912646645680816",
+   "title": "檢미래위 “서해 피격 수사서 인권침해”…공소취소 검토 권고",
+   "date": "2026-12-21",
+   "source": "이데일리",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "檢미래위 “서해 피격 수사서 인권침해”…공소취소 검토 권고",
+   "summary": ""
+  },
+  "https://www.ajunews.com/view/20261221160951820": {
+   "url": "https://www.ajunews.com/view/20261221160951820",
+   "title": "'군사 작전 유출' 혐의 정의용·정경두 1심 선고유예…서주석 집유 선고",
+   "date": "2026-12-21",
+   "source": "아주경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "'군사 작전 유출' 혐의 정의용·정경두 1심 선고유예…서주석 집유 선고",
+   "summary": ""
+  },
+  "https://www.ajunews.com/view/20261221144952393": {
+   "url": "https://www.ajunews.com/view/20261221144952393",
+   "title": "檢미래위, '서해 공무원 피격사건' 인권 침해 확인…&quot;공소취소 검토했어야&quot;",
+   "date": "2026-12-21",
+   "source": "아주경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "檢미래위, '서해 공무원 피격사건' 인권 침해 확인…&quot;공소취소 검토했어야&quot;",
+   "summary": ""
+  },
+  "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/": {
+   "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
+   "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
+   "date": "2026-12-21",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "cves": [],
+   "ai": true,
+   "kind": "patch",
+   "ko_title": "Keycloak 인증 우회 취약점 악용 보고, 계정 탈취 우려",
+   "summary": "심각도 critical 등급 Keycloak 인증 우회 취약점\n비밀번호·MFA 없이 관리자 계정 포함 사용자 계정 탈취 가능\n외신 기준 악용 사례 보고되었으나 피해 규모는 확인되지 않음"
+  },
+  "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73340": {
+   "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73340",
+   "title": "F5 제품 보안 업데이트 권고",
+   "date": "2026-12-21",
+   "source": "보호나라",
+   "lang": "ko",
+   "cves": [
+    "CVE-2026-41225"
+   ]
+  },
+  "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73339": {
+   "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73339",
+   "title": "Ascensio System 제품 보안 업데이트 권고",
+   "date": "2026-12-21",
+   "source": "보호나라",
+   "lang": "ko",
+   "cves": [
+    "CVE-2026-142118",
+    "CVE-2026-142119",
+    "CVE-2026-142121"
+   ]
   }
  },
  "incidents": {
@@ -8862,8 +9455,8 @@
    "region": "kr",
    "type": "개인정보 유출",
    "org": "웅진씽크빅",
-   "title": "웅진씽크빅 개인정보 유출 확대…저자·교사·임직원 정보까지",
-   "summary": "지난 3일 외부 공격 확인 뒤 공지 정정 반복, 유출 시스템 16개로 확대\n암호화된 주민등록번호·계좌정보 및 아동 이름·생년월일·연락처 노출\n임직원·교사의 주소·사번 등 인사정보까지 추가 유출\n외부인 조회 사실 확인까지 9일, 공지까지 약 69시간 지연 지적",
+   "title": "웅진씽크빅 개인정보 유출 확대, 아동 신상 정보까지",
+   "summary": "보름간 정보 유출 관련 공지 6차례 이어짐\n아동 신상 정보까지 유출 범위 확대 보도",
    "scale": "개인정보 5,441건",
    "date": "2026-12-11",
    "urls": [
@@ -8871,7 +9464,8 @@
     "https://www.ajunews.com/view/20261211192706735",
     "https://www.dailysecu.com/news/articleView.html?idxno=210374",
     "https://www.boannews.com/news/articleView.html?idxno=148115",
-    "https://it.chosun.com/news/articleView.html?idxno=3000000003812"
+    "https://it.chosun.com/news/articleView.html?idxno=3000000003812",
+    "https://www.donga.com/news/Society/article/all/20261220/135232658/1"
    ],
    "title_ko": ""
   },
@@ -9550,8 +10144,7 @@
    "scale": "1만3000명",
    "date": "2026-12-14",
    "urls": [
-    "https://www.donga.com/news/Economy/article/all/20261214/135194445/1",
-    "https://www.donga.com/news/Economy/article/all/20261220/135232547/1"
+    "https://www.donga.com/news/Economy/article/all/20261214/135194445/1"
    ],
    "title_ko": ""
   },
@@ -10252,8 +10845,8 @@
    "region": "kr",
    "type": "개인정보 유출",
    "org": "우리은행",
-   "title": "우리은행 제휴서비스 시스템 해킹, 개인정보 1만4175건 유출",
-   "summary": "제휴서비스 신청 시스템 AI 활용 해킹, 개인정보 1만4175건 유출\n피해 정보 대부분 직원 정보\n2차 인증 우회 방식으로 파악, 사이트 폐쇄·긴급 점검 착수",
+   "title": "우리은행 제휴서비스 신청 시스템 해킹 사고",
+   "summary": "제휴서비스 신청 시스템 해킹 사고 발생, 정진완 행장 공식 사과\n원인 철저히 규명하고 고객 보호 최우선으로 필요한 조치 방침\n정보보호 투자 지속, 필요한 시스템·인력은 요청 시 지원",
    "scale": "1만4175건",
    "date": "2026-12-17",
    "urls": [
@@ -10274,7 +10867,8 @@
     "https://www.mk.co.kr/news/economy/12236870",
     "https://www.kmib.co.kr/article/20261217502149",
     "https://www.segye.com/newsView/20261217516119",
-    "https://www.donga.com/news/Economy/article/all/20261218/135222655/2"
+    "https://www.donga.com/news/Economy/article/all/20261218/135222655/2",
+    "https://it.chosun.com/news/articleView.html?idxno=3000000003854"
    ],
    "title_ko": ""
   },
@@ -10348,9 +10942,9 @@
    "region": "kr",
    "type": "개인정보 유출",
    "org": "티머니모빌리티",
-   "title": "티머니모빌리티 PG 시스템 해킹, 결제내역 유출",
-   "summary": "PG 결제서비스 해킹으로 결제내역 6만2659건·가맹점 정보 141건 유출\n유출 데이터는 암호화 또는 비식별화 상태이며 암호화 키는 유출되지 않음\n공격 IP 차단과 관계기관 신고 후 원인 규명·재발 방지 조치 착수",
-   "scale": "결제내역 6만2659건",
+   "title": "티머니모빌리티 해킹, 바로녹색결제 결제정보 유출",
+   "summary": "12월 14일 PG 관리자 시스템 외부 비인가 접근으로 결제정보 유출\n가운데 8자리 마스킹된 카드번호·결제금액·카드사·승인일자 등 7개 항목 유출\n서울시 자체 시스템 사고는 아니며 복호화 키는 유출되지 않음",
+   "scale": "바로녹색결제 252건",
    "date": "2026-12-17",
    "urls": [
     "https://zdnet.co.kr/view/?no=20261217155740",
@@ -10360,7 +10954,8 @@
     "https://www.dailysecu.com/news/articleView.html?idxno=210315",
     "https://www.hankyung.com/article/2026121771421",
     "https://www.fnnews.com/news/202612171827537825",
-    "https://www.boannews.com/news/articleView.html?idxno=148101"
+    "https://www.boannews.com/news/articleView.html?idxno=148101",
+    "https://www.dailysecu.com/news/articleView.html?idxno=210404"
    ],
    "title_ko": ""
   },
@@ -10878,12 +11473,13 @@
    "region": "global",
    "type": "해킹·침해",
    "org": "",
-   "title": "러시아인 레벤스키, 미국·우크라이나 에너지 제어망 공격 지원 혐의로 징역 100개월",
-   "summary": "해킹 조직 ‘섹터16’에 자금 제공 및 산업시설 접근권한 구매자 물색\n2025년 2~10월 산업제어시스템·SCADA 표적 공격 공모, 공범에 약 7,000~1만 달러 지급\n우크라이나 폴타바 천연가스 시설 제어망 무단 접근 정황 확인\n미국 연방법원 12월 17일 징역 100개월 선고",
+   "title": "러시아인 레벤스키, 석유·가스 시설 해킹 지원 징역 100개월",
+   "summary": "해킹 조직 섹터16과 공모해 2025년 미국·유럽 석유·가스 시설 SCADA 침투 지원\n미국 SCADA 시스템 최소 4~7곳 침투, 공격 자금 7000~1만 달러 제공\n우크라이나 천연가스 시설 SCADA 설정 변경으로 시스템 치명적 오류 발생\n통신사기·컴퓨터 무단 손상 공모 혐의 인정, 2025년 11월부터 구금",
    "scale": "",
    "date": "2026-12-19",
    "urls": [
-    "https://www.dailysecu.com/news/articleView.html?idxno=210372"
+    "https://www.dailysecu.com/news/articleView.html?idxno=210372",
+    "https://www.boannews.com/news/articleView.html?idxno=148119"
    ],
    "title_ko": ""
   },
@@ -11103,9 +11699,9 @@
    "region": "kr",
    "type": "개인정보 유출",
    "org": "한국수력원자력",
-   "title": "한수원 해킹…임직원 1만7000명 개인정보 유출, 원전 제어망 영향 없어",
-   "summary": "웹페이지 인증 절차 취약점 악용해 임직원 개인정보 조회\n임직원 1만7000여 명 개인정보 유출 피해\n원전 제어망·핵심 기술정보·협력업체 자료는 유출 대상 제외 확인\n공격 IP 차단 및 관련 서비스 운영 중단 조치",
-   "scale": "임직원 1만7000여 명",
+   "title": "한수원 임직원 1만7000명 개인정보 유출",
+   "summary": "외부 인터넷망 시스템의 인증 취약점 악용으로 전·현직 임직원 개인정보 유출\n12월 12일 외부 사이버 공격 발생 후 유출 사실 확인\n일부 임직원 7명은 개인 전화번호까지 노출, 원전 제어망은 영향 없음",
+   "scale": "전·현직 임직원 1만6,993명",
    "date": "2026-12-20",
    "urls": [
     "https://www.boannews.com/news/articleView.html?idxno=148117",
@@ -11117,22 +11713,83 @@
     "https://www.edaily.co.kr/News/Read?newsId=01886006645680488",
     "https://it.chosun.com/news/articleView.html?idxno=3000000003815",
     "https://www.donga.com/news/Economy/article/all/20261220/135233968/1",
-    "https://www.donga.com/news/Society/article/all/20261220/135235253/2"
+    "https://www.donga.com/news/Society/article/all/20261220/135235253/2",
+    "https://www.dailysecu.com/news/articleView.html?idxno=210385"
    ],
    "title_ko": ""
   },
-  "c48874fc44": {
-   "id": "c48874fc44",
+  "827dd14ed8": {
+   "id": "827dd14ed8",
    "region": "kr",
    "type": "개인정보 유출",
-   "org": "아이들",
-   "title": "아이들 신상 정보도…웅진씽크빅 보름간 ‘정보 유출’ 공지 6번",
+   "org": "현대차증권",
+   "title": "현대차증권 해킹, 고객 1만9225명 개인정보 유출",
+   "summary": "18일 오후 11시 모바일 홈페이지 일반고객 서비스 통해 외부 침입 발생\n비정상 접근 IP 차단 후 19일 오후 3시 30분 고객 정보 유출 확인\n계좌번호·성명·주소·실명확인번호 등 11개 항목 유출, 항목은 고객별로 상이\n긴급 차단 후 고객 개별 문자 안내 및 피해 보상 추진",
+   "scale": "고객 1만9225명",
+   "date": "2026-12-21",
+   "urls": [
+    "https://www.boannews.com/news/articleView.html?idxno=148140",
+    "https://it.chosun.com/news/articleView.html?idxno=3000000003877",
+    "https://www.chosun.com/economy/stock-finance/2026/12/21/ME2TSNRZMVRDMYLGHBSDAZDBGU/",
+    "https://www.mt.co.kr/stock/2026/12/21/2026122116191958748"
+   ],
+   "title_ko": ""
+  },
+  "b3603af66b": {
+   "id": "b3603af66b",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "투어비스(운영사 타이드스퀘어)",
+   "title": "투어비스 보안 취약점 공격으로 고객 개인정보 유출",
+   "summary": "17일 오후 11시~18일 오전 5시 30분 약 6시간 30분간 보안 취약점 공격\n로그인 확인 절차를 우회해 이름·아이디·휴대전화·이메일 등 6개 항목 무단 조회\n결제 정보·신용카드 정보는 유출되지 않았다고 회사 설명\n공격 IP 차단, 기간 중 발급 로그인 정보 무효화, 개인정보위·KISA 신고",
+   "scale": "",
+   "date": "2026-12-21",
+   "urls": [
+    "https://www.boannews.com/news/articleView.html?idxno=148132"
+   ],
+   "title_ko": ""
+  },
+  "20dd5cae39": {
+   "id": "20dd5cae39",
+   "region": "global",
+   "type": "개인정보 유출",
+   "org": "라인야후",
+   "title": "라인야후, 외부 솔루션 업체 해킹으로 이용자 정보 유출 우려",
+   "summary": "계약 종료한 외부 솔루션 업체 해킹, 만료 후 삭제되지 않은 데이터 연루\n단기 구인·구직 서비스 '라인스키마니' 관련 정보 유출 가능성 공지\n위탁업체 계약 종료 후 데이터 관리 허점 드러남",
+   "scale": "6만4191건(유출 가능성)",
+   "date": "2026-12-21",
+   "urls": [
+    "https://www.chosun.com/economy/tech_it/2026/12/21/MFSWGZJVMM2TQZLCGAYDGMBYGQ/"
+   ],
+   "title_ko": ""
+  },
+  "41432e08ef": {
+   "id": "41432e08ef",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "전북도 9개 산하기관",
+   "title": "전북도 9개 산하기관 공통 업무시스템 해킹",
+   "summary": "18일 오후 8시 53분 카카오클라우드 서버 20개·스토리지 4개 해킹 발견\n외부 공격자가 메신저 서버에 비인가 접근해 메모리·DB 정보 조회\n예산·인사·근태·이메일·아이디 등 직원 정보 유출 가능성 높음\n네트워크 분리·차단, 개인정보취급자 시스템 비밀번호 변경 등 긴급 조치",
+   "scale": "직원 500여명 정보 피해 대상",
+   "date": "2026-12-21",
+   "urls": [
+    "https://www.seoul.co.kr/news/newsView.php?id=20261221500192"
+   ],
+   "title_ko": ""
+  },
+  "3cd2a9322f": {
+   "id": "3cd2a9322f",
+   "region": "global",
+   "type": "해킹·침해",
+   "org": "호주 내무부",
+   "title": "호주 내무부 해킹, 일부 서비스 중단",
    "summary": "",
    "scale": "",
    "date": "2026-12-20",
    "urls": [
-    "https://www.donga.com/news/Society/article/all/20261220/135232658/1"
-   ]
+    "https://www.donga.com/news/Economy/article/all/20261220/135232547/1"
+   ],
+   "title_ko": ""
   }
  },
  "since": "2026-12-12",
@@ -12999,7 +13656,9 @@
   "CVE-2026-96951",
   "CVE-2026-97229"
  ],
- "collected_at": "2026-12-21 08:23",
- "summarized_at": "2026-12-21 07:48",
- "down": []
+ "collected_at": "2026-12-21 16:47",
+ "summarized_at": "2026-12-21 16:54",
+ "down": [
+  "rss.donga.com"
+ ]
 }
