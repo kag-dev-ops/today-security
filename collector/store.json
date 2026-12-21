@@ -9390,8 +9390,9 @@
    "source": "보안뉴스",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
-   "inc": "ede9fdf052"
+   "inc": "aee596df18"
   },
   "https://www.boannews.com/news/articleView.html?idxno=148145": {
    "url": "https://www.boannews.com/news/articleView.html?idxno=148145",
@@ -9402,7 +9403,10 @@
    "cves": [
     "CVE-2026-142748"
    ],
-   "kind": "patch"
+   "ai": true,
+   "kind": "patch",
+   "ko_title": "네메스IIS 취약점 패치 공개 몇 시간 만에 1000여 조직 자동 공격 탐지",
+   "summary": "대상은 마이크로소프트 ASP.NET 환경의 취약점 CVE-2026-142748\n보안 패치 공개 몇 시간 만에 전 세계 1000여 조직 대상 자동화 공격 탐지\n카스퍼스키 위협연구팀이 탐지 사실 발표"
   },
   "https://www.donga.com/news/Society/article/all/20261221/135239209/1": {
    "url": "https://www.donga.com/news/Society/article/all/20261221/135239209/1",
@@ -9411,8 +9415,10 @@
    "source": "동아일보",
    "lang": "ko",
    "cves": [],
-   "kind": "incident",
-   "inc": "b4737925f1"
+   "ai": true,
+   "kind": "other",
+   "ko_title": "사드 기밀 유출 정의용·정경두 1심 선고유예",
+   "summary": "직권남용권리행사방해 혐의 유죄 인정, 사전 통보 성격 참작해 선고유예\n정의용 전 실장 징역 4개월·정경두 전 장관 징역 3개월 선고유예\n서주석 전 1차장은 집행유예 2년 선고"
   },
   "https://www.donga.com/news/Society/article/all/20261221/135238537/1": {
    "url": "https://www.donga.com/news/Society/article/all/20261221/135238537/1",
@@ -9421,8 +9427,10 @@
    "source": "동아일보",
    "lang": "ko",
    "cves": [],
-   "kind": "incident",
-   "inc": "b4737925f1"
+   "ai": true,
+   "kind": "other",
+   "ko_title": "사드 기밀 유출 정의용·정경두 1심 선고유예",
+   "summary": "직권남용권리행사방해 혐의 유죄 인정, 사전 통보 성격 참작해 선고유예\n정의용 전 실장 징역 4개월·정경두 전 장관 징역 3개월 선고유예\n서주석 전 1차장은 집행유예 2년 선고"
   },
   "https://www.donga.com/news/Economy/article/all/20261221/135239086/1": {
    "url": "https://www.donga.com/news/Economy/article/all/20261221/135239086/1",
@@ -9431,6 +9439,7 @@
    "source": "동아일보",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
    "inc": "827dd14ed8"
   },
@@ -9441,8 +9450,10 @@
    "source": "동아일보",
    "lang": "ko",
    "cves": [],
-   "kind": "incident",
-   "inc": "39416987ec"
+   "ai": true,
+   "kind": "other",
+   "ko_title": "해킹 도구 직접 만드는 AI…공격 막히자 수법 변경",
+   "summary": ""
   },
   "https://www.khan.co.kr/article/202612211649001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news": {
    "url": "https://www.khan.co.kr/article/202612211649001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
@@ -9451,8 +9462,10 @@
    "source": "경향신문",
    "lang": "ko",
    "cves": [],
-   "kind": "incident",
-   "inc": "ae49998e22"
+   "ai": true,
+   "kind": "other",
+   "ko_title": "조희대 대법원장 탄핵소추에 대전고법 판사들 유감 표명",
+   "summary": "대전고법 판사들이 전체판사회의에서 대법원장 탄핵소추에 깊은 유감 의결\n재판 결과를 계기로 한 법관 탄핵은 재판 독립을 침해한다는 입장\n특허법원·대전가정법원·대전지법 판사들도 잇따라 의견 표명"
   },
   "https://www.hankyung.com/article/2026122120281": {
    "url": "https://www.hankyung.com/article/2026122120281",
@@ -9461,8 +9474,10 @@
    "source": "한국경제",
    "lang": "ko",
    "cves": [],
-   "kind": "incident",
-   "inc": "ea2f1dc006"
+   "ai": true,
+   "kind": "other",
+   "ko_title": "오픈AI, 방어 강조하며 국내 화이트해커 육성 나서",
+   "summary": ""
   },
   "https://www.sedaily.com/article/20129374": {
    "url": "https://www.sedaily.com/article/20129374",
@@ -9471,6 +9486,7 @@
    "source": "서울경제",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
    "inc": "827dd14ed8"
   },
@@ -9481,8 +9497,9 @@
    "source": "이데일리",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
-   "inc": "b37135c6cb"
+   "inc": "91754f3091"
   },
   "https://www.edaily.co.kr/News/Read?newsId=03312806645680816": {
    "url": "https://www.edaily.co.kr/News/Read?newsId=03312806645680816",
@@ -9491,8 +9508,231 @@
    "source": "이데일리",
    "lang": "ko",
    "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "레드햇, 양자 해킹 대비 암호체계 전환 강조",
+   "summary": ""
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210410": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210410",
+   "title": "커플 앱 ‘비트윈’ 해킹…이용자 개인정보 유출",
+   "date": "2026-12-21",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
    "kind": "incident",
-   "inc": "ebca1c396b"
+   "inc": "c6e862ef46"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210409": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210409",
+   "title": "여행 플랫폼 ‘노는법’ 해킹…주민등록번호·환불계좌 등 개인정보 유출",
+   "date": "2026-12-21",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "6532922808"
+  },
+  "https://zdnet.co.kr/view/?no=20261221204251": {
+   "url": "https://zdnet.co.kr/view/?no=20261221204251",
+   "title": "업스테이지도 해킹 피해…고객 결제 내역·카드번호 일부 유출",
+   "date": "2026-12-21",
+   "source": "ZDNet Korea",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "df7dd3243d"
+  },
+  "https://zdnet.co.kr/view/?no=20261221171443": {
+   "url": "https://zdnet.co.kr/view/?no=20261221171443",
+   "title": "AI 해킹 시대, 보안주 11곳 연초比 2배 이상 '껑충'",
+   "date": "2026-12-21",
+   "source": "ZDNet Korea",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "AI 해킹 시대, 정보보호 상장사 주가 급등",
+   "summary": "정보보호 상장사 38곳 중 27곳 연초 대비 주가 상승, 11곳은 2배 이상\n안랩 주가 연초 대비 446.4% 상승\nAI 해킹 도구 등장과 랜섬웨어·개인정보 유출 급증이 수요 배경으로 언급"
+  },
+  "https://www.chosun.com/national/court_law/2026/12/22/27FCLT6YD5CTHPK7WSHHZABF6E/": {
+   "url": "https://www.chosun.com/national/court_law/2026/12/22/27FCLT6YD5CTHPK7WSHHZABF6E/",
+   "title": "“사드 기밀 유출, 갈등 최소화 목적”… 정의용·정경두 선고유예",
+   "date": "2026-12-22",
+   "source": "조선일보",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "사드 기밀 유출 정의용·정경두 1심 선고유예",
+   "summary": "직권남용권리행사방해 혐의 유죄 인정, 사전 통보 성격 참작해 선고유예\n정의용 전 실장 징역 4개월·정경두 전 장관 징역 3개월 선고유예\n서주석 전 1차장은 집행유예 2년 선고"
+  },
+  "https://www.kmib.co.kr/article/20261221502090": {
+   "url": "https://www.kmib.co.kr/article/20261221502090",
+   "title": "사드 정보 반대단체에 유출 정의용·정경두 1심 선고유예",
+   "date": "2026-12-22",
+   "source": "국민일보",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "사드 기밀 유출 정의용·정경두 1심 선고유예",
+   "summary": "직권남용권리행사방해 혐의 유죄 인정, 사전 통보 성격 참작해 선고유예\n정의용 전 실장 징역 4개월·정경두 전 장관 징역 3개월 선고유예\n서주석 전 1차장은 집행유예 2년 선고"
+  },
+  "https://www.kmib.co.kr/article/20261221502490": {
+   "url": "https://www.kmib.co.kr/article/20261221502490",
+   "title": "방패로 만든 AI, 해킹 ‘창’ 됐다⋯ 넉달 새 90배 폭증",
+   "date": "2026-12-22",
+   "source": "국민일보",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "AI 해킹 도구 아르텍스 악용 급증…넉 달 새 90배",
+   "summary": "중국 보안업체 연구원이 깃허브에 공개한 AI 침투 테스트 도구 아르텍스 악용 확산\nAI 에이전트 팀이 정찰부터 침투까지 자동화해 초보자도 공격 가능\n공개 넉 달 만에 AI 기반 해킹 90배 이상 급증, 한국 금융권도 표적"
+  },
+  "https://www.seoul.co.kr/news/newsView.php?id=20261222029001": {
+   "url": "https://www.seoul.co.kr/news/newsView.php?id=20261222029001",
+   "title": "한은 이익금을 서민금융에 쓰겠다는 정부… 노조 “이전 논란 이어 독립성 침해”",
+   "date": "2026-12-21",
+   "source": "서울신문",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "정부, 한은 이익금 서민금융 출연 검토…독립성 논란",
+   "summary": "정부, 한은 법정적립률(현행 30%) 하향과 이익금 일부 서민금융 재원 활용 검토\n한은 노조, 중앙은행 재정적 독립성 훼손 우려 제기"
+  },
+  "https://www.segye.com/newsView/20261221515057": {
+   "url": "https://www.segye.com/newsView/20261221515057",
+   "title": "‘사드기밀 유출’ 정의용·정경두 1심 선고유예",
+   "date": "2026-12-21",
+   "source": "세계일보",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "사드 기밀 유출 정의용·정경두 1심 선고유예",
+   "summary": "직권남용권리행사방해 혐의 유죄 인정, 사전 통보 성격 참작해 선고유예\n정의용 전 실장 징역 4개월·정경두 전 장관 징역 3개월 선고유예\n서주석 전 1차장은 집행유예 2년 선고"
+  },
+  "https://www.segye.com/newsView/20261221515018": {
+   "url": "https://www.segye.com/newsView/20261221515018",
+   "title": "정부, 한은 이익금 떼 서민금융 출연 검토… 독립성 침해 논란 [뉴스 투데이]",
+   "date": "2026-12-21",
+   "source": "세계일보",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "정부, 한은 이익금 서민금융 출연 검토…독립성 논란",
+   "summary": "정부, 한은 법정적립률(현행 30%) 하향과 이익금 일부 서민금융 재원 활용 검토\n한은 노조, 중앙은행 재정적 독립성 훼손 우려 제기"
+  },
+  "https://www.hankyung.com/article/2026122136651": {
+   "url": "https://www.hankyung.com/article/2026122136651",
+   "title": "\"서해 공무원 수사과정 인권침해 확인\"",
+   "date": "2026-12-21",
+   "source": "한국경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "검찰미래위, 서해 공무원 피격 사건 수사·기소 인권침해 확인",
+   "summary": "서해 피격 공무원 사건 수사·공소 과정에서 인권침해와 권한남용 확인\n공소 유지 근거가 사라지면 공소취소 검토 필요, 재발방지 조치 심의"
+  },
+  "https://www.fnnews.com/news/202612211817384230": {
+   "url": "https://www.fnnews.com/news/202612211817384230",
+   "title": "檢미래위 \"서해 공무원 피격 사건, 인권침해 소지… 공소취소 검토했어야\"",
+   "date": "2026-12-21",
+   "source": "파이낸셜뉴스",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "검찰미래위, 서해 공무원 피격 사건 수사·기소 인권침해 확인",
+   "summary": "서해 피격 공무원 사건 수사·공소 과정에서 인권침해와 권한남용 확인\n공소 유지 근거가 사라지면 공소취소 검토 필요, 재발방지 조치 심의"
+  },
+  "https://biz.heraldcorp.com/article/10975863": {
+   "url": "https://biz.heraldcorp.com/article/10975863",
+   "title": "AI발 해킹 공포에 ‘화이트해커’ 쟁탈전",
+   "date": "2026-12-21",
+   "source": "헤럴드경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "AI발 해킹 공포에 화이트해커 확보 경쟁",
+   "summary": "AI 활용 사이버 공격 고도화로 기업들의 화이트해커 확보 경쟁 치열\n정부 국가 공인 자격제도 도입 예고, 국회에 화이트해커 활동 보장 법안 발의"
+  },
+  "https://biz.heraldcorp.com/article/10975570": {
+   "url": "https://biz.heraldcorp.com/article/10975570",
+   "title": "화이트해커 품는 기업들…AI발 해킹 공포에 보안인재 ‘쟁탈전’ [엣지 케이스]",
+   "date": "2026-12-21",
+   "source": "헤럴드경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "AI발 해킹 공포에 화이트해커 확보 경쟁",
+   "summary": "AI 활용 사이버 공격 고도화로 기업들의 화이트해커 확보 경쟁 치열\n정부 국가 공인 자격제도 도입 예고, 국회에 화이트해커 활동 보장 법안 발의"
+  },
+  "https://www.edaily.co.kr/News/Read?newsId=04493606645680816": {
+   "url": "https://www.edaily.co.kr/News/Read?newsId=04493606645680816",
+   "title": "금천서, 보이스피싱 막은 신한은행 직원 2명에 감사장",
+   "date": "2026-12-21",
+   "source": "이데일리",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "763df1383a"
+  },
+  "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/": {
+   "url": "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/",
+   "title": "Coinbase data breach exposes customer KYC verification information",
+   "date": "2026-12-22",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "cee293d629"
+  },
+  "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/": {
+   "url": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
+   "title": "Why Infostealer-Stolen Passwords Outlive the Infection",
+   "date": "2026-12-22",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "인포스틸러 탈취 비밀번호, 감염 제거 후에도 장기간 악용 가능",
+   "summary": "인포스틸러로 탈취된 비밀번호는 감염 치료 후에도 수개월에서 수년간 사용 가능\nSpecops Software 의 노출 비밀번호 탐지·차단 방안 소개"
+  },
+  "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/": {
+   "url": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
+   "title": "Nestlé data breach exposed information of 1 million accounts",
+   "date": "2026-12-21",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "d6b04f8b19"
+  },
+  "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/": {
+   "url": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
+   "title": "European railway operator Eurostar discloses data breach",
+   "date": "2026-12-21",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "3be4202b51"
   }
  },
  "incidents": {
@@ -9702,11 +9942,12 @@
    "type": "해킹·침해",
    "org": "네슬레",
    "title": "네슬레 해킹 공식 확인…한국 네스프레소 고객정보 안전 여부 관심",
-   "summary": "네슬레, 외부 해킹으로 임직원·일부 소비자·협력사 데이터 비인가 접근 공식 확인\n국내 네스프레소 처리방침상 한국 고객 정보는 스위스 법인으로 이전\n네슬레 본사 발표에 한국 고객 피해 여부 미명시, 국내 피해 확인 필요",
+   "summary": "네슬레 해킹으로 임직원·일부 소비자·협력사 데이터 비인가 접근 공식 확인\nHIBP, 이메일 등 개인정보 100만 개 이상 계정 탈취 확인\n국내 네스프레소 고객 정보는 스위스 법인으로 이전, 국내 피해 여부 확인 필요",
    "scale": "",
    "date": "2026-12-11",
    "urls": [
-    "https://www.dailysecu.com/news/articleView.html?idxno=210191"
+    "https://www.dailysecu.com/news/articleView.html?idxno=210191",
+    "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/"
    ],
    "title_ko": ""
   },
@@ -10255,8 +10496,7 @@
    "scale": "1만3000명",
    "date": "2026-12-14",
    "urls": [
-    "https://www.donga.com/news/Economy/article/all/20261214/135194445/1",
-    "https://www.edaily.co.kr/News/Read?newsId=03355446645680816"
+    "https://www.donga.com/news/Economy/article/all/20261214/135194445/1"
    ],
    "title_ko": ""
   },
@@ -11629,12 +11869,13 @@
    "type": "개인정보 유출",
    "org": "한국수자원공사",
    "title": "한국수자원공사 개인정보 1만5,602명 유출 확인, 다크웹 추가 자료 보유 주장",
-   "summary": "전자조달시스템 7,173명·인사시스템 8,429명 정보 유출, 주민번호 85명 포함\n지방상수도 요금 조회 시스템 고객 1,000명 정보 유출 정황\n다크웹 게시자 조달·설계 파일 20만여 개 보유 주장, 실제 확보·유출 여부 미확인",
+   "summary": "전자조달시스템 7,173명·인사시스템 8,429명 정보 유출, 주민번호 85명 포함\n지방상수도 요금 조회 고객 1,000명 정보 유출 정황\n한국전력 해킹 행위자, 설계도면·과업지시서 등 내부 자료 탈취 주장 (미확인)",
    "scale": "1만5,602명",
    "date": "2026-12-19",
    "urls": [
     "https://www.dailysecu.com/news/articleView.html?idxno=210365",
-    "https://www.dailysecu.com/news/articleView.html?idxno=210364"
+    "https://www.dailysecu.com/news/articleView.html?idxno=210364",
+    "https://www.boannews.com/news/articleView.html?idxno=148136"
    ],
    "title_ko": ""
   },
@@ -11836,7 +12077,7 @@
    "type": "개인정보 유출",
    "org": "현대차증권",
    "title": "현대차증권 해킹, 고객 1만9225명 개인정보 유출",
-   "summary": "18일 오후 11시 모바일 홈페이지 일반고객 서비스 통해 외부 침입 발생\n비정상 접근 IP 차단 후 19일 오후 3시 30분 고객 정보 유출 확인\n계좌번호·성명·주소·실명확인번호 등 11개 항목 유출, 항목은 고객별로 상이\n긴급 차단 후 고객 개별 문자 안내 및 피해 보상 추진",
+   "summary": "모바일 홈페이지 비로그인 조회 서비스에 비정상 접속 시도가 반복된 것으로 파악\n11개 항목 유출, 계좌번호와 암호화된 계좌 비밀번호 포함, 고객별로 상이\n암호화된 실명확인번호·계좌 비밀번호만으로는 금융거래 불가, 2차 피해는 미확인\n이상 징후 포착 후 IP 차단, 홈페이지 일시 중단, 금융감독원 신고",
    "scale": "고객 1만9225명",
    "date": "2026-12-21",
    "urls": [
@@ -11905,84 +12146,103 @@
    ],
    "title_ko": ""
   },
-  "ede9fdf052": {
-   "id": "ede9fdf052",
-   "region": "kr",
-   "type": "해킹·침해",
-   "org": "한전",
-   "title": "한전 해킹한 해커, 한수원 내부 데이터 탈취 주장",
-   "summary": "",
-   "scale": "",
-   "date": "2026-12-21",
-   "urls": [
-    "https://www.boannews.com/news/articleView.html?idxno=148136"
-   ]
-  },
-  "b4737925f1": {
-   "id": "b4737925f1",
-   "region": "kr",
+  "cee293d629": {
+   "id": "cee293d629",
+   "region": "global",
    "type": "개인정보 유출",
-   "org": "사드기밀",
-   "title": "‘사드기밀 유출’ 정의용-정경두 1심 선고유예…서주석 집행유예 2년",
-   "summary": "",
+   "org": "코인베이스(Coinbase)",
+   "title": "Coinbase data breach exposes customer KYC verification information",
+   "summary": "암호화폐 거래소 코인베이스 고객의 KYC 인증 정보 유출 확인\n공격 경로는 신원확인 업체 AU10TIX 해킹",
    "scale": "",
-   "date": "2026-12-21",
+   "date": "2026-12-22",
    "urls": [
-    "https://www.donga.com/news/Society/article/all/20261221/135239209/1",
-    "https://www.donga.com/news/Society/article/all/20261221/135238537/1"
-   ]
+    "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/"
+   ],
+   "title_ko": "코인베이스, 신원확인 업체 해킹으로 고객 KYC 정보 유출"
   },
-  "39416987ec": {
-   "id": "39416987ec",
-   "region": "kr",
+  "91754f3091": {
+   "id": "91754f3091",
+   "region": "global",
    "type": "해킹·침해",
    "org": "",
-   "title": "해킹 도구 직접 만드는 AI…공격 막히면 수법도 바꿨다",
+   "title": "홍콩 증권사 해킹, 무단 거래 발생 후 거래 전면 중단",
    "summary": "",
    "scale": "",
    "date": "2026-12-21",
    "urls": [
-    "https://www.donga.com/news/It/article/all/20261221/135237430/2"
-   ]
+    "https://www.edaily.co.kr/News/Read?newsId=03355446645680816"
+   ],
+   "title_ko": ""
   },
-  "ae49998e22": {
-   "id": "ae49998e22",
+  "c6e862ef46": {
+   "id": "c6e862ef46",
    "region": "kr",
-   "type": "해킹·침해",
-   "org": "재판",
-   "title": "“재판 독립 침해” 조희대 탄핵소추에 대전고법 판사들도 ‘깊은 유감’ 표명",
-   "summary": "",
+   "type": "개인정보 유출",
+   "org": "디엘티파트너스(비트윈)",
+   "title": "커플 앱 비트윈 해킹, 이용자 개인정보 유출",
+   "summary": "12월 15일 오후 1시~5시 외부 공격자가 데이터 저장소에 무단 접근\n유출 항목은 계정 상태와 서비스 이용·구매 관련 정보로 공개\n전체 피해 인원과 침입 경로는 미공개, 사진·채팅 유출 여부는 별도 명시 없음\n당일 공격자 IP와 데이터 저장소 접근 차단, KISA 신고와 개별 이메일 통지",
    "scale": "",
    "date": "2026-12-21",
    "urls": [
-    "https://www.khan.co.kr/article/202612211649001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news"
-   ]
+    "https://www.dailysecu.com/news/articleView.html?idxno=210410"
+   ],
+   "title_ko": ""
   },
-  "ea2f1dc006": {
-   "id": "ea2f1dc006",
+  "6532922808": {
+   "id": "6532922808",
    "region": "kr",
-   "type": "해킹·침해",
-   "org": "오픈AI",
-   "title": "오픈AI \"이젠 방패의 시간\"…해킹 막는 K화이트해커 키운다",
-   "summary": "",
+   "type": "개인정보 유출",
+   "org": "바바그라운드(노는법)",
+   "title": "여행 플랫폼 노는법 해킹, 주민등록번호·환불계좌 등 유출",
+   "summary": "16~17일 관리자 계정 탈취 후 운영 서버 침입, 고객 정보 무단 조회\n이메일·연락처·본인확인정보(CI·DI)·예약 결제 내역 등 유출, 2025년 4~9월 예약 건 주민번호 포함\n비밀번호와 신용카드 번호는 유출되지 않은 것으로 파악\n관리자 권한 회수·서버 보안 키 교체·전체 회원 로그아웃 등 긴급 조치",
    "scale": "",
    "date": "2026-12-21",
    "urls": [
-    "https://www.hankyung.com/article/2026122120281"
-   ]
+    "https://www.dailysecu.com/news/articleView.html?idxno=210409"
+   ],
+   "title_ko": ""
   },
-  "ebca1c396b": {
-   "id": "ebca1c396b",
+  "df7dd3243d": {
+   "id": "df7dd3243d",
    "region": "kr",
-   "type": "해킹·침해",
-   "org": "양자",
-   "title": "\"양자 해킹 대비 서둘러야\"…레드햇, 암호체계 전환 강조",
-   "summary": "",
+   "type": "개인정보 유출",
+   "org": "업스테이지",
+   "title": "업스테이지 해킹, 개발자 포털 고객 약 1% 개인정보 유출",
+   "summary": "해커가 11일 내부 시스템에 침입해 개발자 포털 콘솔 고객정보 무단 조회\n이메일·결제 내역·카드번호 끝 4자리·카드 유효기간 등 노출\n일부 고객은 소속·회원 ID 노출, 카드번호 전체와 CVC는 노출 없음\n침입 경로 차단 후 KISA·개인정보위 신고, 피해 고객 개별 통지",
+   "scale": "콘솔 이용자 약 1%",
+   "date": "2026-12-21",
+   "urls": [
+    "https://zdnet.co.kr/view/?no=20261221204251"
+   ],
+   "title_ko": ""
+  },
+  "763df1383a": {
+   "id": "763df1383a",
+   "region": "kr",
+   "type": "피싱·스미싱",
+   "org": "신한은행",
+   "title": "보이스피싱 막은 신한은행 직원 2명, 금천경찰서 감사장",
+   "summary": "11월 16일 고객 4100만 원 인출 시도, 검찰청 직원 사칭 사기범 지시로 확인\n신한은행 독산동지점 직원이 보이스피싱을 의심해 112에 신고, 인출 차단\n금천경찰서, 신고 직원 2명에 감사장 수여 (12월 15일)",
+   "scale": "4100만 원 인출 시도 차단",
+   "date": "2026-12-21",
+   "urls": [
+    "https://www.edaily.co.kr/News/Read?newsId=04493606645680816"
+   ],
+   "title_ko": ""
+  },
+  "3be4202b51": {
+   "id": "3be4202b51",
+   "region": "global",
+   "type": "개인정보 유출",
+   "org": "유로스타(Eurostar)",
+   "title": "European railway operator Eurostar discloses data breach",
+   "summary": "해커가 고객 개인정보를 탈취한 사실을 공식 공개\n피해 고객 수는 공개되지 않음",
    "scale": "",
    "date": "2026-12-21",
    "urls": [
-    "https://www.edaily.co.kr/News/Read?newsId=03312806645680816"
-   ]
+    "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/"
+   ],
+   "title_ko": "유로스타, 고객 정보 유출 사고 공개"
   }
  },
  "since": "2026-12-12",
@@ -13849,7 +14109,9 @@
   "CVE-2026-96951",
   "CVE-2026-97229"
  ],
- "collected_at": "2026-12-21 17:44",
- "summarized_at": "2026-12-21 16:54",
- "down": []
+ "collected_at": "2026-12-22 00:47",
+ "summarized_at": "2026-12-22 00:52",
+ "down": [
+  "rss.donga.com"
+ ]
 }
