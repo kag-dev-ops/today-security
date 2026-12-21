@@ -9382,6 +9382,117 @@
     "CVE-2026-142119",
     "CVE-2026-142121"
    ]
+  },
+  "https://www.boannews.com/news/articleView.html?idxno=148136": {
+   "url": "https://www.boannews.com/news/articleView.html?idxno=148136",
+   "title": "한전 해킹한 해커, 한수원 내부 데이터 탈취 주장",
+   "date": "2026-12-21",
+   "source": "보안뉴스",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "ede9fdf052"
+  },
+  "https://www.boannews.com/news/articleView.html?idxno=148145": {
+   "url": "https://www.boannews.com/news/articleView.html?idxno=148145",
+   "title": "카스퍼스키 “’네메스IIS‘ 취약점 공개 후 하루 만에 1000개 기업 공격 당했다”",
+   "date": "2026-12-21",
+   "source": "보안뉴스",
+   "lang": "ko",
+   "cves": [
+    "CVE-2026-142748"
+   ],
+   "kind": "patch"
+  },
+  "https://www.donga.com/news/Society/article/all/20261221/135239209/1": {
+   "url": "https://www.donga.com/news/Society/article/all/20261221/135239209/1",
+   "title": "‘사드기밀 유출’ 정의용-정경두 1심 선고유예…서주석 집행유예 2년",
+   "date": "2026-12-21",
+   "source": "동아일보",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "b4737925f1"
+  },
+  "https://www.donga.com/news/Society/article/all/20261221/135238537/1": {
+   "url": "https://www.donga.com/news/Society/article/all/20261221/135238537/1",
+   "title": "‘사드기밀 유출’ 정의용-정경두 1심 선고유예…서주석 집유",
+   "date": "2026-12-21",
+   "source": "동아일보",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "b4737925f1"
+  },
+  "https://www.donga.com/news/Economy/article/all/20261221/135239086/1": {
+   "url": "https://www.donga.com/news/Economy/article/all/20261221/135239086/1",
+   "title": "현대차증권도 뚫려…고객 1만9225명 계좌번호-주소 등 유출",
+   "date": "2026-12-21",
+   "source": "동아일보",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "827dd14ed8"
+  },
+  "https://www.donga.com/news/It/article/all/20261221/135237430/2": {
+   "url": "https://www.donga.com/news/It/article/all/20261221/135237430/2",
+   "title": "해킹 도구 직접 만드는 AI…공격 막히면 수법도 바꿨다",
+   "date": "2026-12-21",
+   "source": "동아일보",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "39416987ec"
+  },
+  "https://www.khan.co.kr/article/202612211649001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news": {
+   "url": "https://www.khan.co.kr/article/202612211649001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
+   "title": "“재판 독립 침해” 조희대 탄핵소추에 대전고법 판사들도 ‘깊은 유감’ 표명",
+   "date": "2026-12-21",
+   "source": "경향신문",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "ae49998e22"
+  },
+  "https://www.hankyung.com/article/2026122120281": {
+   "url": "https://www.hankyung.com/article/2026122120281",
+   "title": "오픈AI \"이젠 방패의 시간\"…해킹 막는 K화이트해커 키운다",
+   "date": "2026-12-21",
+   "source": "한국경제",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "ea2f1dc006"
+  },
+  "https://www.sedaily.com/article/20129374": {
+   "url": "https://www.sedaily.com/article/20129374",
+   "title": "현대차증권도 해킹 피해…고객 1만 9225명 개인정보 유출",
+   "date": "2026-12-21",
+   "source": "서울경제",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "827dd14ed8"
+  },
+  "https://www.edaily.co.kr/News/Read?newsId=03355446645680816": {
+   "url": "https://www.edaily.co.kr/News/Read?newsId=03355446645680816",
+   "title": "홍콩 증권사 해킹에 '무단 거래'…결국 거래 전면 중단",
+   "date": "2026-12-21",
+   "source": "이데일리",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "b37135c6cb"
+  },
+  "https://www.edaily.co.kr/News/Read?newsId=03312806645680816": {
+   "url": "https://www.edaily.co.kr/News/Read?newsId=03312806645680816",
+   "title": "\"양자 해킹 대비 서둘러야\"…레드햇, 암호체계 전환 강조",
+   "date": "2026-12-21",
+   "source": "이데일리",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "ebca1c396b"
   }
  },
  "incidents": {
@@ -10144,7 +10255,8 @@
    "scale": "1만3000명",
    "date": "2026-12-14",
    "urls": [
-    "https://www.donga.com/news/Economy/article/all/20261214/135194445/1"
+    "https://www.donga.com/news/Economy/article/all/20261214/135194445/1",
+    "https://www.edaily.co.kr/News/Read?newsId=03355446645680816"
    ],
    "title_ko": ""
   },
@@ -11731,7 +11843,9 @@
     "https://www.boannews.com/news/articleView.html?idxno=148140",
     "https://it.chosun.com/news/articleView.html?idxno=3000000003877",
     "https://www.chosun.com/economy/stock-finance/2026/12/21/ME2TSNRZMVRDMYLGHBSDAZDBGU/",
-    "https://www.mt.co.kr/stock/2026/12/21/2026122116191958748"
+    "https://www.mt.co.kr/stock/2026/12/21/2026122116191958748",
+    "https://www.donga.com/news/Economy/article/all/20261221/135239086/1",
+    "https://www.sedaily.com/article/20129374"
    ],
    "title_ko": ""
   },
@@ -11790,6 +11904,85 @@
     "https://www.donga.com/news/Economy/article/all/20261220/135232547/1"
    ],
    "title_ko": ""
+  },
+  "ede9fdf052": {
+   "id": "ede9fdf052",
+   "region": "kr",
+   "type": "해킹·침해",
+   "org": "한전",
+   "title": "한전 해킹한 해커, 한수원 내부 데이터 탈취 주장",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-21",
+   "urls": [
+    "https://www.boannews.com/news/articleView.html?idxno=148136"
+   ]
+  },
+  "b4737925f1": {
+   "id": "b4737925f1",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "사드기밀",
+   "title": "‘사드기밀 유출’ 정의용-정경두 1심 선고유예…서주석 집행유예 2년",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-21",
+   "urls": [
+    "https://www.donga.com/news/Society/article/all/20261221/135239209/1",
+    "https://www.donga.com/news/Society/article/all/20261221/135238537/1"
+   ]
+  },
+  "39416987ec": {
+   "id": "39416987ec",
+   "region": "kr",
+   "type": "해킹·침해",
+   "org": "",
+   "title": "해킹 도구 직접 만드는 AI…공격 막히면 수법도 바꿨다",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-21",
+   "urls": [
+    "https://www.donga.com/news/It/article/all/20261221/135237430/2"
+   ]
+  },
+  "ae49998e22": {
+   "id": "ae49998e22",
+   "region": "kr",
+   "type": "해킹·침해",
+   "org": "재판",
+   "title": "“재판 독립 침해” 조희대 탄핵소추에 대전고법 판사들도 ‘깊은 유감’ 표명",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-21",
+   "urls": [
+    "https://www.khan.co.kr/article/202612211649001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news"
+   ]
+  },
+  "ea2f1dc006": {
+   "id": "ea2f1dc006",
+   "region": "kr",
+   "type": "해킹·침해",
+   "org": "오픈AI",
+   "title": "오픈AI \"이젠 방패의 시간\"…해킹 막는 K화이트해커 키운다",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-21",
+   "urls": [
+    "https://www.hankyung.com/article/2026122120281"
+   ]
+  },
+  "ebca1c396b": {
+   "id": "ebca1c396b",
+   "region": "kr",
+   "type": "해킹·침해",
+   "org": "양자",
+   "title": "\"양자 해킹 대비 서둘러야\"…레드햇, 암호체계 전환 강조",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-21",
+   "urls": [
+    "https://www.edaily.co.kr/News/Read?newsId=03312806645680816"
+   ]
   }
  },
  "since": "2026-12-12",
@@ -13656,9 +13849,7 @@
   "CVE-2026-96951",
   "CVE-2026-97229"
  ],
- "collected_at": "2026-12-21 16:47",
+ "collected_at": "2026-12-21 17:44",
  "summarized_at": "2026-12-21 16:54",
- "down": [
-  "rss.donga.com"
- ]
+ "down": []
 }
