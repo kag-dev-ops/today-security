@@ -9868,6 +9868,35 @@
    "ai": true,
    "kind": "incident",
    "inc": "cee293d629"
+  },
+  "https://www.edaily.co.kr/News/Read?newsId=02617446645681144": {
+   "url": "https://www.edaily.co.kr/News/Read?newsId=02617446645681144",
+   "title": "S2W, MS와 AI 보안 협력…금융권 취약점 분석 지원",
+   "date": "2026-12-22",
+   "source": "이데일리",
+   "lang": "ko",
+   "cves": [],
+   "kind": "patch"
+  },
+  "https://www.edaily.co.kr/News/Read?newsId=02555126645681144": {
+   "url": "https://www.edaily.co.kr/News/Read?newsId=02555126645681144",
+   "title": "\"해킹 실패하자 다른 경로 탐색\"…공격 악용되는 'AI 에이전트'",
+   "date": "2026-12-22",
+   "source": "이데일리",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "4feb6faee1"
+  },
+  "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/": {
+   "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
+   "title": "Yazio data breach exposes personal data of 26.5 million users",
+   "date": "2026-12-22",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "cves": [],
+   "kind": "incident",
+   "inc": "3b27e6fce4"
   }
  },
  "incidents": {
@@ -12478,6 +12507,32 @@
     "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html"
    ],
    "title_ko": "실버 폭스, 텔레그램 피싱으로 벨라루스 대상 ValleyRAT 배포 확인"
+  },
+  "4feb6faee1": {
+   "id": "4feb6faee1",
+   "region": "kr",
+   "type": "해킹·침해",
+   "org": "",
+   "title": "\"해킹 실패하자 다른 경로 탐색\"…공격 악용되는 'AI 에이전트'",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-22",
+   "urls": [
+    "https://www.edaily.co.kr/News/Read?newsId=02555126645681144"
+   ]
+  },
+  "3b27e6fce4": {
+   "id": "3b27e6fce4",
+   "region": "global",
+   "type": "개인정보 유출",
+   "org": "",
+   "title": "Yazio data breach exposes personal data of 26.5 million users",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-22",
+   "urls": [
+    "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/"
+   ]
   }
  },
  "since": "2026-12-12",
@@ -14344,9 +14399,10 @@
   "CVE-2026-96951",
   "CVE-2026-97229"
  ],
- "collected_at": "2026-12-22 07:47",
+ "collected_at": "2026-12-22 08:22",
  "summarized_at": "2026-12-22 07:49",
  "down": [
-  "rss.donga.com"
+  "rss.donga.com",
+  "rss.etnews.com"
  ]
 }
