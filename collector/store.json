@@ -10500,6 +10500,7 @@
    "source": "전자신문",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
    "inc": "7989d6cf3c"
   },
@@ -10510,8 +10511,10 @@
    "source": "ZDNet Korea",
    "lang": "ko",
    "cves": [],
-   "kind": "incident",
-   "inc": "72d0f059b9"
+   "ai": true,
+   "kind": "other",
+   "ko_title": "최형두 의원, AI 보안 투자 확대 필요성 주장",
+   "summary": "내년도 AI 사이버 보안 신규 예산 1,750억 원에 대해 '굉장히 미약하다' 평가\n제조 AI 연구개발 사업 예산 1조 원에서 6,763억 원으로 축소 확정\nAI를 악용한 공격에 맞서 AI 기반 방어체계 투자 필요 강조"
   },
   "https://zdnet.co.kr/view/?no=20261222153226": {
    "url": "https://zdnet.co.kr/view/?no=20261222153226",
@@ -10520,8 +10523,10 @@
    "source": "ZDNet Korea",
    "lang": "ko",
    "cves": [],
-   "kind": "incident",
-   "inc": "d3258e983e"
+   "ai": true,
+   "kind": "other",
+   "ko_title": "개인정보위, 기업·공공기관 CPO 간담회…유출 신고 급증 대응",
+   "summary": "2026년 1~11월 개인정보 유출 신고 1,508건으로 작년 447건보다 크게 증가\n유출 긴급 대응·점검지원 체계 가동, 인터넷 노출 시스템·계정 권한 등 20개 우선조치 요청\nCPO·CISO·CIO 협력 아래 CEO 책임의 전사적 위험관리 체계 구축 요청"
   },
   "https://www.donga.com/news/Society/article/all/20261222/135245662/1": {
    "url": "https://www.donga.com/news/Society/article/all/20261222/135245662/1",
@@ -10530,8 +10535,10 @@
    "source": "동아일보",
    "lang": "ko",
    "cves": [],
-   "kind": "incident",
-   "inc": "5fd042c73c"
+   "ai": true,
+   "kind": "other",
+   "ko_title": "디지털성범죄 피해정보 유출 시 4시간 내 위기단계 발령",
+   "summary": ""
   },
   "https://www.donga.com/news/Inter/article/all/20261222/135246724/1": {
    "url": "https://www.donga.com/news/Inter/article/all/20261222/135246724/1",
@@ -10540,8 +10547,356 @@
    "source": "동아일보",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
    "inc": "40e69f03eb"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210444": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210444",
+   "title": "SPC 계열 섹타나인, 개인정보 추가 유출 확인…주민등록번호·계좌번호·카드정보까지",
+   "date": "2026-12-22",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "291d214e5a"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210443": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210443",
+   "title": "AI 기업 업스테이지, 개발자 콘솔 이용자 개인정보·결제정보 유출",
+   "date": "2026-12-22",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "df7dd3243d"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210442": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210442",
+   "title": "글로벌 사모펀드 운용사 아디안 해킹…한국 고객 개인정보 유출 가능성",
+   "date": "2026-12-22",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "57d9687042"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210441": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210441",
+   "title": "스위스 롤렉스 본사 해킹…한국 고객도 개인정보 유출 피해",
+   "date": "2026-12-22",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "05aec5e85e"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210440": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210440",
+   "title": "국립국제교육원 해킹…한국유학종합시스템 회원 개인정보 유출",
+   "date": "2026-12-22",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "c493e19c6c"
+  },
+  "https://www.boannews.com/news/articleView.html?idxno=148181": {
+   "url": "https://www.boannews.com/news/articleView.html?idxno=148181",
+   "title": "명품 시계 롤렉스, 국내 고객 개인정보 유출... 본사 시스템 무단 접근",
+   "date": "2026-12-22",
+   "source": "보안뉴스",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "05aec5e85e"
+  },
+  "https://zdnet.co.kr/view/?no=20261222204652": {
+   "url": "https://zdnet.co.kr/view/?no=20261222204652",
+   "title": "LG이노텍, 美특허침해 피소...\"애플 공급 LED, 특허침해\"",
+   "date": "2026-12-22",
+   "source": "ZDNet Korea",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "LG이노텍, 애플 공급 LED 플래시 모듈 특허침해 소송 피소",
+   "summary": "캐나다 모건일루미놉틱스, 12월 21일(현지시간) 미국 텍사스동부연방법원에 특허침해 소송 제기\n대상은 아이폰16 프로맥스 등 애플 공급 LED 플래시 모듈, 특허 5건 주장\n고의 침해를 주장하며 손해배상액 증액 요청"
+  },
+  "https://zdnet.co.kr/view/?no=20261222174356": {
+   "url": "https://zdnet.co.kr/view/?no=20261222174356",
+   "title": "한화오션, '바다 위 LNG 공장' 재도전 길목서 압수수색…삼성重 도면 유출 의혹",
+   "date": "2026-12-22",
+   "source": "ZDNet Korea",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "34720ed661"
+  },
+  "https://www.segye.com/newsView/20261222519624": {
+   "url": "https://www.segye.com/newsView/20261222519624",
+   "title": "수자원공사, 고객 이어 직원 정보도 유출… 1만6000명가량 피해",
+   "date": "2026-12-22",
+   "source": "세계일보",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "aee596df18"
+  },
+  "https://www.segye.com/newsView/20261222518623": {
+   "url": "https://www.segye.com/newsView/20261222518623",
+   "title": "섹타나인, 개인정보 유출 확인…주민번호·카드번호 등 포함",
+   "date": "2026-12-22",
+   "source": "세계일보",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "291d214e5a"
+  },
+  "https://www.segye.com/newsView/20261222516262": {
+   "url": "https://www.segye.com/newsView/20261222516262",
+   "title": "중수청, ‘기술유출 의혹’ 한화오션 압색",
+   "date": "2026-12-22",
+   "source": "세계일보",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "34720ed661"
+  },
+  "https://www.segye.com/newsView/20261222518284": {
+   "url": "https://www.segye.com/newsView/20261222518284",
+   "title": "정태영, 현대카드 ‘해킹 사태’ 사과…“저희가 부족했다”",
+   "date": "2026-12-22",
+   "source": "세계일보",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "f18e4fe49a"
+  },
+  "https://www.mk.co.kr/news/society/12240738": {
+   "url": "https://www.mk.co.kr/news/society/12240738",
+   "title": "‘명품 시계’ 롤렉스도 뚫렸다…이름·생년월일·주소까지 유출 가능성",
+   "date": "2026-12-23",
+   "source": "매일경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "05aec5e85e"
+  },
+  "https://www.mk.co.kr/news/politics/12240711": {
+   "url": "https://www.mk.co.kr/news/politics/12240711",
+   "title": "尹 탄핵 결정문 꺼내든 조희대 측…“법관 신분 위협만으로도 사법독립 침해”",
+   "date": "2026-12-23",
+   "source": "매일경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "조희대 대법원장 탄핵심판, 답변서·증인 채택 공방",
+   "summary": "조희대 측 답변서에서 탄핵소추가 사법권 독립을 침해한다는 주장\n윤석열 파면 결정문과 사마천 사기·자치통감 일화 인용\n대법관·재판연구관 증인 채택 반대, 대통령실·법원행정처 문서송부촉탁 신청\n헌재 12월 29일 첫 변론준비기일 예정"
+  },
+  "https://www.mk.co.kr/news/society/12240569": {
+   "url": "https://www.mk.co.kr/news/society/12240569",
+   "title": "중수청, 한화오션 압수수색 … 삼성重 출신 직원이 기술유출",
+   "date": "2026-12-23",
+   "source": "매일경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "34720ed661"
+  },
+  "https://www.hankyung.com/article/2026122262101": {
+   "url": "https://www.hankyung.com/article/2026122262101",
+   "title": "\"녹음 7864개 듣고 또 들었죠\"…1200억 피싱 사기 잡은 경찰",
+   "date": "2026-12-22",
+   "source": "한국경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "1200억 원대 피싱 사기 사건, 경찰 녹음 7,864개 분석 수사",
+   "summary": ""
+  },
+  "https://www.hankyung.com/article/2026122262301": {
+   "url": "https://www.hankyung.com/article/2026122262301",
+   "title": "중수청 기술유출 1호 사건, 한화오션 본사 압수수색",
+   "date": "2026-12-22",
+   "source": "한국경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "34720ed661"
+  },
+  "https://www.sedaily.com/article/20129893": {
+   "url": "https://www.sedaily.com/article/20129893",
+   "title": "삼성重 FLNG 기술유출 의혹…한화오션 “자료 받은 적 없다”",
+   "date": "2026-12-22",
+   "source": "서울경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "34720ed661"
+  },
+  "https://www.mt.co.kr/living/2026/12/22/2026122219213671758": {
+   "url": "https://www.mt.co.kr/living/2026/12/22/2026122219213671758",
+   "title": "명품 시계 '롤렉스' 한국법인, 개인정보 유출…이름·생일 털렸다",
+   "date": "2026-12-22",
+   "source": "머니투데이",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "05aec5e85e"
+  },
+  "https://www.fnnews.com/news/202612221821292851": {
+   "url": "https://www.fnnews.com/news/202612221821292851",
+   "title": "국회 측 \"대법관 증인신문\"… 曺 대리인단 \"재판 독립 침해\"",
+   "date": "2026-12-22",
+   "source": "파이낸셜뉴스",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "조희대 대법원장 탄핵심판, 답변서·증인 채택 공방",
+   "summary": "조희대 측 답변서에서 탄핵소추가 사법권 독립을 침해한다는 주장\n윤석열 파면 결정문과 사마천 사기·자치통감 일화 인용\n대법관·재판연구관 증인 채택 반대, 대통령실·법원행정처 문서송부촉탁 신청\n헌재 12월 29일 첫 변론준비기일 예정"
+  },
+  "https://www.fnnews.com/news/202612221821429216": {
+   "url": "https://www.fnnews.com/news/202612221821429216",
+   "title": "중수청 '기술유출 인지수사 1호' 한화오션 압수수색",
+   "date": "2026-12-22",
+   "source": "파이낸셜뉴스",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "34720ed661"
+  },
+  "https://view.asiae.co.kr/article/2026122218431237893": {
+   "url": "https://view.asiae.co.kr/article/2026122218431237893",
+   "title": "한국로렉스 고객 개인정보 유출…성명·생년월일·연락처 등 피해 가능성",
+   "date": "2026-12-22",
+   "source": "아시아경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "05aec5e85e"
+  },
+  "https://www.edaily.co.kr/News/Read?newsId=01082406645681472": {
+   "url": "https://www.edaily.co.kr/News/Read?newsId=01082406645681472",
+   "title": "5만원→34만원대…AI 해킹 공포에 몸값 '껑충'[종목e슈]",
+   "date": "2026-12-23",
+   "source": "이데일리",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "안랩 주가 급등, AI 확산에 따른 사이버보안 수요 기대",
+   "summary": "안랩 주가 전일 대비 3.79% 상승, 34만2,500원 마감\nAI 확산에 따른 사이버보안 수요 증가와 실적 개선 기대\n올해 초 5만원대에서 34만원대로 급등"
+  },
+  "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html": {
+   "url": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
+   "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
+   "date": "2026-12-22",
+   "source": "The Hacker News",
+   "lang": "en",
+   "cves": [],
+   "ai": true,
+   "kind": "patch",
+   "ko_title": "OpenWrt uhttpd 인증 없는 root 명령 실행 취약점, 25.12.7 패치",
+   "summary": "대상 OpenWrt 웹서버 uhttpd(LuCI 기본 포함), 2013년 이후 관련 릴리스 전반 영향\n로그인 없이 root 명령 실행 가능, CVSS 9.8, 단일 빌드에서 시연 확인\n공개된 공격 사례는 확인되지 않았고 CISA KEV에도 미등재\n25.12.7 이상 또는 11월 6일 이후 스냅샷, uhttpd 2026.11.05~93b05e0b 이상으로 업데이트"
+  },
+  "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/": {
+   "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
+   "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
+   "date": "2026-12-23",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "cd20216b17"
+  },
+  "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/": {
+   "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
+   "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
+   "date": "2026-12-22",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "dfc95b7439"
+  },
+  "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/": {
+   "url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
+   "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
+   "date": "2026-12-22",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "cves": [],
+   "ai": true,
+   "kind": "patch",
+   "ko_title": "애플, 표적 공격에 악용된 MobileBackup 제로데이 취약점 패치",
+   "summary": "MobileBackup 프레임워크의 SQL 인젝션 취약점, iOS·iPadOS 27.3 이전 기기 영향\n악성 SQLite 데이터베이스 처리 시 임의 코드 실행 가능\n극도로 정교한 특정 개인 대상 표적 공격에 악용된 정황\niOS 27.3.1·iPadOS 27.3.1 업데이트 설치 권고"
+  },
+  "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/": {
+   "url": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
+   "title": "US charges ShinyHunters members with operating BreachForums hacker forum",
+   "date": "2026-12-22",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "미 법무부, ShinyHunters·BreachForums 운영 프랑스 국적자 2명 기소",
+   "summary": "프랑스 국적 2명 기소, ShinyHunters 공동 활동 및 BreachForums v2 운영 혐의\n2020~2021년 피싱으로 확보한 자격증명으로 60여 개 기업 침해 및 금품 요구\n2025년 프랑스에서 체포되었으며 현지 기소 진행 중"
+  },
+  "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73343": {
+   "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73343",
+   "title": "VMware 제품 보안 업데이트 권고",
+   "date": "2026-12-22",
+   "source": "보호나라",
+   "lang": "ko",
+   "cves": [
+    "CVE-2026-149556",
+    "CVE-2026-149557",
+    "CVE-2026-149558",
+    "CVE-2026-149559",
+    "CVE-2026-149560",
+    "CVE-2026-149561",
+    "CVE-2026-149562",
+    "CVE-2026-149565",
+    "CVE-2026-149566",
+    "CVE-2026-149567",
+    "CVE-2026-149568"
+   ]
+  },
+  "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73342": {
+   "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73342",
+   "title": "Keycloak 제품 보안 업데이트 권고",
+   "date": "2026-12-22",
+   "source": "보호나라",
+   "lang": "ko",
+   "cves": [
+    "CVE-2026-114461",
+    "CVE-2026-127227"
+   ]
   }
  },
  "incidents": {
@@ -11561,14 +11916,15 @@
    "type": "개인정보 유출",
    "org": "현대카드",
    "title": "현대카드 해킹, 가맹점주 약 80만 명 개인정보 유출",
-   "summary": "12월 6일 비로그인 가맹점 적립률 조회 페이지서 대량 조회 확인\n가맹점주 이름·연락처·주소·이메일·암호화 계좌번호 유출\n주민등록번호와 카드 결제정보는 유출되지 않았다고 설명\n접속 경로 전면 재정비, 금전 피해 가맹점주 보상 예정",
+   "summary": "12월 6일 가맹점별 적립률 조회 페이지를 통한 해킹 공격으로 정보 유출\n유출 항목은 가맹점명·주소 등, 주민번호·카드 결제정보 유출은 없는 것으로 파악\n정태영 부회장 공개 사과, 위험 파이프라인 정지 및 재점검 진행 중",
    "scale": "가맹점주 약 80만 명",
    "date": "2026-12-15",
    "urls": [
     "https://www.chosun.com/economy/realty/realestate_finance/2026/12/15/GUZDMYJXMZTDCNTBGYYGMZDBGU/",
     "https://it.chosun.com/news/articleView.html?idxno=3000000003953",
     "https://www.chosun.com/economy/stock-finance/2026/12/22/HBQTIMRUMRSDCODEGMYDEZBYME/",
-    "https://www.sedaily.com/article/20129774"
+    "https://www.sedaily.com/article/20129774",
+    "https://www.segye.com/newsView/20261222518284"
    ],
    "title_ko": ""
   },
@@ -12682,14 +13038,15 @@
    "region": "kr",
    "type": "개인정보 유출",
    "org": "한국수자원공사",
-   "title": "한국수자원공사 개인정보 1만5,602명 유출 확인, 다크웹 추가 자료 보유 주장",
-   "summary": "전자조달시스템 7,173명·인사시스템 8,429명 정보 유출, 주민번호 85명 포함\n지방상수도 요금 조회 고객 1,000명 정보 유출 정황\n한국전력 해킹 행위자, 설계도면·과업지시서 등 내부 자료 탈취 주장 (미확인)",
-   "scale": "1만5,602명",
+   "title": "한국수자원공사 고객·직원 개인정보 유출",
+   "summary": "12월 14일 휴직·파견자용 인터넷 서비스에 외부 불법 접속 확인\n전자조달시스템 기업 고객 7,173명, 지방상수도 고객 1,000명 정보 유출 (85명은 주민등록번호 포함)\n12월 17일 인사시스템 직원 8,429명의 이름·사번·소속·사내 이메일 유출 확인\n외부 IP 접속 차단, 긴급대응반 구성해 피해 규모와 원인 조사 중",
+   "scale": "약 1만6천 명 (고객·직원)",
    "date": "2026-12-19",
    "urls": [
     "https://www.dailysecu.com/news/articleView.html?idxno=210365",
     "https://www.dailysecu.com/news/articleView.html?idxno=210364",
-    "https://www.boannews.com/news/articleView.html?idxno=148136"
+    "https://www.boannews.com/news/articleView.html?idxno=148136",
+    "https://www.segye.com/newsView/20261222519624"
    ],
    "title_ko": ""
   },
@@ -13024,15 +13381,16 @@
    "region": "kr",
    "type": "개인정보 유출",
    "org": "업스테이지",
-   "title": "업스테이지 해킹, API 플랫폼 고객 이메일·결제 기록 유출",
-   "summary": "12월 15일경 신원 미상 해커가 API 플랫폼 콘솔 고객 정보 무단 조회\n이메일·결제 기록·신용카드 끝 네 자리 노출, 콘솔 이용자 약 1%\n주민등록번호·비밀번호·카드 전체번호·CVC는 유출되지 않았다고 설명\n접근 차단 후 개별 통보, KISA·개인정보위 신고",
-   "scale": "콘솔 이용자 약 1%",
+   "title": "업스테이지 개발자 콘솔 해킹, 이용자 개인정보·결제정보 유출",
+   "summary": "12월 11일 내부 운영 사이트를 통한 침입, 12월 15일 발견 후 접근 차단\n유출 항목 이메일·결제 내역·카드번호 끝 4자리·카드 유효기간·소속·회원 ID\n주민번호·비밀번호·카드 전체 번호·CVC는 유출되지 않았다고 회사 설명\n개인정보위·KISA 신고 및 피해 고객 개별 통지 진행",
+   "scale": "콘솔 이용자의 약 1%",
    "date": "2026-12-21",
    "urls": [
     "https://zdnet.co.kr/view/?no=20261221204251",
     "https://www.chosun.com/economy/tech_it/2026/12/22/GMZTQZTEGM3TSNBRGAZGEZDEMU/",
     "https://www.fnnews.com/news/202612220921015010",
-    "https://view.asiae.co.kr/article/2026122210371622580"
+    "https://view.asiae.co.kr/article/2026122210371622580",
+    "https://www.dailysecu.com/news/articleView.html?idxno=210443"
    ],
    "title_ko": ""
   },
@@ -13141,13 +13499,14 @@
    "type": "해킹·침해",
    "org": "아이반티(Ivanti)",
    "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
-   "summary": "고객이 연동용으로 맡긴 자격증명 데이터베이스가 공격자에게 접근됨\n탈취된 자격증명이 일부 고객 환경에서 Microsoft 365 로그인에 악용된 것으로 확인\n클라우드 ITSM 서비스 일시 중단, 복구 시점은 미정\n전 세계 환경 잠금과 VPN 등 일부 서비스 중단으로 피해 확산 차단",
-   "scale": "일부 고객 환경",
+   "summary": "AI 도구 ARTEX 등을 이용해 ITSM 정상 기능을 악용한 공격 정황\n12월 20일 다른 리전으로 확산 확인, 21일 ITSM 클라우드 전체 서비스 중단\n일부 고객 데이터 영향 가능성, 복구 일정은 미정\n익명 사용자(Anonymous User) 기능 중지 등 고객 권고 사항 배포",
+   "scale": "소수 고객 데이터 영향 가능 (규모 미공개)",
    "date": "2026-12-22",
    "urls": [
-    "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html"
+    "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
+    "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/"
    ],
-   "title_ko": "아이반티 클라우드 ITSM 침해, 고객 연동 자격증명 악용해 Microsoft 365 로그인 시도"
+   "title_ko": "Ivanti ITSM 클라우드 공격으로 서비스 전면 중단"
   },
   "31472bf1e9": {
    "id": "31472bf1e9",
@@ -13247,70 +13606,127 @@
    ],
    "title_ko": ""
   },
+  "05aec5e85e": {
+   "id": "05aec5e85e",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "한국로렉스(롤렉스)",
+   "title": "한국로렉스 고객 개인정보 유출",
+   "summary": "12월 초 스위스 롤렉스 본사 운영 IT 시스템에 제3자 무단 접근 및 데이터 반출 확인\n유출 가능 항목 성명·생년월일·전화번호·주소·이메일, 비밀번호·결제 정보 접근은 없었다고 회사 설명\n시스템 격리·인증 정보 변경, 감독기관 신고, 외부 보안업체와 대응\n롤렉스 사칭 피싱·신원 도용 등 2차 피해 가능성 경고",
+   "scale": "",
+   "date": "2026-12-22",
+   "urls": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210441",
+    "https://www.boannews.com/news/articleView.html?idxno=148181",
+    "https://www.mt.co.kr/living/2026/12/22/2026122219213671758",
+    "https://view.asiae.co.kr/article/2026122218431237893",
+    "https://www.mk.co.kr/news/society/12240738"
+   ],
+   "title_ko": ""
+  },
+  "34720ed661": {
+   "id": "34720ed661",
+   "region": "kr",
+   "type": "해킹·침해",
+   "org": "삼성중공업",
+   "title": "삼성중공업 FLNG 설계도면 유출 의혹, 한화오션 압수수색",
+   "summary": "서울중수청, 한화오션 거제 본사·서울 사무실 압수수색 (부정경쟁방지법·산업기술보호법 위반 혐의)\n삼성중공업 퇴직 직원 3명이 국가핵심기술인 FLNG 설계도면을 유출한 의혹 조사\n한화오션은 기술자료 수령 사실을 부인하고 법인은 피의자에서 제외됨",
+   "scale": "",
+   "date": "2026-12-22",
+   "urls": [
+    "https://zdnet.co.kr/view/?no=20261222174356",
+    "https://www.segye.com/newsView/20261222516262",
+    "https://www.hankyung.com/article/2026122262301",
+    "https://www.sedaily.com/article/20129893",
+    "https://www.fnnews.com/news/202612221821429216",
+    "https://www.mk.co.kr/news/society/12240569"
+   ],
+   "title_ko": ""
+  },
+  "291d214e5a": {
+   "id": "291d214e5a",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "섹타나인(SPC그룹 계열)",
+   "title": "섹타나인 가맹점 계정 침해 사고, 개인정보 추가 유출",
+   "summary": "11월 6일 가맹점 관리자 계정 침해 사고 조사 중 12월 20일 추가 유출 확인\n추가 유출 항목 주민등록번호·계좌번호·마스킹 카드번호·카드 유효기간·가맹점 계정 비밀번호 등 14개\n카드 비밀번호·CVC 유출은 확인되지 않음, 피해 고객 수는 미공개\n정산금·환불 사칭 등 2차 피해 주의 당부",
+   "scale": "",
+   "date": "2026-12-22",
+   "urls": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210444",
+    "https://www.segye.com/newsView/20261222518623"
+   ],
+   "title_ko": ""
+  },
+  "57d9687042": {
+   "id": "57d9687042",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "아디안(Ardian)",
+   "title": "아디안 CRM 해킹, 국내 정보주체 개인정보 유출 가능성",
+   "summary": "12월 17일 권한 없는 제3자의 CRM 무단 접근 인지, 외부 전문가 조사 중\n유출 가능 항목 성명·직급·업무 연락처·이메일 서신, 실제 유출 여부는 미확인\n이메일 사칭을 통한 송금 요구·계좌 변경 등 표적형 피싱 우려",
+   "scale": "",
+   "date": "2026-12-22",
+   "urls": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210442"
+   ],
+   "title_ko": ""
+  },
+  "c493e19c6c": {
+   "id": "c493e19c6c",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "국립국제교육원(한국유학종합시스템)",
+   "title": "한국유학종합시스템 해킹, 회원 개인정보 유출",
+   "summary": "12월 18일 외부 비정상 공격으로 회원 개인정보 유출 확인\n22일 오후 1시부터 이메일 인증 기반 개인별 유출 항목 조회 서비스 운영\n공격 경로 차단·취약점 보완, 회원 비밀번호 초기화 예정",
+   "scale": "",
+   "date": "2026-12-22",
+   "urls": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210440"
+   ],
+   "title_ko": ""
+  },
   "7989d6cf3c": {
    "id": "7989d6cf3c",
    "region": "kr",
    "type": "개인정보 유출",
-   "org": "캐치테이블도",
-   "title": "캐치테이블도 당했다…'고객 개인정보' 유출",
-   "summary": "",
+   "org": "캐치테이블",
+   "title": "캐치테이블 매장 관리자 계정 무단 접속, 고객 개인정보 유출",
+   "summary": "12월 19일 밤 매장 관리자 계정에 비밀번호 무작위 대입으로 무단 로그인\n마케팅 메시지 서비스 고객 명단 다운로드, 이름·전화번호·방문 횟수·고객 등급 유출\n비밀번호·결제 정보 유출은 확인되지 않음, 계정 비밀번호 변경과 로그인 제한 조치",
    "scale": "",
    "date": "2026-12-22",
    "urls": [
     "https://www.etnews.com/20261222000434"
-   ]
+   ],
+   "title_ko": ""
   },
-  "72d0f059b9": {
-   "id": "72d0f059b9",
-   "region": "kr",
+  "cd20216b17": {
+   "id": "cd20216b17",
+   "region": "global",
    "type": "해킹·침해",
-   "org": "최형두",
-   "title": "최형두 의원 \"보안 투자 확대해 AI 산업 뒷받침해야\"",
-   "summary": "",
-   "scale": "",
-   "date": "2026-12-22",
+   "org": "미국 우체국(USPS)",
+   "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
+   "summary": "USPS, 사이버 사고 발생을 확인하고 봉쇄·복구 완료, 전사 공격 징후는 없다고 설명\nThe Cabal은 고객·직원·금융 데이터 탈취를 주장하며 금전 요구 (사실 여부 미확인)\n배송 시스템은 명절 성수기에도 정상 운영 중",
+   "scale": "해커 주장 자격증명 약 5,700건 (미확인)",
+   "date": "2026-12-23",
    "urls": [
-    "https://zdnet.co.kr/view/?no=20261222164204"
-   ]
-  },
-  "d3258e983e": {
-   "id": "d3258e983e",
-   "region": "kr",
-   "type": "개인정보 유출",
-   "org": "",
-   "title": "\"올 개인정보 유출 신고 1508건\"...개보위, 기업·공공기관 CPO 40명과 간담회",
-   "summary": "",
-   "scale": "1508건",
-   "date": "2026-12-22",
-   "urls": [
-    "https://zdnet.co.kr/view/?no=20261222153226"
-   ]
-  },
-  "5fd042c73c": {
-   "id": "5fd042c73c",
-   "region": "kr",
-   "type": "개인정보 유출",
-   "org": "디지털성범죄",
-   "title": "디지털성범죄 피해정보 유출 땐 4시간 내 위기단계 발령",
-   "summary": "",
-   "scale": "",
-   "date": "2026-12-22",
-   "urls": [
-    "https://www.donga.com/news/Society/article/all/20261222/135245662/1"
-   ]
+    "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/"
+   ],
+   "title_ko": "미국 우체국(USPS) 사이버 공격, 'The Cabal' 데이터 탈취 주장"
   },
   "40e69f03eb": {
    "id": "40e69f03eb",
-   "region": "kr",
+   "region": "global",
    "type": "해킹·침해",
-   "org": "통장에",
-   "title": "통장에 돈 있어도 못 쓴다?…美 신협 한 곳에 하루 160만건 사이버 공격",
+   "org": "",
+   "title": "미국 신협 1곳 하루 160만 건 사이버 공격",
    "summary": "",
-   "scale": "160만건",
+   "scale": "하루 160만 건",
    "date": "2026-12-22",
    "urls": [
     "https://www.donga.com/news/Inter/article/all/20261222/135246724/1"
-   ]
+   ],
+   "title_ko": ""
   }
  },
  "since": "2026-12-12",
@@ -15177,7 +15593,9 @@
   "CVE-2026-96951",
   "CVE-2026-97229"
  ],
- "collected_at": "2026-12-22 17:39",
- "summarized_at": "2026-12-22 16:56",
- "down": []
+ "collected_at": "2026-12-23 00:47",
+ "summarized_at": "2026-12-23 00:52",
+ "down": [
+  "rss.donga.com"
+ ]
 }
