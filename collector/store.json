@@ -9876,7 +9876,10 @@
    "source": "이데일리",
    "lang": "ko",
    "cves": [],
-   "kind": "patch"
+   "ai": true,
+   "kind": "other",
+   "ko_title": "S2W, MS와 금융권 AI 보안 협력 본격화",
+   "summary": "MS 멀티 에이전트 보안 시스템 퍼셉션 도입 금융사 대상 보안 서비스 지원\n레드·블루·그린 에이전트가 찾은 취약점의 실질 위험도 평가와 조치 우선순위 도출"
   },
   "https://www.edaily.co.kr/News/Read?newsId=02555126645681144": {
    "url": "https://www.edaily.co.kr/News/Read?newsId=02555126645681144",
@@ -9885,8 +9888,10 @@
    "source": "이데일리",
    "lang": "ko",
    "cves": [],
-   "kind": "incident",
-   "inc": "4feb6faee1"
+   "ai": true,
+   "kind": "other",
+   "ko_title": "해킹 실패 시 다른 경로 탐색, 공격에 악용되는 AI 에이전트",
+   "summary": ""
   },
   "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/": {
    "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
@@ -9895,8 +9900,598 @@
    "source": "BleepingComputer",
    "lang": "en",
    "cves": [],
+   "ai": true,
    "kind": "incident",
    "inc": "3b27e6fce4"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210439": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210439",
+   "title": "현대차증권 해킹…고객 1만9225명 개인정보 유출, 계좌번호·암호화된 계좌 비밀번호 포함",
+   "date": "2026-12-22",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "827dd14ed8"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210435": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210435",
+   "title": "애플, 아이폰 제로데이 긴급 패치…특정 개인 겨냥한 정교한 해킹에 악용 의심",
+   "date": "2026-12-22",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "patch",
+   "ko_title": "아이폰·아이패드 제로데이 패치, iOS 27.3.1 배포",
+   "summary": "모바일백업 임의 코드 실행 취약점 CVE-2026-145459(CVSS 7.0) 수정\n특정 개인을 겨냥한 정교한 공격에 악용 가능성, 시티즌랩 등 제보\n웹킷 IP 노출 취약점(CVE-2026-145443)과 보링SSL 결함도 함께 수정\niOS 27.3 이전 버전 사용자는 27.3.1 업데이트 필요"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210432": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210432",
+   "title": "아파치 트래픽 서버, 취약점 39건 수정…접근 통제 우회 등 2건은 CVSS 10점",
+   "date": "2026-12-22",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "patch",
+   "ko_title": "아파치 트래픽 서버 취약점 39건 수정, CVSS 10점 2건 포함",
+   "summary": "접근 통제 우회 CVE-2026-150543 등 CVSS 10점 결함 2건 수정(10.2.2)\n요청 스머글링 CVE-2026-150577 영향 범위는 9.2.15~10.2.1 버전\n수정판 9.2.17 및 10.2.2로 업데이트 권고\n원본 서버 아파치 업데이트만으로는 앞단 ATS 패치 미적용"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210430": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210430",
+   "title": "소노스테이션 해킹 피해 확대…협력사 임직원 이어 일반 회원 개인정보도 유출",
+   "date": "2026-12-22",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "213c9eb589"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210428": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210428",
+   "title": "준오헤어 홈페이지 해킹…고객 개인정보·상품 주문내역·배송정보 유출",
+   "date": "2026-12-22",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "3a17a0065f"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210427": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210427",
+   "title": "네슬레코리아, 사이버 공격으로 개인정보 유출…입사지원 정보도 포함",
+   "date": "2026-12-22",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "cd657a63cc"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210418": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210418",
+   "title": "이민정책연구원, 더존비즈온 그룹웨어 해킹 여파…개인정보 11개 항목 유출 가능성",
+   "date": "2026-12-22",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "42b246e357"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210417": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210417",
+   "title": "영국 국세청, 데이터센터 이전 앞두고 패치 미뤘다가 850만 명 개인정보 유출",
+   "date": "2026-12-22",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [
+    "CVE-2017-10271"
+   ],
+   "ai": true,
+   "kind": "incident",
+   "inc": "6a31311439"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210416": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210416",
+   "title": "영어교육 플랫폼 리드앤톡 해킹 사고…회원 개인정보 노출 우려",
+   "date": "2026-12-22",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "dadea75021"
+  },
+  "https://www.boannews.com/news/articleView.html?idxno=148173": {
+   "url": "https://www.boannews.com/news/articleView.html?idxno=148173",
+   "title": "“모두의 해킹 시대, 보안 실패 아닌 재난”... 이상근 교수, 고대票 취약점 탐지 툴 소개",
+   "date": "2026-12-22",
+   "source": "보안뉴스",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "\"모두의 해킹 시대\", 보안 실패 아닌 국가 재난으로 인식 필요",
+   "summary": "AI 기반 해킹 도구로 누구나 해킹이 가능해진 현실 진단\n고려대 연구진의 AI 기반 취약점 자동 탐지 도구 소개"
+  },
+  "https://www.boannews.com/news/articleView.html?idxno=148153": {
+   "url": "https://www.boannews.com/news/articleView.html?idxno=148153",
+   "title": "S2W-한국MS, 금융권 AI 취약점 대응 사업 협력 본격화",
+   "date": "2026-12-22",
+   "source": "보안뉴스",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "S2W, MS와 금융권 AI 보안 협력 본격화",
+   "summary": "MS 멀티 에이전트 보안 시스템 퍼셉션 도입 금융사 대상 보안 서비스 지원\n레드·블루·그린 에이전트가 찾은 취약점의 실질 위험도 평가와 조치 우선순위 도출"
+  },
+  "https://www.boannews.com/news/articleView.html?idxno=148151": {
+   "url": "https://www.boannews.com/news/articleView.html?idxno=148151",
+   "title": "‘네메스IIS’ 취약점 공격 국내 확산... 한미약품 등 20여 기업·기관·언론사까지",
+   "date": "2026-12-22",
+   "source": "보안뉴스",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "8eab858f0e"
+  },
+  "https://it.chosun.com/news/articleView.html?idxno=3000000003953": {
+   "url": "https://it.chosun.com/news/articleView.html?idxno=3000000003953",
+   "title": "정태영 현대카드 부회장, 해킹 2주 만에 사과",
+   "date": "2026-12-22",
+   "source": "IT조선",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "f18e4fe49a"
+  },
+  "https://it.chosun.com/news/articleView.html?idxno=3000000003936": {
+   "url": "https://it.chosun.com/news/articleView.html?idxno=3000000003936",
+   "title": "중수청, 한화오션 압수수색… 삼성重 출신 직원 국가핵심기술 유출 혐의",
+   "date": "2026-12-22",
+   "source": "IT조선",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "한화오션 기술유출 의혹, 중수청 압수수색",
+   "summary": "서울중수청 첨단수사국, 한화오션 거제 본사·서울 사무실 압수수색\n삼성중공업 출신 직원 3명의 FLNG 설계 기술 유출 의혹, 부정경쟁방지법·산업기술보호법 위반 혐의\n한화오션 법인은 피의자에서 제외, 법인 연관성은 부인"
+  },
+  "https://it.chosun.com/news/articleView.html?idxno=3000000003930": {
+   "url": "https://it.chosun.com/news/articleView.html?idxno=3000000003930",
+   "title": "[단독] 금융보안원, 금융권 해킹 감시에 AI 에이전트 투입",
+   "date": "2026-12-22",
+   "source": "IT조선",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "금융보안원, 통합보안관제에 AI 에이전트 도입 추진",
+   "summary": "내년 통합보안관제용 AI 에이전트 자체 개발, 은행·증권·보험 등 회원사 적용\n금융회사 취약점 점검 방식 개편과 자체 점검용 AI 도구 개발"
+  },
+  "https://www.chosun.com/national/court_law/2026/12/22/5ZSI626EUZF4RDJIQ2IEMYA4IY/": {
+   "url": "https://www.chosun.com/national/court_law/2026/12/22/5ZSI626EUZF4RDJIQ2IEMYA4IY/",
+   "title": "중수청, 한화오션 압수수색…기술 유출 의혹",
+   "date": "2026-12-22",
+   "source": "조선일보",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "한화오션 기술유출 의혹, 중수청 압수수색",
+   "summary": "서울중수청 첨단수사국, 한화오션 거제 본사·서울 사무실 압수수색\n삼성중공업 출신 직원 3명의 FLNG 설계 기술 유출 의혹, 부정경쟁방지법·산업기술보호법 위반 혐의\n한화오션 법인은 피의자에서 제외, 법인 연관성은 부인"
+  },
+  "https://www.chosun.com/economy/stock-finance/2026/12/22/HBQTIMRUMRSDCODEGMYDEZBYME/": {
+   "url": "https://www.chosun.com/economy/stock-finance/2026/12/22/HBQTIMRUMRSDCODEGMYDEZBYME/",
+   "title": "정태영 현대카드 부회장, 현대카드 해킹 사고 공개 사과",
+   "date": "2026-12-22",
+   "source": "조선일보",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "f18e4fe49a"
+  },
+  "https://www.chosun.com/economy/tech_it/2026/12/22/GMZTQZTEGM3TSNBRGAZGEZDEMU/": {
+   "url": "https://www.chosun.com/economy/tech_it/2026/12/22/GMZTQZTEGM3TSNBRGAZGEZDEMU/",
+   "title": "‘독파모’ 참여사 업스테이지, 해킹으로 고객 이메일·결제 기록 유출",
+   "date": "2026-12-22",
+   "source": "조선일보",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "df7dd3243d"
+  },
+  "https://www.khan.co.kr/article/202612221311001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news": {
+   "url": "https://www.khan.co.kr/article/202612221311001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
+   "title": "서울중수청, ‘조선 기술 유출’ 한화오션 압수수색···피해자는 삼성중공업",
+   "date": "2026-12-22",
+   "source": "경향신문",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "한화오션 기술유출 의혹, 중수청 압수수색",
+   "summary": "서울중수청 첨단수사국, 한화오션 거제 본사·서울 사무실 압수수색\n삼성중공업 출신 직원 3명의 FLNG 설계 기술 유출 의혹, 부정경쟁방지법·산업기술보호법 위반 혐의\n한화오션 법인은 피의자에서 제외, 법인 연관성은 부인"
+  },
+  "https://www.kmib.co.kr/article/20261222500369": {
+   "url": "https://www.kmib.co.kr/article/20261222500369",
+   "title": "경기남부경찰, 신종피싱 1357명 검거⋯범죄수익 258억 보전",
+   "date": "2026-12-22",
+   "source": "국민일보",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "경기남부 신종피싱 1357명 검거, 범죄수익 258억원 보전",
+   "summary": "올해 1~10월 신종피싱 1059건 적발, 1357명 검거(전년 대비 254% 증가)\n투자리딩방·노쇼 사기 중심으로 범죄 건수는 감소했으나 건당 피해액은 15% 증가\n범죄수익 258억원 기소 전 몰수·추징보전"
+  },
+  "https://www.seoul.co.kr/news/newsView.php?id=20261222500171": {
+   "url": "https://www.seoul.co.kr/news/newsView.php?id=20261222500171",
+   "title": "서울중수청, 기술유출 의혹 한화오션 압수수색",
+   "date": "2026-12-22",
+   "source": "서울신문",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "한화오션 기술유출 의혹, 중수청 압수수색",
+   "summary": "서울중수청 첨단수사국, 한화오션 거제 본사·서울 사무실 압수수색\n삼성중공업 출신 직원 3명의 FLNG 설계 기술 유출 의혹, 부정경쟁방지법·산업기술보호법 위반 혐의\n한화오션 법인은 피의자에서 제외, 법인 연관성은 부인"
+  },
+  "https://www.seoul.co.kr/news/newsView.php?id=20261222500146": {
+   "url": "https://www.seoul.co.kr/news/newsView.php?id=20261222500146",
+   "title": "중수청, 해양플랜트 기술 유출 의혹 강제수사…한화오션 연관성 부인",
+   "date": "2026-12-22",
+   "source": "서울신문",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "한화오션 기술유출 의혹, 중수청 압수수색",
+   "summary": "서울중수청 첨단수사국, 한화오션 거제 본사·서울 사무실 압수수색\n삼성중공업 출신 직원 3명의 FLNG 설계 기술 유출 의혹, 부정경쟁방지법·산업기술보호법 위반 혐의\n한화오션 법인은 피의자에서 제외, 법인 연관성은 부인"
+  },
+  "https://www.segye.com/newsView/20261222503199": {
+   "url": "https://www.segye.com/newsView/20261222503199",
+   "title": "“ESS 보안, 전력망 안전과 직결”…AI 사이버공격 대응 점검",
+   "date": "2026-12-22",
+   "source": "세계일보",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "ESS 원격 제어 보안 기준 마련 점검회의 개최",
+   "summary": "23일 기후에너지환경부 주관 ESS 보안 체계 점검회의 개최\n원격 접속·제어·통신 과정에 추가할 보안 기준 발굴 예정"
+  },
+  "https://www.mk.co.kr/news/society/12240208": {
+   "url": "https://www.mk.co.kr/news/society/12240208",
+   "title": "경기남부 지역 피싱범죄 피해액 건당 5369만원…발생건수는 감소",
+   "date": "2026-12-22",
+   "source": "매일경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "경기남부 신종피싱 1357명 검거, 범죄수익 258억원 보전",
+   "summary": "올해 1~10월 신종피싱 1059건 적발, 1357명 검거(전년 대비 254% 증가)\n투자리딩방·노쇼 사기 중심으로 범죄 건수는 감소했으나 건당 피해액은 15% 증가\n범죄수익 258억원 기소 전 몰수·추징보전"
+  },
+  "https://www.mk.co.kr/news/society/12240170": {
+   "url": "https://www.mk.co.kr/news/society/12240170",
+   "title": "[속보] 중수청, 한화오션 거제 본사 압수수색…직원 기술유출 혐의",
+   "date": "2026-12-22",
+   "source": "매일경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "한화오션 기술유출 의혹, 중수청 압수수색",
+   "summary": "서울중수청 첨단수사국, 한화오션 거제 본사·서울 사무실 압수수색\n삼성중공업 출신 직원 3명의 FLNG 설계 기술 유출 의혹, 부정경쟁방지법·산업기술보호법 위반 혐의\n한화오션 법인은 피의자에서 제외, 법인 연관성은 부인"
+  },
+  "https://www.mk.co.kr/news/economy/12240379": {
+   "url": "https://www.mk.co.kr/news/economy/12240379",
+   "title": "‘AI해킹은 AI로 대응’…오픈AI와 손잡고 보안 강화 나선 KB금융",
+   "date": "2026-12-23",
+   "source": "매일경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "KB금융, 오픈AI와 AI 보안 체계 강화 협력",
+   "summary": "전 금융업무 AI 전환과 AI 기반 보안 강화 협력 추진\nKB AI Dev센터 운영과 데이브레이크 블루·레드 도입으로 보안 점검\n계열사별 협력 과제는 실무 협의 후 확정 예정"
+  },
+  "https://www.hankyung.com/article/2026122250947": {
+   "url": "https://www.hankyung.com/article/2026122250947",
+   "title": "[속보] 중수청, 한화오션 거제 본사 압수수색…직원 기술유출 혐의",
+   "date": "2026-12-22",
+   "source": "한국경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "한화오션 기술유출 의혹, 중수청 압수수색",
+   "summary": "서울중수청 첨단수사국, 한화오션 거제 본사·서울 사무실 압수수색\n삼성중공업 출신 직원 3명의 FLNG 설계 기술 유출 의혹, 부정경쟁방지법·산업기술보호법 위반 혐의\n한화오션 법인은 피의자에서 제외, 법인 연관성은 부인"
+  },
+  "https://www.sedaily.com/article/20129667": {
+   "url": "https://www.sedaily.com/article/20129667",
+   "title": "중수청, 한화오션 거제 본사 압수수색…직원 기술유출 혐의",
+   "date": "2026-12-22",
+   "source": "서울경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "한화오션 기술유출 의혹, 중수청 압수수색",
+   "summary": "서울중수청 첨단수사국, 한화오션 거제 본사·서울 사무실 압수수색\n삼성중공업 출신 직원 3명의 FLNG 설계 기술 유출 의혹, 부정경쟁방지법·산업기술보호법 위반 혐의\n한화오션 법인은 피의자에서 제외, 법인 연관성은 부인"
+  },
+  "https://www.sedaily.com/article/20129656": {
+   "url": "https://www.sedaily.com/article/20129656",
+   "title": "중수청, 한화오션 거제 본사 압수수색…직원 기술유출 혐의",
+   "date": "2026-12-22",
+   "source": "서울경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "한화오션 기술유출 의혹, 중수청 압수수색",
+   "summary": "서울중수청 첨단수사국, 한화오션 거제 본사·서울 사무실 압수수색\n삼성중공업 출신 직원 3명의 FLNG 설계 기술 유출 의혹, 부정경쟁방지법·산업기술보호법 위반 혐의\n한화오션 법인은 피의자에서 제외, 법인 연관성은 부인"
+  },
+  "https://www.sedaily.com/article/20129784": {
+   "url": "https://www.sedaily.com/article/20129784",
+   "title": "기은, 해킹보험 한도 두배로 확대",
+   "date": "2026-12-22",
+   "source": "서울경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "기업은행, 개인정보 유출 배상책임보험 한도 2배 확대 추진",
+   "summary": "내년 사고 건별·연간 보상 한도를 100억원에서 200억원으로 확대 추진\n위기관리 컨설팅과 실행 비용도 보장 항목에 포함"
+  },
+  "https://www.sedaily.com/article/20129774": {
+   "url": "https://www.sedaily.com/article/20129774",
+   "title": "정태영 정보유출 사과...“여전히 부족했다”",
+   "date": "2026-12-22",
+   "source": "서울경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "f18e4fe49a"
+  },
+  "https://www.sedaily.com/article/20129808": {
+   "url": "https://www.sedaily.com/article/20129808",
+   "title": "메쥬, 스마트 패치로 혈압까지…5가지 생체신호 측정 허가",
+   "date": "2026-12-22",
+   "source": "서울경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "메쥬, 스마트 패치 혈압 측정 식약처 허가 확보",
+   "summary": "웨어러블 패치 하이카디 M350 혈압 측정 기능 변경허가 취득\n코스닥 상장 때 제시한 5가지 생체신호 국내 허가 모두 확보"
+  },
+  "https://www.sedaily.com/article/20129785": {
+   "url": "https://www.sedaily.com/article/20129785",
+   "title": "“오사카 IR 개장하면 연 44만명·1조원 이상 유출”",
+   "date": "2026-12-22",
+   "source": "서울경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "오사카 IR 개장 시 강원랜드 고객 이탈·자금 해외 유출 우려",
+   "summary": "2030년 개장 시 연 44만 5000명 이탈 가능성 분석\n최대 1조 2700억원 자금 해외 유출 우려 제기"
+  },
+  "https://www.mt.co.kr/tech/2026/12/22/2026122212362393849": {
+   "url": "https://www.mt.co.kr/tech/2026/12/22/2026122212362393849",
+   "title": "올해 개인정보 유출 신고 11개월간 1508건…지난해 연간의 3.4배",
+   "date": "2026-12-22",
+   "source": "머니투데이",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "올해 개인정보 유출 신고 1508건, 지난해 연간의 3.4배",
+   "summary": "1~11월 유출 신고 1508건(민간 1153건·공공 355건)\n개인정보위 5개 분야 20개 우선조치 사항 마련과 긴급 점검 요청"
+  },
+  "https://www.mt.co.kr/world/2026/12/22/2026122213513121556": {
+   "url": "https://www.mt.co.kr/world/2026/12/22/2026122213513121556",
+   "title": "AI 해킹에 흔들리는 금융망…캐나다 이어 유럽도 \"현금 챙겨라\"",
+   "date": "2026-12-22",
+   "source": "머니투데이",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "AI 해킹 위협에 유럽 금융망 흔들, ECB \"비상용 현금\" 권고",
+   "summary": "유로존 은행 대상 해킹 급증, 결제·이체 지연 가능성 경고\nECB 감독위원, 비상용 현금 보관 권고와 은행 보안 취약점 신속 수정 주문"
+  },
+  "https://www.fnnews.com/news/202612220921015010": {
+   "url": "https://www.fnnews.com/news/202612220921015010",
+   "title": "업스테이지 해킹으로 이메일 등 고객정보 유출…\"민감정보 없어\"",
+   "date": "2026-12-22",
+   "source": "파이낸셜뉴스",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "df7dd3243d"
+  },
+  "https://www.fnnews.com/news/202612221032592697": {
+   "url": "https://www.fnnews.com/news/202612221032592697",
+   "title": "AI가 찾은 취약점 중 진짜 위협 가려낸다…S2W·MS, 금융시장 공략",
+   "date": "2026-12-22",
+   "source": "파이낸셜뉴스",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "S2W, MS와 금융권 AI 보안 협력 본격화",
+   "summary": "MS 멀티 에이전트 보안 시스템 퍼셉션 도입 금융사 대상 보안 서비스 지원\n레드·블루·그린 에이전트가 찾은 취약점의 실질 위험도 평가와 조치 우선순위 도출"
+  },
+  "https://www.fnnews.com/news/202612221146032333": {
+   "url": "https://www.fnnews.com/news/202612221146032333",
+   "title": "[속보]서울중수청, '前직장 기술유출' 한화오션 거제본사 압수수색",
+   "date": "2026-12-22",
+   "source": "파이낸셜뉴스",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "한화오션 기술유출 의혹, 중수청 압수수색",
+   "summary": "서울중수청 첨단수사국, 한화오션 거제 본사·서울 사무실 압수수색\n삼성중공업 출신 직원 3명의 FLNG 설계 기술 유출 의혹, 부정경쟁방지법·산업기술보호법 위반 혐의\n한화오션 법인은 피의자에서 제외, 법인 연관성은 부인"
+  },
+  "https://www.fnnews.com/news/202612221159504818": {
+   "url": "https://www.fnnews.com/news/202612221159504818",
+   "title": "'前 직장 기술유출' 한화오션 본사 압수수색...'중수청 자체 인지'",
+   "date": "2026-12-22",
+   "source": "파이낸셜뉴스",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "한화오션 기술유출 의혹, 중수청 압수수색",
+   "summary": "서울중수청 첨단수사국, 한화오션 거제 본사·서울 사무실 압수수색\n삼성중공업 출신 직원 3명의 FLNG 설계 기술 유출 의혹, 부정경쟁방지법·산업기술보호법 위반 혐의\n한화오션 법인은 피의자에서 제외, 법인 연관성은 부인"
+  },
+  "https://www.fnnews.com/news/202612221334343873": {
+   "url": "https://www.fnnews.com/news/202612221334343873",
+   "title": "'경쟁사 기술유출 의혹' 한화오션 서울·거제 사무실 압수수색...전·현직 직원 3명 입건",
+   "date": "2026-12-22",
+   "source": "파이낸셜뉴스",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "한화오션 기술유출 의혹, 중수청 압수수색",
+   "summary": "서울중수청 첨단수사국, 한화오션 거제 본사·서울 사무실 압수수색\n삼성중공업 출신 직원 3명의 FLNG 설계 기술 유출 의혹, 부정경쟁방지법·산업기술보호법 위반 혐의\n한화오션 법인은 피의자에서 제외, 법인 연관성은 부인"
+  },
+  "https://view.asiae.co.kr/article/2026122210371622580": {
+   "url": "https://view.asiae.co.kr/article/2026122210371622580",
+   "title": "업스테이지, 개발자 포털 해킹으로 일부 고객정보 유출",
+   "date": "2026-12-22",
+   "source": "아시아경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "df7dd3243d"
+  },
+  "https://view.asiae.co.kr/article/2026122215072953628": {
+   "url": "https://view.asiae.co.kr/article/2026122215072953628",
+   "title": "정부, 구글 디지털성범죄 정보 유출 대응 매뉴얼 마련 논의",
+   "date": "2026-12-22",
+   "source": "아시아경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "e94e035f5c"
+  },
+  "https://view.asiae.co.kr/article/2026122211562770661": {
+   "url": "https://view.asiae.co.kr/article/2026122211562770661",
+   "title": "중수청, ‘기술유출 의혹’ 한화오션 거제사업장 압수수색",
+   "date": "2026-12-22",
+   "source": "아시아경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "한화오션 기술유출 의혹, 중수청 압수수색",
+   "summary": "서울중수청 첨단수사국, 한화오션 거제 본사·서울 사무실 압수수색\n삼성중공업 출신 직원 3명의 FLNG 설계 기술 유출 의혹, 부정경쟁방지법·산업기술보호법 위반 혐의\n한화오션 법인은 피의자에서 제외, 법인 연관성은 부인"
+  },
+  "https://view.asiae.co.kr/article/2026122210440658141": {
+   "url": "https://view.asiae.co.kr/article/2026122210440658141",
+   "title": "대한법학교수회, 조희대 탄핵에 “입법권 남용 통한 사법권 침해…헌법 정면 위반”",
+   "date": "2026-12-22",
+   "source": "아시아경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "대한법학교수회, 조희대 대법원장 탄핵 비판 성명",
+   "summary": "다수당 입법권 남용으로 사법권을 침해하며 헌법을 정면 위반한다고 주장\n탄핵소추권을 정파적 결속 수단으로 쓰는 것에 우려 표명"
+  },
+  "https://biz.heraldcorp.com/article/10977174": {
+   "url": "https://biz.heraldcorp.com/article/10977174",
+   "title": "중수청, ‘영업비밀 유출’ 한화오션 압수수색…부정경쟁방지법 위반 혐의[세상&]",
+   "date": "2026-12-22",
+   "source": "헤럴드경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "한화오션 기술유출 의혹, 중수청 압수수색",
+   "summary": "서울중수청 첨단수사국, 한화오션 거제 본사·서울 사무실 압수수색\n삼성중공업 출신 직원 3명의 FLNG 설계 기술 유출 의혹, 부정경쟁방지법·산업기술보호법 위반 혐의\n한화오션 법인은 피의자에서 제외, 법인 연관성은 부인"
+  },
+  "https://www.ajunews.com/view/20261222105815628": {
+   "url": "https://www.ajunews.com/view/20261222105815628",
+   "title": "[2027 경제정책방향] 반도체 등 핵심기술 유출 그물망 더 촘촘히...기술인재 관리도 강화",
+   "date": "2026-12-22",
+   "source": "아주경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "2027 경제정책방향, 국가핵심기술 유출 차단 강화",
+   "summary": "국가핵심기술 수출·M&A 심사 대상에 재수출과 해외법인 매각 포함\n핵심 기술인재 관리 강화로 기술 유출 사전 차단"
+  },
+  "https://www.ajunews.com/view/20261222155900936": {
+   "url": "https://www.ajunews.com/view/20261222155900936",
+   "title": "용인시의회 &quot;반도체 기술 유출 방지 위해 선제적 대응 필요&quot;",
+   "date": "2026-12-22",
+   "source": "아주경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "용인시의회, 반도체 기술 유출 선제 대응 주문",
+   "summary": "최근 5년 산업기술 해외유출 107건 중 40건(37%)이 반도체 분야\n용인시에 반도체 핵심기술·인력 보호 선제 대응체계 마련 요구"
+  },
+  "https://www.ajunews.com/view/20261222150402584": {
+   "url": "https://www.ajunews.com/view/20261222150402584",
+   "title": "법학교수회도 曺 탄핵 일갈…&quot;다수당 입법권 남용 의한 사법권 중대한 침해&quot;",
+   "date": "2026-12-22",
+   "source": "아주경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "대한법학교수회, 조희대 대법원장 탄핵 비판 성명",
+   "summary": "다수당 입법권 남용으로 사법권을 침해하며 헌법을 정면 위반한다고 주장\n탄핵소추권을 정파적 결속 수단으로 쓰는 것에 우려 표명"
+  },
+  "https://www.ajunews.com/view/20261222142042385": {
+   "url": "https://www.ajunews.com/view/20261222142042385",
+   "title": "서울중수청, '기술 유출 의혹' 한화오션 압수수색…출범 후 첫 강제수사",
+   "date": "2026-12-22",
+   "source": "아주경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "한화오션 기술유출 의혹, 중수청 압수수색",
+   "summary": "서울중수청 첨단수사국, 한화오션 거제 본사·서울 사무실 압수수색\n삼성중공업 출신 직원 3명의 FLNG 설계 기술 유출 의혹, 부정경쟁방지법·산업기술보호법 위반 혐의\n한화오션 법인은 피의자에서 제외, 법인 연관성은 부인"
+  },
+  "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html": {
+   "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+   "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+   "date": "2026-12-22",
+   "source": "The Hacker News",
+   "lang": "en",
+   "cves": [
+    "CVE-2026-145459"
+   ],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "아이폰·아이패드 제로데이 패치, iOS 27.3.1 배포",
+   "summary": "모바일백업 임의 코드 실행 취약점 CVE-2026-145459(CVSS 7.0) 수정\n특정 개인을 겨냥한 정교한 공격에 악용 가능성, 시티즌랩 등 제보\n웹킷 IP 노출 취약점(CVE-2026-145443)과 보링SSL 결함도 함께 수정\niOS 27.3 이전 버전 사용자는 27.3.1 업데이트 필요"
   }
  },
  "incidents": {
@@ -10308,11 +10903,11 @@
   },
   "8eab858f0e": {
    "id": "8eab858f0e",
-   "region": "global",
-   "type": "랜섬웨어",
-   "org": "마이크로소프트",
-   "title": "NemesIIS 취약점 악용해 익스체인지 서버에 랜섬웨어 배포 확인",
-   "summary": "IIS 취약점 CVE-2026-142748(CVSS 9.8) 악용\n12월 12일 취약 익스체인지 서버에 ‘Sorry’ 랜섬웨어 배포 관측, 보안 업데이트 나흘 뒤\n말록스(Mallox) 랜섬웨어 실행 시도도 보고",
+   "region": "kr",
+   "type": "해킹·침해",
+   "org": "한미약품그룹 외 국내 기업·기관",
+   "title": "네메스IIS 취약점 공격 국내 확산, 한미약품 등 20여 곳 피해 정황",
+   "summary": "한미약품·한미사이언스 등 자격증명 탈취와 웹셸·로더 배포 흔적 확인\n국내 기업·기관 21곳에서 침해 정황 또는 시도 관찰\n인증 없이 원격 코드 실행 가능한 IIS·ASP.NET 취약점(CVE-2026-142748)\n설정 파일의 계정·연동 정보와 머신 키 노출 가능성",
    "scale": "3,395대 서버",
    "date": "2026-12-11",
    "urls": [
@@ -10321,7 +10916,8 @@
     "https://www.dailysecu.com/news/articleView.html?idxno=210215",
     "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
     "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
-    "https://www.dailysecu.com/news/articleView.html?idxno=210371"
+    "https://www.dailysecu.com/news/articleView.html?idxno=210371",
+    "https://www.boannews.com/news/articleView.html?idxno=148151"
    ],
    "title_ko": ""
   },
@@ -10697,12 +11293,13 @@
    "region": "kr",
    "type": "개인정보 유출",
    "org": "더존비즈온",
-   "title": "더존비즈온 침해사고 여파, 대성건설·한국나가세·대우에스티 유출 의심",
-   "summary": "더존비즈온 APO 백업 서버 침해로 고객사 개인정보 유출 가능성 확산\n한국나가세: 암호화 데이터 외부 반출 정황, 주민번호·계좌번호 등 항목 포함 가능\n대성건설·대우에스티: 백업 데이터 접근 여부 조사 중, 유출 여부 미확정\n더존비즈온 측 확산 방지 및 해외 IP 차단 조치 진행 중",
+   "title": "더존비즈온 그룹웨어 침해 여파, 고객기관 개인정보 유출 가능성",
+   "summary": "6월 4일 비즈박스 알파 공격, 이민정책연구원 이전 사용자 정보 노출 가능성\n로그인 ID·암호화 비밀번호·휴대전화 등 11개 항목 유출 가능성\n더존비즈온 8월 15일 KISA 신고, 고객기관 공지는 12월 21일\n유출 규모와 악용된 취약점은 미공개",
    "scale": "",
    "date": "2026-12-14",
    "urls": [
-    "https://www.boannews.com/news/articleView.html?idxno=147979"
+    "https://www.boannews.com/news/articleView.html?idxno=147979",
+    "https://www.dailysecu.com/news/articleView.html?idxno=210418"
    ],
    "title_ko": ""
   },
@@ -10914,11 +11511,14 @@
    "type": "개인정보 유출",
    "org": "현대카드",
    "title": "현대카드 해킹, 가맹점주 약 80만 명 개인정보 유출",
-   "summary": "가맹점주 약 80만 명 개인정보가 유출된 대규모 해킹 사고 발생\n금융감독원, 사고 경위와 내부 보안 관리 실태 파악을 위해 현장점검 착수\n사고 1년 전 내부에서 개인정보 보호 체계 재점검 의견이 나왔던 것으로 확인",
+   "summary": "12월 6일 비로그인 가맹점 적립률 조회 페이지서 대량 조회 확인\n가맹점주 이름·연락처·주소·이메일·암호화 계좌번호 유출\n주민등록번호와 카드 결제정보는 유출되지 않았다고 설명\n접속 경로 전면 재정비, 금전 피해 가맹점주 보상 예정",
    "scale": "가맹점주 약 80만 명",
    "date": "2026-12-15",
    "urls": [
-    "https://www.chosun.com/economy/realty/realestate_finance/2026/12/15/GUZDMYJXMZTDCNTBGYYGMZDBGU/"
+    "https://www.chosun.com/economy/realty/realestate_finance/2026/12/15/GUZDMYJXMZTDCNTBGYYGMZDBGU/",
+    "https://it.chosun.com/news/articleView.html?idxno=3000000003953",
+    "https://www.chosun.com/economy/stock-finance/2026/12/22/HBQTIMRUMRSDCODEGMYDEZBYME/",
+    "https://www.sedaily.com/article/20129774"
    ],
    "title_ko": ""
   },
@@ -12174,8 +12774,8 @@
    "region": "kr",
    "type": "개인정보 유출",
    "org": "준오뷰티(준오헤어)",
-   "title": "준오헤어 해킹…고객 개인정보·주문 내역 유출",
-   "summary": "지난 16일 외부 불법 접근 시도 후 고객 개인정보 유출 확인\n이름·아이디·연락처·이메일·생년월일과 추천 매장·배송 요청 사항 유출\n주민등록번호·신용카드 정보와 준오앱은 유출 대상에서 제외\n회원 대상 문자 통지 및 사칭 문자·전화 주의 안내",
+   "title": "준오헤어 홈페이지 해킹, 고객 개인정보·주문·배송 정보 유출",
+   "summary": "12월 16일경 홈페이지 불법 접근, 회원·주문·문의 정보 유출\n수령인·문의자 등 비회원 정보도 포함돼 피해 대상 확대 가능성\n주민등록번호와 신용카드 정보는 유출 항목에서 제외\n접속 경로 차단과 비밀번호 변경, 24시간 내 관계기관 신고",
    "scale": "비공개",
    "date": "2026-12-20",
    "urls": [
@@ -12184,7 +12784,8 @@
     "https://www.mt.co.kr/living/2026/12/20/2026122015245241466",
     "https://view.asiae.co.kr/article/2026122015014387080",
     "https://www.donga.com/news/Society/article/all/20261220/135231452/1",
-    "https://it.chosun.com/news/articleView.html?idxno=3000000003814"
+    "https://it.chosun.com/news/articleView.html?idxno=3000000003814",
+    "https://www.dailysecu.com/news/articleView.html?idxno=210428"
    ],
    "title_ko": ""
   },
@@ -12241,8 +12842,8 @@
    "type": "개인정보 유출",
    "org": "현대차증권",
    "title": "현대차증권 해킹, 고객 1만9225명 개인정보 유출",
-   "summary": "모바일 홈페이지 비로그인 조회 서비스에 비정상 접속 시도가 반복된 것으로 파악\n11개 항목 유출, 계좌번호와 암호화된 계좌 비밀번호 포함, 고객별로 상이\n암호화된 실명확인번호·계좌 비밀번호만으로는 금융거래 불가, 2차 피해는 미확인\n이상 징후 포착 후 IP 차단, 홈페이지 일시 중단, 금융감독원 신고",
-   "scale": "고객 1만9225명",
+   "summary": "12월 18일 밤 모바일 홈페이지 비로그인 조회 서비스 침입, 19일 유출 확인\n아이디·계좌번호·연락처·주소·암호화 실명확인번호 등 11개 항목 유출\n실명확인번호·계좌 비밀번호는 복호화 불가 방식이며 금전 피해 미확인\n홈페이지 이용 중단, 금융감독원 신고, 전수 점검 착수",
+   "scale": "1만 9225명",
    "date": "2026-12-21",
    "urls": [
     "https://www.boannews.com/news/articleView.html?idxno=148140",
@@ -12250,7 +12851,8 @@
     "https://www.chosun.com/economy/stock-finance/2026/12/21/ME2TSNRZMVRDMYLGHBSDAZDBGU/",
     "https://www.mt.co.kr/stock/2026/12/21/2026122116191958748",
     "https://www.donga.com/news/Economy/article/all/20261221/135239086/1",
-    "https://www.sedaily.com/article/20129374"
+    "https://www.sedaily.com/article/20129374",
+    "https://www.dailysecu.com/news/articleView.html?idxno=210439"
    ],
    "title_ko": ""
   },
@@ -12372,12 +12974,15 @@
    "region": "kr",
    "type": "개인정보 유출",
    "org": "업스테이지",
-   "title": "업스테이지 해킹, 개발자 포털 고객 약 1% 개인정보 유출",
-   "summary": "해커가 11일 내부 시스템에 침입해 개발자 포털 콘솔 고객정보 무단 조회\n이메일·결제 내역·카드번호 끝 4자리·카드 유효기간 등 노출\n일부 고객은 소속·회원 ID 노출, 카드번호 전체와 CVC는 노출 없음\n침입 경로 차단 후 KISA·개인정보위 신고, 피해 고객 개별 통지",
+   "title": "업스테이지 해킹, API 플랫폼 고객 이메일·결제 기록 유출",
+   "summary": "12월 15일경 신원 미상 해커가 API 플랫폼 콘솔 고객 정보 무단 조회\n이메일·결제 기록·신용카드 끝 네 자리 노출, 콘솔 이용자 약 1%\n주민등록번호·비밀번호·카드 전체번호·CVC는 유출되지 않았다고 설명\n접근 차단 후 개별 통보, KISA·개인정보위 신고",
    "scale": "콘솔 이용자 약 1%",
    "date": "2026-12-21",
    "urls": [
-    "https://zdnet.co.kr/view/?no=20261221204251"
+    "https://zdnet.co.kr/view/?no=20261221204251",
+    "https://www.chosun.com/economy/tech_it/2026/12/22/GMZTQZTEGM3TSNBRGAZGEZDEMU/",
+    "https://www.fnnews.com/news/202612220921015010",
+    "https://view.asiae.co.kr/article/2026122210371622580"
    ],
    "title_ko": ""
   },
@@ -12508,31 +13113,89 @@
    ],
    "title_ko": "실버 폭스, 텔레그램 피싱으로 벨라루스 대상 ValleyRAT 배포 확인"
   },
-  "4feb6faee1": {
-   "id": "4feb6faee1",
-   "region": "kr",
-   "type": "해킹·침해",
-   "org": "",
-   "title": "\"해킹 실패하자 다른 경로 탐색\"…공격 악용되는 'AI 에이전트'",
-   "summary": "",
-   "scale": "",
-   "date": "2026-12-22",
-   "urls": [
-    "https://www.edaily.co.kr/News/Read?newsId=02555126645681144"
-   ]
-  },
   "3b27e6fce4": {
    "id": "3b27e6fce4",
    "region": "global",
    "type": "개인정보 유출",
-   "org": "",
+   "org": "야지오(Yazio)",
    "title": "Yazio data breach exposes personal data of 26.5 million users",
-   "summary": "",
-   "scale": "",
+   "summary": "내부 데이터 분석 환경 침해로 개인정보 유출\n이용자 2,650만 명 이상의 개인정보 노출",
+   "scale": "2,650만 명 이상",
    "date": "2026-12-22",
    "urls": [
     "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/"
-   ]
+   ],
+   "title_ko": "야지오 칼로리 앱 데이터 유출, 이용자 2,650만 명 개인정보 노출"
+  },
+  "213c9eb589": {
+   "id": "213c9eb589",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "소노스테이션(소노아임레디)",
+   "title": "소노스테이션 해킹, 협력사 임직원에 이어 일반 회원 개인정보 유출",
+   "summary": "11월 14일경 비정상 외부 접근 추정, 12월 9일 첫 공지\n협력사 임직원·업무용 계정 정보 유출 후 일반 회원 정보까지 확인\n아이디·암호화 비밀번호·연락처·주소·CI 등 10개 항목 유출\n피해 회원 수와 항목별 규모는 공개되지 않음",
+   "scale": "피해 회원 수 미공개",
+   "date": "2026-12-22",
+   "urls": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210430"
+   ],
+   "title_ko": ""
+  },
+  "cd657a63cc": {
+   "id": "cd657a63cc",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "네슬레코리아",
+   "title": "네슬레코리아 사이버 공격 개인정보 유출, 입사지원 정보 포함",
+   "summary": "11월 19~28일 외부 비인가 접근, 12월 9일 유출 사실 확인\n성명·생년월일·연락처·주소·입사지원 정보 유출 가능성\n입사지원 정보의 세부 항목과 국내 피해 규모는 미공개\n피해 시스템 격리·운영 중단, 채용기관 사칭 피싱 주의 당부",
+   "scale": "",
+   "date": "2026-12-22",
+   "urls": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210427"
+   ],
+   "title_ko": ""
+  },
+  "6a31311439": {
+   "id": "6a31311439",
+   "region": "global",
+   "type": "개인정보 유출",
+   "org": "영국 국세청(HMRC)",
+   "title": "영국 국세청, 패치 미뤄 공격받아 850만 명 개인정보 유출",
+   "summary": "2023년 오라클 웹로직 취약점(CVE-2017-10271) 패치 지연 중 침입\n콜센터 기록 반출로 이름·주소·문의 일시 등 850만 명분 유출\n1명은 국민보험번호까지 노출돼 신원 도용 위험 판단\n개별 통지 없었고 정보감독기구가 2026년 12월 견책 처분",
+   "scale": "850만 1명",
+   "date": "2026-12-22",
+   "urls": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210417"
+   ],
+   "title_ko": ""
+  },
+  "dadea75021": {
+   "id": "dadea75021",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "리드앤톡(Read&Talk)",
+   "title": "영어교육 플랫폼 리드앤톡 해킹, 회원 개인정보 노출 우려",
+   "summary": "11월 25일 서버 침해, 12월 17일 사고 인지\n아이디·이름·이메일·휴대전화·암호화 비밀번호 등 6개 항목 관련\n피해 회원 수와 미성년 학생 포함 여부는 미확인\n12월 24일까지 비밀번호 변경 요청, 미변경 계정 접속 제한",
+   "scale": "",
+   "date": "2026-12-22",
+   "urls": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210416"
+   ],
+   "title_ko": ""
+  },
+  "e94e035f5c": {
+   "id": "e94e035f5c",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "구글",
+   "title": "구글 디지털성범죄 피해 정보 외부 노출, 정부 대응 매뉴얼 마련 추진",
+   "summary": "8월 구글에 삭제 요청한 피해영상물 관련 정보 일부 외부 사이트에 무단 노출\n긴급 삭제·차단 우선 원칙을 담은 범정부 대응 매뉴얼 마련 추진\n피해자 정보 유출 사업자 책임 강화 법 개정안 국회 통과 지원\n23일 성평등가족부 후속 조치 점검 회의 예정",
+   "scale": "",
+   "date": "2026-12-22",
+   "urls": [
+    "https://view.asiae.co.kr/article/2026122215072953628"
+   ],
+   "title_ko": ""
   }
  },
  "since": "2026-12-12",
@@ -14399,10 +15062,9 @@
   "CVE-2026-96951",
   "CVE-2026-97229"
  ],
- "collected_at": "2026-12-22 08:22",
- "summarized_at": "2026-12-22 07:49",
+ "collected_at": "2026-12-22 16:47",
+ "summarized_at": "2026-12-22 16:56",
  "down": [
-  "rss.donga.com",
-  "rss.etnews.com"
+  "rss.donga.com"
  ]
 }
