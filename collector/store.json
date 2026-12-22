@@ -10492,6 +10492,56 @@
    "kind": "other",
    "ko_title": "아이폰·아이패드 제로데이 패치, iOS 27.3.1 배포",
    "summary": "모바일백업 임의 코드 실행 취약점 CVE-2026-145459(CVSS 7.0) 수정\n특정 개인을 겨냥한 정교한 공격에 악용 가능성, 시티즌랩 등 제보\n웹킷 IP 노출 취약점(CVE-2026-145443)과 보링SSL 결함도 함께 수정\niOS 27.3 이전 버전 사용자는 27.3.1 업데이트 필요"
+  },
+  "https://www.etnews.com/20261222000434": {
+   "url": "https://www.etnews.com/20261222000434",
+   "title": "캐치테이블도 당했다…'고객 개인정보' 유출",
+   "date": "2026-12-22",
+   "source": "전자신문",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "7989d6cf3c"
+  },
+  "https://zdnet.co.kr/view/?no=20261222164204": {
+   "url": "https://zdnet.co.kr/view/?no=20261222164204",
+   "title": "최형두 의원 \"보안 투자 확대해 AI 산업 뒷받침해야\"",
+   "date": "2026-12-22",
+   "source": "ZDNet Korea",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "72d0f059b9"
+  },
+  "https://zdnet.co.kr/view/?no=20261222153226": {
+   "url": "https://zdnet.co.kr/view/?no=20261222153226",
+   "title": "\"올 개인정보 유출 신고 1508건\"...개보위, 기업·공공기관 CPO 40명과 간담회",
+   "date": "2026-12-22",
+   "source": "ZDNet Korea",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "d3258e983e"
+  },
+  "https://www.donga.com/news/Society/article/all/20261222/135245662/1": {
+   "url": "https://www.donga.com/news/Society/article/all/20261222/135245662/1",
+   "title": "디지털성범죄 피해정보 유출 땐 4시간 내 위기단계 발령",
+   "date": "2026-12-22",
+   "source": "동아일보",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "5fd042c73c"
+  },
+  "https://www.donga.com/news/Inter/article/all/20261222/135246724/1": {
+   "url": "https://www.donga.com/news/Inter/article/all/20261222/135246724/1",
+   "title": "통장에 돈 있어도 못 쓴다?…美 신협 한 곳에 하루 160만건 사이버 공격",
+   "date": "2026-12-22",
+   "source": "동아일보",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "40e69f03eb"
   }
  },
  "incidents": {
@@ -13196,6 +13246,71 @@
     "https://view.asiae.co.kr/article/2026122215072953628"
    ],
    "title_ko": ""
+  },
+  "7989d6cf3c": {
+   "id": "7989d6cf3c",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "캐치테이블도",
+   "title": "캐치테이블도 당했다…'고객 개인정보' 유출",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-22",
+   "urls": [
+    "https://www.etnews.com/20261222000434"
+   ]
+  },
+  "72d0f059b9": {
+   "id": "72d0f059b9",
+   "region": "kr",
+   "type": "해킹·침해",
+   "org": "최형두",
+   "title": "최형두 의원 \"보안 투자 확대해 AI 산업 뒷받침해야\"",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-22",
+   "urls": [
+    "https://zdnet.co.kr/view/?no=20261222164204"
+   ]
+  },
+  "d3258e983e": {
+   "id": "d3258e983e",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "",
+   "title": "\"올 개인정보 유출 신고 1508건\"...개보위, 기업·공공기관 CPO 40명과 간담회",
+   "summary": "",
+   "scale": "1508건",
+   "date": "2026-12-22",
+   "urls": [
+    "https://zdnet.co.kr/view/?no=20261222153226"
+   ]
+  },
+  "5fd042c73c": {
+   "id": "5fd042c73c",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "디지털성범죄",
+   "title": "디지털성범죄 피해정보 유출 땐 4시간 내 위기단계 발령",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-22",
+   "urls": [
+    "https://www.donga.com/news/Society/article/all/20261222/135245662/1"
+   ]
+  },
+  "40e69f03eb": {
+   "id": "40e69f03eb",
+   "region": "kr",
+   "type": "해킹·침해",
+   "org": "통장에",
+   "title": "통장에 돈 있어도 못 쓴다?…美 신협 한 곳에 하루 160만건 사이버 공격",
+   "summary": "",
+   "scale": "160만건",
+   "date": "2026-12-22",
+   "urls": [
+    "https://www.donga.com/news/Inter/article/all/20261222/135246724/1"
+   ]
   }
  },
  "since": "2026-12-12",
@@ -15062,9 +15177,7 @@
   "CVE-2026-96951",
   "CVE-2026-97229"
  ],
- "collected_at": "2026-12-22 16:47",
+ "collected_at": "2026-12-22 17:39",
  "summarized_at": "2026-12-22 16:56",
- "down": [
-  "rss.donga.com"
- ]
+ "down": []
 }
