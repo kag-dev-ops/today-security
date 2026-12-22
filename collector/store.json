@@ -10897,6 +10897,16 @@
     "CVE-2026-114461",
     "CVE-2026-127227"
    ]
+  },
+  "https://www.donga.com/news/Economy/article/all/20261222/135249690/2": {
+   "url": "https://www.donga.com/news/Economy/article/all/20261222/135249690/2",
+   "title": "AI칩 中유출 ‘안보 의혹’에 주주들은 ‘이사해임 기준 완화’ 압박… 잇단 악재에 흔들리는 엔비디아",
+   "date": "2026-12-23",
+   "source": "동아일보",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "2724c8db0a"
   }
  },
  "incidents": {
@@ -13727,6 +13737,19 @@
     "https://www.donga.com/news/Inter/article/all/20261222/135246724/1"
    ],
    "title_ko": ""
+  },
+  "2724c8db0a": {
+   "id": "2724c8db0a",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "AI칩",
+   "title": "AI칩 中유출 ‘안보 의혹’에 주주들은 ‘이사해임 기준 완화’ 압박… 잇단 악재에 흔들리는 엔비디아",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-23",
+   "urls": [
+    "https://www.donga.com/news/Economy/article/all/20261222/135249690/2"
+   ]
   }
  },
  "since": "2026-12-12",
@@ -15593,9 +15616,9 @@
   "CVE-2026-96951",
   "CVE-2026-97229"
  ],
- "collected_at": "2026-12-23 00:47",
+ "collected_at": "2026-12-23 01:33",
  "summarized_at": "2026-12-23 00:52",
  "down": [
-  "rss.donga.com"
+  "rss.etnews.com"
  ]
 }
