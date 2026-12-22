@@ -10905,8 +10905,124 @@
    "source": "동아일보",
    "lang": "ko",
    "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "엔비디아 AI칩 중국 유출 안보 의혹, 주주 이사해임 기준 완화 압박",
+   "summary": ""
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210447": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210447",
+   "title": "외국어 학습 플랫폼 ‘마이풀’ 해킹…회원 개인정보·비밀번호·로그인 토큰 유출",
+   "date": "2026-12-23",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
    "kind": "incident",
-   "inc": "2724c8db0a"
+   "inc": "9717e8a6c3"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210446": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210446",
+   "title": "외국어 학습 플랫폼 ‘마이풀’ 해킹…회원 개인정보·비밀번호·로그인 토큰 유출",
+   "date": "2026-12-23",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "9717e8a6c3"
+  },
+  "https://it.chosun.com/news/articleView.html?idxno=3000000003948": {
+   "url": "https://it.chosun.com/news/articleView.html?idxno=3000000003948",
+   "title": "AI발 취약점 폭증…패치 자동화 시장 커진다 [패치 자동화①]",
+   "date": "2026-12-23",
+   "source": "IT조선",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "AI발 취약점 폭증에 패치 자동화 시장 커진다",
+   "summary": "앤트로픽 글래스윙 참여 기업, AI 모델로 검증된 SW 취약점 최소 12만9천 건 발견\nMS 이달 정기 보안 업데이트 취약점 1323건, 지난해 전체(1130건) 초과\n글로벌 패치 관리 시장 2033년 29억 달러 전망, 연평균 11.9% 성장"
+  },
+  "https://www.sedaily.com/article/20129973": {
+   "url": "https://www.sedaily.com/article/20129973",
+   "title": "중수청, 삼성重 FLNG 기술 유출 의혹 수사…한화오션 “자료 받은 사실 없어”",
+   "date": "2026-12-23",
+   "source": "서울경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "34720ed661"
+  },
+  "https://www.sedaily.com/article/20129873": {
+   "url": "https://www.sedaily.com/article/20129873",
+   "title": "4년 남은 日 오사카 카지노 공습…“한국서 年 1조원 넘게 유출될 것”",
+   "date": "2026-12-23",
+   "source": "서울경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "오사카 IR 개장 시 강원랜드 고객 이탈·해외 자금 유출 우려",
+   "summary": "2030년 오사카 IR 개장 시 강원랜드 연간 44만5천 명 이탈 전망\n이탈 고객이 연 1~4회 방문할 경우 해외 유출액 3165억~1조2700억 원 추산\nGKL 외국인 전용 카지노 시장점유율 2019년 34%에서 지난해 18.8%로 하락"
+  },
+  "https://www.edaily.co.kr/News/Read?newsId=02102486645681472": {
+   "url": "https://www.edaily.co.kr/News/Read?newsId=02102486645681472",
+   "title": "해킹 처벌 2배 높인다는데…검거율 24.7%, 왜 못 잡나",
+   "date": "2026-12-23",
+   "source": "이데일리",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "해킹 처벌 강화에도 검거율 24.7%…지난해 해킹 범죄 3544건",
+   "summary": "지난해 해킹 범죄 3544건 발생, 검거 875건으로 검거율 24.7%\n계정도용·단순침입 등 해킹 범죄 공격자 검거에 난관 지적\n정부, 해킹 범죄 처벌 수위 2배 상향 추진"
+  },
+  "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html": {
+   "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+   "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+   "date": "2026-12-23",
+   "source": "The Hacker News",
+   "lang": "en",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "b0131a4859"
+  },
+  "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html": {
+   "url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+   "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
+   "date": "2026-12-23",
+   "source": "The Hacker News",
+   "lang": "en",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "MFA도 우회하는 M365 피싱 키트 Demon Cookies 등장",
+   "summary": "M365 계정 탈취용 AitM 피싱 키트 Demon Cookies 신규 공개\nMFA 적용 계정도 접근 권한 탈취 가능\nAdobe Sign 사칭 계약서 PDF·회의 초대장 피싱 캠페인 12월 11일 확인"
+  },
+  "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/": {
+   "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
+   "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
+   "date": "2026-12-23",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "51f151ad4a"
+  },
+  "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/": {
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
+   "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
+   "date": "2026-12-23",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "084bd07464"
   }
  },
  "incidents": {
@@ -13639,8 +13755,8 @@
    "region": "kr",
    "type": "해킹·침해",
    "org": "삼성중공업",
-   "title": "삼성중공업 FLNG 설계도면 유출 의혹, 한화오션 압수수색",
-   "summary": "서울중수청, 한화오션 거제 본사·서울 사무실 압수수색 (부정경쟁방지법·산업기술보호법 위반 혐의)\n삼성중공업 퇴직 직원 3명이 국가핵심기술인 FLNG 설계도면을 유출한 의혹 조사\n한화오션은 기술자료 수령 사실을 부인하고 법인은 피의자에서 제외됨",
+   "title": "삼성중공업 FLNG 설계도면 유출 의혹, 중수청 한화오션 압수수색",
+   "summary": "중수청, 한화오션 거제 본사·서울 사무실 압수수색 (부정경쟁방지법·산업기술보호법 위반 혐의)\n삼성중공업 출신 직원들이 FLNG 설계도면을 한화오션에 넘긴 것으로 의심, 국가핵심기술 해당 여부 조사\n피의자 3명 입건, 이 중 1명은 한화오션 입사 이력 없음\n한화오션 측 기술 자료 수령 사실 부인, 수사 협조 방침",
    "scale": "",
    "date": "2026-12-22",
    "urls": [
@@ -13649,7 +13765,8 @@
     "https://www.hankyung.com/article/2026122262301",
     "https://www.sedaily.com/article/20129893",
     "https://www.fnnews.com/news/202612221821429216",
-    "https://www.mk.co.kr/news/society/12240569"
+    "https://www.mk.co.kr/news/society/12240569",
+    "https://www.sedaily.com/article/20129973"
    ],
    "title_ko": ""
   },
@@ -13738,18 +13855,62 @@
    ],
    "title_ko": ""
   },
-  "2724c8db0a": {
-   "id": "2724c8db0a",
+  "9717e8a6c3": {
+   "id": "9717e8a6c3",
    "region": "kr",
    "type": "개인정보 유출",
-   "org": "AI칩",
-   "title": "AI칩 中유출 ‘안보 의혹’에 주주들은 ‘이사해임 기준 완화’ 압박… 잇단 악재에 흔들리는 엔비디아",
-   "summary": "",
+   "org": "이카이스(마이풀)",
+   "title": "외국어 학습 플랫폼 마이풀 해킹, 회원 개인정보·비밀번호 유출",
+   "summary": "10월 6~7일 위조 로그인 정보로 업체용 관리시스템 접속, 회원 목록 무단 조회\n10월 15~30일 강의 검색 기능 취약점 악용, 비밀번호·로그인 토큰 등 유출 범위 확대\n비인가 조회 최초 발생 71일 만인 12월 16일 확인, 전체 피해 규모 미공개\n개인정보보호위원회·KISA 신고, 회원 개별 통지 및 로그인 보안 강화",
    "scale": "",
    "date": "2026-12-23",
    "urls": [
-    "https://www.donga.com/news/Economy/article/all/20261222/135249690/2"
-   ]
+    "https://www.dailysecu.com/news/articleView.html?idxno=210447",
+    "https://www.dailysecu.com/news/articleView.html?idxno=210446"
+   ],
+   "title_ko": ""
+  },
+  "b0131a4859": {
+   "id": "b0131a4859",
+   "region": "global",
+   "type": "해킹·침해",
+   "org": "W3C",
+   "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+   "summary": "공개 HTML 검증기 Nu HTML Checker 취약점 악용, 내부망 침투\n내부 시스템 32시간 체류, 직원·이사회 메일함 일부 열람 또는 복사 확인\n계정 비밀번호 해시 탈취, 전 계정 비밀번호 초기화 조치\n패치 배포, 검증기를 웹 서비스로 운영하는 곳에 업그레이드 및 침해 흔적 점검 권고",
+   "scale": "",
+   "date": "2026-12-23",
+   "urls": [
+    "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html"
+   ],
+   "title_ko": "W3C, 공개 HTML 검증기 취약점으로 침해…계정 비밀번호 해시 탈취"
+  },
+  "51f151ad4a": {
+   "id": "51f151ad4a",
+   "region": "global",
+   "type": "개인정보 유출",
+   "org": "소조 재팬 보험(Sompo Japan Insurance)",
+   "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
+   "summary": "이달 초 공개된 사이버 보안 사고 관련 고객 데이터 노출 가능성 발표\n고객 데이터 레코드 최대 2,757만 건 노출 가능성",
+   "scale": "최대 2,757만 건",
+   "date": "2026-12-23",
+   "urls": [
+    "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/"
+   ],
+   "title_ko": "소조 재팬 보험, 사이버 사고로 고객 최대 2757만 건 노출 우려"
+  },
+  "084bd07464": {
+   "id": "084bd07464",
+   "region": "global",
+   "type": "해킹·침해",
+   "org": "디커 데이터(Dicker Data)",
+   "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
+   "summary": "호주 대형 기술 유통사 디커 데이터, 해커 침입 사실 확인\n마이크로소프트 CSP 관리 환경 침해, 여러 테넌시 접근 확인",
+   "scale": "",
+   "date": "2026-12-23",
+   "urls": [
+    "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/"
+   ],
+   "title_ko": "호주 IT 유통사 디커 데이터, MS 클라우드 파트너 환경 해킹"
   }
  },
  "since": "2026-12-12",
@@ -15409,12 +15570,14 @@
   "CVE-2026-134624",
   "CVE-2026-136716",
   "CVE-2026-136858",
+  "CVE-2026-138442",
   "CVE-2026-139934",
   "CVE-2026-140097",
   "CVE-2026-142119",
   "CVE-2026-142383",
   "CVE-2026-142748",
   "CVE-2026-144435",
+  "CVE-2026-145459",
   "CVE-2026-145693",
   "CVE-2026-145705",
   "CVE-2026-145717",
@@ -15616,9 +15779,9 @@
   "CVE-2026-96951",
   "CVE-2026-97229"
  ],
- "collected_at": "2026-12-23 01:33",
- "summarized_at": "2026-12-23 00:52",
+ "collected_at": "2026-12-23 07:46",
+ "summarized_at": "2026-12-23 07:49",
  "down": [
-  "rss.etnews.com"
+  "rss.donga.com"
  ]
 }
