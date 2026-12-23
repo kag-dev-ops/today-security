@@ -11321,6 +11321,7 @@
    "source": "데일리시큐",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
    "inc": "5090a5ad9c"
   },
@@ -11331,6 +11332,7 @@
    "source": "데일리시큐",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
    "inc": "5090a5ad9c"
   },
@@ -11341,8 +11343,10 @@
    "source": "보안뉴스",
    "lang": "ko",
    "cves": [],
-   "kind": "incident",
-   "inc": "9ac91518d6"
+   "ai": true,
+   "kind": "other",
+   "ko_title": "개인정보 유출 뒤 맞춤형 피싱·대출 사기 급증…피해사례 5만건 눈앞",
+   "summary": "더치트 집계 1~11월 피싱·대출 피해사례 4만8802건, 전년 동기 대비 31.8% 증가\n개인정보보호위원회 유출 신고 1508건으로 지난해 연간 447건의 3.4배\n주문 상품·배송지·연소득·대출한도 등 유출 정보로 사기 수법 정교화"
   },
   "https://www.etnews.com/20261223000453": {
    "url": "https://www.etnews.com/20261223000453",
@@ -11351,6 +11355,7 @@
    "source": "전자신문",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
    "inc": "1d94dd2ae7"
   },
@@ -11361,8 +11366,9 @@
    "source": "The Hacker News",
    "lang": "en",
    "cves": [],
+   "ai": true,
    "kind": "incident",
-   "inc": "d99de70972"
+   "inc": "dfc95b7439"
   },
   "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/": {
    "url": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
@@ -11371,8 +11377,204 @@
    "source": "BleepingComputer",
    "lang": "en",
    "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "Nomad 브리지 해킹 자금 세탁 혐의, 이중국적자 유죄 인정",
+   "summary": "이스라엘·러시아 이중국적자, 2022년 8월 Nomad 브리지 해킹 자금 약 300만 달러 세탁 혐의 인정\n약 1억 9천만 달러 규모 DeFi 해킹 사건의 세탁 일부에 대한 형사 절차"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210470": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210470",
+   "title": "효성에프엠에스 해킹 여파…국가아동권리보장원 후원금 결제 시스템도 영향 여부 확인해야",
+   "date": "2026-12-23",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
    "kind": "incident",
-   "inc": "3645aa3740"
+   "inc": "0b89d4bbcb"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210469": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210469",
+   "title": "한국신용카드결제 해킹…신용카드번호 유출, 의료기관 환자정보까지 피해",
+   "date": "2026-12-23",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "1d94dd2ae7"
+  },
+  "https://www.chosun.com/economy/industry-company/2026/12/23/GUYGGNLGMMYTSNBVGE4TKOLFG4/": {
+   "url": "https://www.chosun.com/economy/industry-company/2026/12/23/GUYGGNLGMMYTSNBVGE4TKOLFG4/",
+   "title": "한전 해킹, 軍 비공개 자료까지 털렸다… 한 달 만에 사과",
+   "date": "2026-12-23",
+   "source": "조선일보",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "fc91707f4d"
+  },
+  "https://www.chosun.com/economy/market_trend/2026/12/23/MRRWEYJRHAZDMMZQGZSDMNDGGY/": {
+   "url": "https://www.chosun.com/economy/market_trend/2026/12/23/MRRWEYJRHAZDMMZQGZSDMNDGGY/",
+   "title": "홈플러스, 개인정보 유출… 직원 8600여명 피해",
+   "date": "2026-12-23",
+   "source": "조선일보",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "fbbb64e418"
+  },
+  "https://www.khan.co.kr/article/202612232049015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news": {
+   "url": "https://www.khan.co.kr/article/202612232049015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
+   "title": "기본권 침해 따진 헌재…‘위헌’ 법률 전제로 한 재판도 “취소”",
+   "date": "2026-12-24",
+   "source": "경향신문",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "헌재, 녹십자 과징금 대법원 확정판결 취소…심리불속행 기각은 재판청구권 침해",
+   "summary": "재판소원 제도 도입 9개월 만에 첫 인용, 대법원 확정판결 처음으로 취소\n녹십자 백신 입찰 담합 과징금 사건에서 심리불속행 기각을 재판청구권 침해로 판단\n재판관 9명 전원일치 의견, 대법원은 결정 취지에 따라 사건 재심리 필요\n최고심 판단을 뒤집으면서 사실상 4심제 우려 재부각 전망"
+  },
+  "https://www.sedaily.com/article/20130401": {
+   "url": "https://www.sedaily.com/article/20130401",
+   "title": "‘녹십자 과징금’ 대법 판결 뒤집은 헌재…“심리불속행은 재판청구권 침해”",
+   "date": "2026-12-23",
+   "source": "서울경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "헌재, 녹십자 과징금 대법원 확정판결 취소…심리불속행 기각은 재판청구권 침해",
+   "summary": "재판소원 제도 도입 9개월 만에 첫 인용, 대법원 확정판결 처음으로 취소\n녹십자 백신 입찰 담합 과징금 사건에서 심리불속행 기각을 재판청구권 침해로 판단\n재판관 9명 전원일치 의견, 대법원은 결정 취지에 따라 사건 재심리 필요\n최고심 판단을 뒤집으면서 사실상 4심제 우려 재부각 전망"
+  },
+  "https://www.edaily.co.kr/News/Read?newsId=06182806645681472": {
+   "url": "https://www.edaily.co.kr/News/Read?newsId=06182806645681472",
+   "title": "홈플러스 해킹에 임직원 8700명 개인정보 유출…고객 피해 정황 없어",
+   "date": "2026-12-23",
+   "source": "이데일리",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "fbbb64e418"
+  },
+  "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html": {
+   "url": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
+   "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
+   "date": "2026-12-24",
+   "source": "The Hacker News",
+   "lang": "en",
+   "cves": [],
+   "ai": true,
+   "kind": "patch",
+   "ko_title": "Grafana SQL 표현식 경쟁 조건 결함 패치…뷰어 권한 사용자도 코드 실행 우려",
+   "summary": "대상 Grafana SQL Expressions 기능의 경쟁 조건 취약점(CVE-2026-142621, CVSS 9.2)\n뷰어 권한 사용자와 익명 접근 허용 환경에서 서버 중단 또는 코드 실행 가능\n13.1.0은 기본 활성화, 이전 버전은 sqlExpressions 설정을 켠 경우에만 취약\n6개 릴리스 라인에 수정 빌드 제공, 제보자는 OpenAI"
+  },
+  "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html": {
+   "url": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
+   "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
+   "date": "2026-12-23",
+   "source": "The Hacker News",
+   "lang": "en",
+   "cves": [],
+   "ai": true,
+   "kind": "patch",
+   "ko_title": "BIND·Knot Resolver·PowerDNS DNSSEC 검증 결함…위조 응답에 인증 표시 부여",
+   "summary": "대상 BIND, Knot Resolver, PowerDNS Recursor 등 DNS 리졸버의 DNSSEC 검증 결함\n존재하지 않는 도메인에 대해 위조 주소를 검증된 응답으로 반환 가능\nDNSSEC 서명 도메인만 있으면 공격 가능, 중간자 공격이나 키 탈취는 불필요\n4개 프로젝트(Unbound 포함) 7월 22일 수정 배포 완료"
+  },
+  "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html": {
+   "url": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
+   "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
+   "date": "2026-12-23",
+   "source": "The Hacker News",
+   "lang": "en",
+   "cves": [],
+   "ai": true,
+   "kind": "patch",
+   "ko_title": "리눅스 커널 CVE 548건 일괄 공개…TUN 드라이버 14년 된 로컬 메모리 읽기 결함 포함",
+   "summary": "대상 리눅스 커널, 하루 만에 CVE 548건 발급으로 지난 2주간 합계보다 71% 많음\nTUN 네트워크 드라이버 14년 묵은 결함으로 권한 없는 로컬 사용자의 커널 메모리 읽기 가능\n안정 커널 수정 배포됐으나 데비안 보안 커널에는 아직 미반영\n기사에 명시된 결함은 공격 사례 보고 없음"
+  },
+  "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html": {
+   "url": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
+   "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
+   "date": "2026-12-23",
+   "source": "The Hacker News",
+   "lang": "en",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "2dd4c3192c"
+  },
+  "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html": {
+   "url": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
+   "title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
+   "date": "2026-12-23",
+   "source": "The Hacker News",
+   "lang": "en",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "519f96845a"
+  },
+  "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html": {
+   "url": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
+   "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
+   "date": "2026-12-23",
+   "source": "The Hacker News",
+   "lang": "en",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "a6a7ee3ff3"
+  },
+  "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/": {
+   "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
+   "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
+   "date": "2026-12-24",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "InfraTrust 보고서, 네트워크 장비 취약점 악용 경고…AI 에이전트 활용 공격 증가",
+   "summary": "Eclypsium 12월 InfraTrust 보고서, 포티넷·F5·시스코·팔로알토 장비 대상 공격 경고\n위협 행위자들이 AI 에이전트를 활용해 네트워크 장비 취약점을 악용하는 추세 확인"
+  },
+  "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/": {
+   "url": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
+   "title": "Game marketplace itch.io discloses data breach affecting early users",
+   "date": "2026-12-23",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "b818d4dd14"
+  },
+  "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/": {
+   "url": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
+   "title": "Financial services giant Voya discloses data breach affecting advisors",
+   "date": "2026-12-23",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "6a2f2ad436"
+  },
+  "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/": {
+   "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
+   "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+   "date": "2026-12-23",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "cves": [],
+   "ai": true,
+   "kind": "patch",
+   "ko_title": "ServiceNow AI Platform 치명적 제로데이 취약점, 실제 공격에 악용 중",
+   "summary": "대상 ServiceNow AI Platform, 심각도 치명적(Critical) 제로데이 취약점\n위협 행위자가 실제 공격에 악용 중인 것으로 확인\n고객사에 즉시 패치 적용 권고"
   }
  },
  "incidents": {
@@ -12699,12 +12901,13 @@
    "region": "kr",
    "type": "개인정보 유출",
    "org": "효성에프엠에스(효성FMS)",
-   "title": "효성FMS 해킹 여파…테이블오더 업체 메뉴잇 고객정보 유출",
-   "summary": "11월 28일 연동 프로그램 접근정보 노출 뒤 비정상 시스템 접근 발생\n메뉴잇 고객 성명·전화번호·이메일·주소·마스킹된 계좌·카드번호 유출\n메뉴잇은 12월 4일 통보받은 뒤 7일 고객 공지, 세부 항목 확인 중",
+   "title": "효성FMS 해킹, 연동 프로그램 접근정보 노출로 고객사 개인정보 유출",
+   "summary": "11월 28일 연동 프로그램 접근정보 노출로 자사 시스템 비정상 접근 발생, 12월 4일 공지\n이름·전화번호, 일부 고객 이메일·주소, 일부 가려진 계좌번호 및 카드번호 유출 항목 공개\n국가아동권리보장원 디딤씨앗통장 후원 자동이체 서비스 이용 확인, 실제 유출 여부는 미확인\n접근 경로 차단과 접속 정보 변경 조치, 관계기관 신고",
    "scale": "",
    "date": "2026-12-16",
    "urls": [
-    "https://www.dailysecu.com/news/articleView.html?idxno=210284"
+    "https://www.dailysecu.com/news/articleView.html?idxno=210284",
+    "https://www.dailysecu.com/news/articleView.html?idxno=210470"
    ],
    "title_ko": ""
   },
@@ -13088,16 +13291,17 @@
   "2dd4c3192c": {
    "id": "2dd4c3192c",
    "region": "global",
-   "type": "해킹·침해",
+   "type": "개인정보 유출",
    "org": "Redis",
    "title": "Redis suffers security breach exposing customer database backups",
-   "summary": "공격자가 개발 및 소프트웨어 릴리스 인프라에 무단 접근한 사실 공개\n고객 데이터베이스 백업 노출 가능성 제기",
+   "summary": "지난주 개발 시스템 침해로 노출된 자격증명이 실제 무단 접근에 사용된 것으로 확인\n확인된 접근은 제한, 자격증명 무효화 작업 중이며 추가 피해 고객은 미확인\n접근 시스템·시점·공격자는 미공개, 배포 소프트웨어 변조 증거는 없음\nRedis Cloud 로그인 대상 자동 비밀번호 대입 시도 차단, 고객 계정 접근 흔적은 없음",
    "scale": "",
    "date": "2026-12-18",
    "urls": [
-    "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/"
+    "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+    "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html"
    ],
-   "title_ko": "Redis 보안 사고, 개발·릴리스 인프라 무단 접근"
+   "title_ko": "Redis 개발 시스템 침해로 노출된 자격증명 무단 접근 확인"
   },
   "8a8b88fa6e": {
    "id": "8a8b88fa6e",
@@ -13976,14 +14180,15 @@
    "type": "해킹·침해",
    "org": "아이반티(Ivanti)",
    "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
-   "summary": "AI 도구 ARTEX 등을 이용해 ITSM 정상 기능을 악용한 공격 정황\n12월 20일 다른 리전으로 확산 확인, 21일 ITSM 클라우드 전체 서비스 중단\n일부 고객 데이터 영향 가능성, 복구 일정은 미정\n익명 사용자(Anonymous User) 기능 중지 등 고객 권고 사항 배포",
+   "summary": "공격자가 Ivanti 클라우드 서비스 데스크에서 탈취한 자격증명으로 고객 Microsoft 환경 침입\n자체 생성한 앱 시크릿으로 재로그인해 자격증명 교체만으로는 재침입 차단 어려움\n일부 환경에서 스토리지 계정 키와 AKS 관리자 자격증명 탈취, 이후 사용 여부는 미확인\n자격증명 저장 데이터베이스 접근 확인 후 ITSM 클라우드 서비스 중단",
    "scale": "소수 고객 데이터 영향 가능 (규모 미공개)",
    "date": "2026-12-22",
    "urls": [
     "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
-    "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/"
+    "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
+    "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html"
    ],
-   "title_ko": "Ivanti ITSM 클라우드 공격으로 서비스 전면 중단"
+   "title_ko": "Ivanti 클라우드 서비스 데스크 자격증명 탈취 후 고객 Microsoft 테넌트 재침입 정황"
   },
   "31472bf1e9": {
    "id": "31472bf1e9",
@@ -14273,13 +14478,14 @@
    "type": "개인정보 유출",
    "org": "한국신용카드결제(KOCES)",
    "title": "한국신용카드결제 정산 시스템 해킹…카드번호 등 개인신용정보 유출",
-   "summary": "SmartRPA 정산 시스템 외부 비인가 접근으로 개인신용정보 유출\n신용카드번호는 암호화 상태였으나 복호화 함수 실행 흔적 확인, 원본 노출 우려\n12월 12일 침해 발생, 16일에야 인지해 나흘 넘게 지연\n탈취 계정 삭제·해외 IP 차단, 접속 IP 화이트리스트 적용",
+   "summary": "12일 오전 11시 24분경 가맹점 SmartRPA 시스템 관리자 계정 탈취로 비인가 접근\n16일 침해 사실 인지, 17일 금융감독원·개인정보보호위원회·KISA에 신고\n고객번호·이름·신용카드번호·휴대전화번호 유출, 암호화된 카드번호와 복호화 함수도 유출\n위탁받은 의료기관 환자 개인정보도 함께 유출, 탈취 계정 삭제 및 해외 IP 차단 조치",
    "scale": "",
    "date": "2026-12-23",
    "urls": [
     "https://www.boannews.com/news/articleView.html?idxno=148203",
     "https://www.fnnews.com/news/202612231431216233",
-    "https://www.etnews.com/20261223000453"
+    "https://www.etnews.com/20261223000453",
+    "https://www.dailysecu.com/news/articleView.html?idxno=210469"
    ],
    "title_ko": ""
   },
@@ -14327,56 +14533,103 @@
   },
   "5090a5ad9c": {
    "id": "5090a5ad9c",
-   "region": "kr",
-   "type": "해킹·침해",
-   "org": "누리랩",
-   "title": "누리랩, 개발 가이드로 위장한 악성 AI 스킬 2건 분석…AI 에이전트 통한 정보탈취 시도 확인",
-   "summary": "",
-   "scale": "2건",
+   "region": "global",
+   "type": "악성코드",
+   "org": "",
+   "title": "개발 가이드로 위장한 악성 AI 스킬 2건, AI 에이전트 통한 정보 탈취 시도",
+   "summary": "누리랩, 정상 개발 가이드로 위장한 악성 AI 스킬 2건 분석 결과 공개\nAI 에이전트 권한을 악용해 사용자 정보 탈취 및 추가 악성코드 실행 유도\n사용자가 악성 프로그램을 직접 실행하지 않아도 에이전트 작업 중 감염 가능",
+   "scale": "",
    "date": "2026-12-23",
    "urls": [
     "https://www.dailysecu.com/news/articleView.html?idxno=210467",
     "https://www.dailysecu.com/news/articleView.html?idxno=210466"
-   ]
+   ],
+   "title_ko": ""
   },
-  "9ac91518d6": {
-   "id": "9ac91518d6",
+  "fc91707f4d": {
+   "id": "fc91707f4d",
    "region": "kr",
-   "type": "피싱·스미싱",
-   "org": "",
-   "title": "개인정보 유출 뒤 맞춤형 사기 비상... 피싱·대출 피해 5만건 돌파 눈앞",
-   "summary": "",
-   "scale": "5만건",
+   "type": "해킹·침해",
+   "org": "한국전력공사",
+   "title": "한국전력 해킹으로 비공개 군사자료 6건 유출…입찰 보안성 검토 부실 시인",
+   "summary": "지난달 해킹 사고로 비공개 군사자료 6건 유출 인정, 이전에는 공개 정보라고 반박\n해커의 군 시설 정보 보유 주장에 대한 한전 입장 번복\n입찰 업무에서 민감 정보를 거르는 보안성 검토 부실 시인, 사과 발표",
+   "scale": "비공개 군사자료 6건",
    "date": "2026-12-23",
    "urls": [
-    "https://www.boannews.com/news/articleView.html?idxno=148206"
-   ]
+    "https://www.chosun.com/economy/industry-company/2026/12/23/GUYGGNLGMMYTSNBVGE4TKOLFG4/"
+   ],
+   "title_ko": ""
   },
-  "d99de70972": {
-   "id": "d99de70972",
+  "fbbb64e418": {
+   "id": "fbbb64e418",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "홈플러스",
+   "title": "홈플러스 외부 해킹…임직원 약 8700명 개인정보 유출, 고객 피해 정황 없어",
+   "summary": "20일 오후 4시 30분경 외부 공격자가 사내 정보시스템에 무단 접근해 개인정보 탈취 확인\n유출 항목은 임직원의 이름·생년월일·휴대전화번호 등\n기업회생절차 진행 중 직원 문자로 유출 사실 알리고 사과\n고객 개인정보 유출 정황은 확인되지 않음",
+   "scale": "임직원 약 8700명",
+   "date": "2026-12-23",
+   "urls": [
+    "https://www.chosun.com/economy/market_trend/2026/12/23/MRRWEYJRHAZDMMZQGZSDMNDGGY/",
+    "https://www.edaily.co.kr/News/Read?newsId=06182806645681472"
+   ],
+   "title_ko": ""
+  },
+  "519f96845a": {
+   "id": "519f96845a",
    "region": "global",
    "type": "해킹·침해",
-   "org": "",
-   "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
-   "summary": "",
+   "org": "Khaleej Times 등 뉴스 사이트 9곳",
+   "title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
+   "summary": "UAE·터키·아르헨티나 등 뉴스 사이트 9곳에서 Coruna·DarkSword 익스플로잇 체인 제공 확인\nKhaleej Times 사이트는 11월 28일~12월 10일 CDN 스크립트에 iOS 익스플로잇 경유 iframe 삽입\n11월 Optimizely 공급망 공격 영향 매체 포함 최소 19개 매체 노출 가능성, iVerify 주장\n12월 11일 기준 8곳은 삽입 코드 제거, 1곳은 여전히 킷 제공 중",
+   "scale": "뉴스 사이트 9곳",
+   "date": "2026-12-23",
+   "urls": [
+    "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html"
+   ],
+   "title_ko": "뉴스 사이트 9곳에 iPhone 공격 익스플로잇 킷 유포…비밀번호·메시지·암호화폐 지갑 탈취 시도"
+  },
+  "a6a7ee3ff3": {
+   "id": "a6a7ee3ff3",
+   "region": "global",
+   "type": "해킹·침해",
+   "org": "ScyllaDB(Scylla Cloud)",
+   "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
+   "summary": "내부 공개 도구 취약점으로 침입한 공격자, 고객 11곳의 데이터베이스 클러스터 데이터 열람\nJenkins에서 삭제한 자격증명으로 토요일 재침입, 발급 서비스가 자격증명 계속 수용\nAWS 역할 사용 신원 제한으로 새 세션 차단, 재침입 중 고객 데이터 접근은 미보고\n비정상 보안 그룹 항목 발견 후 사고 선언, 자격증명 교체와 공격 IP 차단 조치",
+   "scale": "고객 11곳 데이터베이스 클러스터",
+   "date": "2026-12-23",
+   "urls": [
+    "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html"
+   ],
+   "title_ko": "ScyllaDB 클라우드 침해 재발…삭제 전 자격증명으로 공격자 재침입"
+  },
+  "b818d4dd14": {
+   "id": "b818d4dd14",
+   "region": "global",
+   "type": "개인정보 유출",
+   "org": "itch.io",
+   "title": "Game marketplace itch.io discloses data breach affecting early users",
+   "summary": "2015년 4월 이전 등록 계정 정보가 해커에 의해 탈취된 것으로 확인\n구형 서버에서 웹사이트 소스 코드도 함께 유출",
    "scale": "",
    "date": "2026-12-23",
    "urls": [
-    "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html"
-   ]
+    "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/"
+   ],
+   "title_ko": "게임 마켓플레이스 itch.io 데이터 유출, 2015년 4월 이전 가입자 대상"
   },
-  "3645aa3740": {
-   "id": "3645aa3740",
+  "6a2f2ad436": {
+   "id": "6a2f2ad436",
    "region": "global",
-   "type": "해킹·침해",
-   "org": "",
-   "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
-   "summary": "",
-   "scale": "",
+   "type": "개인정보 유출",
+   "org": "Voya Financial",
+   "title": "Financial services giant Voya discloses data breach affecting advisors",
+   "summary": "온라인 포털 침입으로 수천 명의 재무 자문가 개인정보 탈취\n재무 자문 업무 관련 개인정보가 유출 대상에 포함됨",
+   "scale": "재무 자문가 수천 명",
    "date": "2026-12-23",
    "urls": [
-    "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/"
-   ]
+    "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/"
+   ],
+   "title_ko": "Voya Financial 온라인 포털 침해, 재무 자문가 개인정보 유출"
   }
  },
  "since": "2026-12-12",
@@ -16245,7 +16498,9 @@
   "CVE-2026-96951",
   "CVE-2026-97229"
  ],
- "collected_at": "2026-12-23 17:39",
- "summarized_at": "2026-12-23 16:51",
- "down": []
+ "collected_at": "2026-12-24 00:47",
+ "summarized_at": "2026-12-24 00:50",
+ "down": [
+  "rss.donga.com"
+ ]
 }
