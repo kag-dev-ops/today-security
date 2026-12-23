@@ -11313,6 +11313,66 @@
    "kind": "other",
    "ko_title": "헌재, 대법관 재제청 대통령 요구는 국회 권한 침해 아니라며 권한쟁의 각하",
    "summary": ""
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210467": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210467",
+   "title": "누리랩, 개발 가이드로 위장한 악성 AI 스킬 2건 분석…AI 에이전트 통한 정보탈취 시도 확인",
+   "date": "2026-12-23",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "5090a5ad9c"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210466": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210466",
+   "title": "누리랩, 개발 가이드로 위장한 악성 AI 스킬 2건 분석…AI 에이전트 통한 정보탈취 시도 확인",
+   "date": "2026-12-23",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "5090a5ad9c"
+  },
+  "https://www.boannews.com/news/articleView.html?idxno=148206": {
+   "url": "https://www.boannews.com/news/articleView.html?idxno=148206",
+   "title": "개인정보 유출 뒤 맞춤형 사기 비상... 피싱·대출 피해 5만건 돌파 눈앞",
+   "date": "2026-12-23",
+   "source": "보안뉴스",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "9ac91518d6"
+  },
+  "https://www.etnews.com/20261223000453": {
+   "url": "https://www.etnews.com/20261223000453",
+   "title": "한국신용카드결제, 개인정보 유출...신용카드번호 포함",
+   "date": "2026-12-23",
+   "source": "전자신문",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "1d94dd2ae7"
+  },
+  "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html": {
+   "url": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
+   "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
+   "date": "2026-12-23",
+   "source": "The Hacker News",
+   "lang": "en",
+   "cves": [],
+   "kind": "incident",
+   "inc": "d99de70972"
+  },
+  "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/": {
+   "url": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
+   "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
+   "date": "2026-12-23",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "cves": [],
+   "kind": "incident",
+   "inc": "3645aa3740"
   }
  },
  "incidents": {
@@ -14218,7 +14278,8 @@
    "date": "2026-12-23",
    "urls": [
     "https://www.boannews.com/news/articleView.html?idxno=148203",
-    "https://www.fnnews.com/news/202612231431216233"
+    "https://www.fnnews.com/news/202612231431216233",
+    "https://www.etnews.com/20261223000453"
    ],
    "title_ko": ""
   },
@@ -14263,6 +14324,59 @@
     "https://www.boannews.com/news/articleView.html?idxno=148157"
    ],
    "title_ko": ""
+  },
+  "5090a5ad9c": {
+   "id": "5090a5ad9c",
+   "region": "kr",
+   "type": "해킹·침해",
+   "org": "누리랩",
+   "title": "누리랩, 개발 가이드로 위장한 악성 AI 스킬 2건 분석…AI 에이전트 통한 정보탈취 시도 확인",
+   "summary": "",
+   "scale": "2건",
+   "date": "2026-12-23",
+   "urls": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210467",
+    "https://www.dailysecu.com/news/articleView.html?idxno=210466"
+   ]
+  },
+  "9ac91518d6": {
+   "id": "9ac91518d6",
+   "region": "kr",
+   "type": "피싱·스미싱",
+   "org": "",
+   "title": "개인정보 유출 뒤 맞춤형 사기 비상... 피싱·대출 피해 5만건 돌파 눈앞",
+   "summary": "",
+   "scale": "5만건",
+   "date": "2026-12-23",
+   "urls": [
+    "https://www.boannews.com/news/articleView.html?idxno=148206"
+   ]
+  },
+  "d99de70972": {
+   "id": "d99de70972",
+   "region": "global",
+   "type": "해킹·침해",
+   "org": "",
+   "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-23",
+   "urls": [
+    "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html"
+   ]
+  },
+  "3645aa3740": {
+   "id": "3645aa3740",
+   "region": "global",
+   "type": "해킹·침해",
+   "org": "",
+   "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-23",
+   "urls": [
+    "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/"
+   ]
   }
  },
  "since": "2026-12-12",
@@ -16131,7 +16245,7 @@
   "CVE-2026-96951",
   "CVE-2026-97229"
  ],
- "collected_at": "2026-12-23 16:47",
+ "collected_at": "2026-12-23 17:39",
  "summarized_at": "2026-12-23 16:51",
  "down": []
 }
