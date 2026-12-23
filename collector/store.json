@@ -11575,6 +11575,26 @@
    "kind": "patch",
    "ko_title": "ServiceNow AI Platform 치명적 제로데이 취약점, 실제 공격에 악용 중",
    "summary": "대상 ServiceNow AI Platform, 심각도 치명적(Critical) 제로데이 취약점\n위협 행위자가 실제 공격에 악용 중인 것으로 확인\n고객사에 즉시 패치 적용 권고"
+  },
+  "https://www.donga.com/news/Politics/article/all/20261223/135257733/1": {
+   "url": "https://www.donga.com/news/Politics/article/all/20261223/135257733/1",
+   "title": "외교부 영사안전콜센터 해킹…상담관 등 직원 210명 개인정보 유출",
+   "date": "2026-12-23",
+   "source": "동아일보",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "20e8ffda79"
+  },
+  "https://www.donga.com/news/Economy/article/all/20261223/135258544/1": {
+   "url": "https://www.donga.com/news/Economy/article/all/20261223/135258544/1",
+   "title": "홈플러스 임직원 개인정보 유출…8700명 달해",
+   "date": "2026-12-23",
+   "source": "동아일보",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "fbbb64e418"
   }
  },
  "incidents": {
@@ -14571,7 +14591,8 @@
    "date": "2026-12-23",
    "urls": [
     "https://www.chosun.com/economy/market_trend/2026/12/23/MRRWEYJRHAZDMMZQGZSDMNDGGY/",
-    "https://www.edaily.co.kr/News/Read?newsId=06182806645681472"
+    "https://www.edaily.co.kr/News/Read?newsId=06182806645681472",
+    "https://www.donga.com/news/Economy/article/all/20261223/135258544/1"
    ],
    "title_ko": ""
   },
@@ -14630,6 +14651,19 @@
     "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/"
    ],
    "title_ko": "Voya Financial 온라인 포털 침해, 재무 자문가 개인정보 유출"
+  },
+  "20e8ffda79": {
+   "id": "20e8ffda79",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "외교부",
+   "title": "외교부 영사안전콜센터 해킹…상담관 등 직원 210명 개인정보 유출",
+   "summary": "",
+   "scale": "210명",
+   "date": "2026-12-23",
+   "urls": [
+    "https://www.donga.com/news/Politics/article/all/20261223/135257733/1"
+   ]
   }
  },
  "since": "2026-12-12",
@@ -16498,9 +16532,7 @@
   "CVE-2026-96951",
   "CVE-2026-97229"
  ],
- "collected_at": "2026-12-24 00:47",
+ "collected_at": "2026-12-24 01:32",
  "summarized_at": "2026-12-24 00:50",
- "down": [
-  "rss.donga.com"
- ]
+ "down": []
 }
