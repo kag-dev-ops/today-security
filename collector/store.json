@@ -11691,6 +11691,26 @@
    "ai": true,
    "kind": "incident",
    "inc": "eddce57f8f"
+  },
+  "https://www.donga.com/news/Economy/article/all/20261224/135258874/2": {
+   "url": "https://www.donga.com/news/Economy/article/all/20261224/135258874/2",
+   "title": "美 반도체 통제법에 ASML 등 타격… EU-日 “주권 침해” 동시 반발",
+   "date": "2026-12-24",
+   "source": "동아일보",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "2252071784"
+  },
+  "https://www.donga.com/news/Politics/article/all/20261223/135258589/2": {
+   "url": "https://www.donga.com/news/Politics/article/all/20261223/135258589/2",
+   "title": "또 뚫린 외교부, 영사콜센터 210명 정보 유출",
+   "date": "2026-12-24",
+   "source": "동아일보",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "20e8ffda79"
   }
  },
  "incidents": {
@@ -14801,9 +14821,23 @@
    "scale": "직원 210명",
    "date": "2026-12-23",
    "urls": [
-    "https://www.donga.com/news/Politics/article/all/20261223/135257733/1"
+    "https://www.donga.com/news/Politics/article/all/20261223/135257733/1",
+    "https://www.donga.com/news/Politics/article/all/20261223/135258589/2"
    ],
    "title_ko": ""
+  },
+  "2252071784": {
+   "id": "2252071784",
+   "region": "global",
+   "type": "해킹·침해",
+   "org": "",
+   "title": "美 반도체 통제법에 ASML 등 타격… EU-日 “주권 침해” 동시 반발",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-24",
+   "urls": [
+    "https://www.donga.com/news/Economy/article/all/20261224/135258874/2"
+   ]
   }
  },
  "since": "2026-12-12",
@@ -16676,9 +16710,7 @@
   "CVE-2026-96951",
   "CVE-2026-97229"
  ],
- "collected_at": "2026-12-24 07:46",
+ "collected_at": "2026-12-24 08:24",
  "summarized_at": "2026-12-24 07:48",
- "down": [
-  "rss.donga.com"
- ]
+ "down": []
 }
