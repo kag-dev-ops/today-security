@@ -11023,6 +11023,296 @@
    "ai": true,
    "kind": "incident",
    "inc": "084bd07464"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210463": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210463",
+   "title": "타이거팀, AI 소스코드 보안 점검 ‘VARO_CODE v4’ 성능 개선…취약점 탐지율 96.3% 기록",
+   "date": "2026-12-23",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "타이거팀 AI 소스코드 점검 솔루션 VARO_CODE v4 성능 발표",
+   "summary": "업체 자체 측정 기준 검증된 취약점 295건 중 284건 탐지, 탐지율 96.3%\nv2 대비 탐지율 7.1%p 향상, 여러 AI 에이전트 협업과 결과 재검증 구조 도입"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210461": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210461",
+   "title": "W3C, HTML 검사 서버 통해 내부망 침해…전체 계정 비밀번호 초기화",
+   "date": "2026-12-23",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "b0131a4859"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210454": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210454",
+   "title": "스마트카라, A/S 관리시스템 해킹으로 고객정보 유출…기존 시스템 폐쇄 결정",
+   "date": "2026-12-23",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "39a7bd2136"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210453": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210453",
+   "title": "교보문고 학회 홈페이지 해킹 여파…한국외국어교육학회도 개인정보 유출",
+   "date": "2026-12-23",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "fa2a82d962"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210451": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210451",
+   "title": "해킹조직 ‘실버폭스’, 텔레그램 피싱으로 공격 범위 확대…밸리 RAT 유포",
+   "date": "2026-12-23",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "31472bf1e9"
+  },
+  "https://www.boannews.com/news/articleView.html?idxno=148203": {
+   "url": "https://www.boannews.com/news/articleView.html?idxno=148203",
+   "title": "한국신용카드결제 정산 시스템 침해... 결제 관련 정보 등 유출",
+   "date": "2026-12-23",
+   "source": "보안뉴스",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "1d94dd2ae7"
+  },
+  "https://www.boannews.com/news/articleView.html?idxno=148200": {
+   "url": "https://www.boannews.com/news/articleView.html?idxno=148200",
+   "title": "실버폭스발 텔레그램 피싱 기승... 원격접근 트로이목마 심어",
+   "date": "2026-12-23",
+   "source": "보안뉴스",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "31472bf1e9"
+  },
+  "https://www.boannews.com/news/articleView.html?idxno=148196": {
+   "url": "https://www.boannews.com/news/articleView.html?idxno=148196",
+   "title": "[카드뉴스] \"비행기는 멀쩡한데 116편 결항?\"… 해킹 아닌 '단일 IT 시스템 오류'가 부른 일본항공 대란",
+   "date": "2026-12-23",
+   "source": "보안뉴스",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "아마데우스 여객 시스템 설정 오류로 일본 50여 공항 수속 마비",
+   "summary": "아마데우스 여객 시스템 인프라 설정 변경 오류로 일본 50여 공항 수속 마비\n일본항공 국내선 116편 결항, 약 1만4천명 피해\n외부 해킹이 아닌 기술적 오류, 단일 플랫폼 의존 위험 지적"
+  },
+  "https://www.boannews.com/news/articleView.html?idxno=148157": {
+   "url": "https://www.boannews.com/news/articleView.html?idxno=148157",
+   "title": "스페인 교통총국 사이버 공격에 ‘miDGT’ 앱·민원 포털 멈춰",
+   "date": "2026-12-23",
+   "source": "보안뉴스",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "59c71f7ac7"
+  },
+  "https://www.etnews.com/20261223000374": {
+   "url": "https://www.etnews.com/20261223000374",
+   "title": "KT클라우드, 비즈오피스 개인정보 유출…국내 주요 CSP사 이어 침해사고",
+   "date": "2026-12-23",
+   "source": "전자신문",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "d80da80ecb"
+  },
+  "https://www.khan.co.kr/article/202612231528001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news": {
+   "url": "https://www.khan.co.kr/article/202612231528001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
+   "title": "춘천지법 강릉지원 “탄핵소추, 재판 독립 침해…깊은 우려”",
+   "date": "2026-12-23",
+   "source": "경향신문",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "춘천지법 강릉지원 판사들, 조희대 대법원장 탄핵소추는 재판 독립 침해라며 우려 표명",
+   "summary": ""
+  },
+  "https://www.kmib.co.kr/article/20261223500144": {
+   "url": "https://www.kmib.co.kr/article/20261223500144",
+   "title": "‘李 파기환송심’ 재판장까지 증인 신청⋯‘재판 독립’ 침해 논란",
+   "date": "2026-12-23",
+   "source": "국민일보",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "조희대 탄핵심판 증인에 현직·전직 대법관 대거 신청, 재판 독립 침해 논란",
+   "summary": ""
+  },
+  "https://www.kmib.co.kr/article/20261223500466": {
+   "url": "https://www.kmib.co.kr/article/20261223500466",
+   "title": "금융사 37곳서 정보 47만건 유출⋯한은 “AI 해킹에 금융망 흔들릴 수도”",
+   "date": "2026-12-23",
+   "source": "국민일보",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "한국은행 금융안정보고서, 금융권 정보 유출·AI 사이버 위협 경고",
+   "summary": "9~11월 국내 금융회사 37곳서 약 47만건 정보 외부 유출\n12월 초까지 무단이체 피해 약 60억원, 일부 사고는 AI 공격 도구 사용\nAI 사이버 위협 보도지수 1년 새 약 8.5배 상승\n에이전트 AI 권한 확대 시 잘못된 판단이 검증 없이 반영될 위험 경고"
+  },
+  "https://www.seoul.co.kr/news/newsView.php?id=20261223500115": {
+   "url": "https://www.seoul.co.kr/news/newsView.php?id=20261223500115",
+   "title": "웹사이트 10곳 중 1곳이 쓰는데… ‘PHP 8.2’ 31일 보안 패치 끊긴다",
+   "date": "2026-12-23",
+   "source": "서울신문",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "PHP 8.2 공식 보안 지원 12월 31일 종료…새해부터 패치 중단",
+   "summary": "2024년 말 일반 기술지원 종료 후 보안 업데이트까지 중단\n웹사이트 약 11%가 사용, 최근 석 달 치명적 취약점 연속 발생\n17일 보안 업데이트에서 5건 수정, 단계적 전환 계획 수립 당부"
+  },
+  "https://www.hankyung.com/article/2026122382787": {
+   "url": "https://www.hankyung.com/article/2026122382787",
+   "title": "[속보] 헌재, 재판소원 첫 인용…\"심리불속행은 재판청구권 침해\"",
+   "date": "2026-12-23",
+   "source": "한국경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "헌재, 재판소원 첫 인용…심리불속행 상고기각은 재판청구권 침해",
+   "summary": "녹십자 재판소원 사건, 대법원 심리불속행 상고기각 판결 취소\n재판소원 시행(3월 12일) 후 헌재 첫 기본권 침해 판단\n헌재 결정 취지에 따른 대법원 재판 필요"
+  },
+  "https://www.hankyung.com/article/2026122382557": {
+   "url": "https://www.hankyung.com/article/2026122382557",
+   "title": "[속보] 헌재 \"심리불속행 자의적 판단은 재판청구권 침해\"",
+   "date": "2026-12-23",
+   "source": "한국경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "헌재, 재판소원 첫 인용…심리불속행 상고기각은 재판청구권 침해",
+   "summary": "녹십자 재판소원 사건, 대법원 심리불속행 상고기각 판결 취소\n재판소원 시행(3월 12일) 후 헌재 첫 기본권 침해 판단\n헌재 결정 취지에 따른 대법원 재판 필요"
+  },
+  "https://www.sedaily.com/article/20130304": {
+   "url": "https://www.sedaily.com/article/20130304",
+   "title": "[속보] 헌재, 재판소원 첫 인용…“심리불속행은 재판청구권 침해”",
+   "date": "2026-12-23",
+   "source": "서울경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "헌재, 재판소원 첫 인용…심리불속행 상고기각은 재판청구권 침해",
+   "summary": "녹십자 재판소원 사건, 대법원 심리불속행 상고기각 판결 취소\n재판소원 시행(3월 12일) 후 헌재 첫 기본권 침해 판단\n헌재 결정 취지에 따른 대법원 재판 필요"
+  },
+  "https://www.fnnews.com/news/202612231431216233": {
+   "url": "https://www.fnnews.com/news/202612231431216233",
+   "title": "[단독] 한국신용카드결제 개인인정보 유출…환자 이름·번호 털렸다",
+   "date": "2026-12-23",
+   "source": "파이낸셜뉴스",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "1d94dd2ae7"
+  },
+  "https://www.fnnews.com/news/202612231534147878": {
+   "url": "https://www.fnnews.com/news/202612231534147878",
+   "title": "[속보]헌재, 재판소원 첫 인용…\"심리불속행은 재판청구권 침해\"",
+   "date": "2026-12-23",
+   "source": "파이낸셜뉴스",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "헌재, 재판소원 첫 인용…심리불속행 상고기각은 재판청구권 침해",
+   "summary": "녹십자 재판소원 사건, 대법원 심리불속행 상고기각 판결 취소\n재판소원 시행(3월 12일) 후 헌재 첫 기본권 침해 판단\n헌재 결정 취지에 따른 대법원 재판 필요"
+  },
+  "https://view.asiae.co.kr/article/2026122315281257597": {
+   "url": "https://view.asiae.co.kr/article/2026122315281257597",
+   "title": "[속보]헌재 \"자의적 심리불속행 판단, 재판청구권 침해\"",
+   "date": "2026-12-23",
+   "source": "아시아경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "헌재, 재판소원 첫 인용…심리불속행 상고기각은 재판청구권 침해",
+   "summary": "녹십자 재판소원 사건, 대법원 심리불속행 상고기각 판결 취소\n재판소원 시행(3월 12일) 후 헌재 첫 기본권 침해 판단\n헌재 결정 취지에 따른 대법원 재판 필요"
+  },
+  "https://view.asiae.co.kr/article/2026122309042954819": {
+   "url": "https://view.asiae.co.kr/article/2026122309042954819",
+   "title": "중수청, 삼성重 FLNG 기술 해외 유출 가능성 열어두고 수사",
+   "date": "2026-12-23",
+   "source": "아시아경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "34720ed661"
+  },
+  "https://view.asiae.co.kr/article/2026122309435237068": {
+   "url": "https://view.asiae.co.kr/article/2026122309435237068",
+   "title": "[속보] 조희대 대리인단 “현직 대법관 5명 증인 신청은 재판 독립 침해…변론 자체가 위헌”",
+   "date": "2026-12-23",
+   "source": "아시아경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "조희대 탄핵심판 증인에 현직·전직 대법관 대거 신청, 재판 독립 침해 논란",
+   "summary": ""
+  },
+  "https://view.asiae.co.kr/article/2026122309303102717": {
+   "url": "https://view.asiae.co.kr/article/2026122309303102717",
+   "title": "\"추가 합격 축하합니다\"…입시철 수험생 노린 보이스피싱 주의해야",
+   "date": "2026-12-23",
+   "source": "아시아경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "입시철 추가합격 사칭 보이스피싱 주의 당부",
+   "summary": "대입 합격·추가합격 통보를 사칭한 보이스피싱 주의 당부\n등록금 납부·장학금 지급을 빌미로 금전을 요구하는 수법 확인\n의심 시 경찰 신고와 금융회사 지급정지 요청 필요"
+  },
+  "https://www.ajunews.com/view/20261223152954883": {
+   "url": "https://www.ajunews.com/view/20261223152954883",
+   "title": "[속보] 헌재, 재판소원 첫 인용…&quot;심리불속행은 재판청구권 침해&quot;",
+   "date": "2026-12-23",
+   "source": "아주경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "헌재, 재판소원 첫 인용…심리불속행 상고기각은 재판청구권 침해",
+   "summary": "녹십자 재판소원 사건, 대법원 심리불속행 상고기각 판결 취소\n재판소원 시행(3월 12일) 후 헌재 첫 기본권 침해 판단\n헌재 결정 취지에 따른 대법원 재판 필요"
+  },
+  "https://www.ajunews.com/view/20261223151201763": {
+   "url": "https://www.ajunews.com/view/20261223151201763",
+   "title": "헌재 &quot;대법관 재제청 대통령 요구로 국회 심의·표결권 침해 가능성 없어&quot;",
+   "date": "2026-12-23",
+   "source": "아주경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "헌재, 대법관 재제청 대통령 요구는 국회 권한 침해 아니라며 권한쟁의 각하",
+   "summary": ""
   }
  },
  "incidents": {
@@ -13150,12 +13440,13 @@
    "region": "kr",
    "type": "개인정보 유출",
    "org": "교보문고 학술논문 서비스",
-   "title": "교보문고 학술논문 서비스 해킹, 학회 회원 개인정보 유출",
-   "summary": "12월 9일 비인가 접근 이상 징후 탐지, 16일 외부 기관이 유출 확인\n이름·전화번호·이메일과 일부 평문 비밀번호·논문투고 아이디 유출\n17일 KISA 침해사고 신고, 19일 학회 홈페이지에 유출 공지",
+   "title": "교보문고 학회 홈페이지 해킹 여파…한국외국어교육학회 회원정보 유출",
+   "summary": "16일 유출 확인, 17~18일 KISA·개인정보위 신고\n회원번호·이름·이메일·생년월일·전화번호 등 11개 항목 유출\n일부 회원 비밀번호 평문 유출로 동일 인증정보 사용 서비스 피해 우려",
    "scale": "",
    "date": "2026-12-19",
    "urls": [
-    "https://www.dailysecu.com/news/articleView.html?idxno=210366"
+    "https://www.dailysecu.com/news/articleView.html?idxno=210366",
+    "https://www.dailysecu.com/news/articleView.html?idxno=210453"
    ],
    "title_ko": ""
   },
@@ -13639,14 +13930,16 @@
    "region": "global",
    "type": "악성코드",
    "org": "",
-   "title": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
-   "summary": "중국 해커 조직 실버 폭스(중간 신뢰도 귀속)가 벨라루스 대상 ValleyRAT 원격제어 악성코드 배포\n10월 카스퍼스키 관측, 텔레그램에서 설치 파일을 가장한 피싱으로 감염 유도\n정보 탈취와 추가 모듈 다운로드, 텔레그램·QQ·브라우저 데이터 삭제 기능 포함\n중국 내에서도 유사한 다단계 감염 체계 확인",
+   "title": "실버폭스, 텔레그램 피싱으로 밸리 RAT 유포…벨라루스 공격 확인",
+   "summary": "카스퍼스키, 10월 벨라루스 감염 시도 탐지 후 새 캠페인 확인 발표\n텔레그램 악성 압축파일 실행 시 LNK·난독화 파워셸로 다단계 감염\n최종 페이로드로 밸리 RAT 설치, 원격 제어·정보 수집 가능\nCIS·아시아 지역으로 공격 대상 확대 가능성 제기",
    "scale": "",
    "date": "2026-12-22",
    "urls": [
-    "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html"
+    "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
+    "https://www.dailysecu.com/news/articleView.html?idxno=210451",
+    "https://www.boannews.com/news/articleView.html?idxno=148200"
    ],
-   "title_ko": "실버 폭스, 텔레그램 피싱으로 벨라루스 대상 ValleyRAT 배포 확인"
+   "title_ko": ""
   },
   "3b27e6fce4": {
    "id": "3b27e6fce4",
@@ -13755,8 +14048,8 @@
    "region": "kr",
    "type": "해킹·침해",
    "org": "삼성중공업",
-   "title": "삼성중공업 FLNG 설계도면 유출 의혹, 중수청 한화오션 압수수색",
-   "summary": "중수청, 한화오션 거제 본사·서울 사무실 압수수색 (부정경쟁방지법·산업기술보호법 위반 혐의)\n삼성중공업 출신 직원들이 FLNG 설계도면을 한화오션에 넘긴 것으로 의심, 국가핵심기술 해당 여부 조사\n피의자 3명 입건, 이 중 1명은 한화오션 입사 이력 없음\n한화오션 측 기술 자료 수령 사실 부인, 수사 협조 방침",
+   "title": "삼성중공업 FLNG 기술유출 의혹…중수청, 한화오션 압수수색 후 해외 유출 가능성도 수사",
+   "summary": "전날 한화오션 거제사업장 등 압수수색, 압수물 분석 중\n피의자 3명, 삼성중공업에서 이직한 직원 2명의 휴대전화·업무기록 압수물 포함\n유출 자료에 FLNG 설계도면 등 국가핵심기술 포함된 것으로 알려짐\n이직 전 해외 업체 기술 유출 가능성도 수사, 법인 형사책임 검토",
    "scale": "",
    "date": "2026-12-22",
    "urls": [
@@ -13766,7 +14059,8 @@
     "https://www.sedaily.com/article/20129893",
     "https://www.fnnews.com/news/202612221821429216",
     "https://www.mk.co.kr/news/society/12240569",
-    "https://www.sedaily.com/article/20129973"
+    "https://www.sedaily.com/article/20129973",
+    "https://view.asiae.co.kr/article/2026122309042954819"
    ],
    "title_ko": ""
   },
@@ -13875,14 +14169,15 @@
    "region": "global",
    "type": "해킹·침해",
    "org": "W3C",
-   "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
-   "summary": "공개 HTML 검증기 Nu HTML Checker 취약점 악용, 내부망 침투\n내부 시스템 32시간 체류, 직원·이사회 메일함 일부 열람 또는 복사 확인\n계정 비밀번호 해시 탈취, 전 계정 비밀번호 초기화 조치\n패치 배포, 검증기를 웹 서비스로 운영하는 곳에 업그레이드 및 침해 흔적 점검 권고",
+   "title": "W3C, HTML 검사 서버 취약점으로 내부망 침해…전체 계정 비밀번호 초기화",
+   "summary": "누 HTML 체커 취약점으로 19~20일 검사 서버에서 명령 실행\nW3C 계정 비밀번호 해시 디렉터리 복사, 내부 DB·직원 이메일 영향\n20일 침입 탐지 후 접근 차단, 전체 계정 비밀번호 초기화\n변조 흔적은 없으나 이메일 기반 송금 사칭 주의 당부",
    "scale": "",
    "date": "2026-12-23",
    "urls": [
-    "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html"
+    "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+    "https://www.dailysecu.com/news/articleView.html?idxno=210461"
    ],
-   "title_ko": "W3C, 공개 HTML 검증기 취약점으로 침해…계정 비밀번호 해시 탈취"
+   "title_ko": ""
   },
   "51f151ad4a": {
    "id": "51f151ad4a",
@@ -13911,6 +14206,63 @@
     "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/"
    ],
    "title_ko": "호주 IT 유통사 디커 데이터, MS 클라우드 파트너 환경 해킹"
+  },
+  "1d94dd2ae7": {
+   "id": "1d94dd2ae7",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "한국신용카드결제(KOCES)",
+   "title": "한국신용카드결제 정산 시스템 해킹…카드번호 등 개인신용정보 유출",
+   "summary": "SmartRPA 정산 시스템 외부 비인가 접근으로 개인신용정보 유출\n신용카드번호는 암호화 상태였으나 복호화 함수 실행 흔적 확인, 원본 노출 우려\n12월 12일 침해 발생, 16일에야 인지해 나흘 넘게 지연\n탈취 계정 삭제·해외 IP 차단, 접속 IP 화이트리스트 적용",
+   "scale": "",
+   "date": "2026-12-23",
+   "urls": [
+    "https://www.boannews.com/news/articleView.html?idxno=148203",
+    "https://www.fnnews.com/news/202612231431216233"
+   ],
+   "title_ko": ""
+  },
+  "d80da80ecb": {
+   "id": "d80da80ecb",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "KT클라우드(비즈오피스)",
+   "title": "KT클라우드 비즈오피스 SQL 인젝션 침해…고객 개인정보 유출",
+   "summary": "18일 외부 SQL 인젝션 공격으로 비즈오피스 고객정보 비정상 조회\n이메일 주소 등 유출 확인, 일부는 휴대전화번호도 유출\n21일 유출 확인 후 개별 통지, 23일 KISA 신고\n이달 초 NHN클라우드 침해에 이어 국내 클라우드 보안사고 잇따름",
+   "scale": "고객사 2000여곳·이용자 8만여명 추산",
+   "date": "2026-12-23",
+   "urls": [
+    "https://www.etnews.com/20261223000374"
+   ],
+   "title_ko": ""
+  },
+  "39a7bd2136": {
+   "id": "39a7bd2136",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "스마트카라",
+   "title": "스마트카라 A/S 관리시스템 해킹…고객 개인정보 유출, 기존 시스템 폐쇄",
+   "summary": "12월 18일 A/S 접수 시스템 접속 정보 외부 노출로 비인가 접근\n2022년 1월~2026년 9월 A/S 신청 고객의 이름·휴대전화·주소·문의 내용 유출\n주민번호·카드·계좌정보는 수집하지 않아 유출 제외\n기존 A/S 접수 시스템 영구 운영 종료, 보관 고객정보 파기 예정",
+   "scale": "",
+   "date": "2026-12-23",
+   "urls": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210454"
+   ],
+   "title_ko": ""
+  },
+  "59c71f7ac7": {
+   "id": "59c71f7ac7",
+   "region": "global",
+   "type": "해킹·침해",
+   "org": "스페인 교통총국(DGT)",
+   "title": "스페인 교통총국 사이버 공격…miDGT 앱·전자민원 포털 중단",
+   "summary": "성탄절 교통 특별 대책 기간 사이버 보안 사고로 일부 서비스 제한\nmiDGT 앱 서버 동기화 중단, 디지털 면허증·차량 서류 확인 불가\n전자민원 포털 접속 중단으로 온라인 민원 업무 마비\n공격 유형과 개인정보 유출 여부, 복구 시점 미공개",
+   "scale": "",
+   "date": "2026-12-23",
+   "urls": [
+    "https://www.boannews.com/news/articleView.html?idxno=148157"
+   ],
+   "title_ko": ""
   }
  },
  "since": "2026-12-12",
@@ -15779,10 +16131,7 @@
   "CVE-2026-96951",
   "CVE-2026-97229"
  ],
- "collected_at": "2026-12-23 08:22",
- "summarized_at": "2026-12-23 07:49",
- "down": [
-  "rss.donga.com",
-  "rss.etnews.com"
- ]
+ "collected_at": "2026-12-23 16:47",
+ "summarized_at": "2026-12-23 16:51",
+ "down": []
 }
