@@ -12014,6 +12014,84 @@
     "CVE-2026-129922",
     "CVE-2026-138442"
    ]
+  },
+  "https://www.boannews.com/news/articleView.html?idxno=148240": {
+   "url": "https://www.boannews.com/news/articleView.html?idxno=148240",
+   "title": "랜섬웨어 ‘건라’, 커리어넷 내부 데이터 공개... 개인 회원 정보 포함",
+   "date": "2026-12-24",
+   "source": "보안뉴스",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "f01a54d398"
+  },
+  "https://www.chosun.com/economy/market_trend/2026/12/24/G5SWKYJRMNSWKOBQMJSDINZWGY/": {
+   "url": "https://www.chosun.com/economy/market_trend/2026/12/24/G5SWKYJRMNSWKOBQMJSDINZWGY/",
+   "title": "본그룹, 랜섬웨어 공격 관련 정밀 조사… “개인정보 유출 없어”",
+   "date": "2026-12-24",
+   "source": "조선일보",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "9aadc283ee"
+  },
+  "https://www.donga.com/news/Economy/article/all/20261224/135262546/1": {
+   "url": "https://www.donga.com/news/Economy/article/all/20261224/135262546/1",
+   "title": "스타크래프트2 악성코드 감염 의심…블리자드, 맵 게시 기능 일시 중단",
+   "date": "2026-12-24",
+   "source": "동아일보",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "20487b3893"
+  },
+  "https://www.mt.co.kr/living/2026/12/24/2026122416403133897": {
+   "url": "https://www.mt.co.kr/living/2026/12/24/2026122416403133897",
+   "title": "'본죽' 본그룹 \"랜섬웨어 공격에 개인정보 유출 없어…심려끼쳐 죄송\"",
+   "date": "2026-12-24",
+   "source": "머니투데이",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "9aadc283ee"
+  },
+  "https://www.edaily.co.kr/News/Read?newsId=04660886645681800": {
+   "url": "https://www.edaily.co.kr/News/Read?newsId=04660886645681800",
+   "title": "본죽 운영사 본아이에프 “개인정보 유출 사실 없음 확인”",
+   "date": "2026-12-24",
+   "source": "이데일리",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "71a74f4774"
+  },
+  "https://www.edaily.co.kr/News/Read?newsId=04614966645681800": {
+   "url": "https://www.edaily.co.kr/News/Read?newsId=04614966645681800",
+   "title": "亞은행들, 성탄 연휴 노린 AI 해킹에 초비상…휴가도 반납",
+   "date": "2026-12-24",
+   "source": "이데일리",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "7f8b24b784"
+  },
+  "https://www.edaily.co.kr/News/Read?newsId=04601846645681800": {
+   "url": "https://www.edaily.co.kr/News/Read?newsId=04601846645681800",
+   "title": "잇단 해킹에 뜨는 보안주…SI 기업까지 수혜 확산",
+   "date": "2026-12-24",
+   "source": "이데일리",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "164eb67117"
+  },
+  "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73345": {
+   "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73345",
+   "title": "연말연시·설 연휴 기간 사이버공격 대비 주의사항",
+   "date": "2026-12-24",
+   "source": "보호나라",
+   "lang": "ko",
+   "cves": []
   }
  },
  "incidents": {
@@ -15260,6 +15338,85 @@
     "https://it.chosun.com/news/articleView.html?idxno=3000000004084"
    ],
    "title_ko": ""
+  },
+  "f01a54d398": {
+   "id": "f01a54d398",
+   "region": "kr",
+   "type": "랜섬웨어",
+   "org": "",
+   "title": "랜섬웨어 ‘건라’, 커리어넷 내부 데이터 공개... 개인 회원 정보 포함",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-24",
+   "urls": [
+    "https://www.boannews.com/news/articleView.html?idxno=148240"
+   ]
+  },
+  "9aadc283ee": {
+   "id": "9aadc283ee",
+   "region": "kr",
+   "type": "랜섬웨어",
+   "org": "본그룹",
+   "title": "본그룹, 랜섬웨어 공격 관련 정밀 조사… “개인정보 유출 없어”",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-24",
+   "urls": [
+    "https://www.chosun.com/economy/market_trend/2026/12/24/G5SWKYJRMNSWKOBQMJSDINZWGY/",
+    "https://www.mt.co.kr/living/2026/12/24/2026122416403133897"
+   ]
+  },
+  "20487b3893": {
+   "id": "20487b3893",
+   "region": "kr",
+   "type": "악성코드",
+   "org": "스타크래프트2",
+   "title": "스타크래프트2 악성코드 감염 의심…블리자드, 맵 게시 기능 일시 중단",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-24",
+   "urls": [
+    "https://www.donga.com/news/Economy/article/all/20261224/135262546/1"
+   ]
+  },
+  "71a74f4774": {
+   "id": "71a74f4774",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "본죽",
+   "title": "본죽 운영사 본아이에프 “개인정보 유출 사실 없음 확인”",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-24",
+   "urls": [
+    "https://www.edaily.co.kr/News/Read?newsId=04660886645681800"
+   ]
+  },
+  "7f8b24b784": {
+   "id": "7f8b24b784",
+   "region": "kr",
+   "type": "해킹·침해",
+   "org": "亞은행들",
+   "title": "亞은행들, 성탄 연휴 노린 AI 해킹에 초비상…휴가도 반납",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-24",
+   "urls": [
+    "https://www.edaily.co.kr/News/Read?newsId=04614966645681800"
+   ]
+  },
+  "164eb67117": {
+   "id": "164eb67117",
+   "region": "kr",
+   "type": "해킹·침해",
+   "org": "",
+   "title": "잇단 해킹에 뜨는 보안주…SI 기업까지 수혜 확산",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-24",
+   "urls": [
+    "https://www.edaily.co.kr/News/Read?newsId=04601846645681800"
+   ]
   }
  },
  "since": "2026-12-12",
@@ -17132,9 +17289,7 @@
   "CVE-2026-96951",
   "CVE-2026-97229"
  ],
- "collected_at": "2026-12-24 16:47",
+ "collected_at": "2026-12-24 17:41",
  "summarized_at": "2026-12-24 16:51",
- "down": [
-  "rss.donga.com"
- ]
+ "down": []
 }
