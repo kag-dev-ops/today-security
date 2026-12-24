@@ -11699,8 +11699,10 @@
    "source": "동아일보",
    "lang": "ko",
    "cves": [],
-   "kind": "incident",
-   "inc": "2252071784"
+   "ai": true,
+   "kind": "other",
+   "ko_title": "미 반도체 통제법에 ASML 등 타격, EU·일본 주권 침해 반발",
+   "summary": ""
   },
   "https://www.donga.com/news/Politics/article/all/20261223/135258589/2": {
    "url": "https://www.donga.com/news/Politics/article/all/20261223/135258589/2",
@@ -11709,8 +11711,309 @@
    "source": "동아일보",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
    "inc": "20e8ffda79"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210486": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210486",
+   "title": "국제성모병원도 환자정보 유출…한국신용카드결제 해킹 피해 확산",
+   "date": "2026-12-24",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "1d94dd2ae7"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210482": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210482",
+   "title": "서비스나우 AI 플랫폼 취약점, 패치 전 실제 악용…미 연방 민간기관에 25일까지 조치 요구",
+   "date": "2026-12-24",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [
+    "CVE-2026-138442"
+   ],
+   "ai": true,
+   "kind": "patch",
+   "ko_title": "서비스나우 AI 플랫폼 원격 코드 실행 취약점, 패치 전 실제 악용 확인",
+   "summary": "대상: 서비스나우 기업용 AI 플랫폼, CVE-2026-138442 (CVSS 4.0 9.3)\n로그인 없이 샌드박스 제한을 우회해 고객 환경에서 임의 코드 실행 가능\n패치 전 일부 고객 환경에서 실제 악용 확인, 피해 의심 고객에 개별 통지\nCISA KEV 등재, 연방 민간기관 조치 기한 12월 25일, 패치 버전 점검 필요"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210481": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210481",
+   "title": "미 오마하·더글러스카운티, 공동 행정망 랜섬웨어 피해…자료 탈취 확인",
+   "date": "2026-12-24",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "c0814e9130"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210475": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210475",
+   "title": "지슨, 무선백도어 해킹 탐지 시스템 나라장터 첫 등록…공공 보안시장 확대",
+   "date": "2026-12-24",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "지슨 무선백도어 탐지 시스템 ALPHA-H6G, 나라장터 종합쇼핑몰 첫 등록",
+   "summary": "조달청 우수조달물품 제3자단가계약 체결, 2028년 9월 18일까지 수의계약 가능\n회사 발표 기준 국내 5대 은행 등 주요 고객 36곳 확보"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210474": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210474",
+   "title": "대웅제약 그룹사 아이디에스앤트러스트 ERP 시스템 침해…임직원·협력사 개인정보 유출 가능성",
+   "date": "2026-12-24",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "ea386079dc"
+  },
+  "https://www.boannews.com/news/articleView.html?idxno=148237": {
+   "url": "https://www.boannews.com/news/articleView.html?idxno=148237",
+   "title": "시큐브, AI 기반 안티랜섬웨어 ‘rGRIFFIN 3.0’ 보안기능확인서 획득",
+   "date": "2026-12-24",
+   "source": "보안뉴스",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "시큐브 AI 안티랜섬웨어 알그리핀 3.0, 보안기능확인서 획득",
+   "summary": "윈도우·리눅스 버전 모두 보안기능확인서 획득, AI 랜섬웨어 탐지 에이전트 탑재\n파일 암호화 여부를 판단해 실시간 차단, 공격 과정 시각화와 실시간 백업 복구 지원\nAI 탐지 핵심 기술 국내 특허 등록, 미국·일본·유럽 특허 추진"
+  },
+  "https://www.boannews.com/news/articleView.html?idxno=148233": {
+   "url": "https://www.boannews.com/news/articleView.html?idxno=148233",
+   "title": "연말 선물 택배로 위장한 ‘스미싱’ 주의보... 피싱 사이트서 정보 빼간다",
+   "date": "2026-12-24",
+   "source": "보안뉴스",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "69bd02cc25"
+  },
+  "https://www.boannews.com/news/articleView.html?idxno=148191": {
+   "url": "https://www.boannews.com/news/articleView.html?idxno=148191",
+   "title": "영국 집권 노동당 데이터 침해... 당원·지지자 개인정보 일부 무단 접근",
+   "date": "2026-12-24",
+   "source": "보안뉴스",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "09a6814db5"
+  },
+  "https://www.boannews.com/news/articleView.html?idxno=148230": {
+   "url": "https://www.boannews.com/news/articleView.html?idxno=148230",
+   "title": "AI 학습 ‘콴다’ 11만5000여명 개인정보 추가 유출",
+   "date": "2026-12-24",
+   "source": "보안뉴스",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "9835ec477d"
+  },
+  "https://www.boannews.com/news/articleView.html?idxno=148226": {
+   "url": "https://www.boannews.com/news/articleView.html?idxno=148226",
+   "title": "왓챠, 694명 개인정보 유출... ‘크리덴셜 스터핑’에 회원 계정 무단 접속도",
+   "date": "2026-12-24",
+   "source": "보안뉴스",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "31040cdfa7"
+  },
+  "https://www.boannews.com/news/articleView.html?idxno=148221": {
+   "url": "https://www.boannews.com/news/articleView.html?idxno=148221",
+   "title": "홈플러스, 8700명 임직원 개인정보 유출",
+   "date": "2026-12-24",
+   "source": "보안뉴스",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "fbbb64e418"
+  },
+  "https://www.etnews.com/20261224000004": {
+   "url": "https://www.etnews.com/20261224000004",
+   "title": "지오이스트·국방정보통신협회, AI 기반 사이버 침해 대응 기술 협력",
+   "date": "2026-12-24",
+   "source": "전자신문",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "지오이스트·국방정보통신협회, AI 기반 침해사고 대응 기술 협력",
+   "summary": "국방 AI 침해사고 대응 솔루션 ABSR V1.0 실증·확산 업무협약 체결\n네트워크 위협 탐지·차단과 자동화 공격 식별 기능을 한 장비에 통합\n보안기능확인서·GS 인증 보유, 세미나·기술교류회 공동 개최 계획"
+  },
+  "https://zdnet.co.kr/view/?no=20261224154957": {
+   "url": "https://zdnet.co.kr/view/?no=20261224154957",
+   "title": "'OLED 기술 중국 유출' LG디스플레이 전 직원 징역 8년",
+   "date": "2026-12-24",
+   "source": "ZDNet Korea",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "LG디스플레이 OLED 기술 중국 유출 전 직원, 2심서 형량 가중",
+   "summary": "대형 OLED 설계도면·생산수율 정보를 중국 경쟁사에 유출한 혐의로 기소\n서울고법 2심, 윤 모 씨 징역 8년·벌금 7억원으로 1심보다 형량 높임\n박 모 씨 징역 2년 법정구속, 피고인 3명 벌금 합계 13억원"
+  },
+  "https://it.chosun.com/news/articleView.html?idxno=3000000004112": {
+   "url": "https://it.chosun.com/news/articleView.html?idxno=3000000004112",
+   "title": "대만AI 공급망 노리는 랜섬웨어… 어드밴텍 또 보안 침해",
+   "date": "2026-12-24",
+   "source": "IT조선",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "ed683eead4"
+  },
+  "https://it.chosun.com/news/articleView.html?idxno=3000000004111": {
+   "url": "https://it.chosun.com/news/articleView.html?idxno=3000000004111",
+   "title": "‘스타크래프트2’ 악성코드 탐지 잇따라… 블리자드 긴급 차단",
+   "date": "2026-12-24",
+   "source": "IT조선",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "3096da636f"
+  },
+  "https://it.chosun.com/news/articleView.html?idxno=3000000004084": {
+   "url": "https://it.chosun.com/news/articleView.html?idxno=3000000004084",
+   "title": "日 반다이남코, 게임 이용자 정보 유출… 최대 50만 계정 피해",
+   "date": "2026-12-24",
+   "source": "IT조선",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "0ce6d6855c"
+  },
+  "https://www.chosun.com/economy/tech_it/2026/12/24/HEYTCMRRMU4TAY3DMQYDKZDGGQ/": {
+   "url": "https://www.chosun.com/economy/tech_it/2026/12/24/HEYTCMRRMU4TAY3DMQYDKZDGGQ/",
+   "title": "中 개방형 AI 모델, 해킹에 악용…“초보 범죄자도 수십곳 동시 공격”",
+   "date": "2026-12-24",
+   "source": "조선일보",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "중국 오픈웨이트 AI 모델, 사이버 공격 악용 우려",
+   "summary": "딥시크·키미·GLM 등 가중치 공개형 모델이 사이버 공격에 악용되고 있다는 분석\n초보 범죄자도 여러 곳을 동시에 공격할 수 있다는 파이낸셜타임스 보도 내용"
+  },
+  "https://www.chosun.com/economy/tech_it/2026/12/24/GNTDQZBVMYYTKOJYGA3TKNRTGM/": {
+   "url": "https://www.chosun.com/economy/tech_it/2026/12/24/GNTDQZBVMYYTKOJYGA3TKNRTGM/",
+   "title": "블리자드, ‘스타크래프트2’ 악성코드 유포 의혹 조사 착수",
+   "date": "2026-12-24",
+   "source": "조선일보",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "3096da636f"
+  },
+  "https://www.chosun.com/economy/tech_it/2026/12/24/GE4GIOBQMU3TSMBVGA3TGYLCGM/": {
+   "url": "https://www.chosun.com/economy/tech_it/2026/12/24/GE4GIOBQMU3TSMBVGA3TGYLCGM/",
+   "title": "델인터내셔널, 개인정보 유출로 과징금 6억3400만원",
+   "date": "2026-12-24",
+   "source": "조선일보",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "9ffcaeb8ec"
+  },
+  "https://www.seoul.co.kr/news/newsView.php?id=20261224500174": {
+   "url": "https://www.seoul.co.kr/news/newsView.php?id=20261224500174",
+   "title": "교사 42% “교육활동 침해·악성민원 피해 경험”",
+   "date": "2026-12-24",
+   "source": "서울신문",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "교사 41.8% 교육활동 침해 경험, 피해 교사 81.2% 보호 절차 미이용",
+   "summary": "교사노동조합연맹 설문(교사 3552명) 결과, 올해 침해·악성민원 피해 41.8%\n침해 유형 1위는 정당한 생활지도 불응·교육활동 방해 55.1%\n지역교권보호위원회 미개최 이유 1위는 2차 피해 우려 51.7%"
+  },
+  "https://www.fnnews.com/news/202612241035255582": {
+   "url": "https://www.fnnews.com/news/202612241035255582",
+   "title": "1만6천명 개인정보 유출 델인터내셔널, 과징금 6.3억 제재",
+   "date": "2026-12-24",
+   "source": "파이낸셜뉴스",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "9ffcaeb8ec"
+  },
+  "https://view.asiae.co.kr/article/2026122408575348716": {
+   "url": "https://view.asiae.co.kr/article/2026122408575348716",
+   "title": "‘1만6000명 개인정보 유출’ 델인터내셔널에 과징금 6억",
+   "date": "2026-12-24",
+   "source": "아시아경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "9ffcaeb8ec"
+  },
+  "https://biz.heraldcorp.com/article/10979751": {
+   "url": "https://biz.heraldcorp.com/article/10979751",
+   "title": "학부모 카톡에 가슴이 철렁…교권침해 교사 81.2% 보호제도 이용 못했다 [세상&]",
+   "date": "2026-12-24",
+   "source": "헤럴드경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "교사 41.8% 교육활동 침해 경험, 피해 교사 81.2% 보호 절차 미이용",
+   "summary": "교사노동조합연맹 설문(교사 3552명) 결과, 올해 침해·악성민원 피해 41.8%\n침해 유형 1위는 정당한 생활지도 불응·교육활동 방해 55.1%\n지역교권보호위원회 미개최 이유 1위는 2차 피해 우려 51.7%"
+  },
+  "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html": {
+   "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+   "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+   "date": "2026-12-24",
+   "source": "The Hacker News",
+   "lang": "en",
+   "cves": [],
+   "ai": true,
+   "kind": "patch",
+   "ko_title": "Windows 11·Server SMB 서명 우회 취약점 미패치, 마이크로소프트 경고",
+   "summary": "대상: Windows 11 23H2~26H2, Windows Server 2022·2025 (CVE-2026-126983, CVSS 7.4)\nAES-GMAC 서명 세션을 가로채면 세션 위조로 로그인 사용자의 파일 변조 가능\n악용은 확인되지 않았고 마이크로소프트 보안 업데이트 개발 중\n임시 조치로 SMB 암호화 강제 적용 권장, RDMA 환경은 암호화 강제만 가능"
+  },
+  "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html": {
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+   "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+   "date": "2026-12-24",
+   "source": "The Hacker News",
+   "lang": "en",
+   "cves": [
+    "CVE-2026-156441"
+   ],
+   "ai": true,
+   "kind": "patch",
+   "ko_title": "Movable Type·CatDV 취약점 4건 KEV 등재, 실제 악용 확인",
+   "summary": "대상: Quantum CatDV Server 10.8.0 및 Six Apart Movable Type 취약점 4건\nCatDV 제로데이로 관리자 계정을 만든 뒤 리포팅 기능으로 서버 파일 쓰기\nCatDV 고객사 1곳 공격 확인, 10.8.1 패치 적용 전까지 서버 오프라인 권고\nCISA KEV 등재, 연방 기관 조치 기한 12월 26일, MT CVE-2026-144980도 악용 확인"
+  },
+  "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73344": {
+   "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73344",
+   "title": "ServiceNow 제품 보안 업데이트 권고",
+   "date": "2026-12-24",
+   "source": "보호나라",
+   "lang": "ko",
+   "cves": [
+    "CVE-2026-129922",
+    "CVE-2026-138442"
+   ]
   }
  },
  "incidents": {
@@ -13329,12 +13632,13 @@
    "region": "kr",
    "type": "개인정보 유출",
    "org": "매스프레소(콴다)",
-   "title": "AI 학습 플랫폼 콴다 해킹, 회원 9490명 개인정보 유출",
-   "summary": "5~14일 시스템 보안 취약점 악용해 회원 개인정보 조회\n시험 대비 서비스 6261명 정보 최다, 시험지 이미지·AI 튜터 대화 노출\n접근권한 검증 결함과 인증 우회 취약점 악용 확인",
-   "scale": "9490명",
+   "title": "AI 학습 플랫폼 콴다 해킹, 유출 규모 12만명 이상으로 확대",
+   "summary": "개발·시험 서버의 회원 정보 사본과 내부 회원 관리 프로그램 취약점 악용해 조회\n당초 9490명에서 추가로 약 11만5천명 확인, 총 12만명 이상 유출\n이름·이메일·소셜 로그인 식별값 등 항목 유출, 회원마다 유출 항목 상이",
+   "scale": "12만4748건",
    "date": "2026-12-17",
    "urls": [
-    "https://www.dailysecu.com/news/articleView.html?idxno=210314"
+    "https://www.dailysecu.com/news/articleView.html?idxno=210314",
+    "https://www.boannews.com/news/articleView.html?idxno=148230"
    ],
    "title_ko": ""
   },
@@ -14614,15 +14918,16 @@
    "region": "kr",
    "type": "개인정보 유출",
    "org": "한국신용카드결제(KOCES)",
-   "title": "한국신용카드결제 정산 시스템 해킹…카드번호 등 개인신용정보 유출",
-   "summary": "12일 오전 11시 24분경 가맹점 SmartRPA 시스템 관리자 계정 탈취로 비인가 접근\n16일 침해 사실 인지, 17일 금융감독원·개인정보보호위원회·KISA에 신고\n고객번호·이름·신용카드번호·휴대전화번호 유출, 암호화된 카드번호와 복호화 함수도 유출\n위탁받은 의료기관 환자 개인정보도 함께 유출, 탈취 계정 삭제 및 해외 IP 차단 조치",
+   "title": "한국신용카드결제 해킹 확산, 국제성모병원 환자정보 유출",
+   "summary": "12월 12일 외부 공격자가 가맹점 업무 시스템 스마트RPA에 무단 접근\n국제성모병원 2020년 7월~2025년 12월 결제 고객 일부 환자번호 유출\n카드 유효기간·CVC·의료정보는 제외, 카드번호 유출 범위는 미공개\n병원은 사고 9일 뒤 통보받아 공지, 탈취 계정 삭제·해외 IP 차단 조치",
    "scale": "",
    "date": "2026-12-23",
    "urls": [
     "https://www.boannews.com/news/articleView.html?idxno=148203",
     "https://www.fnnews.com/news/202612231431216233",
     "https://www.etnews.com/20261223000453",
-    "https://www.dailysecu.com/news/articleView.html?idxno=210469"
+    "https://www.dailysecu.com/news/articleView.html?idxno=210469",
+    "https://www.dailysecu.com/news/articleView.html?idxno=210486"
    ],
    "title_ko": ""
   },
@@ -14702,14 +15007,15 @@
    "region": "kr",
    "type": "개인정보 유출",
    "org": "홈플러스",
-   "title": "홈플러스 외부 해킹…임직원 약 8700명 개인정보 유출, 고객 피해 정황 없어",
-   "summary": "임직원 개인정보 약 8,700명분 유출",
-   "scale": "약 8,700명",
+   "title": "홈플러스 정보시스템 해킹, 임직원 약 8700명 개인정보 유출",
+   "summary": "12월 20일 새벽 외부 공격자가 사내 정보시스템에 불법 접근\n임직원 약 8700명의 이름·생년월일·휴대전화번호·암호화 비밀번호 유출\n고객 관련 정보는 유출되지 않은 것으로 알려짐, 해외 IP 접속 차단과 신고 완료",
+   "scale": "임직원 약 8700명",
    "date": "2026-12-23",
    "urls": [
     "https://www.chosun.com/economy/market_trend/2026/12/23/MRRWEYJRHAZDMMZQGZSDMNDGGY/",
     "https://www.edaily.co.kr/News/Read?newsId=06182806645681472",
-    "https://www.donga.com/news/Economy/article/all/20261223/135258544/1"
+    "https://www.donga.com/news/Economy/article/all/20261223/135258544/1",
+    "https://www.boannews.com/news/articleView.html?idxno=148221"
    ],
    "title_ko": ""
   },
@@ -14816,9 +15122,9 @@
    "region": "kr",
    "type": "개인정보 유출",
    "org": "외교부",
-   "title": "외교부 영사안전콜센터 해킹, 직원 210명 개인정보 유출",
+   "title": "외교부 영사콜센터 해킹, 210명 정보 유출",
    "summary": "상담관 등 직원 210명 개인정보 유출",
-   "scale": "직원 210명",
+   "scale": "210명",
    "date": "2026-12-23",
    "urls": [
     "https://www.donga.com/news/Politics/article/all/20261223/135257733/1",
@@ -14826,18 +15132,134 @@
    ],
    "title_ko": ""
   },
-  "2252071784": {
-   "id": "2252071784",
+  "9ffcaeb8ec": {
+   "id": "9ffcaeb8ec",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "델인터내셔널",
+   "title": "델인터내셔널 고객 1만6천명 개인정보 유출, 과징금 6억3400만원",
+   "summary": "2024년 2월 해커가 탈취한 기존 계정으로 제품 보증·고객 지원 포털에 침입\nAPI로 기업·개인 고객 1만6420명의 이름·주소·주문·보증 정보 조회\nAPI 호출량 최대 10만 배 급증에도 한 달 넘게 탐지·대응 안 함\n인증 절차 미비로 권한 없는 접근 허용, 개인정보위 과징금 부과",
+   "scale": "1만6420명",
+   "date": "2026-12-24",
+   "urls": [
+    "https://www.fnnews.com/news/202612241035255582",
+    "https://view.asiae.co.kr/article/2026122408575348716",
+    "https://www.chosun.com/economy/tech_it/2026/12/24/GE4GIOBQMU3TSMBVGA3TGYLCGM/"
+   ],
+   "title_ko": ""
+  },
+  "c0814e9130": {
+   "id": "c0814e9130",
    "region": "global",
-   "type": "해킹·침해",
-   "org": "",
-   "title": "美 반도체 통제법에 ASML 등 타격… EU-日 “주권 침해” 동시 반발",
-   "summary": "",
+   "type": "랜섬웨어",
+   "org": "오마하시·더글러스카운티(미국)",
+   "title": "미 오마하·더글러스카운티 공동 행정망 랜섬웨어 피해, 자료 탈취 확인",
+   "summary": "12월 13일부터 공동 행정망 랜섬웨어 공격으로 행정 서비스 차질\n운영기관 DOTComm, 마이크로소프트 웹서버 취약점 NemesIIS 악용 침입 밝힘\nINC 조직이 공격을 주장하며 자료 공개 협박, 시·카운티는 자료 탈취 확인\n인터넷·전화망과 경찰 업무 시스템 장애, 영향 인원과 복구 시점 미정",
    "scale": "",
    "date": "2026-12-24",
    "urls": [
-    "https://www.donga.com/news/Economy/article/all/20261224/135258874/2"
-   ]
+    "https://www.dailysecu.com/news/articleView.html?idxno=210481"
+   ],
+   "title_ko": ""
+  },
+  "ea386079dc": {
+   "id": "ea386079dc",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "아이디에스앤트러스트(대웅제약 그룹사)",
+   "title": "대웅제약 그룹사 아이디에스앤트러스트 ERP 침해, 임직원·협력사 개인정보 유출 가능성",
+   "summary": "12월 11일 ERP 시스템 침해 정황 발견, 감염 서버 분리와 신규 서버 구축\n전·현직 임직원의 성명·사번·이메일·전화번호 등 유출 가능성\n실제 반출 여부, 피해 인원, 최초 침투 경로는 미확인\nKISA 신고 완료, 외부 고객사 시스템 연계와 피해 여부는 미확인",
+   "scale": "",
+   "date": "2026-12-24",
+   "urls": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210474"
+   ],
+   "title_ko": ""
+  },
+  "69bd02cc25": {
+   "id": "69bd02cc25",
+   "region": "kr",
+   "type": "피싱·스미싱",
+   "org": "CJ대한통운(사칭)",
+   "title": "CJ대한통운 사칭 연말 택배 스미싱 기승, 피싱 사이트로 개인정보 탈취",
+   "summary": "배송 보류·재배송 등을 명목으로 문자 링크 접속과 개인정보 입력 유도\n피싱 사이트 연결, 보안 프로그램 설치를 유도해 악성 앱 실행한 사례 있음\n보안뉴스 URL 대조 결과 피싱 사이트로 표시, 호스트 IP 국가는 중국\nCJ대한통운은 12월 10일 공지로 배송지 변경·추가 결제 문자 주의 안내",
+   "scale": "",
+   "date": "2026-12-24",
+   "urls": [
+    "https://www.boannews.com/news/articleView.html?idxno=148233"
+   ],
+   "title_ko": ""
+  },
+  "09a6814db5": {
+   "id": "09a6814db5",
+   "region": "global",
+   "type": "해킹·침해",
+   "org": "영국 노동당",
+   "title": "영국 집권 노동당 데이터 침해, 당원·지지자 개인정보 일부 열람 가능성",
+   "summary": "당원·지지자 개인정보 일부 열람 가능성, 온라인 선거운동·당원 관리 도구 가동 중단\n핵심 당원 관리·후원 시스템과 금융 정보는 무단 접근 없었다고 당 측 설명\n국가사이버보안센터·정보위원회·경찰 신고, 피해 인원과 공격 주체 미공개\n피해자에게는 1월 노출 정보를 자세히 다시 알리기로 함",
+   "scale": "",
+   "date": "2026-12-24",
+   "urls": [
+    "https://www.boannews.com/news/articleView.html?idxno=148191"
+   ],
+   "title_ko": ""
+  },
+  "31040cdfa7": {
+   "id": "31040cdfa7",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "왓챠",
+   "title": "왓챠 694명 개인정보 유출, 크리덴셜 스터핑으로 계정 무단 접속",
+   "summary": "21일 외부 공격으로 회원 694명의 선물하기 1289건 정보 유출\n회원 1명은 계정 인증값·구독권 상태·결제 시각 등 프로필 정보 유출\nTV 로그인 인증번호를 무작위로 입력하는 크리덴셜 스터핑으로 계정 접속\n공격 계정 차단과 TV 로그인 보안 강화, 선물하기 취약점 수정, KISA 신고 완료",
+   "scale": "694명",
+   "date": "2026-12-24",
+   "urls": [
+    "https://www.boannews.com/news/articleView.html?idxno=148226"
+   ],
+   "title_ko": ""
+  },
+  "ed683eead4": {
+   "id": "ed683eead4",
+   "region": "global",
+   "type": "랜섬웨어",
+   "org": "어드밴텍(Advantech)",
+   "title": "어드밴텍 침해 사고, 랜섬웨어 조직 표적 재발",
+   "summary": "23일 공시로 사이버 공격 확인, 회사 측은 중대한 영향은 없다고 밝힘\n랜섬웨어 조직 젠틀맨이 피해 기업 명단에 올리고 약 1TB 데이터 확보 주장\n9월 카오스 조직의 500GB 탈취 주장에 이은 두 번째 공격\n젠틀맨과의 직접 연관성은 회사가 언급하지 않아 미확인",
+   "scale": "약 1TB (공격 조직 주장)",
+   "date": "2026-12-24",
+   "urls": [
+    "https://it.chosun.com/news/articleView.html?idxno=3000000004112"
+   ],
+   "title_ko": ""
+  },
+  "3096da636f": {
+   "id": "3096da636f",
+   "region": "global",
+   "type": "악성코드",
+   "org": "블리자드엔터테인먼트",
+   "title": "스타크래프트2 유즈맵 악성코드 탐지 잇따라, 블리자드 조사 착수",
+   "summary": "배틀넷 캐시 폴더에서 백도어·랜섬웨어 탐지 제보 잇따라, 맵 목록만 열어도 경고 주장\n블리자드는 문제 계정 차단과 관련 맵 삭제, 아케이드 맵 게시 일시 중단\n소수 PC에 의심 파일이 임시 저장된 것으로 보이며 실행 흔적은 미확인",
+   "scale": "",
+   "date": "2026-12-24",
+   "urls": [
+    "https://it.chosun.com/news/articleView.html?idxno=3000000004111",
+    "https://www.chosun.com/economy/tech_it/2026/12/24/GNTDQZBVMYYTKOJYGA3TKNRTGM/"
+   ],
+   "title_ko": ""
+  },
+  "0ce6d6855c": {
+   "id": "0ce6d6855c",
+   "region": "global",
+   "type": "개인정보 유출",
+   "org": "반다이남코엔터테인먼트",
+   "title": "반다이남코엔터테인먼트 모바일 게임 개발 시스템 침입, 이용자 정보 유출",
+   "summary": "개발 시스템 무단 접속을 17일 확인, 이튿날 접속 경로 차단\n구매 이력·IP 주소·단말기 식별 정보 등 최대 50만 계정 유출\n회사 설명으로 이름·주소·전화번호·이메일·비밀번호·카드번호는 미유출\n2차 피해는 미확인, 개인정보보호위원회 등 당국 보고 절차 진행 중",
+   "scale": "최대 50만 계정",
+   "date": "2026-12-24",
+   "urls": [
+    "https://it.chosun.com/news/articleView.html?idxno=3000000004084"
+   ],
+   "title_ko": ""
   }
  },
  "since": "2026-12-12",
@@ -16710,7 +17132,9 @@
   "CVE-2026-96951",
   "CVE-2026-97229"
  ],
- "collected_at": "2026-12-24 08:24",
- "summarized_at": "2026-12-24 07:48",
- "down": []
+ "collected_at": "2026-12-24 16:47",
+ "summarized_at": "2026-12-24 16:51",
+ "down": [
+  "rss.donga.com"
+ ]
 }
