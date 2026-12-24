@@ -12320,6 +12320,73 @@
    "kind": "patch",
    "ko_title": "MongoDB Ops Manager 치명적 취약점…관리자 비밀번호 재설정 가능",
    "summary": "Ops Manager 치명적 취약점으로 Global Owner 계정 비밀번호 재설정 가능\n공격 성공 시 전체 관리자 권한 획득 위험"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210494": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210494",
+   "title": "[단독 후속] 랜섬웨어 조직 건라 해킹 주장 커리어넷, 개인정보 유출 공식 확인…이력서·AI 직무역량검사 결과까지",
+   "date": "2026-12-25",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "f01a54d398"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210493": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210493",
+   "title": "대원엔터테인먼트 채널J, 관리자 페이지 45시간 노출…회원 개인정보 유출 우려",
+   "date": "2026-12-25",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "62e931b4d2"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210492": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210492",
+   "title": "대원엔터테인먼트 채널J, 관리자 페이지 45시간 노출…회원 개인정보 유출 우려",
+   "date": "2026-12-25",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "62e931b4d2"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210491": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210491",
+   "title": "극동대, 개인정보 추가 유출 정황…주민등록번호 포함 입시·생활관 자료 11만여 건",
+   "date": "2026-12-25",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "1e59a13226"
+  },
+  "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html": {
+   "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+   "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+   "date": "2026-12-25",
+   "source": "The Hacker News",
+   "lang": "en",
+   "cves": [],
+   "ai": true,
+   "kind": "patch",
+   "ko_title": "PaperCut NG/MF 미패치 제로데이 다수 적극 악용…인터넷 노출 서버 위험",
+   "summary": "인터넷에 노출된 NG/MF 서버 대상 다수 제로데이 취약점 공격 진행 중\nAI 활용 다단계 공격으로 연말 연휴 인력 공백을 노린 것으로 추정\n수정 버전 26.0.8·25.0.15 12월 28일 23시(UTC) 배포 예정, CVE 미공개\n배포 전까지 인터넷 노출 서버 접근 차단과 침해지표 점검 권고"
+  },
+  "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/": {
+   "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+   "title": "Singapore healthcare data breach impacts 1.1 million people",
+   "date": "2026-12-25",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "ffab61f442"
   }
  },
  "incidents": {
@@ -15662,14 +15729,15 @@
   "f01a54d398": {
    "id": "f01a54d398",
    "region": "kr",
-   "type": "랜섬웨어",
+   "type": "개인정보 유출",
    "org": "한국직업능력연구원(커리어넷)",
-   "title": "랜섬웨어 조직 건라, 커리어넷 내부 데이터 공개…회원 개인정보 포함",
-   "summary": "건라(GUNRA)가 커리어넷 내부 데이터·회원 개인정보 탈취 주장\n공격자 주장 50GB 중 회원 ID·이름·생년월일·휴대전화·이메일·주소 목록 캡처 6장을 다크웹 유출 사이트에 게시\n협상 기한 경과 후 샘플 공개, 협박 수위를 높인 것으로 해석\n탈취 규모와 내용은 공격자 주장으로 확인되지 않음",
-   "scale": "공격자 주장 50GB (미확인)",
+   "title": "커리어넷 개인정보 유출 공식 확인…이력서·AI 직무역량검사 결과 포함",
+   "summary": "취업포털 커리어 회원정보·이력서·해시 처리 비밀번호 유출 확인\nAI 직무역량검사 C16 회원정보·검사 결과·해시 비밀번호도 유출\n주민등록번호는 수집하지 않으며 전체 피해 인원은 미공개\n랜섬웨어 조직 건라의 공격 주장과 직접 연관성은 아직 미확인\n회원 비밀번호 변경 및 채용 제안 사칭 문자·이메일 주의 당부",
+   "scale": "전체 피해 인원 미공개",
    "date": "2026-12-24",
    "urls": [
-    "https://www.boannews.com/news/articleView.html?idxno=148240"
+    "https://www.boannews.com/news/articleView.html?idxno=148240",
+    "https://www.dailysecu.com/news/articleView.html?idxno=210494"
    ],
    "title_ko": ""
   },
@@ -15686,6 +15754,49 @@
     "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/"
    ],
    "title_ko": "KFC 재팬, 외부 클라우드 데이터 분석 서비스 해킹으로 고객정보 유출 우려"
+  },
+  "62e931b4d2": {
+   "id": "62e931b4d2",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "대원엔터테인먼트(채널J)",
+   "title": "대원엔터테인먼트 채널J 관리자 페이지 45시간 노출…회원 개인정보 유출 우려",
+   "summary": "홈페이지 로그인 방식 변경 중 관리자 인증 오작동으로 관리자 페이지 노출\n노출 기간 약 45시간, 21일 오후 1시부터 23일 오전 10시까지\n유출 가능 항목은 이름·생년월일·성별·연락처·주소·이메일 6개\n외부인 실제 접속과 회원정보 열람 여부는 접속 기록 조사 중\n23일 페이지 복구·외부 접근 차단, 24일 개인정보보호위원회 신고 완료",
+   "scale": "노출 가능 항목 6개, 피해 인원 미공개",
+   "date": "2026-12-25",
+   "urls": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210493",
+    "https://www.dailysecu.com/news/articleView.html?idxno=210492"
+   ],
+   "title_ko": ""
+  },
+  "1e59a13226": {
+   "id": "1e59a13226",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "극동대학교",
+   "title": "극동대, 개인정보 추가 유출 정황…주민등록번호 포함 입시·생활관 자료 11만여 건",
+   "summary": "입시시스템 9만1529행과 생활관 학생 명단 2만5603건 유출 정황 확인\n입시 지원자 주민등록번호·보호자 정보 포함, 명의도용 등 2차 피해 우려\n9일 공개한 학생역량강화시스템 유출에 이어 교내 전수 점검 중 추가 확인\n접근 차단·취약점 개선 진행, 실제 반출 건수와 침입 경로는 미공개",
+   "scale": "합계 11만7132행·건 (유출 추정 규모, 실제 피해 건수 미확정)",
+   "date": "2026-12-25",
+   "urls": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210491"
+   ],
+   "title_ko": ""
+  },
+  "ffab61f442": {
+   "id": "ffab61f442",
+   "region": "global",
+   "type": "개인정보 유출",
+   "org": "NHG Health(싱가포르 공공의료그룹)",
+   "title": "Singapore healthcare data breach impacts 1.1 million people",
+   "summary": "8~9월 세 차례 CRM 시스템 침입, 12월 22일 보안 점검 중 탐지\n환자 피드백 설문 앱의 애플리케이션 취약점과 세션 키 오용으로 침입\n의료기록·금융정보는 노출되지 않았다고 기관 측 발표\n데이터 변조·반출 증거 없고 몸값 요구도 없었다고 보건장관 밝힘\n해당 계정 비활성화, 환자 경험 설문 시스템 오프라인 전환",
+   "scale": "약 110만 명",
+   "date": "2026-12-25",
+   "urls": [
+    "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/"
+   ],
+   "title_ko": "싱가포르 NHG Health CRM 시스템 침해…약 110만 명 개인정보 노출"
   }
  },
  "since": "2026-12-12",
@@ -17558,10 +17669,9 @@
   "CVE-2026-96951",
   "CVE-2026-97229"
  ],
- "collected_at": "2026-12-25 01:31",
- "summarized_at": "2026-12-25 00:52",
+ "collected_at": "2026-12-25 07:47",
+ "summarized_at": "2026-12-25 07:49",
  "down": [
-  "rss.donga.com",
-  "rss.etnews.com"
+  "rss.donga.com"
  ]
 }
