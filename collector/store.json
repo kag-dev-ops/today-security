@@ -12387,6 +12387,16 @@
    "ai": true,
    "kind": "incident",
    "inc": "ffab61f442"
+  },
+  "https://www.donga.com/news/Economy/article/all/20261224/135264979/2": {
+   "url": "https://www.donga.com/news/Economy/article/all/20261224/135264979/2",
+   "title": "[단독]해킹 공포에 美연준 출신 등 모시기… 보안 임원 1년새 36% 늘어",
+   "date": "2026-12-25",
+   "source": "동아일보",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "a554b3a9bf"
   }
  },
  "incidents": {
@@ -15797,6 +15807,19 @@
     "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/"
    ],
    "title_ko": "싱가포르 NHG Health CRM 시스템 침해…약 110만 명 개인정보 노출"
+  },
+  "a554b3a9bf": {
+   "id": "a554b3a9bf",
+   "region": "kr",
+   "type": "해킹·침해",
+   "org": "",
+   "title": "해킹 공포에 美연준 출신 등 모시기… 보안 임원 1년새 36% 늘어",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-25",
+   "urls": [
+    "https://www.donga.com/news/Economy/article/all/20261224/135264979/2"
+   ]
   }
  },
  "since": "2026-12-12",
@@ -17669,9 +17692,7 @@
   "CVE-2026-96951",
   "CVE-2026-97229"
  ],
- "collected_at": "2026-12-25 07:47",
+ "collected_at": "2026-12-25 08:26",
  "summarized_at": "2026-12-25 07:49",
- "down": [
-  "rss.donga.com"
- ]
+ "down": []
 }
