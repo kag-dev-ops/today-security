@@ -12870,6 +12870,86 @@
    "ai": true,
    "kind": "incident",
    "inc": "352d4106f9"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210496": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210496",
+   "title": "[단독] 네이버클라우드, 12월 23일 사이버 침해사고 발생…KISA 조사 착수",
+   "date": "2026-12-25",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "12dbf65d7b"
+  },
+  "https://it.chosun.com/news/articleView.html?idxno=3000000004203": {
+   "url": "https://it.chosun.com/news/articleView.html?idxno=3000000004203",
+   "title": "관세청 여행자 세관신고 웹 AI해킹… 86만명 개인정보 노출 추정",
+   "date": "2026-12-25",
+   "source": "IT조선",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "b3270a4bce"
+  },
+  "https://www.donga.com/news/Economy/article/all/20261225/135266522/1": {
+   "url": "https://www.donga.com/news/Economy/article/all/20261225/135266522/1",
+   "title": "관세청, 세관 신고 웹사이트 해킹…여행객 약 86만 명 개인 정보 유출",
+   "date": "2026-12-25",
+   "source": "동아일보",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "b3270a4bce"
+  },
+  "https://www.donga.com/news/Economy/article/all/20261225/135266490/1": {
+   "url": "https://www.donga.com/news/Economy/article/all/20261225/135266490/1",
+   "title": "관세청도 AI 해킹에 당했다…86만명 세관신고 정보 등 유출",
+   "date": "2026-12-25",
+   "source": "동아일보",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "b3270a4bce"
+  },
+  "https://www.donga.com/news/Economy/article/all/20261225/135266474/1": {
+   "url": "https://www.donga.com/news/Economy/article/all/20261225/135266474/1",
+   "title": "[속보]관세청도 AI 해킹에 당했다…86만명 세관신고 정보 등 유출",
+   "date": "2026-12-25",
+   "source": "동아일보",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "b3270a4bce"
+  },
+  "https://www.seoul.co.kr/news/newsView.php?id=20261225500146": {
+   "url": "https://www.seoul.co.kr/news/newsView.php?id=20261225500146",
+   "title": "‘AI 해킹’ 비상 걸린 호주…연휴 기간 정부 온라인 서비스 중단",
+   "date": "2026-12-25",
+   "source": "서울신문",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "06402f92a8"
+  },
+  "https://www.mk.co.kr/news/society/12243029": {
+   "url": "https://www.mk.co.kr/news/society/12243029",
+   "title": "[포토] 진도 해상서 화물선 충돌…기름 유출",
+   "date": "2026-12-26",
+   "source": "매일경제",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "93d0def314"
+  },
+  "https://www.edaily.co.kr/News/Read?newsId=01666246645682128": {
+   "url": "https://www.edaily.co.kr/News/Read?newsId=01666246645682128",
+   "title": "\"접속 불가\" 연세대, 두 달 만에 또 해킹…경찰, 랜섬웨어 추정",
+   "date": "2026-12-25",
+   "source": "이데일리",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "ec53678e31"
   }
  },
  "incidents": {
@@ -16166,7 +16246,8 @@
    "urls": [
     "https://www.mt.co.kr/society/2026/12/24/2026122422585210058",
     "https://www.dailysecu.com/news/articleView.html?idxno=210495",
-    "https://www.boannews.com/news/articleView.html?idxno=148242"
+    "https://www.boannews.com/news/articleView.html?idxno=148242",
+    "https://www.edaily.co.kr/News/Read?newsId=01666246645682128"
    ],
    "title_ko": ""
   },
@@ -16307,7 +16388,11 @@
     "https://www.mt.co.kr/society/2026/12/25/2026122514591938523",
     "https://www.fnnews.com/news/202612251502429196",
     "https://www.fnnews.com/news/202612251523402847",
-    "https://www.edaily.co.kr/News/Read?newsId=01597366645682128"
+    "https://www.edaily.co.kr/News/Read?newsId=01597366645682128",
+    "https://it.chosun.com/news/articleView.html?idxno=3000000004203",
+    "https://www.donga.com/news/Economy/article/all/20261225/135266522/1",
+    "https://www.donga.com/news/Economy/article/all/20261225/135266490/1",
+    "https://www.donga.com/news/Economy/article/all/20261225/135266474/1"
    ],
    "title_ko": ""
   },
@@ -16368,6 +16453,45 @@
     "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html"
    ],
    "title_ko": "Eclipse Temurin 17 마켓플레이스 다운로드 링크 변조, 서명 키 유출 사고"
+  },
+  "12dbf65d7b": {
+   "id": "12dbf65d7b",
+   "region": "kr",
+   "type": "해킹·침해",
+   "org": "네이버클라우드",
+   "title": "네이버클라우드, 12월 23일 사이버 침해사고 발생…KISA 조사 착수",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-25",
+   "urls": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210496"
+   ]
+  },
+  "06402f92a8": {
+   "id": "06402f92a8",
+   "region": "global",
+   "type": "해킹·침해",
+   "org": "",
+   "title": "‘AI 해킹’ 비상 걸린 호주…연휴 기간 정부 온라인 서비스 중단",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-25",
+   "urls": [
+    "https://www.seoul.co.kr/news/newsView.php?id=20261225500146"
+   ]
+  },
+  "93d0def314": {
+   "id": "93d0def314",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "진도",
+   "title": "진도 해상서 화물선 충돌…기름 유출",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-26",
+   "urls": [
+    "https://www.mk.co.kr/news/society/12243029"
+   ]
   }
  },
  "since": "2026-12-12",
@@ -18240,9 +18364,7 @@
   "CVE-2026-96951",
   "CVE-2026-97229"
  ],
- "collected_at": "2026-12-25 16:47",
+ "collected_at": "2026-12-25 17:38",
  "summarized_at": "2026-12-25 16:52",
- "down": [
-  "rss.donga.com"
- ]
+ "down": []
 }
