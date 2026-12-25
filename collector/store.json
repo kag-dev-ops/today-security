@@ -12878,6 +12878,7 @@
    "source": "데일리시큐",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
    "inc": "12dbf65d7b"
   },
@@ -12888,6 +12889,7 @@
    "source": "IT조선",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
    "inc": "b3270a4bce"
   },
@@ -12898,6 +12900,7 @@
    "source": "동아일보",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
    "inc": "b3270a4bce"
   },
@@ -12908,6 +12911,7 @@
    "source": "동아일보",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
    "inc": "b3270a4bce"
   },
@@ -12918,6 +12922,7 @@
    "source": "동아일보",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
    "inc": "b3270a4bce"
   },
@@ -12928,8 +12933,10 @@
    "source": "서울신문",
    "lang": "ko",
    "cves": [],
-   "kind": "incident",
-   "inc": "06402f92a8"
+   "ai": true,
+   "kind": "other",
+   "ko_title": "호주, AI 해킹 대비해 연휴 기간 정부 온라인 서비스 중단",
+   "summary": "재무부·고용노사관계부·국세청 등 온라인 서비스 23일 저녁부터 중단\n연휴 중 IT 보안 인력 감소로 AI 해킹 취약성 우려, ASD 경고 반영\n서비스는 1월 4일 재개 예정, 기한 놓친 이용자 불이익 없다는 설명"
   },
   "https://www.mk.co.kr/news/society/12243029": {
    "url": "https://www.mk.co.kr/news/society/12243029",
@@ -12938,8 +12945,10 @@
    "source": "매일경제",
    "lang": "ko",
    "cves": [],
-   "kind": "incident",
-   "inc": "93d0def314"
+   "ai": true,
+   "kind": "other",
+   "ko_title": "진도 해상 화물선 충돌, 벙커C유 유출…방제 작업 진행",
+   "summary": "동거차도 남쪽 해상 화물선 2척 충돌, 벙커C유 일부 유출\n인명·양식장 피해 없는 것으로 파악, 목포해경 파공 봉쇄 작업 진행\n행정안전부 장관, 방제 장비·인력 총동원 긴급 지시"
   },
   "https://www.edaily.co.kr/News/Read?newsId=01666246645682128": {
    "url": "https://www.edaily.co.kr/News/Read?newsId=01666246645682128",
@@ -12948,8 +12957,246 @@
    "source": "이데일리",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
    "inc": "ec53678e31"
+  },
+  "https://www.boannews.com/news/articleView.html?idxno=148245": {
+   "url": "https://www.boannews.com/news/articleView.html?idxno=148245",
+   "title": "네이버클라우드 공공기관용 서비스 해킹... 일부 고객사 관리자 정보 유출",
+   "date": "2026-12-25",
+   "source": "보안뉴스",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "12dbf65d7b"
+  },
+  "https://www.boannews.com/news/articleView.html?idxno=148213": {
+   "url": "https://www.boannews.com/news/articleView.html?idxno=148213",
+   "title": "결제 버튼 누르면 카드 정보 빼돌려... 디지서트 장바구니에 탈취 코드 심겨",
+   "date": "2026-12-25",
+   "source": "보안뉴스",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "eddce57f8f"
+  },
+  "https://www.etnews.com/20261226000001": {
+   "url": "https://www.etnews.com/20261226000001",
+   "title": "네이버클라우드 해킹 피해…공공기관 관리자 이메일·전화번호 유출",
+   "date": "2026-12-26",
+   "source": "전자신문",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "12dbf65d7b"
+  },
+  "https://zdnet.co.kr/view/?no=20261225215652": {
+   "url": "https://zdnet.co.kr/view/?no=20261225215652",
+   "title": "관세청, 여행자 세관신고 웹 해킹…86만명 개인정보 유출",
+   "date": "2026-12-25",
+   "source": "ZDNet Korea",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "b3270a4bce"
+  },
+  "https://zdnet.co.kr/view/?no=20261225210458": {
+   "url": "https://zdnet.co.kr/view/?no=20261225210458",
+   "title": "네이버클라우드, 일부 고객사 관리자 연락처 유출…전 고객 긴급 보안 조치",
+   "date": "2026-12-25",
+   "source": "ZDNet Korea",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "12dbf65d7b"
+  },
+  "https://www.chosun.com/economy/tech_it/2026/12/26/SVFUKRO7IBGGTIOOR6Y4O2W3BE/": {
+   "url": "https://www.chosun.com/economy/tech_it/2026/12/26/SVFUKRO7IBGGTIOOR6Y4O2W3BE/",
+   "title": "AI 해킹이 만든 ‘아날로그의 부활’… 프린터 업체 주가 138% 폭등",
+   "date": "2026-12-26",
+   "source": "조선일보",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "AI 해킹이 만든 아날로그의 부활…프린터 업체 주가 138% 폭등",
+   "summary": ""
+  },
+  "https://www.chosun.com/economy/tech_it/2026/12/25/GFRDGYRXMM2TSOBXMM3TINZQGQ/": {
+   "url": "https://www.chosun.com/economy/tech_it/2026/12/25/GFRDGYRXMM2TSOBXMM3TINZQGQ/",
+   "title": "네이버클라우드, 공공기관용 서비스 해킹… 관리자 정보 일부 유출",
+   "date": "2026-12-25",
+   "source": "조선일보",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "12dbf65d7b"
+  },
+  "https://www.khan.co.kr/article/202612252113001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news": {
+   "url": "https://www.khan.co.kr/article/202612252113001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+   "title": "네이버클라우드도 사이버 공격…고객사 관리자 정보 일부 유출",
+   "date": "2026-12-26",
+   "source": "경향신문",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "12dbf65d7b"
+  },
+  "https://www.kmib.co.kr/article/20261225500255": {
+   "url": "https://www.kmib.co.kr/article/20261225500255",
+   "title": "[단독] 연세대 졸업생도 시국선언⋯ 발표 직전 사이버공격",
+   "date": "2026-12-25",
+   "source": "국민일보",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "ec53678e31"
+  },
+  "https://www.hankyung.com/article/2026122524171": {
+   "url": "https://www.hankyung.com/article/2026122524171",
+   "title": "박세준 대표 \"해킹 신고 100건이라면, 실제 피해는 1000건 이상\"",
+   "date": "2026-12-25",
+   "source": "한국경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "박세준 대표 \"해킹 신고 100건이라면 실제 피해는 1000건 이상\"",
+   "summary": ""
+  },
+  "https://www.hankyung.com/article/2026122523771": {
+   "url": "https://www.hankyung.com/article/2026122523771",
+   "title": "AI 해킹 창궐 '디지털 흑사병' 시대",
+   "date": "2026-12-25",
+   "source": "한국경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "AI 해킹 창궐로 '디지털 흑사병' 시대 우려",
+   "summary": ""
+  },
+  "https://www.hankyung.com/article/2026122525627": {
+   "url": "https://www.hankyung.com/article/2026122525627",
+   "title": "NHN 이어 네이버클라우드도 침해사고…공공용 관리자 정보 유출",
+   "date": "2026-12-25",
+   "source": "한국경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "12dbf65d7b"
+  },
+  "https://www.hankyung.com/article/2026122524181": {
+   "url": "https://www.hankyung.com/article/2026122524181",
+   "title": "43억 뜯어낸 랜섬웨어 조직원…국제 공조로 7년 만에 송환",
+   "date": "2026-12-25",
+   "source": "한국경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "5c3c74bd43"
+  },
+  "https://www.sedaily.com/article/20131116": {
+   "url": "https://www.sedaily.com/article/20131116",
+   "title": "네이버클라우드 공공기관용 서비스 해킹…고객사 관리자 정보 일부 유출",
+   "date": "2026-12-25",
+   "source": "서울경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "12dbf65d7b"
+  },
+  "https://www.mt.co.kr/tech/2026/12/25/2026122521055571398": {
+   "url": "https://www.mt.co.kr/tech/2026/12/25/2026122521055571398",
+   "title": "네이버클라우드 공공기관용 서비스 해킹…관리자 정보 유출",
+   "date": "2026-12-25",
+   "source": "머니투데이",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "12dbf65d7b"
+  },
+  "https://www.mt.co.kr/policy/2026/12/25/2026122518240783789": {
+   "url": "https://www.mt.co.kr/policy/2026/12/25/2026122518240783789",
+   "title": "진도 앞바다 선박 충돌로 벙커C유 유출…한준호, 긴급 방제 지시",
+   "date": "2026-12-25",
+   "source": "머니투데이",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "진도 해상 화물선 충돌, 벙커C유 유출…방제 작업 진행",
+   "summary": "동거차도 남쪽 해상 화물선 2척 충돌, 벙커C유 일부 유출\n인명·양식장 피해 없는 것으로 파악, 목포해경 파공 봉쇄 작업 진행\n행정안전부 장관, 방제 장비·인력 총동원 긴급 지시"
+  },
+  "https://www.fnnews.com/news/202612251956285271": {
+   "url": "https://www.fnnews.com/news/202612251956285271",
+   "title": "네이버클라우드 공공기관용 서비스 해킹…관리자 개인정보 유출",
+   "date": "2026-12-25",
+   "source": "파이낸셜뉴스",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "12dbf65d7b"
+  },
+  "https://www.fnnews.com/news/202612252304080810": {
+   "url": "https://www.fnnews.com/news/202612252304080810",
+   "title": "진도 해상 화물선 충돌 벙커C유 유출…사고 선박 목포항 입항·파공 봉쇄 착수",
+   "date": "2026-12-25",
+   "source": "파이낸셜뉴스",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "진도 해상 화물선 충돌, 벙커C유 유출…방제 작업 진행",
+   "summary": "동거차도 남쪽 해상 화물선 2척 충돌, 벙커C유 일부 유출\n인명·양식장 피해 없는 것으로 파악, 목포해경 파공 봉쇄 작업 진행\n행정안전부 장관, 방제 장비·인력 총동원 긴급 지시"
+  },
+  "https://view.asiae.co.kr/article/2026122520032455661": {
+   "url": "https://view.asiae.co.kr/article/2026122520032455661",
+   "title": "네이버클라우드 공공기관용 서비스 해킹…관리자 이메일·전화번호 등 유출",
+   "date": "2026-12-25",
+   "source": "아시아경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "12dbf65d7b"
+  },
+  "https://biz.heraldcorp.com/article/10980431": {
+   "url": "https://biz.heraldcorp.com/article/10980431",
+   "title": "네이버클라우드, 공공기관 서비스 해킹…이메일·전화번호 정보 유출",
+   "date": "2026-12-25",
+   "source": "헤럴드경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "12dbf65d7b"
+  },
+  "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html": {
+   "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+   "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+   "date": "2026-12-25",
+   "source": "The Hacker News",
+   "lang": "en",
+   "cves": [],
+   "ai": true,
+   "kind": "patch",
+   "ko_title": "wolfSSL 클라이언트 인증서 검증 우회 취약점 3건, CVE 없이 패치",
+   "summary": "wolfSSL 클라이언트 인증서 검증 우회 취약점 3건, 검증 대상 클라이언트 통과 가능\nnginx 연동 시 ssl_verify_client 설정 환경에 영향, 기본값은 검증 비활성\n5.9.4 버전에서 2건, 5.9.6 버전에서 1건 수정\n전용 CVE 미부여로 CVE 기준 패치 추적 시 누락 가능"
   }
  },
  "incidents": {
@@ -16044,14 +16291,15 @@
    "region": "global",
    "type": "해킹·침해",
    "org": "디지서트(DigiCert)",
-   "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
-   "summary": "서드파티 스크립트 침해로 쇼핑몰 결제 페이지에 카드 정보 탈취 코드 삽입\nDigiCert 장바구니에서 카드번호·유효기간·CVV·개인정보 탈취 (TransPerfect OneLink 경유)\n12월 21일 Clarip 스크립트 침해로 반스앤노블 등 5개 사이트 영향, 당일 정리\n공격 조직 QuickFetch 소행으로 지목 (Sansec 분석)",
+   "title": "DigiCert 장바구니에 카드 탈취 코드 삽입…QuickFetch 조직 소행 지목",
+   "summary": "DigiCert 온라인 장바구니 결제 화면에 카드 정보 탈취 스크립트 삽입\n번역 서비스 원링크(OneLink) 설정 파일 경유로 코드 유입\n카드 번호·CVV·개인정보 수집 후 WebRTC 방식으로 외부 전송\n대형 유통·티켓 사이트로 표적 확대, 샌섹이 QuickFetch 소행으로 지목",
    "scale": "",
    "date": "2026-12-24",
    "urls": [
-    "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/"
+    "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
+    "https://www.boannews.com/news/articleView.html?idxno=148213"
    ],
-   "title_ko": "DigiCert·반스앤노블 등 서드파티 스크립트 공격, 결제 카드정보 탈취"
+   "title_ko": ""
   },
   "20e8ffda79": {
    "id": "20e8ffda79",
@@ -16239,15 +16487,16 @@
    "region": "kr",
    "type": "랜섬웨어",
    "org": "연세대학교",
-   "title": "연세대, 랜섬웨어 추정 공격으로 대표 홈페이지·학사정보시스템 접속 불가",
-   "summary": "24일 낮 대표 홈페이지 외부 비정상 접근 확인 후 금전 요구 협박 메일 접수\n대표 홈페이지·학사정보시스템 접속 장애로 성적 발표 앞둔 재학생 불편 확산\n일부 구성원 개인정보 유출 가능성 제기, 실제 유출 여부는 확인되지 않음\n서울경찰청 사이버수사대 수사 진행, 교육부·KISA에 사고 신고",
+   "title": "연세대, 랜섬웨어 추정 공격으로 홈페이지·시스템 접속 불가",
+   "summary": "24일 오후 서버 해킹 인지, 랜섬웨어 추정 공격으로 홈페이지 접속 장애 발생\n경찰 신고 후 서울경찰청 사이버수사대 출동, 사건 경위 파악 중\n시국선언 발표 직전 공격으로 졸업생 동문 인증 과정에 난항",
    "scale": "",
    "date": "2026-12-24",
    "urls": [
     "https://www.mt.co.kr/society/2026/12/24/2026122422585210058",
     "https://www.dailysecu.com/news/articleView.html?idxno=210495",
     "https://www.boannews.com/news/articleView.html?idxno=148242",
-    "https://www.edaily.co.kr/News/Read?newsId=01666246645682128"
+    "https://www.edaily.co.kr/News/Read?newsId=01666246645682128",
+    "https://www.kmib.co.kr/article/20261225500255"
    ],
    "title_ko": ""
   },
@@ -16370,8 +16619,8 @@
    "region": "kr",
    "type": "개인정보 유출",
    "org": "관세청",
-   "title": "관세청 여행자 휴대품 세관신고 웹 AI 해킹…약 86만명 개인정보 유출 추정",
-   "summary": "22일 여행자 휴대품 세관신고 웹에서 AI 활용 해킹으로 판단되는 비정상 접근 확인\n성명·생년월일·여권번호 앞 3자리·세관신고 내역·동반 가족 수 등 유출 추정\n즉시 긴급 차단 후 긴급대응팀 구성, 유출 규모와 경위 조사 중",
+   "title": "관세청 여행자 세관신고 웹 AI 해킹…약 86만명 개인정보 노출 추정",
+   "summary": "22일 여행자 휴대품 세관신고 웹에서 AI 활용 해킹 정황의 비정상 접근 확인\n이름·생년월일·여권번호 앞 세 자리 등 6개 항목 노출 추정\n2021년 개설 이후 약 5년간 쌓인 여행자 정보 대상\n긴급대응팀 구성, 정확한 유출 규모와 사고 경위 조사 중",
    "scale": "약 86만명",
    "date": "2026-12-25",
    "urls": [
@@ -16392,7 +16641,8 @@
     "https://it.chosun.com/news/articleView.html?idxno=3000000004203",
     "https://www.donga.com/news/Economy/article/all/20261225/135266522/1",
     "https://www.donga.com/news/Economy/article/all/20261225/135266490/1",
-    "https://www.donga.com/news/Economy/article/all/20261225/135266474/1"
+    "https://www.donga.com/news/Economy/article/all/20261225/135266474/1",
+    "https://zdnet.co.kr/view/?no=20261225215652"
    ],
    "title_ko": ""
   },
@@ -16401,14 +16651,15 @@
    "region": "kr",
    "type": "랜섬웨어",
    "org": "",
-   "title": "클롭 랜섬웨어 국제 조직원 송환…2019년 국내 대학·기업 공격 피의자",
-   "summary": "2019년 2월 국내 대학·기업 4곳에 클롭 랜섬웨어 유포, 전산시스템 720대 마비\n가상자산 65비트코인 갈취 및 자금세탁 관여 혐의\n20개국과 80여 차례 국제공조 끝 조지아에서 검거 후 범죄인 인도로 송환",
-   "scale": "전산시스템 720대 마비, 65비트코인 갈취",
+   "title": "클롭 랜섬웨어 조직원 국제 공조로 7년 만에 송환",
+   "summary": "국제 공조로 랜섬웨어 조직원 7년 만에 국내 송환\n랜섬웨어 공격으로 43억원 규모 금품 갈취 피의자",
+   "scale": "43억원 규모 갈취",
    "date": "2026-12-25",
    "urls": [
     "https://www.khan.co.kr/article/202612251118001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
     "https://www.mt.co.kr/society/2026/12/25/2026122416553961853",
-    "https://www.fnnews.com/news/202612250249353822"
+    "https://www.fnnews.com/news/202612250249353822",
+    "https://www.hankyung.com/article/2026122524181"
    ],
    "title_ko": ""
   },
@@ -16459,39 +16710,25 @@
    "region": "kr",
    "type": "해킹·침해",
    "org": "네이버클라우드",
-   "title": "네이버클라우드, 12월 23일 사이버 침해사고 발생…KISA 조사 착수",
-   "summary": "",
-   "scale": "",
+   "title": "네이버클라우드 공공기관용 클라우드 해킹…고객사 관리자 정보 일부 유출",
+   "summary": "공공기관용 관리형 쿠버네티스(NKS)에 외부 공격자의 비정상 접근 시도 인지\n일부 고객사 관리자 계정의 이메일 주소·전화번호 일부 유출, 일반 이용자 피해 없다는 설명\n외부 접근 차단, 관리자 인증 수단 파기, 전체 고객 대상 임시 인증 키 일괄 비활성화\n정확한 원인·침해 경로·유출 규모는 관계 기관 조사 중",
+   "scale": "일부 고객사 관리자 계정",
    "date": "2026-12-25",
    "urls": [
-    "https://www.dailysecu.com/news/articleView.html?idxno=210496"
-   ]
-  },
-  "06402f92a8": {
-   "id": "06402f92a8",
-   "region": "global",
-   "type": "해킹·침해",
-   "org": "",
-   "title": "‘AI 해킹’ 비상 걸린 호주…연휴 기간 정부 온라인 서비스 중단",
-   "summary": "",
-   "scale": "",
-   "date": "2026-12-25",
-   "urls": [
-    "https://www.seoul.co.kr/news/newsView.php?id=20261225500146"
-   ]
-  },
-  "93d0def314": {
-   "id": "93d0def314",
-   "region": "kr",
-   "type": "개인정보 유출",
-   "org": "진도",
-   "title": "진도 해상서 화물선 충돌…기름 유출",
-   "summary": "",
-   "scale": "",
-   "date": "2026-12-26",
-   "urls": [
-    "https://www.mk.co.kr/news/society/12243029"
-   ]
+    "https://www.dailysecu.com/news/articleView.html?idxno=210496",
+    "https://www.boannews.com/news/articleView.html?idxno=148245",
+    "https://www.chosun.com/economy/tech_it/2026/12/25/GFRDGYRXMM2TSOBXMM3TINZQGQ/",
+    "https://zdnet.co.kr/view/?no=20261225210458",
+    "https://www.hankyung.com/article/2026122525627",
+    "https://www.sedaily.com/article/20131116",
+    "https://www.mt.co.kr/tech/2026/12/25/2026122521055571398",
+    "https://www.fnnews.com/news/202612251956285271",
+    "https://view.asiae.co.kr/article/2026122520032455661",
+    "https://biz.heraldcorp.com/article/10980431",
+    "https://www.etnews.com/20261226000001",
+    "https://www.khan.co.kr/article/202612252113001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news"
+   ],
+   "title_ko": ""
   }
  },
  "since": "2026-12-12",
@@ -18364,7 +18601,9 @@
   "CVE-2026-96951",
   "CVE-2026-97229"
  ],
- "collected_at": "2026-12-25 17:38",
- "summarized_at": "2026-12-25 16:52",
- "down": []
+ "collected_at": "2026-12-26 00:47",
+ "summarized_at": "2026-12-26 00:51",
+ "down": [
+  "rss.donga.com"
+ ]
 }
