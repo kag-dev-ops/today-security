@@ -13242,6 +13242,36 @@
    "kind": "patch",
    "ko_title": "Adminer 치명적 원격 코드 실행 취약점 패치…공식 Docker 이미지는 여전히 취약",
    "summary": "6.3.3 이하 전 버전 대상, 인증 없이 원격 코드 실행 가능한 심각도 9.8/10 취약점\n6.3.4 버전에서 수정, 공식 Docker 이미지 latest 태그는 여전히 취약한 6.3.2 가리킴\n공개 증명 코드(PoC) 포함, 실제 공격 사례는 보고되지 않음\nPostgreSQL 드라이버가 설치된 환경이면 MySQL 전용 사용자도 영향 가능"
+  },
+  "https://www.donga.com/news/Society/article/all/20261225/135268361/2": {
+   "url": "https://www.donga.com/news/Society/article/all/20261225/135268361/2",
+   "title": "진도 해상서 화물선끼리 충돌, 벙커C유 유출",
+   "date": "2026-12-26",
+   "source": "동아일보",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "a55541047f"
+  },
+  "https://www.donga.com/news/Economy/article/all/20261226/135268343/2": {
+   "url": "https://www.donga.com/news/Economy/article/all/20261226/135268343/2",
+   "title": "관세청 세관신고 사이트 해킹…입국자 86만명 개인정보 유출",
+   "date": "2026-12-26",
+   "source": "동아일보",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "b3270a4bce"
+  },
+  "https://www.mt.co.kr/finance/2026/12/26/2026122215065483800": {
+   "url": "https://www.mt.co.kr/finance/2026/12/26/2026122215065483800",
+   "title": "엔비디아 GPU 사들이는 보험사들…해킹대응부터 AI비서까지",
+   "date": "2026-12-26",
+   "source": "머니투데이",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "2afa54360b"
   }
  },
  "incidents": {
@@ -16687,7 +16717,8 @@
     "https://www.donga.com/news/Economy/article/all/20261225/135266522/1",
     "https://www.donga.com/news/Economy/article/all/20261225/135266490/1",
     "https://www.donga.com/news/Economy/article/all/20261225/135266474/1",
-    "https://zdnet.co.kr/view/?no=20261225215652"
+    "https://zdnet.co.kr/view/?no=20261225215652",
+    "https://www.donga.com/news/Economy/article/all/20261226/135268343/2"
    ],
    "title_ko": ""
   },
@@ -16790,6 +16821,32 @@
     "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html"
    ],
    "title_ko": "코인베이스, 입금 처리 버그 악용으로 자사 자금 탈취 피해"
+  },
+  "a55541047f": {
+   "id": "a55541047f",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "진도",
+   "title": "진도 해상서 화물선끼리 충돌, 벙커C유 유출",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-26",
+   "urls": [
+    "https://www.donga.com/news/Society/article/all/20261225/135268361/2"
+   ]
+  },
+  "2afa54360b": {
+   "id": "2afa54360b",
+   "region": "kr",
+   "type": "해킹·침해",
+   "org": "엔비디아",
+   "title": "엔비디아 GPU 사들이는 보험사들…해킹대응부터 AI비서까지",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-26",
+   "urls": [
+    "https://www.mt.co.kr/finance/2026/12/26/2026122215065483800"
+   ]
   }
  },
  "since": "2026-12-12",
@@ -18662,9 +18719,7 @@
   "CVE-2026-96951",
   "CVE-2026-97229"
  ],
- "collected_at": "2026-12-26 07:47",
+ "collected_at": "2026-12-26 08:19",
  "summarized_at": "2026-12-26 07:49",
- "down": [
-  "rss.donga.com"
- ]
+ "down": []
 }
