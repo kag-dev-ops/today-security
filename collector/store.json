@@ -13197,6 +13197,16 @@
    "kind": "patch",
    "ko_title": "wolfSSL 클라이언트 인증서 검증 우회 취약점 3건, CVE 없이 패치",
    "summary": "wolfSSL 클라이언트 인증서 검증 우회 취약점 3건, 검증 대상 클라이언트 통과 가능\nnginx 연동 시 ssl_verify_client 설정 환경에 영향, 기본값은 검증 비활성\n5.9.4 버전에서 2건, 5.9.6 버전에서 1건 수정\n전용 CVE 미부여로 CVE 기준 패치 추적 시 누락 가능"
+  },
+  "https://www.donga.com/news/Economy/article/all/20261225/135268278/1": {
+   "url": "https://www.donga.com/news/Economy/article/all/20261225/135268278/1",
+   "title": "네이버클라우드도 해킹 당해…공공기관용 서비스 관리자 정보 유출",
+   "date": "2026-12-25",
+   "source": "동아일보",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "12dbf65d7b"
   }
  },
  "incidents": {
@@ -16726,7 +16736,8 @@
     "https://view.asiae.co.kr/article/2026122520032455661",
     "https://biz.heraldcorp.com/article/10980431",
     "https://www.etnews.com/20261226000001",
-    "https://www.khan.co.kr/article/202612252113001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news"
+    "https://www.khan.co.kr/article/202612252113001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+    "https://www.donga.com/news/Economy/article/all/20261225/135268278/1"
    ],
    "title_ko": ""
   }
@@ -18601,9 +18612,7 @@
   "CVE-2026-96951",
   "CVE-2026-97229"
  ],
- "collected_at": "2026-12-26 00:47",
+ "collected_at": "2026-12-26 01:27",
  "summarized_at": "2026-12-26 00:51",
- "down": [
-  "rss.donga.com"
- ]
+ "down": []
 }
