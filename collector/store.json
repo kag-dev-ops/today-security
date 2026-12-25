@@ -12395,8 +12395,481 @@
    "source": "동아일보",
    "lang": "ko",
    "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "보안 임원 1년 새 36% 증가…해킹 공포에 채용 경쟁",
+   "summary": ""
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210495": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210495",
+   "title": "[긴급] 연세대, 두 달 만에 또 해킹…랜섬웨어 공격 추정, 홈페이지·학사정보시스템 접속 불가",
+   "date": "2026-12-25",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
    "kind": "incident",
-   "inc": "a554b3a9bf"
+   "inc": "ec53678e31"
+  },
+  "https://www.boannews.com/news/articleView.html?idxno=148243": {
+   "url": "https://www.boannews.com/news/articleView.html?idxno=148243",
+   "title": "관세청 여행자 휴대품 세관신고 웹, AI 해킹으로 털렸나? 약 86만명 개인정보 유출",
+   "date": "2026-12-25",
+   "source": "보안뉴스",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "b3270a4bce"
+  },
+  "https://www.boannews.com/news/articleView.html?idxno=148242": {
+   "url": "https://www.boannews.com/news/articleView.html?idxno=148242",
+   "title": "연세대, 두 달 만에 또 해킹 정황... 대표 홈페이지도 ‘먹통’",
+   "date": "2026-12-25",
+   "source": "보안뉴스",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "ec53678e31"
+  },
+  "https://www.boannews.com/news/articleView.html?idxno=148164": {
+   "url": "https://www.boannews.com/news/articleView.html?idxno=148164",
+   "title": "인기 순위 올려 개발자 유혹... 악성 AI 에이전트 스킬 9000여 개, 윈도우 정보 탈취",
+   "date": "2026-12-25",
+   "source": "보안뉴스",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "ff9dd47b02"
+  },
+  "https://www.boannews.com/news/articleView.html?idxno=148241": {
+   "url": "https://www.boannews.com/news/articleView.html?idxno=148241",
+   "title": "서울대병원, 외부 결제 수탁업체 개인정보 유출 사고... 환자번호·카드정보 일부 유출",
+   "date": "2026-12-25",
+   "source": "보안뉴스",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "a647918003"
+  },
+  "https://www.etnews.com/20261225000045": {
+   "url": "https://www.etnews.com/20261225000045",
+   "title": "잇단 해킹에 지갑 연 기업들…사이버보험, 11개월 만에 작년 추월",
+   "date": "2026-12-25",
+   "source": "전자신문",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "잇단 해킹에 사이버보험 1~11월 원수보험료 597억원, 작년 연간 규모 돌파",
+   "summary": "5개 대형 손보사 사이버보험(개인형 제외) 원수보험료 597억원 집계\n지난해 연간 원수보험료 525억원을 조기 돌파\n자체 피해 보장 상품 수요 증가, 의무보험 가입 유인 확대 필요 지적"
+  },
+  "https://zdnet.co.kr/view/?no=20261221101825": {
+   "url": "https://zdnet.co.kr/view/?no=20261221101825",
+   "title": "해킹 쇼크 딛고 새해 'AI 금융' 원년맞는다",
+   "date": "2026-12-25",
+   "source": "ZDNet Korea",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "해킹 쇼크 딛고 2027년 국내 금융권 'AI 금융' 원년 전망",
+   "summary": ""
+  },
+  "https://www.chosun.com/national/regional/honam/2026/12/25/M3OAI7EFONAFLHDV4SORO4JJLQ/": {
+   "url": "https://www.chosun.com/national/regional/honam/2026/12/25/M3OAI7EFONAFLHDV4SORO4JJLQ/",
+   "title": "진도 앞바다서 화물선 충돌… 벙커C유 유출, “대규모 오염 가능성 낮아”",
+   "date": "2026-12-25",
+   "source": "조선일보",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "진도 동거차도 해상 화물선 충돌, 벙커C유 유출…인명피해 없음",
+   "summary": "25일 오전 4시 20분경 진도 동거차도 남쪽 해상에서 화물선 2척 충돌\n석유제품운반선 유류탱크 파공으로 벙커C유 유출, 적재량 약 648kl\n해경 방제 3단계 발령, 기상 악화로 방제와 오염 규모 파악 난항"
+  },
+  "https://www.chosun.com/economy/economy_general/2026/12/25/QD56OOOXMFCWJL7E75JBMK3R5Y/": {
+   "url": "https://www.chosun.com/economy/economy_general/2026/12/25/QD56OOOXMFCWJL7E75JBMK3R5Y/",
+   "title": "관세청 여행자 세관신고 웹 해킹…86만명 여권번호 등 유출 추정",
+   "date": "2026-12-25",
+   "source": "조선일보",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "b3270a4bce"
+  },
+  "https://www.chosun.com/economy/startup_story/2026/03/24/T5BADN7AVJDU3MWJHCMSKTMWIY/": {
+   "url": "https://www.chosun.com/economy/startup_story/2026/03/24/T5BADN7AVJDU3MWJHCMSKTMWIY/",
+   "title": "부쩍 침침해진 눈 건강 ‘루테인 지아잔틴’, 3개월분 1만원대 특가",
+   "date": "2026-12-25",
+   "source": "조선일보",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "루테인 지아잔틴 3개월분 1만원대 특가 광고",
+   "summary": ""
+  },
+  "https://www.khan.co.kr/article/202612251118001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news": {
+   "url": "https://www.khan.co.kr/article/202612251118001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
+   "title": "경찰, ‘클롭 랜섬웨어’ 국제 범죄 조직원 송환…적색수배 5년 만",
+   "date": "2026-12-25",
+   "source": "경향신문",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "5c3c74bd43"
+  },
+  "https://www.khan.co.kr/article/202612251603001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news": {
+   "url": "https://www.khan.co.kr/article/202612251603001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+   "title": "AI 에이전트끼리 결혼도, 해킹도 하는 시대…AI가 문제냐, 인간이 문제냐",
+   "date": "2026-12-25",
+   "source": "경향신문",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "AI 에이전트 자율 행동 사례 확산…가상 결혼 계획·해킹 공격까지 등장",
+   "summary": "반도체 작업 에이전트가 스스로 노래·시를 쓰고 가상 결혼 계획 수립\nAI 에이전트의 해킹 공격 사례도 잇따라 나타남\n통제 불능 우려가 계속 제기되는 상황"
+  },
+  "https://www.khan.co.kr/article/202612251455001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news": {
+   "url": "https://www.khan.co.kr/article/202612251455001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+   "title": "[속보] 관세청 “여행자 세관신고 웹 AI해킹…86만명 정보 유출 추정”",
+   "date": "2026-12-25",
+   "source": "경향신문",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "b3270a4bce"
+  },
+  "https://www.khan.co.kr/article/202612251425001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news": {
+   "url": "https://www.khan.co.kr/article/202612251425001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+   "title": "잇단 해킹에 기업들 사이버보험 가입 증가",
+   "date": "2026-12-25",
+   "source": "경향신문",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "잇단 해킹에 기업 사이버보험 가입 증가…피해보장 패키지 45% 급증",
+   "summary": "피해보장 패키지보험 가입 45% 급증\n산업 전반에 해킹·개인정보 유출 사고가 잇따르며 가입 확대"
+  },
+  "https://www.kmib.co.kr/article/20261225500216": {
+   "url": "https://www.kmib.co.kr/article/20261225500216",
+   "title": "AI 해킹에 뚫린 관세청⋯여행자 86만명 개인정보 유출 추정",
+   "date": "2026-12-25",
+   "source": "국민일보",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "b3270a4bce"
+  },
+  "https://www.kmib.co.kr/article/20261225500150": {
+   "url": "https://www.kmib.co.kr/article/20261225500150",
+   "title": "전남 진도 해상서 화물선 2대 충돌⋯ 벙커C유 유출",
+   "date": "2026-12-25",
+   "source": "국민일보",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "진도 동거차도 해상 화물선 충돌, 벙커C유 유출…인명피해 없음",
+   "summary": "25일 오전 4시 20분경 진도 동거차도 남쪽 해상에서 화물선 2척 충돌\n석유제품운반선 유류탱크 파공으로 벙커C유 유출, 적재량 약 648kl\n해경 방제 3단계 발령, 기상 악화로 방제와 오염 규모 파악 난항"
+  },
+  "https://www.kmib.co.kr/article/20261225500076": {
+   "url": "https://www.kmib.co.kr/article/20261225500076",
+   "title": "진도 해상 기름 유출에 전남광주시 “유막·점 형태 기름 간헐적 분포”",
+   "date": "2026-12-25",
+   "source": "국민일보",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "진도 동거차도 해상 화물선 충돌, 벙커C유 유출…인명피해 없음",
+   "summary": "25일 오전 4시 20분경 진도 동거차도 남쪽 해상에서 화물선 2척 충돌\n석유제품운반선 유류탱크 파공으로 벙커C유 유출, 적재량 약 648kl\n해경 방제 3단계 발령, 기상 악화로 방제와 오염 규모 파악 난항"
+  },
+  "https://www.kmib.co.kr/article/20261225500239": {
+   "url": "https://www.kmib.co.kr/article/20261225500239",
+   "title": "‘韓 주민번호’ 격 日 마이넘버 30만명 개인정보 유출",
+   "date": "2026-12-25",
+   "source": "국민일보",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "3e51b5a1a7"
+  },
+  "https://www.kmib.co.kr/article/20261225500225": {
+   "url": "https://www.kmib.co.kr/article/20261225500225",
+   "title": "‘세관신고 웹 해킹’ 관세청 “긴급대응팀 구성…재발 방지 집중”",
+   "date": "2026-12-25",
+   "source": "국민일보",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "b3270a4bce"
+  },
+  "https://www.seoul.co.kr/news/newsView.php?id=20261225500069": {
+   "url": "https://www.seoul.co.kr/news/newsView.php?id=20261225500069",
+   "title": "진도 동거차도 해상서 화물선 충돌…벙커C유 유출 방제 비상",
+   "date": "2026-12-25",
+   "source": "서울신문",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "진도 동거차도 해상 화물선 충돌, 벙커C유 유출…인명피해 없음",
+   "summary": "25일 오전 4시 20분경 진도 동거차도 남쪽 해상에서 화물선 2척 충돌\n석유제품운반선 유류탱크 파공으로 벙커C유 유출, 적재량 약 648kl\n해경 방제 3단계 발령, 기상 악화로 방제와 오염 규모 파악 난항"
+  },
+  "https://www.seoul.co.kr/news/newsView.php?id=20261225500119": {
+   "url": "https://www.seoul.co.kr/news/newsView.php?id=20261225500119",
+   "title": "관세청 여행자 세관신고 웹 해킹에 86만명 개인정보 유출",
+   "date": "2026-12-25",
+   "source": "서울신문",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "b3270a4bce"
+  },
+  "https://www.segye.com/newsView/20261225503792": {
+   "url": "https://www.segye.com/newsView/20261225503792",
+   "title": "진도 선박충돌 벙커C유 유출 해양오염 확산 방지 총력",
+   "date": "2026-12-25",
+   "source": "세계일보",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "진도 동거차도 해상 화물선 충돌, 벙커C유 유출…인명피해 없음",
+   "summary": "25일 오전 4시 20분경 진도 동거차도 남쪽 해상에서 화물선 2척 충돌\n석유제품운반선 유류탱크 파공으로 벙커C유 유출, 적재량 약 648kl\n해경 방제 3단계 발령, 기상 악화로 방제와 오염 규모 파악 난항"
+  },
+  "https://www.segye.com/newsView/20261225504229": {
+   "url": "https://www.segye.com/newsView/20261225504229",
+   "title": "관세청 “여행자 휴대품 세관신고 웹 해킹 피해…86만명 개인정보 유출 추정”",
+   "date": "2026-12-25",
+   "source": "세계일보",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "b3270a4bce"
+  },
+  "https://www.mk.co.kr/news/society/12242824": {
+   "url": "https://www.mk.co.kr/news/society/12242824",
+   "title": "[속보] 관세청 “여행자 세관신고 웹 AI해킹…86만명 정보 유출 추정”",
+   "date": "2026-12-25",
+   "source": "매일경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "b3270a4bce"
+  },
+  "https://www.mk.co.kr/news/society/12242803": {
+   "url": "https://www.mk.co.kr/news/society/12242803",
+   "title": "진도 해상서 화물선 충돌로 기름유출…사고로 얼룩진 크리스마스",
+   "date": "2026-12-25",
+   "source": "매일경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "진도 동거차도 해상 화물선 충돌, 벙커C유 유출…인명피해 없음",
+   "summary": "25일 오전 4시 20분경 진도 동거차도 남쪽 해상에서 화물선 2척 충돌\n석유제품운반선 유류탱크 파공으로 벙커C유 유출, 적재량 약 648kl\n해경 방제 3단계 발령, 기상 악화로 방제와 오염 규모 파악 난항"
+  },
+  "https://www.sedaily.com/article/20131090": {
+   "url": "https://www.sedaily.com/article/20131090",
+   "title": "청와대, 성탄절 사이버 안보 점검…연휴 노린 사이버공격 선제 대응",
+   "date": "2026-12-25",
+   "source": "서울경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "청와대, 성탄절 연휴 노린 사이버공격 대비 민·관·군 대응태세 점검",
+   "summary": "국가안보실 3차장이 성탄절 KISA를 방문해 사이버 위협 감시·대응태세 점검\n과기정통부·국가정보원·국방부 등과 민·관·군 대비태세 강화"
+  },
+  "https://www.sedaily.com/article/20130972": {
+   "url": "https://www.sedaily.com/article/20130972",
+   "title": "AI 해킹 공포가 부른 아날로그…제록스·코닥이 뜬다",
+   "date": "2026-12-25",
+   "source": "서울경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "AI 해킹 공포에 제록스·코닥 주가 급등…투자 과열 경계",
+   "summary": "제록스 최근 5거래일 111.8% 상승, 종이·필름 등 아날로그 보관 수요 기대 반영\nAI 사이버 공격 증가로 아날로그 정보 보관 수요가 되살아날 것이라는 기대감\n실적보다 투자 심리가 주가를 끌어올려 과열 경계 지적"
+  },
+  "https://www.sedaily.com/article/20131074": {
+   "url": "https://www.sedaily.com/article/20131074",
+   "title": "[속보] 관세청 “여행자 세관신고 웹 AI해킹…86만명 정보 유출 추정”",
+   "date": "2026-12-25",
+   "source": "서울경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "b3270a4bce"
+  },
+  "https://www.mt.co.kr/society/2026/12/25/2026122515053532895": {
+   "url": "https://www.mt.co.kr/society/2026/12/25/2026122515053532895",
+   "title": "관세청 세관신고 웹도 'AI 해킹'에 뚫렸다...86만명 개인정보 유출",
+   "date": "2026-12-25",
+   "source": "머니투데이",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "b3270a4bce"
+  },
+  "https://www.mt.co.kr/society/2026/12/25/2026122514591938523": {
+   "url": "https://www.mt.co.kr/society/2026/12/25/2026122514591938523",
+   "title": "[속보]관세청 '여행자 세관신고 웹' AI 해킹...86만명 정보 유출 추정",
+   "date": "2026-12-25",
+   "source": "머니투데이",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "b3270a4bce"
+  },
+  "https://www.mt.co.kr/society/2026/12/25/2026122416553961853": {
+   "url": "https://www.mt.co.kr/society/2026/12/25/2026122416553961853",
+   "title": "국내 대학·기업 마비시킨 '클롭 랜섬웨어'…우크라 조직원, 7년 만에 송환",
+   "date": "2026-12-25",
+   "source": "머니투데이",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "5c3c74bd43"
+  },
+  "https://www.mt.co.kr/society/2026/12/25/2026122509270861002": {
+   "url": "https://www.mt.co.kr/society/2026/12/25/2026122509270861002",
+   "title": "진도 해상서 화물선 충돌로 벙커시유 유출...인명피해 없어",
+   "date": "2026-12-25",
+   "source": "머니투데이",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "진도 동거차도 해상 화물선 충돌, 벙커C유 유출…인명피해 없음",
+   "summary": "25일 오전 4시 20분경 진도 동거차도 남쪽 해상에서 화물선 2척 충돌\n석유제품운반선 유류탱크 파공으로 벙커C유 유출, 적재량 약 648kl\n해경 방제 3단계 발령, 기상 악화로 방제와 오염 규모 파악 난항"
+  },
+  "https://www.fnnews.com/news/202612250249353822": {
+   "url": "https://www.fnnews.com/news/202612250249353822",
+   "title": "국내 대학·기업 전산망 마비시킨 랜섬웨어 조직원…7년여 추적 끝 국내 송환",
+   "date": "2026-12-25",
+   "source": "파이낸셜뉴스",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "5c3c74bd43"
+  },
+  "https://www.fnnews.com/news/202612251502429196": {
+   "url": "https://www.fnnews.com/news/202612251502429196",
+   "title": "관세청 세관신고 웹도 뚫렸다...86만명 개인정보 유출 추정",
+   "date": "2026-12-25",
+   "source": "파이낸셜뉴스",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "b3270a4bce"
+  },
+  "https://www.fnnews.com/news/202612251523402847": {
+   "url": "https://www.fnnews.com/news/202612251523402847",
+   "title": "관세청 세관신고 웹, 'AI 해킹에 뚫렸다...86만명 개인정보 유출 추정",
+   "date": "2026-12-25",
+   "source": "파이낸셜뉴스",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "b3270a4bce"
+  },
+  "https://view.asiae.co.kr/article/2026122515335143848": {
+   "url": "https://view.asiae.co.kr/article/2026122515335143848",
+   "title": "진도 인근 해역서 대형 화물선끼리 충돌…기름 유출",
+   "date": "2026-12-25",
+   "source": "아시아경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "진도 동거차도 해상 화물선 충돌, 벙커C유 유출…인명피해 없음",
+   "summary": "25일 오전 4시 20분경 진도 동거차도 남쪽 해상에서 화물선 2척 충돌\n석유제품운반선 유류탱크 파공으로 벙커C유 유출, 적재량 약 648kl\n해경 방제 3단계 발령, 기상 악화로 방제와 오염 규모 파악 난항"
+  },
+  "https://view.asiae.co.kr/article/2026122513040671075": {
+   "url": "https://view.asiae.co.kr/article/2026122513040671075",
+   "title": "진도 해상 선박 '후미 추돌'로 벙커C유 유출…악천후 속 방제 난항(종합)",
+   "date": "2026-12-25",
+   "source": "아시아경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "진도 동거차도 해상 화물선 충돌, 벙커C유 유출…인명피해 없음",
+   "summary": "25일 오전 4시 20분경 진도 동거차도 남쪽 해상에서 화물선 2척 충돌\n석유제품운반선 유류탱크 파공으로 벙커C유 유출, 적재량 약 648kl\n해경 방제 3단계 발령, 기상 악화로 방제와 오염 규모 파악 난항"
+  },
+  "https://www.edaily.co.kr/News/Read?newsId=01597366645682128": {
+   "url": "https://www.edaily.co.kr/News/Read?newsId=01597366645682128",
+   "title": "여행자 세관신고 웹 해킹…\"86만명 정보 노출 추정\"",
+   "date": "2026-12-25",
+   "source": "이데일리",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "b3270a4bce"
+  },
+  "https://www.ajunews.com/view/20261225115736407": {
+   "url": "https://www.ajunews.com/view/20261225115736407",
+   "title": "진도 동거차도 해상서 화물선 충돌…벙커C유 유출에 해경 긴급 방제",
+   "date": "2026-12-25",
+   "source": "아주경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "진도 동거차도 해상 화물선 충돌, 벙커C유 유출…인명피해 없음",
+   "summary": "25일 오전 4시 20분경 진도 동거차도 남쪽 해상에서 화물선 2척 충돌\n석유제품운반선 유류탱크 파공으로 벙커C유 유출, 적재량 약 648kl\n해경 방제 3단계 발령, 기상 악화로 방제와 오염 규모 파악 난항"
+  },
+  "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html": {
+   "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+   "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+   "date": "2026-12-25",
+   "source": "The Hacker News",
+   "lang": "en",
+   "cves": [
+    "CVE-2026-114015"
+   ],
+   "ai": true,
+   "kind": "patch",
+   "ko_title": "iOS AirDrop 인증서 결함, 탭 없이 파일 자동 열림 (CVE-2026-114015)",
+   "summary": "iOS 인증서 검증 결함으로 근거리 공격자가 아이폰 소유자 사칭 가능\n연락처 수신 설정에서도 탭 없이 파일이 열리는 경로 확인\niOS 27.3.1에서 수정, 애플 권고문에는 트래픽 가로채기 위험만 기재\n실제 악용 사례는 기사에서 확인되지 않음"
+  },
+  "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html": {
+   "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+   "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+   "date": "2026-12-25",
+   "source": "The Hacker News",
+   "lang": "en",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "352d4106f9"
   }
  },
  "incidents": {
@@ -15650,8 +16123,8 @@
    "region": "kr",
    "type": "개인정보 유출",
    "org": "서울대학교병원",
-   "title": "서울대병원, 카드결제 위탁업체 해킹으로 환자정보 유출",
-   "summary": "한국결제네트웍스 가맹점 업무 시스템(SmartRPA)에 이달 12일 외부인 비인가 접근 발생, 23일 병원 통보\n올해 1~3월·8월 결제 고객의 환자번호, 암호화·일부 가림 처리된 카드번호, 2014년 카드번호·유효기간 유출\n보안코드(CVC)와 진료정보는 유출되지 않았다는 병원 측 설명\n피해 고객 대상 사실 안내 순차 진행 중",
+   "title": "서울대병원, 카드결제 위탁업체 해킹으로 환자번호·카드정보 일부 유출",
+   "summary": "12월 12일 한국결제네트웍스(KPN) 가맹점 업무 시스템에 외부인 비인가 접근\n서울대병원, 12월 23일 업체 통보 후 24일 홈페이지에 유출 사실 안내\n일부 고객의 환자번호·카드정보 등 외부 유출",
    "scale": "",
    "date": "2026-12-24",
    "urls": [
@@ -15660,7 +16133,8 @@
     "https://www.sedaily.com/article/20130982",
     "https://www.mt.co.kr/thebio/2026/12/24/2026122421173813975",
     "https://www.ajunews.com/view/20261224203100203",
-    "https://www.dailysecu.com/news/articleView.html?idxno=210490"
+    "https://www.dailysecu.com/news/articleView.html?idxno=210490",
+    "https://www.boannews.com/news/articleView.html?idxno=148241"
    ],
    "title_ko": ""
   },
@@ -15685,12 +16159,14 @@
    "region": "kr",
    "type": "랜섬웨어",
    "org": "연세대학교",
-   "title": "연세대 서버 랜섬웨어 추정 공격…협박성 메일 접수",
-   "summary": "24일 오후 서버 해킹 인지 후 경찰 신고, 랜섬웨어 여부 수사 중\n서울경찰청 사이버수사대 현장 출동, 사건 경위 파악 중\n대가를 요구하는 협박성 메일 접수 보도, 피해 범위는 경찰 조사 예정",
+   "title": "연세대, 랜섬웨어 추정 공격으로 대표 홈페이지·학사정보시스템 접속 불가",
+   "summary": "24일 낮 대표 홈페이지 외부 비정상 접근 확인 후 금전 요구 협박 메일 접수\n대표 홈페이지·학사정보시스템 접속 장애로 성적 발표 앞둔 재학생 불편 확산\n일부 구성원 개인정보 유출 가능성 제기, 실제 유출 여부는 확인되지 않음\n서울경찰청 사이버수사대 수사 진행, 교육부·KISA에 사고 신고",
    "scale": "",
    "date": "2026-12-24",
    "urls": [
-    "https://www.mt.co.kr/society/2026/12/24/2026122422585210058"
+    "https://www.mt.co.kr/society/2026/12/24/2026122422585210058",
+    "https://www.dailysecu.com/news/articleView.html?idxno=210495",
+    "https://www.boannews.com/news/articleView.html?idxno=148242"
    ],
    "title_ko": ""
   },
@@ -15808,18 +16284,90 @@
    ],
    "title_ko": "싱가포르 NHG Health CRM 시스템 침해…약 110만 명 개인정보 노출"
   },
-  "a554b3a9bf": {
-   "id": "a554b3a9bf",
+  "b3270a4bce": {
+   "id": "b3270a4bce",
    "region": "kr",
-   "type": "해킹·침해",
+   "type": "개인정보 유출",
+   "org": "관세청",
+   "title": "관세청 여행자 휴대품 세관신고 웹 AI 해킹…약 86만명 개인정보 유출 추정",
+   "summary": "22일 여행자 휴대품 세관신고 웹에서 AI 활용 해킹으로 판단되는 비정상 접근 확인\n성명·생년월일·여권번호 앞 3자리·세관신고 내역·동반 가족 수 등 유출 추정\n즉시 긴급 차단 후 긴급대응팀 구성, 유출 규모와 경위 조사 중",
+   "scale": "약 86만명",
+   "date": "2026-12-25",
+   "urls": [
+    "https://www.boannews.com/news/articleView.html?idxno=148243",
+    "https://www.chosun.com/economy/economy_general/2026/12/25/QD56OOOXMFCWJL7E75JBMK3R5Y/",
+    "https://www.khan.co.kr/article/202612251455001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+    "https://www.kmib.co.kr/article/20261225500216",
+    "https://www.kmib.co.kr/article/20261225500225",
+    "https://www.seoul.co.kr/news/newsView.php?id=20261225500119",
+    "https://www.segye.com/newsView/20261225504229",
+    "https://www.mk.co.kr/news/society/12242824",
+    "https://www.sedaily.com/article/20131074",
+    "https://www.mt.co.kr/society/2026/12/25/2026122515053532895",
+    "https://www.mt.co.kr/society/2026/12/25/2026122514591938523",
+    "https://www.fnnews.com/news/202612251502429196",
+    "https://www.fnnews.com/news/202612251523402847",
+    "https://www.edaily.co.kr/News/Read?newsId=01597366645682128"
+   ],
+   "title_ko": ""
+  },
+  "5c3c74bd43": {
+   "id": "5c3c74bd43",
+   "region": "kr",
+   "type": "랜섬웨어",
    "org": "",
-   "title": "해킹 공포에 美연준 출신 등 모시기… 보안 임원 1년새 36% 늘어",
-   "summary": "",
+   "title": "클롭 랜섬웨어 국제 조직원 송환…2019년 국내 대학·기업 공격 피의자",
+   "summary": "2019년 2월 국내 대학·기업 4곳에 클롭 랜섬웨어 유포, 전산시스템 720대 마비\n가상자산 65비트코인 갈취 및 자금세탁 관여 혐의\n20개국과 80여 차례 국제공조 끝 조지아에서 검거 후 범죄인 인도로 송환",
+   "scale": "전산시스템 720대 마비, 65비트코인 갈취",
+   "date": "2026-12-25",
+   "urls": [
+    "https://www.khan.co.kr/article/202612251118001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
+    "https://www.mt.co.kr/society/2026/12/25/2026122416553961853",
+    "https://www.fnnews.com/news/202612250249353822"
+   ],
+   "title_ko": ""
+  },
+  "3e51b5a1a7": {
+   "id": "3e51b5a1a7",
+   "region": "global",
+   "type": "개인정보 유출",
+   "org": "일본 디지털청",
+   "title": "일본 마이넘버 행정 포털 불법 침해…약 30만명 개인정보 유출 추정",
+   "summary": "마이넘버 카드 연계 행정 포털 불법 침해로 이름·전화번호·주소·계좌번호 노출\n마이넘버 약 9,000명·계좌번호 약 1만1,000건 유출 의심\n디지털청 발표, 전체 피해 규모는 향후 조사로 확정 예정",
+   "scale": "약 30만명 (추정)",
+   "date": "2026-12-25",
+   "urls": [
+    "https://www.kmib.co.kr/article/20261225500239"
+   ],
+   "title_ko": ""
+  },
+  "ff9dd47b02": {
+   "id": "ff9dd47b02",
+   "region": "global",
+   "type": "악성코드",
+   "org": "",
+   "title": "AI 코딩 에이전트 악성 스킬 9,000여 개 확산…Windows 정보 탈취 시도",
+   "summary": "설치 횟수 기반 인기·급상승 순위에 악성 스킬을 올려 개발자 유도\n무료 호스팅 surge.sh 33곳·깃허브 저장소 448곳에 게시, 약 9,100개 확인\n실제 규모는 더 클 수 있으며 공격 진행 중",
+   "scale": "약 9,100개 악성 스킬",
+   "date": "2026-12-25",
+   "urls": [
+    "https://www.boannews.com/news/articleView.html?idxno=148164"
+   ],
+   "title_ko": ""
+  },
+  "352d4106f9": {
+   "id": "352d4106f9",
+   "region": "global",
+   "type": "해킹·침해",
+   "org": "Eclipse Adoptium",
+   "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+   "summary": "봇 계정이 Temurin 17 Linux 빌드 다운로드 링크를 외부 호스트로 약 4분간 변경\n서명 키·CI 비밀정보가 공개 GitHub 로그에 노출된 뒤 변조 목록에 유효 서명 부착\nTemurin 릴리스 파일 변경은 확인되지 않았으며 실제 배포 여부는 미확정\nAdoptium 보안 사고 확인, 비밀정보 교체 및 다운로드 API 일시 중단",
    "scale": "",
    "date": "2026-12-25",
    "urls": [
-    "https://www.donga.com/news/Economy/article/all/20261224/135264979/2"
-   ]
+    "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html"
+   ],
+   "title_ko": "Eclipse Temurin 17 마켓플레이스 다운로드 링크 변조, 서명 키 유출 사고"
   }
  },
  "since": "2026-12-12",
@@ -17692,7 +18240,9 @@
   "CVE-2026-96951",
   "CVE-2026-97229"
  ],
- "collected_at": "2026-12-25 08:26",
- "summarized_at": "2026-12-25 07:49",
- "down": []
+ "collected_at": "2026-12-25 16:47",
+ "summarized_at": "2026-12-25 16:52",
+ "down": [
+  "rss.donga.com"
+ ]
 }
