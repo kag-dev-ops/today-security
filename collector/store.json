@@ -13205,8 +13205,43 @@
    "source": "동아일보",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
    "inc": "12dbf65d7b"
+  },
+  "https://it.chosun.com/news/articleView.html?idxno=3000000004208": {
+   "url": "https://it.chosun.com/news/articleView.html?idxno=3000000004208",
+   "title": "네이버클라우드 해킹…고객사 관리자 정보 유출",
+   "date": "2026-12-25",
+   "source": "IT조선",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "12dbf65d7b"
+  },
+  "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html": {
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+   "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+   "date": "2026-12-26",
+   "source": "The Hacker News",
+   "lang": "en",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "89c144aa73"
+  },
+  "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html": {
+   "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+   "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+   "date": "2026-12-26",
+   "source": "The Hacker News",
+   "lang": "en",
+   "cves": [],
+   "ai": true,
+   "kind": "patch",
+   "ko_title": "Adminer 치명적 원격 코드 실행 취약점 패치…공식 Docker 이미지는 여전히 취약",
+   "summary": "6.3.3 이하 전 버전 대상, 인증 없이 원격 코드 실행 가능한 심각도 9.8/10 취약점\n6.3.4 버전에서 수정, 공식 Docker 이미지 latest 태그는 여전히 취약한 6.3.2 가리킴\n공개 증명 코드(PoC) 포함, 실제 공격 사례는 보고되지 않음\nPostgreSQL 드라이버가 설치된 환경이면 MySQL 전용 사용자도 영향 가능"
   }
  },
  "incidents": {
@@ -16721,8 +16756,8 @@
    "type": "해킹·침해",
    "org": "네이버클라우드",
    "title": "네이버클라우드 공공기관용 클라우드 해킹…고객사 관리자 정보 일부 유출",
-   "summary": "공공기관용 관리형 쿠버네티스(NKS)에 외부 공격자의 비정상 접근 시도 인지\n일부 고객사 관리자 계정의 이메일 주소·전화번호 일부 유출, 일반 이용자 피해 없다는 설명\n외부 접근 차단, 관리자 인증 수단 파기, 전체 고객 대상 임시 인증 키 일괄 비활성화\n정확한 원인·침해 경로·유출 규모는 관계 기관 조사 중",
-   "scale": "일부 고객사 관리자 계정",
+   "summary": "공공기관용 클라우드 관리형 쿠버네티스(NKS)에 외부 비정상 접근 시도, 22일 인지·23일 신고\n일부 고객사 관리자 계정의 이메일 주소와 전화번호 일부 유출 확인\n외부 접근 차단 및 관리자 인증 수단 파기 등 긴급 조치 완료\n정확한 원인·침해 경로 조사 중, 피해 규모 미확정",
+   "scale": "일부 고객사 관리자 계정 한정, 정확한 규모 조사 중",
    "date": "2026-12-25",
    "urls": [
     "https://www.dailysecu.com/news/articleView.html?idxno=210496",
@@ -16737,9 +16772,24 @@
     "https://biz.heraldcorp.com/article/10980431",
     "https://www.etnews.com/20261226000001",
     "https://www.khan.co.kr/article/202612252113001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-    "https://www.donga.com/news/Economy/article/all/20261225/135268278/1"
+    "https://www.donga.com/news/Economy/article/all/20261225/135268278/1",
+    "https://it.chosun.com/news/articleView.html?idxno=3000000004208"
    ],
    "title_ko": ""
+  },
+  "89c144aa73": {
+   "id": "89c144aa73",
+   "region": "global",
+   "type": "해킹·침해",
+   "org": "코인베이스(Coinbase)",
+   "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+   "summary": "입금 처리 버그를 악용해 회사 자금 일부 탈취, 회사 측은 '소량'이라고 발표\n온체인 추적업체는 약 8,560만 달러 인출로 추정, 회사는 금액과 연관성 미확인\n고객 자금과 계정·시스템 접근은 없었다는 회사 주장\n버그 패치 완료, 공격자 추적 중이나 악용 방식 기술 세부 내용은 미공개",
+   "scale": "회사 미공개, 온체인 추적업체 추정 약 8,560만 달러",
+   "date": "2026-12-26",
+   "urls": [
+    "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html"
+   ],
+   "title_ko": "코인베이스, 입금 처리 버그 악용으로 자사 자금 탈취 피해"
   }
  },
  "since": "2026-12-12",
@@ -18612,7 +18662,9 @@
   "CVE-2026-96951",
   "CVE-2026-97229"
  ],
- "collected_at": "2026-12-26 01:27",
- "summarized_at": "2026-12-26 00:51",
- "down": []
+ "collected_at": "2026-12-26 07:47",
+ "summarized_at": "2026-12-26 07:49",
+ "down": [
+  "rss.donga.com"
+ ]
 }
