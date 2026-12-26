@@ -13504,8 +13504,9 @@
    "source": "보안뉴스",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
-   "inc": "3eff784641"
+   "inc": "782ea49078"
   },
   "https://www.khan.co.kr/article/202612261729001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news": {
    "url": "https://www.khan.co.kr/article/202612261729001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
@@ -13514,8 +13515,10 @@
    "source": "경향신문",
    "lang": "ko",
    "cves": [],
-   "kind": "incident",
-   "inc": "11d1657186"
+   "ai": true,
+   "kind": "other",
+   "ko_title": "수도권 대학 대상 해외 IP 랜섬웨어 공격 확산, 교육부 긴급 보안 권고",
+   "summary": "수도권 대학에서 해외 IP 경유 랜섬웨어·웹셸 공격 확인, 교육부 권고 발송\n전국 약 380개 대학에 악성 해외 IP 접속 제한 권고, 조치 여부는 대학 자율 판단\n연세대·경희대 등 해킹 사례 잇따름, 성탄·연말 연휴 집중 모니터링 당부"
   },
   "https://www.sedaily.com/article/20131174": {
    "url": "https://www.sedaily.com/article/20131174",
@@ -13524,8 +13527,9 @@
    "source": "서울경제",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
-   "inc": "fdef99aea7"
+   "inc": "782ea49078"
   },
   "https://view.asiae.co.kr/article/2026122617061340902": {
    "url": "https://view.asiae.co.kr/article/2026122617061340902",
@@ -13534,8 +13538,10 @@
    "source": "아시아경제",
    "lang": "ko",
    "cves": [],
-   "kind": "incident",
-   "inc": "cc3a636fc8"
+   "ai": true,
+   "kind": "other",
+   "ko_title": "수도권 대학 대상 해외 IP 랜섬웨어 공격 확산, 교육부 긴급 보안 권고",
+   "summary": "수도권 대학에서 해외 IP 경유 랜섬웨어·웹셸 공격 확인, 교육부 권고 발송\n전국 약 380개 대학에 악성 해외 IP 접속 제한 권고, 조치 여부는 대학 자율 판단\n연세대·경희대 등 해킹 사례 잇따름, 성탄·연말 연휴 집중 모니터링 당부"
   },
   "https://www.edaily.co.kr/News/Read?newsId=01410406645682456": {
    "url": "https://www.edaily.co.kr/News/Read?newsId=01410406645682456",
@@ -13544,8 +13550,9 @@
    "source": "이데일리",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
-   "inc": "3fb1e84a93"
+   "inc": "782ea49078"
   },
   "https://www.edaily.co.kr/News/Read?newsId=01407126645682456": {
    "url": "https://www.edaily.co.kr/News/Read?newsId=01407126645682456",
@@ -13554,8 +13561,10 @@
    "source": "이데일리",
    "lang": "ko",
    "cves": [],
-   "kind": "incident",
-   "inc": "24ee6bdebc"
+   "ai": true,
+   "kind": "other",
+   "ko_title": "수도권 대학 대상 해외 IP 랜섬웨어 공격 확산, 교육부 긴급 보안 권고",
+   "summary": "수도권 대학에서 해외 IP 경유 랜섬웨어·웹셸 공격 확인, 교육부 권고 발송\n전국 약 380개 대학에 악성 해외 IP 접속 제한 권고, 조치 여부는 대학 자율 판단\n연세대·경희대 등 해킹 사례 잇따름, 성탄·연말 연휴 집중 모니터링 당부"
   },
   "https://www.ajunews.com/view/20261226164605017": {
    "url": "https://www.ajunews.com/view/20261226164605017",
@@ -13564,8 +13573,123 @@
    "source": "아주경제",
    "lang": "ko",
    "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "수도권 대학 대상 해외 IP 랜섬웨어 공격 확산, 교육부 긴급 보안 권고",
+   "summary": "수도권 대학에서 해외 IP 경유 랜섬웨어·웹셸 공격 확인, 교육부 권고 발송\n전국 약 380개 대학에 악성 해외 IP 접속 제한 권고, 조치 여부는 대학 자율 판단\n연세대·경희대 등 해킹 사례 잇따름, 성탄·연말 연휴 집중 모니터링 당부"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210509": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210509",
+   "title": "카시오, 상품 후기 위탁사 침해로 고객정보 135만여 건 유출 가능성…일본·미국·영국 온라인몰 영향",
+   "date": "2026-12-26",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
    "kind": "incident",
-   "inc": "43440b3588"
+   "inc": "213f4ab6d7"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210508": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210508",
+   "title": "일본 스미토모생명 위탁 시스템 침해…회원 2만9,000명 정보 유출, 9,000명 포인트 무단 교환",
+   "date": "2026-12-26",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "edd8d937a2"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210507": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210507",
+   "title": "DB 관리도구 어드미너, 로그인 전 서버 코드 실행 취약점 수정…CVSS 9.8",
+   "date": "2026-12-26",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "patch",
+   "ko_title": "DB 관리도구 어드미너, 로그인 전 서버 코드 실행 취약점 수정(CVSS 9.8)",
+   "summary": "PHP·PostgreSQL 연결 과정의 외부 입력 처리 결함으로 로그인 전 코드 실행 가능\n영향 버전 6.3.3 이하(공식 도커 이미지 포함), 수정판 6.3.4 공개\n공개 시점 악용 사례 미확인, 인터넷 노출 서버와 도커 태그 버전 우선 점검"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210505": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210505",
+   "title": "일본 정부 전자민원 시스템 침해…미제출 신청서 등 약 30만 명 개인정보 유출 가능성",
+   "date": "2026-12-26",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "3e51b5a1a7"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210503": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210503",
+   "title": "주식교육 플랫폼 ‘나주다 스쿨’ 해킹…회원 7,017명 개인정보 유출",
+   "date": "2026-12-26",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "317230b78c"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210502": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210502",
+   "title": "중원대학교 학사시스템 해킹…주민등록번호·계좌번호·보호자 정보 유출 추정",
+   "date": "2026-12-26",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "b3a8388d6f"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210501": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210501",
+   "title": "교육부, 전국 대학에 긴급 보안권고…연세대·경희대 잇단 해킹에 악성 해외 IP 차단 요청",
+   "date": "2026-12-26",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "수도권 대학 대상 해외 IP 랜섬웨어 공격 확산, 교육부 긴급 보안 권고",
+   "summary": "수도권 대학에서 해외 IP 경유 랜섬웨어·웹셸 공격 확인, 교육부 권고 발송\n전국 약 380개 대학에 악성 해외 IP 접속 제한 권고, 조치 여부는 대학 자율 판단\n연세대·경희대 등 해킹 사례 잇따름, 성탄·연말 연휴 집중 모니터링 당부"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210500": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210500",
+   "title": "[단독] 카카오 자회사 디케이테크인 또 해킹…스마트민원행정·마을방송 관리자 비밀번호 유출",
+   "date": "2026-12-26",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "382a3b56b5"
+  },
+  "https://www.chosun.com/national/education/2026/12/26/GH6655ZP6JF7JMVOA4K6U6V6SQ/": {
+   "url": "https://www.chosun.com/national/education/2026/12/26/GH6655ZP6JF7JMVOA4K6U6V6SQ/",
+   "title": "대학들 잇단 해킹 피해에… 교육부, 전국 대학에 ‘긴급 보안 권고’",
+   "date": "2026-12-26",
+   "source": "조선일보",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "수도권 대학 대상 해외 IP 랜섬웨어 공격 확산, 교육부 긴급 보안 권고",
+   "summary": "수도권 대학에서 해외 IP 경유 랜섬웨어·웹셸 공격 확인, 교육부 권고 발송\n전국 약 380개 대학에 악성 해외 IP 접속 제한 권고, 조치 여부는 대학 자율 판단\n연세대·경희대 등 해킹 사례 잇따름, 성탄·연말 연휴 집중 모니터링 당부"
+  },
+  "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html": {
+   "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+   "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+   "date": "2026-12-26",
+   "source": "The Hacker News",
+   "lang": "en",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "b9394972bc"
   }
  },
  "incidents": {
@@ -16646,14 +16770,15 @@
    "region": "global",
    "type": "개인정보 유출",
    "org": "카시오(Casio)",
-   "title": "Casio says Yotpo breach exposed 1.35 million customer records",
-   "summary": "협력사 Yotpo 해킹으로 일본·미국·영국 온라인 스토어 고객정보 노출\n잠재 영향 기록 1,350,867건, 카시오 자체 시스템은 침해되지 않음\n신용카드 정보는 카시오가 저장·공유하지 않아 영향 없음\n고객 대상 개별 이메일 통지, 의심 메일·문자 주의 안내",
-   "scale": "1,350,867건 (노출 가능)",
+   "title": "카시오, 요트포 위탁사 침해로 고객정보 135만여 건 유출 가능성",
+   "summary": "요트포 서버 무단 접근으로 일본·미국·영국 온라인몰 고객정보 유출 가능성\n이메일·이름·전화번호 유출 가능, 카드정보는 미보관으로 영향 범위서 제외\n12월 14일 통보 후 후기·마케팅 정보 수집 중단, 영국·일본 감독기관 신고",
+   "scale": "135만867건(추정)",
    "date": "2026-12-24",
    "urls": [
-    "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/"
+    "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+    "https://www.dailysecu.com/news/articleView.html?idxno=210509"
    ],
-   "title_ko": "카시오, 협력사 Yotpo 해킹으로 고객정보 135만 건 노출 가능성"
+   "title_ko": ""
   },
   "eddce57f8f": {
    "id": "eddce57f8f",
@@ -17038,12 +17163,13 @@
    "region": "global",
    "type": "개인정보 유출",
    "org": "일본 디지털청",
-   "title": "일본 마이넘버 행정 포털 불법 침해…약 30만명 개인정보 유출 추정",
-   "summary": "마이넘버 카드 연계 행정 포털 불법 침해로 이름·전화번호·주소·계좌번호 노출\n마이넘버 약 9,000명·계좌번호 약 1만1,000건 유출 의심\n디지털청 발표, 전체 피해 규모는 향후 조사로 확정 예정",
-   "scale": "약 30만명 (추정)",
+   "title": "일본 전자민원 시스템 침해, 약 30만 명 개인정보 유출 가능성",
+   "summary": "마이나포털 연계 전자민원 시스템 무단 접근, 12월 19일 파악 후 외부 접근 차단\n이름·주소·이메일·전화번호 유출 가능, 마이넘버 약 9천 명·계좌번호 약 1만1천 명 포함\n예금 잔액은 유출되지 않았다는 입장, 최초 침입 시점과 경로는 미공개",
+   "scale": "약 30만 명",
    "date": "2026-12-25",
    "urls": [
-    "https://www.kmib.co.kr/article/20261225500239"
+    "https://www.kmib.co.kr/article/20261225500239",
+    "https://www.dailysecu.com/news/articleView.html?idxno=210505"
    ],
    "title_ko": ""
   },
@@ -17123,13 +17249,16 @@
    "region": "global",
    "type": "해킹·침해",
    "org": "",
-   "title": "북한 해커, 미국 AI 서비스 동원해 암호화폐 4억달러 이상 탈취",
-   "summary": "FBI, '페이스 스틸러' 해킹 작전으로 명명…암호화폐 4억달러 이상 탈취 파악\n제미나이·챗GPT·클로드·그록 등 AI 도구로 피해자 유인과 악성코드 제작\n가짜 화상통화로 지인을 유인해 악성코드 설치, 피해자 1400명 이상 확인\n바이낸스 임직원 최소 5명의 컴퓨터 해킹 확인",
-   "scale": "암호화폐 4억달러 이상, 피해자 1400명 이상",
+   "title": "북한 연계 해커, 생성형 AI로 가상화폐 4억 달러 이상 탈취",
+   "summary": "구글 제미나이·챗GPT·클로드·그록 등 AI로 악성코드 제작과 표적 선별 지원\n피해자 계정 탈취 후 지인 대상 위장 화상통화로 악성코드 감염 시도\n18개월간 가상화폐 4억 달러 이상 탈취, 바이낸스 직원 5명 이상 피해 확인",
+   "scale": "4억 달러 이상",
    "date": "2026-12-26",
    "urls": [
     "https://www.etnews.com/20261226000043",
-    "https://www.mk.co.kr/news/society/12243206"
+    "https://www.mk.co.kr/news/society/12243206",
+    "https://www.boannews.com/news/articleView.html?idxno=148250",
+    "https://www.sedaily.com/article/20131174",
+    "https://www.edaily.co.kr/News/Read?newsId=01410406645682456"
    ],
    "title_ko": ""
   },
@@ -17167,12 +17296,13 @@
    "region": "kr",
    "type": "개인정보 유출",
    "org": "중원대학교",
-   "title": "중원대학교 외부 해킹으로 개인정보 유출 추정, 긴급 보안조치",
-   "summary": "22일 학사 DB 접근 기록 점검 중 외부 서버의 개인정보 조회 흔적 발견\n이름·주민등록번호·연락처·이메일·주소·계좌번호·보호자 정보 등 유출 추정\n공격자 IP와 관련 시스템 통신 차단, 교육부·개인정보위 신고 완료\n유출 경위와 피해 규모 확인 중, 확정 시 개별 통지 예정",
+   "title": "중원대 학사 DB 해킹 추정, 주민등록번호·계좌번호 등 유출 가능성",
+   "summary": "12월 22일 학사 DB 접근 기록 점검 중 외부 서버의 개인정보 조회 기록 발견\n주민등록번호·계좌번호·보호자 정보·비밀번호 등 유출 가능성\n공격자 IP 차단과 로그 분석으로 사고 원인 조사 중",
    "scale": "",
    "date": "2026-12-26",
    "urls": [
-    "https://www.boannews.com/news/articleView.html?idxno=148246"
+    "https://www.boannews.com/news/articleView.html?idxno=148246",
+    "https://www.dailysecu.com/news/articleView.html?idxno=210502"
    ],
    "title_ko": ""
   },
@@ -17190,96 +17320,61 @@
    ],
    "title_ko": "호주 패션 기업 Supré 결제 페이지 스키머로 카드정보 유출 우려"
   },
-  "3eff784641": {
-   "id": "3eff784641",
-   "region": "kr",
-   "type": "해킹·침해",
-   "org": "",
-   "title": "北 연계 해커, 사회공학 공격에 AI 활용... 4억달러 넘는 가상화폐 탈취했다",
-   "summary": "",
-   "scale": "",
+  "edd8d937a2": {
+   "id": "edd8d937a2",
+   "region": "global",
+   "type": "개인정보 유출",
+   "org": "스미토모생명(住友生命)",
+   "title": "스미토모생명 포인트 사이트 침해, 회원 2만9천 명 정보 유출·포인트 무단 교환",
+   "summary": "포인트 전용 사이트 로그인 인증 무단 접근, 12월 20일 확인 후 운영 중단\n회원번호·포인트 잔액·교환 이력 유출, 약 9천 명 포인트 무단 교환 피해\n무단 교환 포인트 전액 복구, 보험계약 등 다른 서비스 영향 없다고 설명",
+   "scale": "약 2만9천 명",
    "date": "2026-12-26",
    "urls": [
-    "https://www.boannews.com/news/articleView.html?idxno=148250"
-   ]
+    "https://www.dailysecu.com/news/articleView.html?idxno=210508"
+   ],
+   "title_ko": ""
   },
-  "11d1657186": {
-   "id": "11d1657186",
+  "317230b78c": {
+   "id": "317230b78c",
    "region": "kr",
-   "type": "해킹·침해",
-   "org": "대학가",
-   "title": "대학가 잇단 해킹…교육부, 전국 380여개 대학에 긴급 보안 권고",
-   "summary": "",
-   "scale": "",
+   "type": "개인정보 유출",
+   "org": "나인뷰(나주다 스쿨)",
+   "title": "주식교육 플랫폼 나주다 스쿨 해킹, 회원 7,017명 개인정보 유출",
+   "summary": "12월 17~18일 강좌 게시판 검색 기능 취약점으로 회원 DB 무단 조회\n이름·아이디·닉네임 등 12개 항목 유출, 현금영수증 발급용 연락처 7,055건 포함\n12월 21일 유출 공지와 대표이사 사과문 게시",
+   "scale": "회원 7,017명",
    "date": "2026-12-26",
    "urls": [
-    "https://www.khan.co.kr/article/202612261729001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news"
-   ]
+    "https://www.dailysecu.com/news/articleView.html?idxno=210503"
+   ],
+   "title_ko": ""
   },
-  "fdef99aea7": {
-   "id": "fdef99aea7",
+  "382a3b56b5": {
+   "id": "382a3b56b5",
    "region": "kr",
-   "type": "해킹·침해",
-   "org": "北해커의",
-   "title": "“北해커의 비서는 챗GPT·제미나이였다”…가상화폐 탈취에 AI 총동원",
-   "summary": "",
+   "type": "개인정보 유출",
+   "org": "디케이테크인(카카오 자회사)",
+   "title": "카카오 자회사 디케이테크인 해킹, 스마트민원·마을방송 관리자 비밀번호 유출",
+   "summary": "12월 21일 스마트민원 시연용 서비스·스마트마을방송 관리자 시스템 무단 접근 확인\n시연용 이용자 정보와 관리자 아이디·비밀번호·부서·직위 등 유출\n관리자 비밀번호 교체와 접속 기록 점검 권고, 침투 경로와 피해 인원은 미공개",
    "scale": "",
    "date": "2026-12-26",
    "urls": [
-    "https://www.sedaily.com/article/20131174"
-   ]
+    "https://www.dailysecu.com/news/articleView.html?idxno=210500"
+   ],
+   "title_ko": ""
   },
-  "cc3a636fc8": {
-   "id": "cc3a636fc8",
-   "region": "kr",
-   "type": "해킹·침해",
-   "org": "연세대",
-   "title": "연세대·경희대 잇단 해킹에…교육부, 전국 대학 보안강화 긴급 권고",
-   "summary": "",
-   "scale": "",
+  "b9394972bc": {
+   "id": "b9394972bc",
+   "region": "global",
+   "type": "개인정보 유출",
+   "org": "넥시(Nexi)",
+   "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+   "summary": "12월 10일 탐지된 무단 접근으로 일부 고객의 카드 거래정보 탈취\n일부 건에서 카드 CVV와 연락처 노출, 회사는 앱 알림·생체 인증으로 결제 차단 가능하다고 설명\n약 4만2천 건(연 420억 건 중 0.0001%)에 영향, 이상 거래 주의 안내",
+   "scale": "약 4만2천 건",
    "date": "2026-12-26",
    "urls": [
-    "https://view.asiae.co.kr/article/2026122617061340902"
-   ]
-  },
-  "3fb1e84a93": {
-   "id": "3fb1e84a93",
-   "region": "kr",
-   "type": "악성코드",
-   "org": "",
-   "title": "악성코드 짜고 표적 고르고…北 해커 '조수' 된 美 AI",
-   "summary": "",
-   "scale": "",
-   "date": "2026-12-26",
-   "urls": [
-    "https://www.edaily.co.kr/News/Read?newsId=01410406645682456"
-   ]
-  },
-  "24ee6bdebc": {
-   "id": "24ee6bdebc",
-   "region": "kr",
-   "type": "랜섬웨어",
-   "org": "",
-   "title": "대학 노린 랜섬웨어 공격 확산…교육부, 전국 대학에 해외 IP 접속 제한 권고",
-   "summary": "",
-   "scale": "",
-   "date": "2026-12-26",
-   "urls": [
-    "https://www.edaily.co.kr/News/Read?newsId=01407126645682456"
-   ]
-  },
-  "43440b3588": {
-   "id": "43440b3588",
-   "region": "kr",
-   "type": "해킹·침해",
-   "org": "",
-   "title": "해외 IP 통한 해킹 공격 증가…교육부, 전국 대학에 보안 강화 권고",
-   "summary": "",
-   "scale": "",
-   "date": "2026-12-26",
-   "urls": [
-    "https://www.ajunews.com/view/20261226164605017"
-   ]
+    "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html"
+   ],
+   "title_ko": "이탈리아 결제사 넥시 침해, 카드 거래정보 약 4만2천 건 유출"
   }
  },
  "since": "2026-12-12",
@@ -19152,9 +19247,7 @@
   "CVE-2026-96951",
   "CVE-2026-97229"
  ],
- "collected_at": "2026-12-26 17:30",
- "summarized_at": "2026-12-26 16:52",
- "down": [
-  "rss.etnews.com"
- ]
+ "collected_at": "2026-12-27 00:47",
+ "summarized_at": "2026-12-27 00:52",
+ "down": []
 }
