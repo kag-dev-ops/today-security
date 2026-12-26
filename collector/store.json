@@ -19320,9 +19320,7 @@
   "CVE-2026-96951",
   "CVE-2026-97229"
  ],
- "collected_at": "2026-12-27 07:46",
+ "collected_at": "2026-12-27 08:15",
  "summarized_at": "2026-12-27 07:48",
- "down": [
-  "rss.donga.com"
- ]
+ "down": []
 }
