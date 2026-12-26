@@ -13496,6 +13496,76 @@
    "ai": true,
    "kind": "incident",
    "inc": "90da9cebf1"
+  },
+  "https://www.boannews.com/news/articleView.html?idxno=148250": {
+   "url": "https://www.boannews.com/news/articleView.html?idxno=148250",
+   "title": "北 연계 해커, 사회공학 공격에 AI 활용... 4억달러 넘는 가상화폐 탈취했다",
+   "date": "2026-12-26",
+   "source": "보안뉴스",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "3eff784641"
+  },
+  "https://www.khan.co.kr/article/202612261729001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news": {
+   "url": "https://www.khan.co.kr/article/202612261729001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
+   "title": "대학가 잇단 해킹…교육부, 전국 380여개 대학에 긴급 보안 권고",
+   "date": "2026-12-26",
+   "source": "경향신문",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "11d1657186"
+  },
+  "https://www.sedaily.com/article/20131174": {
+   "url": "https://www.sedaily.com/article/20131174",
+   "title": "“北해커의 비서는 챗GPT·제미나이였다”…가상화폐 탈취에 AI 총동원",
+   "date": "2026-12-26",
+   "source": "서울경제",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "fdef99aea7"
+  },
+  "https://view.asiae.co.kr/article/2026122617061340902": {
+   "url": "https://view.asiae.co.kr/article/2026122617061340902",
+   "title": "연세대·경희대 잇단 해킹에…교육부, 전국 대학 보안강화 긴급 권고",
+   "date": "2026-12-26",
+   "source": "아시아경제",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "cc3a636fc8"
+  },
+  "https://www.edaily.co.kr/News/Read?newsId=01410406645682456": {
+   "url": "https://www.edaily.co.kr/News/Read?newsId=01410406645682456",
+   "title": "악성코드 짜고 표적 고르고…北 해커 '조수' 된 美 AI",
+   "date": "2026-12-26",
+   "source": "이데일리",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "3fb1e84a93"
+  },
+  "https://www.edaily.co.kr/News/Read?newsId=01407126645682456": {
+   "url": "https://www.edaily.co.kr/News/Read?newsId=01407126645682456",
+   "title": "대학 노린 랜섬웨어 공격 확산…교육부, 전국 대학에 해외 IP 접속 제한 권고",
+   "date": "2026-12-26",
+   "source": "이데일리",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "24ee6bdebc"
+  },
+  "https://www.ajunews.com/view/20261226164605017": {
+   "url": "https://www.ajunews.com/view/20261226164605017",
+   "title": "해외 IP 통한 해킹 공격 증가…교육부, 전국 대학에 보안 강화 권고",
+   "date": "2026-12-26",
+   "source": "아주경제",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "43440b3588"
   }
  },
  "incidents": {
@@ -17119,6 +17189,97 @@
     "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html"
    ],
    "title_ko": "호주 패션 기업 Supré 결제 페이지 스키머로 카드정보 유출 우려"
+  },
+  "3eff784641": {
+   "id": "3eff784641",
+   "region": "kr",
+   "type": "해킹·침해",
+   "org": "",
+   "title": "北 연계 해커, 사회공학 공격에 AI 활용... 4억달러 넘는 가상화폐 탈취했다",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-26",
+   "urls": [
+    "https://www.boannews.com/news/articleView.html?idxno=148250"
+   ]
+  },
+  "11d1657186": {
+   "id": "11d1657186",
+   "region": "kr",
+   "type": "해킹·침해",
+   "org": "대학가",
+   "title": "대학가 잇단 해킹…교육부, 전국 380여개 대학에 긴급 보안 권고",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-26",
+   "urls": [
+    "https://www.khan.co.kr/article/202612261729001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news"
+   ]
+  },
+  "fdef99aea7": {
+   "id": "fdef99aea7",
+   "region": "kr",
+   "type": "해킹·침해",
+   "org": "北해커의",
+   "title": "“北해커의 비서는 챗GPT·제미나이였다”…가상화폐 탈취에 AI 총동원",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-26",
+   "urls": [
+    "https://www.sedaily.com/article/20131174"
+   ]
+  },
+  "cc3a636fc8": {
+   "id": "cc3a636fc8",
+   "region": "kr",
+   "type": "해킹·침해",
+   "org": "연세대",
+   "title": "연세대·경희대 잇단 해킹에…교육부, 전국 대학 보안강화 긴급 권고",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-26",
+   "urls": [
+    "https://view.asiae.co.kr/article/2026122617061340902"
+   ]
+  },
+  "3fb1e84a93": {
+   "id": "3fb1e84a93",
+   "region": "kr",
+   "type": "악성코드",
+   "org": "",
+   "title": "악성코드 짜고 표적 고르고…北 해커 '조수' 된 美 AI",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-26",
+   "urls": [
+    "https://www.edaily.co.kr/News/Read?newsId=01410406645682456"
+   ]
+  },
+  "24ee6bdebc": {
+   "id": "24ee6bdebc",
+   "region": "kr",
+   "type": "랜섬웨어",
+   "org": "",
+   "title": "대학 노린 랜섬웨어 공격 확산…교육부, 전국 대학에 해외 IP 접속 제한 권고",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-26",
+   "urls": [
+    "https://www.edaily.co.kr/News/Read?newsId=01407126645682456"
+   ]
+  },
+  "43440b3588": {
+   "id": "43440b3588",
+   "region": "kr",
+   "type": "해킹·침해",
+   "org": "",
+   "title": "해외 IP 통한 해킹 공격 증가…교육부, 전국 대학에 보안 강화 권고",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-26",
+   "urls": [
+    "https://www.ajunews.com/view/20261226164605017"
+   ]
   }
  },
  "since": "2026-12-12",
@@ -18991,7 +19152,9 @@
   "CVE-2026-96951",
   "CVE-2026-97229"
  ],
- "collected_at": "2026-12-26 16:47",
+ "collected_at": "2026-12-26 17:30",
  "summarized_at": "2026-12-26 16:52",
- "down": []
+ "down": [
+  "rss.etnews.com"
+ ]
 }
