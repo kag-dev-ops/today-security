@@ -13698,8 +13698,56 @@
    "source": "동아일보",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
    "inc": "9f9a0d3a49"
+  },
+  "https://it.chosun.com/news/articleView.html?idxno=3000000003094": {
+   "url": "https://it.chosun.com/news/articleView.html?idxno=3000000003094",
+   "title": "[아듀 2026] 전 국민이 해킹 대상… 줄줄이 뚫린 금융권",
+   "date": "2026-12-27",
+   "source": "IT조선",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "2026 금융권 해킹 연쇄: 4대 시중은행 포함 업권 전반 피해",
+   "summary": "9월 말 이후 금융사·유관기관 최소 85곳 해킹 확인\n유출 정보 750만건 이상 추산, 전자금융·온투업체 자금 60억원 무단 이체\n금융당국 580여개 금융사 전수점검 및 AI 기반 보안관제 강화 추진"
+  },
+  "https://it.chosun.com/news/articleView.html?idxno=3000000003769": {
+   "url": "https://it.chosun.com/news/articleView.html?idxno=3000000003769",
+   "title": "[AI 대격변 2026] AI 해킹 기승에 보안 AI 맞불…정책은 ‘징벌’ 치우쳐",
+   "date": "2026-12-27",
+   "source": "IT조선",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "AI 해킹 확산과 국내 보안 정책의 한계 진단",
+   "summary": "올해 1~11월 개인정보 유출 신고 잠정 1508건, 지난해 연간의 3배 이상\n오픈소스 AI 자율 침투 도구 아르텍스 악용으로 공격 문턱 하락\n사후 처벌 중심 정책의 한계와 선제 대응·회복력 중심 전환 과제 제기"
+  },
+  "https://www.mt.co.kr/economy/2026/12/27/2026122415055939789": {
+   "url": "https://www.mt.co.kr/economy/2026/12/27/2026122415055939789",
+   "title": "한국 '헌법'까지 문제 삼은 미국…보호무역주의, '주권 침해' 새전선",
+   "date": "2026-12-27",
+   "source": "머니투데이",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "미국 통상 압박의 한국 헌법·산업정책 겨냥, 보호무역 주권 침해 논란",
+   "summary": "G20 무역 왜곡 조치 5만3015건으로 집계 이래 최다 기록\n미 USTR 무역법 301조 보고서, 한국 헌법 제123조 중소기업 보호 조항 문제 제기\n미 하원 MATCH법 통과, 동맹국 대중 반도체 장비 수출통제 강제 논란"
+  },
+  "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/": {
+   "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+   "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+   "date": "2026-12-27",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "ada30f1d43"
   }
  },
  "incidents": {
@@ -17292,9 +17340,9 @@
    "region": "global",
    "type": "개인정보 유출",
    "org": "일본골프협회",
-   "title": "일본골프협회 웹사이트 해킹…선수 1만2400명 개인정보 유출",
-   "summary": "공식 웹사이트 서버 무단 접근으로 프로·아마추어 선수 개인정보 유출\n주소·전화번호·이메일과 상금 지급용 은행 계좌 정보 포함\n신용카드 정보와 계정 비밀번호는 유출되지 않은 것으로 설명\n웹사이트 운영 중단 후 시스템 보안 점검과 개인정보 관리 체계 개선 중",
-   "scale": "선수 약 1만2400명",
+   "title": "일본골프협회 해킹…선수 1만2400명 개인정보 유출",
+   "summary": "일본골프협회 해킹 피해 확인\n선수 약 1만2400명 개인정보 유출",
+   "scale": "선수 1만2400명",
    "date": "2026-12-26",
    "urls": [
     "https://www.boannews.com/news/articleView.html?idxno=148247",
@@ -17386,6 +17434,20 @@
     "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html"
    ],
    "title_ko": "이탈리아 결제사 넥시 침해, 카드 거래정보 약 4만2천 건 유출"
+  },
+  "ada30f1d43": {
+   "id": "ada30f1d43",
+   "region": "global",
+   "type": "해킹·침해",
+   "org": "오를란도 헬스(Orlando Health)",
+   "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+   "summary": "12월 20일 저녁 IT 시스템 일부 가동 중단, 영상검사는 종이 처방으로 운영\n아르텍스(ARTEX) AI 기반 해킹 도구에 의한 공격으로 확인\nMyChart 일부 복구, 예약·수납·처방 재발급은 기사 시점 미복구 상태\n직원 비밀번호 재설정 진행, Epic이 크롬북 400대 지원",
+   "scale": "",
+   "date": "2026-12-27",
+   "urls": [
+    "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/"
+   ],
+   "title_ko": "오를란도 헬스, AI 해킹 도구 아르텍스 공격으로 IT 시스템 차단"
   }
  },
  "since": "2026-12-12",
@@ -19258,7 +19320,9 @@
   "CVE-2026-96951",
   "CVE-2026-97229"
  ],
- "collected_at": "2026-12-27 01:18",
- "summarized_at": "2026-12-27 00:52",
- "down": []
+ "collected_at": "2026-12-27 07:46",
+ "summarized_at": "2026-12-27 07:48",
+ "down": [
+  "rss.donga.com"
+ ]
 }
