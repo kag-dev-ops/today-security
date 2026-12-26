@@ -13690,6 +13690,16 @@
    "ai": true,
    "kind": "incident",
    "inc": "b9394972bc"
+  },
+  "https://www.donga.com/news/Sports/article/all/20261226/135268894/1": {
+   "url": "https://www.donga.com/news/Sports/article/all/20261226/135268894/1",
+   "title": "일본골프협회 해킹 당해…선수 1만2400명 개인정보 유출",
+   "date": "2026-12-26",
+   "source": "동아일보",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "9f9a0d3a49"
   }
  },
  "incidents": {
@@ -17287,7 +17297,8 @@
    "scale": "선수 약 1만2400명",
    "date": "2026-12-26",
    "urls": [
-    "https://www.boannews.com/news/articleView.html?idxno=148247"
+    "https://www.boannews.com/news/articleView.html?idxno=148247",
+    "https://www.donga.com/news/Sports/article/all/20261226/135268894/1"
    ],
    "title_ko": ""
   },
@@ -19247,7 +19258,7 @@
   "CVE-2026-96951",
   "CVE-2026-97229"
  ],
- "collected_at": "2026-12-27 00:47",
+ "collected_at": "2026-12-27 01:18",
  "summarized_at": "2026-12-27 00:52",
  "down": []
 }
