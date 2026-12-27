@@ -14694,6 +14694,46 @@
    "ai": true,
    "kind": "incident",
    "inc": "5b681e89c9"
+  },
+  "https://www.donga.com/news/Society/article/all/20261228/135273581/1": {
+   "url": "https://www.donga.com/news/Society/article/all/20261228/135273581/1",
+   "title": "투썸플레이스, 전·현직 임직원 개인정보 유출…주민번호·급여 등 포함",
+   "date": "2026-12-28",
+   "source": "동아일보",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "79b0705d96"
+  },
+  "https://www.donga.com/news/Society/article/all/20261227/135271392/1": {
+   "url": "https://www.donga.com/news/Society/article/all/20261227/135271392/1",
+   "title": "네이버클라우드 해킹, 공공기관 200곳 영향권…이메일·전화번호 유출",
+   "date": "2026-12-27",
+   "source": "동아일보",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "12dbf65d7b"
+  },
+  "https://www.donga.com/news/Society/article/all/20261227/135271329/1": {
+   "url": "https://www.donga.com/news/Society/article/all/20261227/135271329/1",
+   "title": "노동부 산하기관-지방노동청서 4년간 43만명 개인정보 유출",
+   "date": "2026-12-27",
+   "source": "동아일보",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "6d88fce9ae"
+  },
+  "https://www.donga.com/news/It/article/all/20261227/135271179/1": {
+   "url": "https://www.donga.com/news/It/article/all/20261227/135271179/1",
+   "title": "AI에 입력한 미공개 연구정보 유출 의혹…서울대 교수 “앤스로픽 신뢰 훼손”",
+   "date": "2026-12-27",
+   "source": "동아일보",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "a508a013bb"
   }
  },
  "incidents": {
@@ -18256,7 +18296,8 @@
     "https://view.asiae.co.kr/article/2026122715453400538",
     "https://www.kmib.co.kr/article/20261227501067",
     "https://www.mt.co.kr/tech/2026/12/27/2026122717253178891",
-    "https://www.hankyung.com/article/2026122741081"
+    "https://www.hankyung.com/article/2026122741081",
+    "https://www.donga.com/news/Society/article/all/20261227/135271392/1"
    ],
    "title_ko": ""
   },
@@ -18595,7 +18636,8 @@
    "scale": "43만명",
    "date": "2026-12-27",
    "urls": [
-    "https://www.chosun.com/national/labor/2026/12/27/GVFYIVUEM5GK3EH3NDKIRDYGYI/"
+    "https://www.chosun.com/national/labor/2026/12/27/GVFYIVUEM5GK3EH3NDKIRDYGYI/",
+    "https://www.donga.com/news/Society/article/all/20261227/135271329/1"
    ],
    "title_ko": ""
   },
@@ -18709,7 +18751,8 @@
    "date": "2026-12-27",
    "urls": [
     "https://www.mt.co.kr/living/2026/12/27/2026122721320255027",
-    "https://www.edaily.co.kr/News/Read?newsId=01902406645682784"
+    "https://www.edaily.co.kr/News/Read?newsId=01902406645682784",
+    "https://www.donga.com/news/Society/article/all/20261228/135273581/1"
    ],
    "title_ko": ""
   },
@@ -18741,6 +18784,19 @@
     "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/"
    ],
    "title_ko": "캐나다 통신사 로저스, 인터넷·TV 고객정보 유출 경고"
+  },
+  "a508a013bb": {
+   "id": "a508a013bb",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "AI에",
+   "title": "AI에 입력한 미공개 연구정보 유출 의혹…서울대 교수 “앤스로픽 신뢰 훼손”",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-27",
+   "urls": [
+    "https://www.donga.com/news/It/article/all/20261227/135271179/1"
+   ]
   }
  },
  "since": "2026-12-12",
@@ -20613,9 +20669,7 @@
   "CVE-2026-96951",
   "CVE-2026-97229"
  ],
- "collected_at": "2026-12-28 00:46",
+ "collected_at": "2026-12-28 01:19",
  "summarized_at": "2026-12-28 00:52",
- "down": [
-  "rss.donga.com"
- ]
+ "down": []
 }
