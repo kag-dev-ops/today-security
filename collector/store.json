@@ -13748,6 +13748,507 @@
    "ai": true,
    "kind": "incident",
    "inc": "ada30f1d43"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210521": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210521",
+   "title": "웅진, 임직원 개인정보 유출 이어 ERP 고객지원 서버도 악성코드 감염",
+   "date": "2026-12-27",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "4db67168b8"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210520": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210520",
+   "title": "레디스, 개발 시스템에서 노출된 인증정보로 무단 접속 확인",
+   "date": "2026-12-27",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "2dd4c3192c"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210518": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210518",
+   "title": "하이로컬 해킹, 내부 백업 파일 탈취…회원 메시지·비밀번호·페이팔 계정 정보 유출",
+   "date": "2026-12-27",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "378fff0754"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210516": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210516",
+   "title": "[단독] 11월 해킹당한 굿닥, 12월 두번째 다크웹에 등장…해커 조직 EXFS Team “3.3GB 데이터 탈취” 주장",
+   "date": "2026-12-27",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "8b17db9591"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210515": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210515",
+   "title": "[단독] 24일 해킹당한 연세대, 다크웹 피해 명단에 등장…옵소프트 “420GB 데이터 탈취” 주장",
+   "date": "2026-12-27",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "ec53678e31"
+  },
+  "https://www.boannews.com/news/articleView.html?idxno=148254": {
+   "url": "https://www.boannews.com/news/articleView.html?idxno=148254",
+   "title": "연세대, 해킹 정황 있더니 결국 개인정보 유출... 2달 새 또 유출사고",
+   "date": "2026-12-27",
+   "source": "보안뉴스",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "ec53678e31"
+  },
+  "https://www.boannews.com/news/articleView.html?idxno=148253": {
+   "url": "https://www.boannews.com/news/articleView.html?idxno=148253",
+   "title": "美 보안업체 해킹에 토스 불똥... 임직원·제휴사 직원 개인정보 유출",
+   "date": "2026-12-27",
+   "source": "보안뉴스",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "52359bf2ed"
+  },
+  "https://www.boannews.com/news/articleView.html?idxno=148218": {
+   "url": "https://www.boannews.com/news/articleView.html?idxno=148218",
+   "title": "이메일 발송 창구가 뚫렸다... 피델리티인터내셔널 고객 정보 유출",
+   "date": "2026-12-27",
+   "source": "보안뉴스",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "f46f5fe3dc"
+  },
+  "https://www.boannews.com/news/articleView.html?idxno=148252": {
+   "url": "https://www.boannews.com/news/articleView.html?idxno=148252",
+   "title": "오리온, 협력사 소통 포털 해킹으로 개인정보 2440건 유출",
+   "date": "2026-12-27",
+   "source": "보안뉴스",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "70714d0c39"
+  },
+  "https://www.boannews.com/news/articleView.html?idxno=148251": {
+   "url": "https://www.boannews.com/news/articleView.html?idxno=148251",
+   "title": "부산도시철도 앱 개인정보 유출 의심... 이름·전화번호 등 노출 가능성",
+   "date": "2026-12-27",
+   "source": "보안뉴스",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "f495a775a0"
+  },
+  "https://www.boannews.com/news/articleView.html?idxno=148190": {
+   "url": "https://www.boannews.com/news/articleView.html?idxno=148190",
+   "title": "호주 기업·기관 잇단 해킹... 정부 “공개된 공격 거의 모두 해외 범죄 조직 소행”",
+   "date": "2026-12-27",
+   "source": "보안뉴스",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "호주 정부, 잇단 해킹은 해외 범죄 조직 소행으로 판단",
+   "summary": ""
+  },
+  "https://www.boannews.com/news/articleView.html?idxno=148216": {
+   "url": "https://www.boannews.com/news/articleView.html?idxno=148216",
+   "title": "스마트 계약 허점으로 289만달러 빼돌려... ‘노매드 브리지’ 탈취범, 미국서 유죄 인정",
+   "date": "2026-12-27",
+   "source": "보안뉴스",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "b846d66f08"
+  },
+  "https://www.etnews.com/20261227000066": {
+   "url": "https://www.etnews.com/20261227000066",
+   "title": "성탄절 전후 잇단 해킹 피해…공공·민간 가리지 않았다",
+   "date": "2026-12-27",
+   "source": "전자신문",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "성탄절 전후 공공·민간 잇단 해킹 피해 정리",
+   "summary": ""
+  },
+  "https://www.etnews.com/20261227000054": {
+   "url": "https://www.etnews.com/20261227000054",
+   "title": "전 세계 AI 해킹 에이전트 '8000개' 육박…한국 내 IP는 7번째로 많아",
+   "date": "2026-12-27",
+   "source": "전자신문",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "전 세계 AI 해킹 에이전트 8000개 육박, 한국 IP 7번째",
+   "summary": ""
+  },
+  "https://zdnet.co.kr/view/?no=20261227111518": {
+   "url": "https://zdnet.co.kr/view/?no=20261227111518",
+   "title": "일 정부, 들끓는 해킹에 '사이버보안 긴급대책' 발표",
+   "date": "2026-12-27",
+   "source": "ZDNet Korea",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "일본 정부, 사이버보안 긴급대책 패키지 발표",
+   "summary": ""
+  },
+  "https://zdnet.co.kr/view/?no=20261227101547": {
+   "url": "https://zdnet.co.kr/view/?no=20261227101547",
+   "title": "해킹조직 아누비스 \"프랑스 대형 로펌 자료 991GB 탈취\"",
+   "date": "2026-12-27",
+   "source": "ZDNet Korea",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "b2a30bc2bc"
+  },
+  "https://it.chosun.com/news/articleView.html?idxno=3000000004226": {
+   "url": "https://it.chosun.com/news/articleView.html?idxno=3000000004226",
+   "title": "오리온 협력사 포털 해킹… 개인정보 2440건 유출",
+   "date": "2026-12-27",
+   "source": "IT조선",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "70714d0c39"
+  },
+  "https://it.chosun.com/news/articleView.html?idxno=3000000004224": {
+   "url": "https://it.chosun.com/news/articleView.html?idxno=3000000004224",
+   "title": "연세대 두 달 만에 또 해킹… 주민번호·계좌번호까지 유출",
+   "date": "2026-12-27",
+   "source": "IT조선",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "ec53678e31"
+  },
+  "https://it.chosun.com/news/articleView.html?idxno=3000000004216": {
+   "url": "https://it.chosun.com/news/articleView.html?idxno=3000000004216",
+   "title": "코인베이스 ,해킹 피해…1158억원 유출 의혹",
+   "date": "2026-12-27",
+   "source": "IT조선",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "89c144aa73"
+  },
+  "https://it.chosun.com/news/articleView.html?idxno=3000000004214": {
+   "url": "https://it.chosun.com/news/articleView.html?idxno=3000000004214",
+   "title": "챗GPT·제미나이 악용한 北 해커…가상자산 5360억원 탈취",
+   "date": "2026-12-27",
+   "source": "IT조선",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "782ea49078"
+  },
+  "https://www.chosun.com/national/national_general/2026/12/27/CYREFS6A5JB6DMSVZF7A3C6MM4/": {
+   "url": "https://www.chosun.com/national/national_general/2026/12/27/CYREFS6A5JB6DMSVZF7A3C6MM4/",
+   "title": "연세대 두 달 만에 또 개인정보 유출… 주민번호·계좌번호까지",
+   "date": "2026-12-27",
+   "source": "조선일보",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "ec53678e31"
+  },
+  "https://www.chosun.com/national/labor/2026/12/27/GVFYIVUEM5GK3EH3NDKIRDYGYI/": {
+   "url": "https://www.chosun.com/national/labor/2026/12/27/GVFYIVUEM5GK3EH3NDKIRDYGYI/",
+   "title": "노동부 소속·산하기관서 4년간 43만명 개인정보 유출",
+   "date": "2026-12-27",
+   "source": "조선일보",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "6d88fce9ae"
+  },
+  "https://www.chosun.com/economy/tech_it/2026/12/27/ZXCHWKTFU5GIBO63RKIPFUJ33U/": {
+   "url": "https://www.chosun.com/economy/tech_it/2026/12/27/ZXCHWKTFU5GIBO63RKIPFUJ33U/",
+   "title": "네이버클라우드 해킹에 고객사 정보 유출… 공공기관용 서비스 200여곳 영향권",
+   "date": "2026-12-27",
+   "source": "조선일보",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "12dbf65d7b"
+  },
+  "https://www.chosun.com/economy/economy_general/2026/12/27/WL5DIJYPV5DVXM2YHLU7EBW44I/": {
+   "url": "https://www.chosun.com/economy/economy_general/2026/12/27/WL5DIJYPV5DVXM2YHLU7EBW44I/",
+   "title": "공정위, 중소기업의 철도 부속품 기술 자료 탈취한 다원시스에 과징금 3억3300만원",
+   "date": "2026-12-27",
+   "source": "조선일보",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "공정위, 다원시스에 기술자료 탈취 과징금 부과",
+   "summary": ""
+  },
+  "https://www.chosun.com/economy/stock-finance/2026/12/27/MEZGMMTBMZRWCYZXG43DAMZWMQ/": {
+   "url": "https://www.chosun.com/economy/stock-finance/2026/12/27/MEZGMMTBMZRWCYZXG43DAMZWMQ/",
+   "title": "토스, 임직원 4500여명 휴대번호 및 사진 등 개인정보 유출",
+   "date": "2026-12-27",
+   "source": "조선일보",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "52359bf2ed"
+  },
+  "https://www.chosun.com/economy/tech_it/2026/12/27/GFTGKY3FMRTGGMRVGY3DCMDBGA/": {
+   "url": "https://www.chosun.com/economy/tech_it/2026/12/27/GFTGKY3FMRTGGMRVGY3DCMDBGA/",
+   "title": "네이버클라우드 해킹에 공공기관 200여곳 영향… “해커 형사고소”",
+   "date": "2026-12-27",
+   "source": "조선일보",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "12dbf65d7b"
+  },
+  "https://www.chosun.com/economy/stock-finance/2026/12/27/GNQTKMJYMI2GCY3EMFSDSMDFGY/": {
+   "url": "https://www.chosun.com/economy/stock-finance/2026/12/27/GNQTKMJYMI2GCY3EMFSDSMDFGY/",
+   "title": "코인베이스, 성탄절에 1000억원대 규모 해킹 피해",
+   "date": "2026-12-27",
+   "source": "조선일보",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "89c144aa73"
+  },
+  "https://www.chosun.com/economy/market_trend/2026/12/27/MUZWMODBHFQTIZJSHA4GGMZZGE/": {
+   "url": "https://www.chosun.com/economy/market_trend/2026/12/27/MUZWMODBHFQTIZJSHA4GGMZZGE/",
+   "title": "오리온, 협력사 포털 외부 공격 받아… 개인정보 2440건 유출",
+   "date": "2026-12-27",
+   "source": "조선일보",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "70714d0c39"
+  },
+  "https://www.khan.co.kr/article/202612271432001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news": {
+   "url": "https://www.khan.co.kr/article/202612271432001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
+   "title": "연세대 두달만에 또 개인정보 사고…주민번호·병역정보까지 유출",
+   "date": "2026-12-27",
+   "source": "경향신문",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "ec53678e31"
+  },
+  "https://www.seoul.co.kr/news/newsView.php?id=20261227500039": {
+   "url": "https://www.seoul.co.kr/news/newsView.php?id=20261227500039",
+   "title": "연세대 두 달 만에 또 해킹…주민번호·계좌번호까지 유출",
+   "date": "2026-12-27",
+   "source": "서울신문",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "ec53678e31"
+  },
+  "https://www.segye.com/newsView/20261227504618": {
+   "url": "https://www.segye.com/newsView/20261227504618",
+   "title": "연세대서 주민번호·계좌번호 등 개인정보 유출…수사 의뢰",
+   "date": "2026-12-27",
+   "source": "세계일보",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "ec53678e31"
+  },
+  "https://www.segye.com/newsView/20261227503382": {
+   "url": "https://www.segye.com/newsView/20261227503382",
+   "title": "[속보] 오리온, 해킹 공격으로 개인정보 2440건 유출…주민번호·임직원 연락처 포함",
+   "date": "2026-12-27",
+   "source": "세계일보",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "70714d0c39"
+  },
+  "https://www.hankyung.com/article/202612273869i": {
+   "url": "https://www.hankyung.com/article/202612273869i",
+   "title": "토스, 임직원 4500여명 정보 유출…보안 맡은 美 업체가 털렸다",
+   "date": "2026-12-27",
+   "source": "한국경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "52359bf2ed"
+  },
+  "https://www.hankyung.com/article/202612273700i": {
+   "url": "https://www.hankyung.com/article/202612273700i",
+   "title": "지인 얼굴로 영상통화했는데 北 해커였다…AI로 가상화폐 4억불 탈취",
+   "date": "2026-12-27",
+   "source": "한국경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "782ea49078"
+  },
+  "https://www.hankyung.com/article/2026122737087": {
+   "url": "https://www.hankyung.com/article/2026122737087",
+   "title": "오리온 협력사 포털 해킹…주민등록번호 등 개인정보 2440건 유출",
+   "date": "2026-12-27",
+   "source": "한국경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "70714d0c39"
+  },
+  "https://www.sedaily.com/article/20131237": {
+   "url": "https://www.sedaily.com/article/20131237",
+   "title": "코인베이스, 1100억대 자금 탈취 당해",
+   "date": "2026-12-27",
+   "source": "서울경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "89c144aa73"
+  },
+  "https://www.sedaily.com/article/20131274": {
+   "url": "https://www.sedaily.com/article/20131274",
+   "title": "네이버클라우드 해킹에 고객사 200여 곳 영향…공격자 형사고소",
+   "date": "2026-12-27",
+   "source": "서울경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "12dbf65d7b"
+  },
+  "https://www.sedaily.com/article/20131259": {
+   "url": "https://www.sedaily.com/article/20131259",
+   "title": "오리온 협력사 포털 해킹…개인정보 2440건 유출",
+   "date": "2026-12-27",
+   "source": "서울경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "70714d0c39"
+  },
+  "https://view.asiae.co.kr/article/2026122715453400538": {
+   "url": "https://view.asiae.co.kr/article/2026122715453400538",
+   "title": "네이버클라우드 해킹에 공공 200여곳 영향…해커 고소 추진",
+   "date": "2026-12-27",
+   "source": "아시아경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "12dbf65d7b"
+  },
+  "https://view.asiae.co.kr/article/2026122710075890635": {
+   "url": "https://view.asiae.co.kr/article/2026122710075890635",
+   "title": "오리온, 협력사 시스템 해킹당해…주민번호 등 개인정보 2440건 유출",
+   "date": "2026-12-27",
+   "source": "아시아경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "70714d0c39"
+  },
+  "https://view.asiae.co.kr/article/2026122712583664036": {
+   "url": "https://view.asiae.co.kr/article/2026122712583664036",
+   "title": "1만명 정보 털린 지 두 달 만에…연세대, 이번엔 계좌번호도 유출",
+   "date": "2026-12-27",
+   "source": "아시아경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "ec53678e31"
+  },
+  "https://biz.heraldcorp.com/article/10980961": {
+   "url": "https://biz.heraldcorp.com/article/10980961",
+   "title": "중수청, 공소청 등 5개 ‘국가 핵심 기반’ 해킹 내사·수사 착수",
+   "date": "2026-12-27",
+   "source": "헤럴드경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "593fc5bee5"
+  },
+  "https://biz.heraldcorp.com/article/10980848": {
+   "url": "https://biz.heraldcorp.com/article/10980848",
+   "title": "연세대 또 뚫렸다…이번엔 주민번호·계좌번호까지 유출",
+   "date": "2026-12-27",
+   "source": "헤럴드경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "ec53678e31"
+  },
+  "https://www.edaily.co.kr/News/Read?newsId=01662966645682784": {
+   "url": "https://www.edaily.co.kr/News/Read?newsId=01662966645682784",
+   "title": "1초마다 접속 주소 바꿨더니…KB국민은행서 AI 모의 해킹 막은 이 기업",
+   "date": "2026-12-27",
+   "source": "이데일리",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "스텔스솔루션, AI 모의 해킹 실증 결과 공개",
+   "summary": ""
+  },
+  "https://www.ajunews.com/view/20261227101320279": {
+   "url": "https://www.ajunews.com/view/20261227101320279",
+   "title": "오리온 협력사 포털·내부 시스템 일부 해킹…개인정보 2440건 유출",
+   "date": "2026-12-27",
+   "source": "아주경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "70714d0c39"
   }
  },
  "incidents": {
@@ -15465,17 +15966,18 @@
   "2dd4c3192c": {
    "id": "2dd4c3192c",
    "region": "global",
-   "type": "개인정보 유출",
+   "type": "해킹·침해",
    "org": "Redis",
-   "title": "Redis suffers security breach exposing customer database backups",
-   "summary": "지난주 개발 시스템 침해로 노출된 자격증명이 실제 무단 접근에 사용된 것으로 확인\n확인된 접근은 제한, 자격증명 무효화 작업 중이며 추가 피해 고객은 미확인\n접근 시스템·시점·공격자는 미공개, 배포 소프트웨어 변조 증거는 없음\nRedis Cloud 로그인 대상 자동 비밀번호 대입 시도 차단, 고객 계정 접근 흔적은 없음",
+   "title": "레디스, 개발 시스템 노출 인증정보로 무단 접속 확인",
+   "summary": "개발 시스템 노출 인증정보 일부로 무단 접속 성공 사례 확인\n접속 사실 확인 후 접근 차단, 고객 데이터베이스 추가 노출 증거는 미발견\n12월 16일 패키지 서명키 교체, 운영자는 새 키 등록 필요",
    "scale": "",
    "date": "2026-12-18",
    "urls": [
     "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
-    "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html"
+    "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
+    "https://www.dailysecu.com/news/articleView.html?idxno=210520"
    ],
-   "title_ko": "Redis 개발 시스템 침해로 노출된 자격증명 무단 접근 확인"
+   "title_ko": ""
   },
   "8a8b88fa6e": {
    "id": "8a8b88fa6e",
@@ -17037,10 +17539,10 @@
   "ec53678e31": {
    "id": "ec53678e31",
    "region": "kr",
-   "type": "랜섬웨어",
+   "type": "개인정보 유출",
    "org": "연세대학교",
-   "title": "연세대, 랜섬웨어 추정 공격으로 홈페이지·시스템 접속 불가",
-   "summary": "24일 오후 서버 해킹 인지, 랜섬웨어 추정 공격으로 홈페이지 접속 장애 발생\n경찰 신고 후 서울경찰청 사이버수사대 출동, 사건 경위 파악 중\n시국선언 발표 직전 공격으로 졸업생 동문 인증 과정에 난항",
+   "title": "연세대, 대표홈페이지·연세포털 침해로 구성원 개인정보 유출",
+   "summary": "12월 24일 오전 10시 51분~오후 1시 6분 대표홈페이지·연세포털 무단 접근\n주민등록번호·계좌번호·병역정보 등 구성원 개인정보 유출, 항목은 개인별로 상이\n공격 IP·유출 경로 차단, 서버 격리, 교육부·개인정보위·KISA 신고\n옵소프트의 420.86GB 탈취 주장은 실제 유출 여부 미확인",
    "scale": "",
    "date": "2026-12-24",
    "urls": [
@@ -17048,7 +17550,16 @@
     "https://www.dailysecu.com/news/articleView.html?idxno=210495",
     "https://www.boannews.com/news/articleView.html?idxno=148242",
     "https://www.edaily.co.kr/News/Read?newsId=01666246645682128",
-    "https://www.kmib.co.kr/article/20261225500255"
+    "https://www.kmib.co.kr/article/20261225500255",
+    "https://www.dailysecu.com/news/articleView.html?idxno=210515",
+    "https://www.boannews.com/news/articleView.html?idxno=148254",
+    "https://it.chosun.com/news/articleView.html?idxno=3000000004224",
+    "https://www.chosun.com/national/national_general/2026/12/27/CYREFS6A5JB6DMSVZF7A3C6MM4/",
+    "https://www.khan.co.kr/article/202612271432001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
+    "https://www.seoul.co.kr/news/newsView.php?id=20261227500039",
+    "https://www.segye.com/newsView/20261227504618",
+    "https://view.asiae.co.kr/article/2026122712583664036",
+    "https://biz.heraldcorp.com/article/10980848"
    ],
    "title_ko": ""
   },
@@ -17264,9 +17775,9 @@
    "region": "kr",
    "type": "해킹·침해",
    "org": "네이버클라우드",
-   "title": "네이버클라우드 침해 사고 후속…전체 고객 임시 인증키 비활성화",
-   "summary": "12월 22일 공공기관용 클라우드 관리형 쿠버네티스(NKS) 침해, 23일 비정상 접근 인지\n일부 고객사 관리자 이메일·전화번호 유출, 관계기관 경위 조사 중\n25일 민간·금융·공공 전체 고객 STS 임시 인증키 일괄 비활성화, 접근키 생성 등 API 제한\n24일 연세대 해킹 정황 확인, 네이버클라우드 사고와 연관성 조사 필요",
-   "scale": "고객사 관리자 이메일·전화번호 일부",
+   "title": "네이버클라우드, 공공기관용 클라우드 침해로 고객사 200여곳 영향",
+   "summary": "공공기관용 클라우드 NKS 이용 고객사 200여곳 관리자 계정 영향\n고객사 이메일 주소·전화번호 일부 유출, 이용자 피해는 없다고 밝힘\n공공기관용 API 인증키 삭제·비활성화, 전체 고객 API 기능 일시 제한\n외부 공격자 형사 고소 및 수사기관 협조 방침",
+   "scale": "고객사 200여곳",
    "date": "2026-12-25",
    "urls": [
     "https://www.dailysecu.com/news/articleView.html?idxno=210496",
@@ -17284,7 +17795,11 @@
     "https://www.donga.com/news/Economy/article/all/20261225/135268278/1",
     "https://it.chosun.com/news/articleView.html?idxno=3000000004208",
     "https://www.dailysecu.com/news/articleView.html?idxno=210499",
-    "https://www.dailysecu.com/news/articleView.html?idxno=210498"
+    "https://www.dailysecu.com/news/articleView.html?idxno=210498",
+    "https://www.chosun.com/economy/tech_it/2026/12/27/ZXCHWKTFU5GIBO63RKIPFUJ33U/",
+    "https://www.chosun.com/economy/tech_it/2026/12/27/GFTGKY3FMRTGGMRVGY3DCMDBGA/",
+    "https://www.sedaily.com/article/20131274",
+    "https://view.asiae.co.kr/article/2026122715453400538"
    ],
    "title_ko": ""
   },
@@ -17292,31 +17807,36 @@
    "id": "89c144aa73",
    "region": "global",
    "type": "해킹·침해",
-   "org": "코인베이스(Coinbase)",
-   "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
-   "summary": "입금 처리 버그를 악용해 회사 자금 일부 탈취, 회사 측은 '소량'이라고 발표\n온체인 추적업체는 약 8,560만 달러 인출로 추정, 회사는 금액과 연관성 미확인\n고객 자금과 계정·시스템 접근은 없었다는 회사 주장\n버그 패치 완료, 공격자 추적 중이나 악용 방식 기술 세부 내용은 미공개",
-   "scale": "회사 미공개, 온체인 추적업체 추정 약 8,560만 달러",
+   "org": "코인베이스",
+   "title": "코인베이스, 입금 처리 결함 악용으로 자금 탈취 피해",
+   "summary": "12월 25일 입금 처리 결함 악용으로 회사 자금 일부 유출\n외부 추정 인출 규모 약 8640만달러(약 1158억원), 회사는 소액이라고 밝힘\n내부 시스템·고객 계정 침입은 없다는 입장, 공격 경위 미공개\n결함 수정 완료, 책임자 추적과 자금 회수 진행",
+   "scale": "약 8640만달러(외부 추정)",
    "date": "2026-12-26",
    "urls": [
-    "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html"
+    "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+    "https://it.chosun.com/news/articleView.html?idxno=3000000004216",
+    "https://www.chosun.com/economy/stock-finance/2026/12/27/GNQTKMJYMI2GCY3EMFSDSMDFGY/",
+    "https://www.sedaily.com/article/20131237"
    ],
-   "title_ko": "코인베이스, 입금 처리 버그 악용으로 자사 자금 탈취 피해"
+   "title_ko": ""
   },
   "782ea49078": {
    "id": "782ea49078",
    "region": "global",
    "type": "해킹·침해",
    "org": "",
-   "title": "북한 연계 해커, 생성형 AI로 가상화폐 4억 달러 이상 탈취",
-   "summary": "구글 제미나이·챗GPT·클로드·그록 등 AI로 악성코드 제작과 표적 선별 지원\n피해자 계정 탈취 후 지인 대상 위장 화상통화로 악성코드 감염 시도\n18개월간 가상화폐 4억 달러 이상 탈취, 바이낸스 직원 5명 이상 피해 확인",
-   "scale": "4억 달러 이상",
+   "title": "북한 해커, 챗GPT·제미나이 활용해 가상자산 4억달러 이상 탈취",
+   "summary": "북한 해커 조직, 미국 AI 서비스로 악성코드 개발·탈취 정보 분석\n피해자 얼굴 영상 녹화 후 지인 사칭 영상통화로 악성코드 설치 유도\n피해자 1400명 이상 파일 탈취, FBI 가상자산 피해 4억달러 이상 추산\nFBI 작전명 '페이스스틸러(FaceStealer)'로 명명",
+   "scale": "4억달러 이상 (FBI 추산)",
    "date": "2026-12-26",
    "urls": [
     "https://www.etnews.com/20261226000043",
     "https://www.mk.co.kr/news/society/12243206",
     "https://www.boannews.com/news/articleView.html?idxno=148250",
     "https://www.sedaily.com/article/20131174",
-    "https://www.edaily.co.kr/News/Read?newsId=01410406645682456"
+    "https://www.edaily.co.kr/News/Read?newsId=01410406645682456",
+    "https://it.chosun.com/news/articleView.html?idxno=3000000004214",
+    "https://www.hankyung.com/article/202612273700i"
    ],
    "title_ko": ""
   },
@@ -17448,6 +17968,169 @@
     "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/"
    ],
    "title_ko": "오를란도 헬스, AI 해킹 도구 아르텍스 공격으로 IT 시스템 차단"
+  },
+  "70714d0c39": {
+   "id": "70714d0c39",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "오리온",
+   "title": "오리온, 협력사 포털 해킹으로 개인정보 2440건 유출",
+   "summary": "12월 23~24일 상생협력포털시스템과 일부 내부 시스템 외부 침입\n주민등록번호·계좌번호 등 협력사 개인정보 2440건 유출, 임직원 연락처 65건 포함\n도용된 클라우드 접근 권한 회수, 관련 서버 일시 격리 및 대상자 개별 통지\n관계기관 침해사고 신고, 접속 기록 토대로 침입 경위 조사 중",
+   "scale": "2440건",
+   "date": "2026-12-27",
+   "urls": [
+    "https://www.boannews.com/news/articleView.html?idxno=148252",
+    "https://it.chosun.com/news/articleView.html?idxno=3000000004226",
+    "https://www.hankyung.com/article/2026122737087",
+    "https://www.chosun.com/economy/market_trend/2026/12/27/MUZWMODBHFQTIZJSHA4GGMZZGE/",
+    "https://www.segye.com/newsView/20261227503382",
+    "https://www.sedaily.com/article/20131259",
+    "https://view.asiae.co.kr/article/2026122710075890635",
+    "https://www.ajunews.com/view/20261227101320279"
+   ],
+   "title_ko": ""
+  },
+  "52359bf2ed": {
+   "id": "52359bf2ed",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "토스",
+   "title": "토스, 보안 협력사 나이트폴 해킹으로 임직원·제휴사 4507명 정보 유출",
+   "summary": "나이트폴 해킹으로 토스가 부여한 업무 시스템 접근 키 탈취\n토스 계열사·제휴사 임직원 4507명의 이름·연락처·이메일 등 유출\n토스 앱·금융 시스템 침해 정황은 확인되지 않음\n접근 키 폐기·연동 해지, 해커 IP 차단 후 개인정보위·KISA 신고",
+   "scale": "4507명",
+   "date": "2026-12-27",
+   "urls": [
+    "https://www.boannews.com/news/articleView.html?idxno=148253",
+    "https://www.chosun.com/economy/stock-finance/2026/12/27/MEZGMMTBMZRWCYZXG43DAMZWMQ/",
+    "https://www.hankyung.com/article/202612273869i"
+   ],
+   "title_ko": ""
+  },
+  "4db67168b8": {
+   "id": "4db67168b8",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "웅진",
+   "title": "웅진, 임직원 개인정보 유출 후 ERP 고객지원 서버 악성코드 감염 확인",
+   "summary": "12월 10일경 외부 불법 접근으로 전·현직 임직원 개인정보 유출 확인\n성명·사번·일부 회사 이메일 주소 유출, 전체 피해 인원은 미공개\nSAP 기반 ERP 고객지원 서버 악성코드 감염, 서버 격리 및 신고\n이용자 개인정보 유출 가능성은 조사 중",
+   "scale": "",
+   "date": "2026-12-27",
+   "urls": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210521"
+   ],
+   "title_ko": ""
+  },
+  "378fff0754": {
+   "id": "378fff0754",
+   "region": "global",
+   "type": "개인정보 유출",
+   "org": "하이로컬",
+   "title": "하이로컬 해킹, 내부 백업 파일 탈취로 회원 정보 유출",
+   "summary": "12월 21일 오후 8시 30분경~22일 오전 1시 30분경 약 5시간 무단 접근\n내부 백업 파일 탈취로 회원 메시지·암호화 비밀번호·페이팔 계정 정보 유출\n트레이너 지원자 개인정보와 정산 정보의 유출 범위 조사 중\n12월 21일 사고 인지, 24일 유출 사실 공식 공지",
+   "scale": "",
+   "date": "2026-12-27",
+   "urls": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210518"
+   ],
+   "title_ko": ""
+  },
+  "8b17db9591": {
+   "id": "8b17db9591",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "굿닥",
+   "title": "굿닥, 11월 해킹 이어 EXFS Team 3.3GB 탈취 주장 다크웹 재등장",
+   "summary": "11월 27일 예약관리 API 인증 취약점 악용으로 이름·휴대전화·주소 등 유출\n12월 6일 추가 공지로 고유식별정보·CI·DI·이메일 등 유출 항목 확대\nEXFS Team의 3.3GB 탈취 주장, 기존 자료인지 신규 침해인지 미확인",
+   "scale": "3.3GB (주장)",
+   "date": "2026-12-27",
+   "urls": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210516"
+   ],
+   "title_ko": ""
+  },
+  "f495a775a0": {
+   "id": "f495a775a0",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "부산교통공사",
+   "title": "부산도시철도 모바일 앱 외부 침입, 개인정보 유출 의심",
+   "summary": "12월 23일 모바일 앱에 외부 불법 접근 정황 확인\n이름·생년월일·휴대전화·이메일·CI·비밀번호 유출 가능성 제기\n누리집 대상 외부 접근은 별도 피해 없었다고 밝힘\n긴급 보안 조치와 네트워크 격리 후 원인·피해 범위 조사 중",
+   "scale": "",
+   "date": "2026-12-27",
+   "urls": [
+    "https://www.boannews.com/news/articleView.html?idxno=148251"
+   ],
+   "title_ko": ""
+  },
+  "f46f5fe3dc": {
+   "id": "f46f5fe3dc",
+   "region": "global",
+   "type": "개인정보 유출",
+   "org": "피델리티인터내셔널",
+   "title": "피델리티인터내셔널, 이메일 발송 플랫폼 침해로 고객 정보 유출",
+   "summary": "고객 이메일 발송 플랫폼에 권한 없는 제3자 접근, 일부 개인투자 고객 정보 유출\n유출 항목은 이름·이메일 주소·생년월일·우편번호\n투자 관리 시스템과 분리돼 자산 피해는 없다고 설명\n사칭 연락 주의 안내, 피해 고객 개별 연락 진행",
+   "scale": "",
+   "date": "2026-12-27",
+   "urls": [
+    "https://www.boannews.com/news/articleView.html?idxno=148218"
+   ],
+   "title_ko": ""
+  },
+  "b2a30bc2bc": {
+   "id": "b2a30bc2bc",
+   "region": "global",
+   "type": "랜섬웨어",
+   "org": "다루아 빌레 마요 브로시에",
+   "title": "프랑스 로펌 다루아 빌레 마요 브로시에, 아누비스 랜섬웨어 피해 주장",
+   "summary": "아누비스, 형사 절차 자료·M&A 문서 등 991GB 탈취 주장\n로펌 측 사이버보안 사고 발생 인정, 고소장 제출 및 수사 진행 중\n29일 자료 공개 위협, 실제 유출 여부는 로펌 측 미확인",
+   "scale": "991GB (주장)",
+   "date": "2026-12-27",
+   "urls": [
+    "https://zdnet.co.kr/view/?no=20261227101547"
+   ],
+   "title_ko": ""
+  },
+  "593fc5bee5": {
+   "id": "593fc5bee5",
+   "region": "kr",
+   "type": "해킹·침해",
+   "org": "한국거래소·법무부 등 5개 기관",
+   "title": "한국거래소·법무부 등 국가 핵심 기반 5개 기관 해킹, 중수청 수사 착수",
+   "summary": "11월 27일 한국거래소 상장공시시스템에서 해킹 시작\n산업은행 퇴직연금 사이트, 예탁결제원·법무부 홈페이지 등 연쇄 피해\n서울중수청 첨단수사국, 정보통신망법 위반으로 내사·수사 착수\n해외 IP 접속 기록 보존 요청, G7 24/7 네트워크로 국제공조",
+   "scale": "5개 기관",
+   "date": "2026-12-27",
+   "urls": [
+    "https://biz.heraldcorp.com/article/10980961"
+   ],
+   "title_ko": ""
+  },
+  "b846d66f08": {
+   "id": "b846d66f08",
+   "region": "global",
+   "type": "해킹·침해",
+   "org": "노매드 브리지",
+   "title": "노매드 브리지 스마트 계약 악용 탈취범, 미국서 유죄 인정",
+   "summary": "2022년 8월 1일께 스마트 계약 악용해 인증 없이 거래 4건 실행\nWBTC 103개·WETH 300개, 약 289만4390달러 상당 자산 이전\n자금 세탁 혐의 3건 유죄 인정, 선고는 2027년 3월 22일 예정",
+   "scale": "약 289만달러",
+   "date": "2026-12-27",
+   "urls": [
+    "https://www.boannews.com/news/articleView.html?idxno=148216"
+   ],
+   "title_ko": ""
+  },
+  "6d88fce9ae": {
+   "id": "6d88fce9ae",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "노동부 소속·산하기관",
+   "title": "노동부 소속·산하기관서 4년간 43만명 개인정보 유출",
+   "summary": "",
+   "scale": "43만명",
+   "date": "2026-12-27",
+   "urls": [
+    "https://www.chosun.com/national/labor/2026/12/27/GVFYIVUEM5GK3EH3NDKIRDYGYI/"
+   ],
+   "title_ko": ""
   }
  },
  "since": "2026-12-12",
@@ -19320,7 +20003,9 @@
   "CVE-2026-96951",
   "CVE-2026-97229"
  ],
- "collected_at": "2026-12-27 08:15",
- "summarized_at": "2026-12-27 07:48",
- "down": []
+ "collected_at": "2026-12-27 16:46",
+ "summarized_at": "2026-12-27 16:50",
+ "down": [
+  "rss.donga.com"
+ ]
 }
