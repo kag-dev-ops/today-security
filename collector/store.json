@@ -14249,6 +14249,66 @@
    "ai": true,
    "kind": "incident",
    "inc": "70714d0c39"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210522": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210522",
+   "title": "오리온 상생협력포털 해킹…주민등록번호·여권번호·계좌번호 등 개인정보 유출",
+   "date": "2026-12-27",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "70714d0c39"
+  },
+  "https://it.chosun.com/news/articleView.html?idxno=3000000004227": {
+   "url": "https://it.chosun.com/news/articleView.html?idxno=3000000004227",
+   "title": "토스, 美 보안업체 해킹에 불똥… 임직원 4500여명 정보 유출",
+   "date": "2026-12-27",
+   "source": "IT조선",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "52359bf2ed"
+  },
+  "https://www.donga.com/news/Society/article/all/20261227/135270612/1": {
+   "url": "https://www.donga.com/news/Society/article/all/20261227/135270612/1",
+   "title": "피싱사기 수거책 40대 여성…1심 무죄→2심 유죄 이유",
+   "date": "2026-12-27",
+   "source": "동아일보",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "0cfe4554fc"
+  },
+  "https://www.donga.com/news/Society/article/all/20261227/135270523/1": {
+   "url": "https://www.donga.com/news/Society/article/all/20261227/135270523/1",
+   "title": "연세대 또 개인정보 유출…주민번호·계좌번호 등 포함",
+   "date": "2026-12-27",
+   "source": "동아일보",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "ec53678e31"
+  },
+  "https://www.sedaily.com/article/20131314": {
+   "url": "https://www.sedaily.com/article/20131314",
+   "title": "공소청·법무부 등 5개 기관 해킹 사건…중수청 수사 착수",
+   "date": "2026-12-27",
+   "source": "서울경제",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "44ccb1b087"
+  },
+  "https://www.ajunews.com/view/20261227163008113": {
+   "url": "https://www.ajunews.com/view/20261227163008113",
+   "title": "금융권 해킹 수사 손 뗐던 중수청…이번엔 해외 접속기록 추적 나서",
+   "date": "2026-12-27",
+   "source": "아주경제",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "c79f0952c9"
   }
  },
  "incidents": {
@@ -17559,7 +17619,8 @@
     "https://www.seoul.co.kr/news/newsView.php?id=20261227500039",
     "https://www.segye.com/newsView/20261227504618",
     "https://view.asiae.co.kr/article/2026122712583664036",
-    "https://biz.heraldcorp.com/article/10980848"
+    "https://biz.heraldcorp.com/article/10980848",
+    "https://www.donga.com/news/Society/article/all/20261227/135270523/1"
    ],
    "title_ko": ""
   },
@@ -17986,7 +18047,8 @@
     "https://www.segye.com/newsView/20261227503382",
     "https://www.sedaily.com/article/20131259",
     "https://view.asiae.co.kr/article/2026122710075890635",
-    "https://www.ajunews.com/view/20261227101320279"
+    "https://www.ajunews.com/view/20261227101320279",
+    "https://www.dailysecu.com/news/articleView.html?idxno=210522"
    ],
    "title_ko": ""
   },
@@ -18002,7 +18064,8 @@
    "urls": [
     "https://www.boannews.com/news/articleView.html?idxno=148253",
     "https://www.chosun.com/economy/stock-finance/2026/12/27/MEZGMMTBMZRWCYZXG43DAMZWMQ/",
-    "https://www.hankyung.com/article/202612273869i"
+    "https://www.hankyung.com/article/202612273869i",
+    "https://it.chosun.com/news/articleView.html?idxno=3000000004227"
    ],
    "title_ko": ""
   },
@@ -18131,6 +18194,45 @@
     "https://www.chosun.com/national/labor/2026/12/27/GVFYIVUEM5GK3EH3NDKIRDYGYI/"
    ],
    "title_ko": ""
+  },
+  "0cfe4554fc": {
+   "id": "0cfe4554fc",
+   "region": "kr",
+   "type": "피싱·스미싱",
+   "org": "피싱사기",
+   "title": "피싱사기 수거책 40대 여성…1심 무죄→2심 유죄 이유",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-27",
+   "urls": [
+    "https://www.donga.com/news/Society/article/all/20261227/135270612/1"
+   ]
+  },
+  "44ccb1b087": {
+   "id": "44ccb1b087",
+   "region": "kr",
+   "type": "해킹·침해",
+   "org": "공소청",
+   "title": "공소청·법무부 등 5개 기관 해킹 사건…중수청 수사 착수",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-27",
+   "urls": [
+    "https://www.sedaily.com/article/20131314"
+   ]
+  },
+  "c79f0952c9": {
+   "id": "c79f0952c9",
+   "region": "kr",
+   "type": "해킹·침해",
+   "org": "금융권",
+   "title": "금융권 해킹 수사 손 뗐던 중수청…이번엔 해외 접속기록 추적 나서",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-27",
+   "urls": [
+    "https://www.ajunews.com/view/20261227163008113"
+   ]
   }
  },
  "since": "2026-12-12",
@@ -20003,9 +20105,7 @@
   "CVE-2026-96951",
   "CVE-2026-97229"
  ],
- "collected_at": "2026-12-27 16:46",
+ "collected_at": "2026-12-27 17:30",
  "summarized_at": "2026-12-27 16:50",
- "down": [
-  "rss.donga.com"
- ]
+ "down": []
 }
