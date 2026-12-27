@@ -14884,6 +14884,76 @@
    "ai": true,
    "kind": "incident",
    "inc": "7159ae83f9"
+  },
+  "https://www.donga.com/news/Economy/article/all/20261227/135273271/2": {
+   "url": "https://www.donga.com/news/Economy/article/all/20261227/135273271/2",
+   "title": "네이버클라우드 해킹, 공공기관 200곳 영향권",
+   "date": "2026-12-28",
+   "source": "동아일보",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "12dbf65d7b"
+  },
+  "https://www.donga.com/news/Society/article/all/20261227/135273273/2": {
+   "url": "https://www.donga.com/news/Society/article/all/20261227/135273273/2",
+   "title": "노동부 소속-산하기관 4년간 43만명 개인정보 유출",
+   "date": "2026-12-28",
+   "source": "동아일보",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "6d88fce9ae"
+  },
+  "https://www.donga.com/news/Society/article/all/20261226/135264196/2": {
+   "url": "https://www.donga.com/news/Society/article/all/20261226/135264196/2",
+   "title": "해킹사고대응팀, 법률-기술 결합 24시간 대응",
+   "date": "2026-12-28",
+   "source": "동아일보",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "d44427428b"
+  },
+  "https://www.khan.co.kr/article/202612280750001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news": {
+   "url": "https://www.khan.co.kr/article/202612280750001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
+   "title": "김병기 전직 보좌진, 경찰 ‘텔레그램 대화 무단 유출’ 의혹 불송치에 이의신청",
+   "date": "2026-12-28",
+   "source": "경향신문",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "22425391c8"
+  },
+  "https://www.segye.com/newsView/20261227509146": {
+   "url": "https://www.segye.com/newsView/20261227509146",
+   "title": "[법조브리핑] 중수청, 공소청 등 5개 ‘국가핵심기반’ 해킹 수사 착수",
+   "date": "2026-12-28",
+   "source": "세계일보",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "593fc5bee5"
+  },
+  "https://www.fnnews.com/news/202612251142299074": {
+   "url": "https://www.fnnews.com/news/202612251142299074",
+   "title": "\"한은, 공공기관?\" 법조계 논란...\"본점 일방적 이전, 한은 자주성 침해\"",
+   "date": "2026-12-28",
+   "source": "파이낸셜뉴스",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "e43f3ef2fb"
+  },
+  "https://www.edaily.co.kr/News/Read?newsId=01889286645683112": {
+   "url": "https://www.edaily.co.kr/News/Read?newsId=01889286645683112",
+   "title": "카드 보안코드까지 털렸다…넥시·로저스 연말 해킹 피해",
+   "date": "2026-12-28",
+   "source": "이데일리",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "da6913a1a8"
   }
  },
  "incidents": {
@@ -18448,7 +18518,8 @@
     "https://www.kmib.co.kr/article/20261227501067",
     "https://www.mt.co.kr/tech/2026/12/27/2026122717253178891",
     "https://www.hankyung.com/article/2026122741081",
-    "https://www.donga.com/news/Society/article/all/20261227/135271392/1"
+    "https://www.donga.com/news/Society/article/all/20261227/135271392/1",
+    "https://www.donga.com/news/Economy/article/all/20261227/135273271/2"
    ],
    "title_ko": ""
   },
@@ -18760,7 +18831,8 @@
     "https://www.sedaily.com/article/20131314",
     "https://www.ajunews.com/view/20261227163008113",
     "https://www.mt.co.kr/society/2026/12/27/2026122717272618779",
-    "https://www.edaily.co.kr/News/Read?newsId=01830246645682784"
+    "https://www.edaily.co.kr/News/Read?newsId=01830246645682784",
+    "https://www.segye.com/newsView/20261227509146"
    ],
    "title_ko": ""
   },
@@ -18789,7 +18861,8 @@
    "date": "2026-12-27",
    "urls": [
     "https://www.chosun.com/national/labor/2026/12/27/GVFYIVUEM5GK3EH3NDKIRDYGYI/",
-    "https://www.donga.com/news/Society/article/all/20261227/135271329/1"
+    "https://www.donga.com/news/Society/article/all/20261227/135271329/1",
+    "https://www.donga.com/news/Society/article/all/20261227/135273273/2"
    ],
    "title_ko": ""
   },
@@ -19049,6 +19122,58 @@
     "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/"
    ],
    "title_ko": "보다폰, 영국 고객 일부 계좌정보 유출 가능성"
+  },
+  "d44427428b": {
+   "id": "d44427428b",
+   "region": "kr",
+   "type": "해킹·침해",
+   "org": "해킹사고대응팀",
+   "title": "해킹사고대응팀, 법률-기술 결합 24시간 대응",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-28",
+   "urls": [
+    "https://www.donga.com/news/Society/article/all/20261226/135264196/2"
+   ]
+  },
+  "22425391c8": {
+   "id": "22425391c8",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "김병기",
+   "title": "김병기 전직 보좌진, 경찰 ‘텔레그램 대화 무단 유출’ 의혹 불송치에 이의신청",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-28",
+   "urls": [
+    "https://www.khan.co.kr/article/202612280750001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news"
+   ]
+  },
+  "e43f3ef2fb": {
+   "id": "e43f3ef2fb",
+   "region": "kr",
+   "type": "해킹·침해",
+   "org": "한은",
+   "title": "\"한은, 공공기관?\" 법조계 논란...\"본점 일방적 이전, 한은 자주성 침해\"",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-28",
+   "urls": [
+    "https://www.fnnews.com/news/202612251142299074"
+   ]
+  },
+  "da6913a1a8": {
+   "id": "da6913a1a8",
+   "region": "kr",
+   "type": "해킹·침해",
+   "org": "카드",
+   "title": "카드 보안코드까지 털렸다…넥시·로저스 연말 해킹 피해",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-28",
+   "urls": [
+    "https://www.edaily.co.kr/News/Read?newsId=01889286645683112"
+   ]
   }
  },
  "since": "2026-12-12",
@@ -20921,9 +21046,7 @@
   "CVE-2026-96951",
   "CVE-2026-97229"
  ],
- "collected_at": "2026-12-28 07:46",
+ "collected_at": "2026-12-28 08:17",
  "summarized_at": "2026-12-28 07:49",
- "down": [
-  "rss.donga.com"
- ]
+ "down": []
 }
