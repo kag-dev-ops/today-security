@@ -15438,6 +15438,7 @@
    "source": "데일리시큐",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
    "inc": "12dbf65d7b"
   },
@@ -15448,6 +15449,7 @@
    "source": "보안뉴스",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
    "inc": "f970857549"
   },
@@ -15458,6 +15460,7 @@
    "source": "전자신문",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
    "inc": "2c67b7fce2"
   },
@@ -15468,8 +15471,10 @@
    "source": "전자신문",
    "lang": "ko",
    "cves": [],
-   "kind": "incident",
-   "inc": "ab6e735a4a"
+   "ai": true,
+   "kind": "other",
+   "ko_title": "",
+   "summary": ""
   },
   "https://www.etnews.com/20261228000412": {
    "url": "https://www.etnews.com/20261228000412",
@@ -15478,6 +15483,7 @@
    "source": "전자신문",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
    "inc": "7a106619b1"
   },
@@ -15488,8 +15494,10 @@
    "source": "전자신문",
    "lang": "ko",
    "cves": [],
-   "kind": "incident",
-   "inc": "f4cc7ba6b6"
+   "ai": true,
+   "kind": "other",
+   "ko_title": "",
+   "summary": ""
   },
   "https://zdnet.co.kr/view/?no=20261228165902": {
    "url": "https://zdnet.co.kr/view/?no=20261228165902",
@@ -15498,6 +15506,7 @@
    "source": "ZDNet Korea",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
    "inc": "2c67b7fce2"
   },
@@ -15508,6 +15517,7 @@
    "source": "조선일보",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
    "inc": "bb381ef3de"
   },
@@ -15518,6 +15528,7 @@
    "source": "조선일보",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
    "inc": "12dbf65d7b"
   },
@@ -15528,8 +15539,10 @@
    "source": "동아일보",
    "lang": "ko",
    "cves": [],
-   "kind": "incident",
-   "inc": "49611106b9"
+   "ai": true,
+   "kind": "other",
+   "ko_title": "",
+   "summary": ""
   },
   "https://www.donga.com/news/Society/article/all/20261228/135276835/1": {
    "url": "https://www.donga.com/news/Society/article/all/20261228/135276835/1",
@@ -15538,6 +15551,7 @@
    "source": "동아일보",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
    "inc": "36fd313f2a"
   },
@@ -15548,6 +15562,7 @@
    "source": "동아일보",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
    "inc": "f970857549"
   },
@@ -15558,6 +15573,7 @@
    "source": "동아일보",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
    "inc": "f970857549"
   },
@@ -15568,8 +15584,10 @@
    "source": "동아일보",
    "lang": "ko",
    "cves": [],
-   "kind": "incident",
-   "inc": "1da4e55611"
+   "ai": true,
+   "kind": "other",
+   "ko_title": "",
+   "summary": ""
   },
   "https://www.donga.com/news/Society/article/all/20261226/135264225/2": {
    "url": "https://www.donga.com/news/Society/article/all/20261226/135264225/2",
@@ -15578,8 +15596,10 @@
    "source": "동아일보",
    "lang": "ko",
    "cves": [],
-   "kind": "incident",
-   "inc": "4effa760d4"
+   "ai": true,
+   "kind": "other",
+   "ko_title": "",
+   "summary": ""
   },
   "https://www.mk.co.kr/news/society/12244366": {
    "url": "https://www.mk.co.kr/news/society/12244366",
@@ -15588,8 +15608,10 @@
    "source": "매일경제",
    "lang": "ko",
    "cves": [],
-   "kind": "incident",
-   "inc": "2db3a03097"
+   "ai": true,
+   "kind": "other",
+   "ko_title": "",
+   "summary": ""
   },
   "https://www.mt.co.kr/stock/2026/12/28/2026122817370295774": {
    "url": "https://www.mt.co.kr/stock/2026/12/28/2026122817370295774",
@@ -15598,6 +15620,7 @@
    "source": "머니투데이",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
    "inc": "7a106619b1"
   },
@@ -15608,8 +15631,10 @@
    "source": "머니투데이",
    "lang": "ko",
    "cves": [],
-   "kind": "incident",
-   "inc": "adffe75f50"
+   "ai": true,
+   "kind": "other",
+   "ko_title": "",
+   "summary": ""
   },
   "https://www.fnnews.com/news/202612281506390132": {
    "url": "https://www.fnnews.com/news/202612281506390132",
@@ -15618,8 +15643,10 @@
    "source": "파이낸셜뉴스",
    "lang": "ko",
    "cves": [],
-   "kind": "incident",
-   "inc": "8248fc49bd"
+   "ai": true,
+   "kind": "other",
+   "ko_title": "",
+   "summary": ""
   },
   "https://www.edaily.co.kr/News/Read?newsId=03893366645683112": {
    "url": "https://www.edaily.co.kr/News/Read?newsId=03893366645683112",
@@ -15628,6 +15655,7 @@
    "source": "이데일리",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
    "inc": "7a106619b1"
   },
@@ -15638,6 +15666,7 @@
    "source": "아주경제",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
    "inc": "2c67b7fce2"
   },
@@ -15648,8 +15677,335 @@
    "source": "아주경제",
    "lang": "ko",
    "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "",
+   "summary": ""
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210570": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210570",
+   "title": "TTA, AI 에이전트 해킹·권한 오남용 대응 국제표준화 추진",
+   "date": "2026-12-28",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "",
+   "summary": ""
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210569": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210569",
+   "title": "국내 가상자산 거래소 4곳에 해킹 협박 메일 8건…금감원, 긴급 보고체계 구축",
+   "date": "2026-12-28",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "",
+   "summary": ""
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210565": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210565",
+   "title": "교보증권도 해킹…비로그인 조회 서비스 통해 고객·임직원 992명 개인정보 유출",
+   "date": "2026-12-28",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
    "kind": "incident",
-   "inc": "2db3a03097"
+   "inc": "7a106619b1"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210564": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210564",
+   "title": "동원F&B, 고객센터 위탁업체 해킹으로 고객 전화번호 5,168개 유출",
+   "date": "2026-12-28",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "2c67b7fce2"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210563": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210563",
+   "title": "일본 카드사 크레디세존, 내부 시스템 로그 탈취…인증 토큰 등 5,919건 노출 우려",
+   "date": "2026-12-28",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "9a8fd14c50"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210561": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210561",
+   "title": "미 올랜도헬스, AI 해킹 도구 ‘아르텍스’ 공격 통제 판단…전자의무기록 복구 계획 공개",
+   "date": "2026-12-28",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "ada30f1d43"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210560": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210560",
+   "title": "일본무역진흥기구 해킹, 6,358개 기업 경영정보 유출…한국 진출 기업 87곳도 조사 참여",
+   "date": "2026-12-28",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "2163eb1562"
+  },
+  "https://www.boannews.com/news/articleView.html?idxno=148286": {
+   "url": "https://www.boannews.com/news/articleView.html?idxno=148286",
+   "title": "이랜드몰 고객 문의용 챗봇 해킹... 고객 개인정보 유출 가능성",
+   "date": "2026-12-28",
+   "source": "보안뉴스",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "36fd313f2a"
+  },
+  "https://www.etnews.com/20261228000433": {
+   "url": "https://www.etnews.com/20261228000433",
+   "title": "이랜드몰, 고객 상담 챗봇에 외부인 무단 침입…개인정보 유출 여부 조사",
+   "date": "2026-12-28",
+   "source": "전자신문",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "36fd313f2a"
+  },
+  "https://zdnet.co.kr/view/?no=20261228204145": {
+   "url": "https://zdnet.co.kr/view/?no=20261228204145",
+   "title": "투썸플레이스 임직원 개인정보 유출…LG CNS 시스템에 불법 접근",
+   "date": "2026-12-28",
+   "source": "ZDNet Korea",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "79b0705d96"
+  },
+  "https://zdnet.co.kr/view/?no=20261228181612": {
+   "url": "https://zdnet.co.kr/view/?no=20261228181612",
+   "title": "카카오클라우드도 해킹 피해…관리자 계정 탈취·개인정보 유출",
+   "date": "2026-12-28",
+   "source": "ZDNet Korea",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "b50d4fe5f8"
+  },
+  "https://it.chosun.com/news/articleView.html?idxno=3000000004306": {
+   "url": "https://it.chosun.com/news/articleView.html?idxno=3000000004306",
+   "title": "동원F&B, 고객 전화번호 5168건 유출…콜센터 대행업체 서버 해킹",
+   "date": "2026-12-28",
+   "source": "IT조선",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "2c67b7fce2"
+  },
+  "https://www.chosun.com/economy/tech_it/2026/12/28/G56KO25RDFEZJDMZW3DNCWTHVE/": {
+   "url": "https://www.chosun.com/economy/tech_it/2026/12/28/G56KO25RDFEZJDMZW3DNCWTHVE/",
+   "title": "잇따라 뚫리는 국내 클라우드… 이번엔 카카오클라우드서 개인정보 유출",
+   "date": "2026-12-28",
+   "source": "조선일보",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "b50d4fe5f8"
+  },
+  "https://www.khan.co.kr/article/202612282047015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news": {
+   "url": "https://www.khan.co.kr/article/202612282047015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+   "title": "전산업체 해킹에…투썸 급여 내역도 유출",
+   "date": "2026-12-29",
+   "source": "경향신문",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "79b0705d96"
+  },
+  "https://www.segye.com/newsView/20261228515660": {
+   "url": "https://www.segye.com/newsView/20261228515660",
+   "title": "이랜드몰 \"챗봇에 외부인 무단 접근…개인정보 유출 여부 조사\"",
+   "date": "2026-12-28",
+   "source": "세계일보",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "36fd313f2a"
+  },
+  "https://www.segye.com/newsView/20261228514771": {
+   "url": "https://www.segye.com/newsView/20261228514771",
+   "title": "동원F&B “콜센터 서비스 대행업체 해킹… 고객 전화번호 유출”",
+   "date": "2026-12-28",
+   "source": "세계일보",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "2c67b7fce2"
+  },
+  "https://www.mk.co.kr/news/society/12244527": {
+   "url": "https://www.mk.co.kr/news/society/12244527",
+   "title": "“의사 개인정보 유출”…‘회원 14만명’ 의협 털렸다",
+   "date": "2026-12-29",
+   "source": "매일경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "52f65ddf89"
+  },
+  "https://www.hankyung.com/article/2026122869957": {
+   "url": "https://www.hankyung.com/article/2026122869957",
+   "title": "의협 홈페이지 해킹…근무처·출신 의대 등 개인정보 유출",
+   "date": "2026-12-28",
+   "source": "한국경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "52f65ddf89"
+  },
+  "https://www.sedaily.com/article/20131851": {
+   "url": "https://www.sedaily.com/article/20131851",
+   "title": "카카오클라우드 뚫렸다…NHN·네이버 이어 클라우드 해킹 확산",
+   "date": "2026-12-28",
+   "source": "서울경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "b50d4fe5f8"
+  },
+  "https://www.mt.co.kr/society/2026/12/28/2026122821485269005": {
+   "url": "https://www.mt.co.kr/society/2026/12/28/2026122821485269005",
+   "title": "의사들 개인정보도 털렸다…해킹 사흘 만에 알아챈 의협",
+   "date": "2026-12-28",
+   "source": "머니투데이",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "52f65ddf89"
+  },
+  "https://www.mt.co.kr/stock/2026/12/28/2026122819017087333": {
+   "url": "https://www.mt.co.kr/stock/2026/12/28/2026122819017087333",
+   "title": "[종목상담 주식민원처리반] 차량 해킹 관련 경계감 확대에 부각 '페스카로'",
+   "date": "2026-12-28",
+   "source": "머니투데이",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "",
+   "summary": ""
+  },
+  "https://view.asiae.co.kr/article/2026122818175050673": {
+   "url": "https://view.asiae.co.kr/article/2026122818175050673",
+   "title": "동원F&B 고객 전화번호 5168개 유출…콜센터 대행사 해킹",
+   "date": "2026-12-28",
+   "source": "아시아경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "2c67b7fce2"
+  },
+  "https://biz.heraldcorp.com/article/10981557": {
+   "url": "https://biz.heraldcorp.com/article/10981557",
+   "title": "AI 해킹 포비아 확산…“현찰 뽑아라”",
+   "date": "2026-12-28",
+   "source": "헤럴드경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "",
+   "summary": ""
+  },
+  "https://biz.heraldcorp.com/article/10981306": {
+   "url": "https://biz.heraldcorp.com/article/10981306",
+   "title": "‘AI 해킹 포비아’ 더 거세진다…“오픈뱅킹 차단하고 현찰 뽑아라” [엣지 케이스]",
+   "date": "2026-12-28",
+   "source": "헤럴드경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "",
+   "summary": ""
+  },
+  "https://www.edaily.co.kr/News/Read?newsId=04683846645683112": {
+   "url": "https://www.edaily.co.kr/News/Read?newsId=04683846645683112",
+   "title": "[美특징주]코인베이스, 성탄절 보안 침해 사고 발생…개장전 4%↓",
+   "date": "2026-12-28",
+   "source": "이데일리",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "89c144aa73"
+  },
+  "https://www.ajunews.com/view/20261228174042883": {
+   "url": "https://www.ajunews.com/view/20261228174042883",
+   "title": "GC녹십자 해킹 피해…랜섬웨어 조직 &quot;6300억 기술수출 신약 데이터 탈취&quot; 주장",
+   "date": "2026-12-28",
+   "source": "아주경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "bb381ef3de"
+  },
+  "https://www.ajunews.com/view/20261228175744918": {
+   "url": "https://www.ajunews.com/view/20261228175744918",
+   "title": "CU, 이달 들어 두 번재 개인정보 유출…점주·근무자 4만8000명",
+   "date": "2026-12-28",
+   "source": "아주경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "f970857549"
+  },
+  "https://www.ajunews.com/view/20261228171359761": {
+   "url": "https://www.ajunews.com/view/20261228171359761",
+   "title": "조희대 측, 김상환·오영준 재판관 회피 촉구…&quot;재판 독립 침해&quot;",
+   "date": "2026-12-28",
+   "source": "아주경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "",
+   "summary": ""
+  },
+  "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/": {
+   "url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
+   "title": "Academic publishing giant Springer Nature hit by cyberattack",
+   "date": "2026-12-28",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "c16969f7c5"
   }
  },
  "incidents": {
@@ -19187,8 +19543,8 @@
    "region": "kr",
    "type": "해킹·침해",
    "org": "네이버클라우드",
-   "title": "네이버클라우드 침해, 공공기관 고객사 200곳 영향",
-   "summary": "공공기관용 클라우드 NKS 이용 고객사 200여 곳의 관리 계정 침해 영향\n25일 전체 클라우드 고객 대상 추가 보안 조치 공지\nKISA 조사 진행 및 외부 공격자 대상 형사고소 계획",
+   "title": "네이버클라우드 공공기관용 클라우드 해킹, 공급사 피해 확산",
+   "summary": "22일 공공기관용 클라우드 서비스 해킹 사고 발생\nAI 공급사 마인드로직도 정보유출 피해, 대학 100여 곳 공급망 보안 우려\n국방 AI 인프라 민군 협력 추진 중 발생해 보안 신뢰성 논란",
    "scale": "고객사 200여 곳",
    "date": "2026-12-25",
    "urls": [
@@ -19227,9 +19583,9 @@
    "id": "89c144aa73",
    "region": "global",
    "type": "해킹·침해",
-   "org": "코인베이스",
-   "title": "코인베이스, 입금 처리 버그 악용으로 회사 자금 탈취",
-   "summary": "25일 입금 처리 버그를 악용해 회사 현금 일부 인출, 고객 자금 영향 없다고 밝힘\n블록체인 분석 기업은 USDC 등 8000만 달러 이상 인출 추정\n버그는 이미 수정, 계정·시스템 침입은 없었다고 설명",
+   "org": "코인베이스 글로벌",
+   "title": "코인베이스, 성탄절 보안 침해로 입금 처리 오류 악용 피해",
+   "summary": "성탄절 해킹 공격에서 입금 처리 오류를 악용해 회사 보유 현금 유출\n회사 고위 임원 발언으로 확인, 28일 개장 전 주가 4% 하락",
    "scale": "블록체인 분석 기준 8000만~8600만 달러",
    "date": "2026-12-26",
    "urls": [
@@ -19237,7 +19593,8 @@
     "https://it.chosun.com/news/articleView.html?idxno=3000000004216",
     "https://www.chosun.com/economy/stock-finance/2026/12/27/GNQTKMJYMI2GCY3EMFSDSMDFGY/",
     "https://www.sedaily.com/article/20131237",
-    "https://www.boannews.com/news/articleView.html?idxno=148258"
+    "https://www.boannews.com/news/articleView.html?idxno=148258",
+    "https://www.edaily.co.kr/News/Read?newsId=04683846645683112"
    ],
    "title_ko": ""
   },
@@ -19382,15 +19739,16 @@
    "id": "ada30f1d43",
    "region": "global",
    "type": "해킹·침해",
-   "org": "오를란도 헬스(Orlando Health)",
-   "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
-   "summary": "12월 20일 저녁 IT 시스템 일부 가동 중단, 영상검사는 종이 처방으로 운영\n아르텍스(ARTEX) AI 기반 해킹 도구에 의한 공격으로 확인\nMyChart 일부 복구, 예약·수납·처방 재발급은 기사 시점 미복구 상태\n직원 비밀번호 재설정 진행, Epic이 크롬북 400대 지원",
+   "org": "올랜도헬스",
+   "title": "올랜도헬스, AI 해킹 도구 ARTEX 공격으로 전자의무기록 시스템 중단",
+   "summary": "20일 저녁 일부 IT 시스템 차단 후 에픽 전자의무기록 중단, 진료 예약 차질\n24일 AI 기반 해킹 도구 ARTEX 공격으로 확인, 26일 기준 공격 통제 판단\n에픽 기술진과 입원 환자 정보 재반영 후 산하 시설에서 기능 점검 예정",
    "scale": "",
    "date": "2026-12-27",
    "urls": [
-    "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/"
+    "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+    "https://www.dailysecu.com/news/articleView.html?idxno=210561"
    ],
-   "title_ko": "오를란도 헬스, AI 해킹 도구 아르텍스 공격으로 IT 시스템 차단"
+   "title_ko": ""
   },
   "70714d0c39": {
    "id": "70714d0c39",
@@ -19672,9 +20030,9 @@
    "id": "79b0705d96",
    "region": "kr",
    "type": "개인정보 유출",
-   "org": "투썸플레이스(LG CNS 위탁 인사시스템)",
+   "org": "투썸플레이스",
    "title": "투썸플레이스 임직원 개인정보 유출, LG CNS 인사시스템 침해 여파",
-   "summary": "인사시스템 위탁 운영사 LG CNS의 지원 서비스에 외부 불법 접근, 복수 고객사 임직원 정보 유출\n주민등록번호·급여 지급 내역·생년월일·주소·사번·근태 기록 등 개인별 상이하게 유출\nLG CNS 침해 확인 후 투썸플레이스 통보까지 엿새 시차\n전체 피해 인원은 공개되지 않음",
+   "summary": "LG CNS 인사시스템(NextHR) 지원서비스에 외부 불법 접근 발생\n임직원 주민등록번호·급여 지급 내역 등 민감 정보 유출\n사고 엿새 뒤에야 통보받아 수탁사 감독 책임 논란",
    "scale": "전·현직 임직원(인원 미공개)",
    "date": "2026-12-27",
    "urls": [
@@ -19686,7 +20044,9 @@
     "https://it.chosun.com/news/articleView.html?idxno=3000000004250",
     "https://www.khan.co.kr/article/202612280908001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
     "https://www.khan.co.kr/article/202612280842011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-    "https://www.ajunews.com/view/20261228092708840"
+    "https://www.ajunews.com/view/20261228092708840",
+    "https://zdnet.co.kr/view/?no=20261228204145",
+    "https://www.khan.co.kr/article/202612282047015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news"
    ],
    "title_ko": ""
   },
@@ -19840,8 +20200,8 @@
    "region": "kr",
    "type": "개인정보 유출",
    "org": "교보증권",
-   "title": "교보증권 홈페이지 해킹, 고객·임직원 992명 개인정보 유출",
-   "summary": "25일 오전 외부 IP의 비로그인 조회 서비스 반복 접근으로 침해, 약 14시간 30분 만에 인지\n유출 항목은 ID·전화번호 공통, 일부 고객은 이름·계좌명·주소·이메일 등\n접근 경로 차단·서비스 중단 후 26일 금융위·개인정보위 신고, 개별 통지 완료",
+   "title": "교보증권 홈페이지 해킹, 고객·임직원 992명 정보 유출",
+   "summary": "25일 새벽 비로그인 조회 서비스에 반복 접속해 개인정보 유출\n고객 857명·임직원 135명의 아이디·전화번호·주소 등 유출\n접근 IP 차단, 조회 서비스 중단, 금융위·개인정보위 등 관계기관 신고",
    "scale": "고객 857명·임직원 135명",
    "date": "2026-12-28",
    "urls": [
@@ -19850,7 +20210,8 @@
     "https://www.sedaily.com/article/20131701",
     "https://www.etnews.com/20261228000412",
     "https://www.mt.co.kr/stock/2026/12/28/2026122817370295774",
-    "https://www.edaily.co.kr/News/Read?newsId=03893366645683112"
+    "https://www.edaily.co.kr/News/Read?newsId=03893366645683112",
+    "https://www.dailysecu.com/news/articleView.html?idxno=210565"
    ],
    "title_ko": ""
   },
@@ -19858,17 +20219,18 @@
    "id": "f970857549",
    "region": "kr",
    "type": "개인정보 유출",
-   "org": "BGF리테일(CU스쿨 운영사 위솝)",
-   "title": "CU 점포 관리 앱 'CU스쿨' 해킹, 점주·근무자 4만8000여 명 개인정보 유출",
-   "summary": "21~22일 CU스쿨 서버 외부 침입으로 개인정보 유출 추정\n이름·휴대전화번호·회원번호·점포명·주소 유출, 일부 근무자 근무기간·급여액 노출\n마스킹되지 않은 정보 1690건 포함\n운영사 위솝 서버 침입, 이달 초 고객센터 유출에 이은 추가 사고",
-   "scale": "4만8469명(점주 3만3122명·근무자 1만5317명·교육관리자 30명)",
+   "org": "BGF리테일",
+   "title": "CU 점포 관리 앱 'CU스쿨' 해킹, 점주·근무자 4만8000여명 정보 유출",
+   "summary": "CU스쿨 서버 외부 침입으로 점주·근무자·교육 관리자 정보 유출\n이름·휴대전화번호·회원번호·점포 주소 등 유출, 일부 근무자 급여액 노출\n이달 들어 두 번째 개인정보 유출 사고",
+   "scale": "4만8469명(점주 3만3122·근무자 1만5317·교육관리자 30)",
    "date": "2026-12-28",
    "urls": [
     "https://zdnet.co.kr/view/?no=20261228143215",
     "https://view.asiae.co.kr/article/2026122813564340075",
     "https://www.boannews.com/news/articleView.html?idxno=148285",
     "https://www.donga.com/news/Economy/article/all/20261228/135277647/1",
-    "https://www.donga.com/news/Economy/article/all/20261228/135275374/1"
+    "https://www.donga.com/news/Economy/article/all/20261228/135275374/1",
+    "https://www.ajunews.com/view/20261228175744918"
    ],
    "title_ko": ""
   },
@@ -19877,15 +20239,16 @@
    "region": "kr",
    "type": "랜섬웨어",
    "org": "GC녹십자",
-   "title": "GC녹십자 해킹 주장, 인크랜섬 내부 문서 1.72TB 탈취 주장",
-   "summary": "인크랜섬, 다크웹 유출 사이트에 GC녹십자를 피해 기업으로 등록하고 1.72TB 탈취 주장\n주장 자료에 판매 제품 및 개발 중 의약품(파브리병 치료제 후보 등) 관련 문서 포함 주장\nGC녹십자는 공격 시도는 있었으나 중요 정보 유출 정황은 확인되지 않았다고 밝힘",
+   "title": "GC녹십자 해킹 피해, 내부 업무 문서 유출",
+   "summary": "외부 공격으로 일부 내부 업무 문서 유출 확인, 보완 조치 완료\n랜섬웨어 조직 인크랜섬이 신약·제조공정 자료 탈취 주장, 공개 예고\n회사는 핵심 기술정보·개인정보 유출 정황 현재까지 미확인",
    "scale": "1.72TB·239만여 개 파일(공격 조직 주장)",
    "date": "2026-12-28",
    "urls": [
     "https://www.dailysecu.com/news/articleView.html?idxno=210552",
     "https://www.boannews.com/news/articleView.html?idxno=148270",
     "https://it.chosun.com/news/articleView.html?idxno=3000000004249",
-    "https://www.chosun.com/economy/science/2026/12/28/GIZTGODEGE2WIODBMNSTOMRQHE/"
+    "https://www.chosun.com/economy/science/2026/12/28/GIZTGODEGE2WIODBMNSTOMRQHE/",
+    "https://www.ajunews.com/view/20261228174042883"
    ],
    "title_ko": ""
   },
@@ -19979,133 +20342,111 @@
    "region": "kr",
    "type": "개인정보 유출",
    "org": "동원F&B",
-   "title": "동원F&B, 콜센터 위탁업체 해킹…고객 전화번호 5168개 유출",
-   "summary": "",
-   "scale": "",
+   "title": "동원F&B, 콜센터 대행업체 해킹으로 고객 전화번호 5,168개 유출",
+   "summary": "25일 콜센터 대행사 매트릭스클라우드 서버 침입, 음성 변환(STT) 처리 기록 조회\n고객 전화번호 5,168개와 통화 날짜·식별번호 유출, 이름·상담 내용·녹음은 제외\n대행사 침입 경로 차단, KISA 신고 및 고객 문자 안내, 스미싱 주의 당부",
+   "scale": "고객 전화번호 5,168개",
    "date": "2026-12-28",
    "urls": [
     "https://www.etnews.com/20261228000417",
     "https://zdnet.co.kr/view/?no=20261228165902",
-    "https://www.ajunews.com/view/20261228172749815"
-   ]
+    "https://www.ajunews.com/view/20261228172749815",
+    "https://www.dailysecu.com/news/articleView.html?idxno=210564",
+    "https://it.chosun.com/news/articleView.html?idxno=3000000004306",
+    "https://www.segye.com/newsView/20261228514771",
+    "https://view.asiae.co.kr/article/2026122818175050673"
+   ],
+   "title_ko": ""
   },
-  "ab6e735a4a": {
-   "id": "ab6e735a4a",
-   "region": "kr",
-   "type": "해킹·침해",
-   "org": "인터넷뱅킹",
-   "title": "인터넷뱅킹·카드결제 암호 다 바꾼다…금융권, 양자컴 해킹 대비 착수",
-   "summary": "",
-   "scale": "",
-   "date": "2026-12-28",
-   "urls": [
-    "https://www.etnews.com/20261228000414"
-   ]
-  },
-  "f4cc7ba6b6": {
-   "id": "f4cc7ba6b6",
+  "52f65ddf89": {
+   "id": "52f65ddf89",
    "region": "kr",
    "type": "개인정보 유출",
-   "org": "엔비디아",
-   "title": "엔비디아 그래픽카드 RTX 5090, 韓 물량 中 유출",
-   "summary": "",
-   "scale": "",
+   "org": "대한의사협회",
+   "title": "대한의사협회 홈페이지 해킹…회원 최대 14만3천명 개인정보 유출",
+   "summary": "24일 해커가 홈페이지에 관리자 계정을 무단 생성해 회원정보 내려받음\n유출 정보에 인적사항·근무처·출신 의대·면허 정보 등 포함, 2차 피해 우려\n사고 3일 뒤 홈페이지 업체로부터 통보받아 인지, 회원에게 문자로 고지",
+   "scale": "회원 최대 14만3천여명",
    "date": "2026-12-28",
    "urls": [
-    "https://www.etnews.com/20261228000334"
-   ]
-  },
-  "49611106b9": {
-   "id": "49611106b9",
-   "region": "kr",
-   "type": "개인정보 유출",
-   "org": "조선대",
-   "title": "조선대 의대 부정행위 논란…문제 유출 조사·재시험 형평성 도마",
-   "summary": "",
-   "scale": "",
-   "date": "2026-12-28",
-   "urls": [
-    "https://www.donga.com/news/Society/article/all/20261228/135276914/1"
-   ]
+    "https://www.hankyung.com/article/2026122869957",
+    "https://www.mt.co.kr/society/2026/12/28/2026122821485269005",
+    "https://www.mk.co.kr/news/society/12244527"
+   ],
+   "title_ko": ""
   },
   "36fd313f2a": {
    "id": "36fd313f2a",
    "region": "kr",
    "type": "개인정보 유출",
    "org": "이랜드몰",
-   "title": "이랜드몰, 고객 개인정보 유출 정황…챗봇에 비인가 접속 확인",
-   "summary": "",
+   "title": "이랜드몰 고객 문의 챗봇 무단 접근…개인정보 유출 여부 조사",
+   "summary": "24일 오전 1시 19분~2시 41분 챗봇 시스템에 비인가 접근 확인\n회원번호·아이디 등 고객정보 조회 이력 확인, 유출 항목과 규모는 미확정\n챗봇 시스템 차단 및 보안 조치 진행, 사칭 개인·금융정보 요구 주의 안내",
    "scale": "",
    "date": "2026-12-28",
    "urls": [
-    "https://www.donga.com/news/Society/article/all/20261228/135276835/1"
-   ]
+    "https://www.donga.com/news/Society/article/all/20261228/135276835/1",
+    "https://www.boannews.com/news/articleView.html?idxno=148286",
+    "https://www.etnews.com/20261228000433",
+    "https://www.segye.com/newsView/20261228515660"
+   ],
+   "title_ko": ""
   },
-  "1da4e55611": {
-   "id": "1da4e55611",
+  "b50d4fe5f8": {
+   "id": "b50d4fe5f8",
    "region": "kr",
    "type": "개인정보 유출",
-   "org": "서울대",
-   "title": "서울대 교수 “앤스로픽 AI에 입력한 미공개 연구 무단유출 의혹”",
-   "summary": "",
+   "org": "카카오엔터프라이즈",
+   "title": "카카오클라우드 관리자 계정 탈취…이메일·비밀번호 유출",
+   "summary": "24일 오후 8시 16분 외부 공격자가 관리자 계정 탈취 후 내부 시스템 무단 접근\n이메일·사용자명·비밀번호와 액세스키·시크릿키 유출 정황 확인\n일부 비밀번호 해독 정황에 따라 전체 초기화, 공격 IP 차단",
    "scale": "",
    "date": "2026-12-28",
    "urls": [
-    "https://www.donga.com/news/Economy/article/all/20261228/135273321/2"
-   ]
+    "https://zdnet.co.kr/view/?no=20261228181612",
+    "https://www.chosun.com/economy/tech_it/2026/12/28/G56KO25RDFEZJDMZW3DNCWTHVE/",
+    "https://www.sedaily.com/article/20131851"
+   ],
+   "title_ko": ""
   },
-  "4effa760d4": {
-   "id": "4effa760d4",
-   "region": "kr",
+  "2163eb1562": {
+   "id": "2163eb1562",
+   "region": "global",
+   "type": "개인정보 유출",
+   "org": "일본무역진흥기구(JETRO)",
+   "title": "일본무역진흥기구 위탁업체 서버 해킹…기업 경영정보 유출",
+   "summary": "20~21일 위탁업체 서버 무단 접근, 해외 진출 기업 실태조사 자료 유출\n개인정보 2만9122명분과 기업 6358개사 경영정보·로그인 비밀번호 유출\n한국 진출 일본 기업 87개사도 조사에 참여해 영향 여부 관심",
+   "scale": "개인정보 2만9122명·기업 6358개사",
+   "date": "2026-12-28",
+   "urls": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210560"
+   ],
+   "title_ko": ""
+  },
+  "9a8fd14c50": {
+   "id": "9a8fd14c50",
+   "region": "global",
    "type": "해킹·침해",
-   "org": "해킹-디지털자산",
-   "title": "해킹-디지털자산 등 금융권 ‘새 리스크’ 대응",
-   "summary": "",
-   "scale": "",
+   "org": "크레디세존",
+   "title": "일본 카드사 크레디세존 내부 로그 탈취…인증 토큰 5,919건 노출 우려",
+   "summary": "24일 내부 모니터링 시스템 침입, 운영 기록 로그 탈취 확인\n인증 토큰 5,919건과 고객 식별번호 1,562명분 노출 가능성\n인증 토큰 무효화 조치, 카드번호·보안코드 유출은 현재까지 미확인",
+   "scale": "인증 토큰 5,919건·고객 식별번호 1,562명",
    "date": "2026-12-28",
    "urls": [
-    "https://www.donga.com/news/Society/article/all/20261226/135264225/2"
-   ]
+    "https://www.dailysecu.com/news/articleView.html?idxno=210563"
+   ],
+   "title_ko": ""
   },
-  "adffe75f50": {
-   "id": "adffe75f50",
-   "region": "kr",
-   "type": "개인정보 유출",
-   "org": "유조선",
-   "title": "유조선 충돌로 유출된 기름 제주 해역까지…정부, 긴급 방제 점검",
-   "summary": "",
+  "c16969f7c5": {
+   "id": "c16969f7c5",
+   "region": "global",
+   "type": "해킹·침해",
+   "org": "Springer Nature",
+   "title": "Academic publishing giant Springer Nature hit by cyberattack",
+   "summary": "24일 사이버 공격 탐지 후 Nature·Springer Nature Link 등 플랫폼 선제 차단\n고객 데이터 접근은 없었다고 밝혔으나 침입 경위와 정보 탈취 여부는 미공개\n복구 일정은 미정, 다음 주부터 단계적 재개 예정",
    "scale": "",
    "date": "2026-12-28",
    "urls": [
-    "https://www.mt.co.kr/policy/2026/12/28/2026122816211529036"
-   ]
-  },
-  "8248fc49bd": {
-   "id": "8248fc49bd",
-   "region": "kr",
-   "type": "개인정보 유출",
-   "org": "협력업체",
-   "title": "협력업체 한 곳 뚫리면 줄줄이 개인정보 유출…정부, 협력사도 관리한다",
-   "summary": "",
-   "scale": "",
-   "date": "2026-12-28",
-   "urls": [
-    "https://www.fnnews.com/news/202612281506390132"
-   ]
-  },
-  "2db3a03097": {
-   "id": "2db3a03097",
-   "region": "kr",
-   "type": "개인정보 유출",
-   "org": "진도",
-   "title": "진도 선박충돌로 유출된 기름 제주 유입…행안부, 현장 긴급점검",
-   "summary": "",
-   "scale": "",
-   "date": "2026-12-28",
-   "urls": [
-    "https://www.ajunews.com/view/20261228162303559",
-    "https://www.mk.co.kr/news/society/12244366"
-   ]
+    "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/"
+   ],
+   "title_ko": "Springer Nature 사이버 공격으로 주요 플랫폼 차단"
   }
  },
  "since": "2026-12-12",
@@ -21978,7 +22319,9 @@
   "CVE-2026-96951",
   "CVE-2026-97229"
  ],
- "collected_at": "2026-12-28 17:50",
- "summarized_at": "2026-12-28 16:53",
- "down": []
+ "collected_at": "2026-12-29 00:46",
+ "summarized_at": "2026-12-29 00:51",
+ "down": [
+  "rss.donga.com"
+ ]
 }
