@@ -16006,6 +16006,36 @@
    "ai": true,
    "kind": "incident",
    "inc": "c16969f7c5"
+  },
+  "https://www.donga.com/news/Society/article/all/20261228/135279317/1": {
+   "url": "https://www.donga.com/news/Society/article/all/20261228/135279317/1",
+   "title": "‘대법관 증인’ 공방…국회측 “신성불가침 아냐” 조희대측 “재판독립 침해”",
+   "date": "2026-12-28",
+   "source": "동아일보",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "284d9002e3"
+  },
+  "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html": {
+   "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+   "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+   "date": "2026-12-29",
+   "source": "The Hacker News",
+   "lang": "en",
+   "cves": [],
+   "kind": "incident",
+   "inc": "9a1e48027e"
+  },
+  "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/": {
+   "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+   "title": "Mistral AI discloses breach, asks users to rotate credentials",
+   "date": "2026-12-29",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "cves": [],
+   "kind": "incident",
+   "inc": "9f18919265"
   }
  },
  "incidents": {
@@ -20447,6 +20477,45 @@
     "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/"
    ],
    "title_ko": "Springer Nature 사이버 공격으로 주요 플랫폼 차단"
+  },
+  "284d9002e3": {
+   "id": "284d9002e3",
+   "region": "kr",
+   "type": "해킹·침해",
+   "org": "대법관",
+   "title": "‘대법관 증인’ 공방…국회측 “신성불가침 아냐” 조희대측 “재판독립 침해”",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-28",
+   "urls": [
+    "https://www.donga.com/news/Society/article/all/20261228/135279317/1"
+   ]
+  },
+  "9a1e48027e": {
+   "id": "9a1e48027e",
+   "region": "global",
+   "type": "해킹·침해",
+   "org": "",
+   "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-29",
+   "urls": [
+    "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html"
+   ]
+  },
+  "9f18919265": {
+   "id": "9f18919265",
+   "region": "global",
+   "type": "해킹·침해",
+   "org": "",
+   "title": "Mistral AI discloses breach, asks users to rotate credentials",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-29",
+   "urls": [
+    "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/"
+   ]
   }
  },
  "since": "2026-12-12",
@@ -22319,9 +22388,7 @@
   "CVE-2026-96951",
   "CVE-2026-97229"
  ],
- "collected_at": "2026-12-29 00:46",
+ "collected_at": "2026-12-29 01:35",
  "summarized_at": "2026-12-29 00:51",
- "down": [
-  "rss.donga.com"
- ]
+ "down": []
 }
