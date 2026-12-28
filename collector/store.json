@@ -16014,8 +16014,10 @@
    "source": "동아일보",
    "lang": "ko",
    "cves": [],
-   "kind": "incident",
-   "inc": "284d9002e3"
+   "ai": true,
+   "kind": "other",
+   "ko_title": "‘대법관 증인’ 공방, 국회 “신성불가침 아냐” 대 조희대 측 “재판독립 침해”",
+   "summary": ""
   },
   "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html": {
    "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
@@ -16024,6 +16026,7 @@
    "source": "The Hacker News",
    "lang": "en",
    "cves": [],
+   "ai": true,
    "kind": "incident",
    "inc": "9a1e48027e"
   },
@@ -16034,8 +16037,66 @@
    "source": "BleepingComputer",
    "lang": "en",
    "cves": [],
+   "ai": true,
    "kind": "incident",
-   "inc": "9f18919265"
+   "inc": "3fd95ae370"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210574": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210574",
+   "title": "세이브더칠드런 부모 교육 사이트 개인정보 유출…외부 무단 접근·파일 전송 정황 확인",
+   "date": "2026-12-29",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "8e87a83c81"
+  },
+  "https://it.chosun.com/news/articleView.html?idxno=3000000004294": {
+   "url": "https://it.chosun.com/news/articleView.html?idxno=3000000004294",
+   "title": "국내 클라우드 업계 잇단 침해사고…보안 역량·책임 체계 시험대",
+   "date": "2026-12-29",
+   "source": "IT조선",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "국내 클라우드 업계 잇단 침해사고, 사업자 보안 역량·책임 체계 재점검 필요",
+   "summary": "한 달 새 네이버클라우드·KT클라우드·NHN클라우드 침해사고 연이어 발생\nNHN클라우드 기반 인프라 침해로 NHN페이코 등 고객사 개인정보 유출, 피해 확산\nMSP·CMP 인증정보 유출, 고객사 클라우드 계정 접근에 악용\n인증 제도만으로 해킹 차단 한계, 사업자 실질 보안 역량 점검 요구"
+  },
+  "https://www.sedaily.com/article/20131833": {
+   "url": "https://www.sedaily.com/article/20131833",
+   "title": "빅테크 이어 스타트업까지…미스트랄AI도 사이버 공격",
+   "date": "2026-12-29",
+   "source": "서울경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "3fd95ae370"
+  },
+  "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/": {
+   "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+   "title": "Blackboard confirms security breach behind global LMS outage",
+   "date": "2026-12-29",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "4d67993bdc"
+  },
+  "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/": {
+   "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+   "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+   "date": "2026-12-29",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "cves": [],
+   "ai": true,
+   "kind": "patch",
+   "ko_title": "HaloPSA 제로데이 공격 확산, 자체 호스팅 서버 오프라인 전환 권고",
+   "summary": "대상: 미패치 자체 호스팅 HaloPSA 서버(MSP·IT 서비스 업체 사용)\n인증 우회로 관리자 API 키 생성·비밀번호 재설정, SYSTEM 권한 상승 가능\n공개된 익스플로잇으로 실제 악용 시도 확인, 3개 IP에서 220여 건 요청\n벤더는 호스팅 서비스 일시 중단 후 패치 적용, CVE 번호 미발표"
   }
  },
  "incidents": {
@@ -20199,14 +20260,16 @@
    "region": "global",
    "type": "해킹·침해",
    "org": "미스트랄AI",
-   "title": "미스트랄AI 바이브 샌드박스 무단 접근, 고객 코드·비밀정보 노출 우려",
-   "summary": "11월 초 미확인 침입자가 바이브(Vibe) 샌드박스 일부에 무단 접근\n샌드박스에 GitHub 소스코드, 업로드 파일, 세션 기록이 포함됐을 가능성\n탈취된 인증정보 무효화 조치, 노출 범위는 미확인",
+   "title": "미스트랄AI 바이브 샌드박스 무단 접근, 고객 코드·자격증명 노출 우려",
+   "summary": "11월 3~4일 생성된 바이브 샌드박스에 제3자 무단 접근 확인\n깃허브 소스코드·업로드 파일·세션 기록 노출 가능성, 정확한 범위는 미확인\n탈취된 자격증명 폐기, 샌드박스 폐쇄 후 고객에 개별 통지\n공격 주체 미확인, 영향 고객 수 미공개",
    "scale": "",
    "date": "2026-12-28",
    "urls": [
     "https://www.edaily.co.kr/News/Read?newsId=01830246645683112",
     "https://www.chosun.com/economy/tech_it/2026/12/28/GI3TKZBTMZRWGNZQMZRWKZTEGA/",
-    "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html"
+    "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+    "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+    "https://www.sedaily.com/article/20131833"
    ],
    "title_ko": ""
   },
@@ -20478,44 +20541,47 @@
    ],
    "title_ko": "Springer Nature 사이버 공격으로 주요 플랫폼 차단"
   },
-  "284d9002e3": {
-   "id": "284d9002e3",
-   "region": "kr",
+  "4d67993bdc": {
+   "id": "4d67993bdc",
+   "region": "global",
    "type": "해킹·침해",
-   "org": "대법관",
-   "title": "‘대법관 증인’ 공방…국회측 “신성불가침 아냐” 조희대측 “재판독립 침해”",
-   "summary": "",
+   "org": "블랙보드(Blackboard)",
+   "title": "Blackboard confirms security breach behind global LMS outage",
+   "summary": "12월 26일 보안 침해 대응으로 LMS 서비스 전면 중단\nSSO 설정 문제를 통한 무단 접근으로 일부 고객사 환경 침해\n일부 기관 데이터 유출, 해당 기관에 개별 통지\n12월 27일부터 복구 시작, 일부 고객은 인증 설정 변경 필요",
    "scale": "",
-   "date": "2026-12-28",
+   "date": "2026-12-29",
    "urls": [
-    "https://www.donga.com/news/Society/article/all/20261228/135279317/1"
-   ]
+    "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/"
+   ],
+   "title_ko": "블랙보드 LMS 보안 침해로 전 세계 서비스 중단"
   },
   "9a1e48027e": {
    "id": "9a1e48027e",
    "region": "global",
    "type": "해킹·침해",
-   "org": "",
+   "org": "LiteLLM",
    "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
-   "summary": "",
+   "summary": "10월 10~16일 단일 IP가 AI 게이트웨이 허니팟에 267건 요청, LiteLLM 대상 공격 시도\nMCP 코드 주입·SQL 인젝션·메타데이터 탈취 시도, 허니팟 기준 실패\nLiteLLM 마스터 키 탈취 후 100만 달러 예산의 가상 키 생성 보도\nLupovis, LiteLLM 배포 환경 자격증명을 노린 침해 캠페인 2건 확인",
    "scale": "",
    "date": "2026-12-29",
    "urls": [
     "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html"
-   ]
+   ],
+   "title_ko": "LiteLLM 마스터 키 탈취 공격, 100만 달러 가상 키 생성 보도"
   },
-  "9f18919265": {
-   "id": "9f18919265",
-   "region": "global",
-   "type": "해킹·침해",
-   "org": "",
-   "title": "Mistral AI discloses breach, asks users to rotate credentials",
-   "summary": "",
+  "8e87a83c81": {
+   "id": "8e87a83c81",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "세이브더칠드런(긍정적으로 아이키우기)",
+   "title": "세이브더칠드런 부모 교육 사이트 개인정보 유출, 외부 무단 접근 정황 확인",
+   "summary": "12월 1일 새벽 외부에서 PDEP 홈페이지 일부 파일 무단 접근·전송 정황\n12월 4일 최초 공지, 21일 추가 공지로 개인정보 유출 항목 조회 안내\n전체 피해 인원·유출 항목·최초 침입 경로 미공개\n신고 및 외부 접근 경로 차단, 파일 접근권한 검증 강화 조치",
    "scale": "",
    "date": "2026-12-29",
    "urls": [
-    "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/"
-   ]
+    "https://www.dailysecu.com/news/articleView.html?idxno=210574"
+   ],
+   "title_ko": ""
   }
  },
  "since": "2026-12-12",
@@ -22178,6 +22244,7 @@
   "CVE-2026-136858",
   "CVE-2026-138442",
   "CVE-2026-139934",
+  "CVE-2026-139968",
   "CVE-2026-140097",
   "CVE-2026-142119",
   "CVE-2026-142383",
@@ -22197,12 +22264,14 @@
   "CVE-2026-151754",
   "CVE-2026-152070",
   "CVE-2026-152079",
+  "CVE-2026-152654",
   "CVE-2026-15409",
   "CVE-2026-15410",
   "CVE-2026-154269",
   "CVE-2026-155111",
   "CVE-2026-155112",
   "CVE-2026-155117",
+  "CVE-2026-155261",
   "CVE-2026-156441",
   "CVE-2026-156442",
   "CVE-2026-1603",
@@ -22388,7 +22457,9 @@
   "CVE-2026-96951",
   "CVE-2026-97229"
  ],
- "collected_at": "2026-12-29 01:35",
- "summarized_at": "2026-12-29 00:51",
- "down": []
+ "collected_at": "2026-12-29 07:47",
+ "summarized_at": "2026-12-29 07:49",
+ "down": [
+  "rss.donga.com"
+ ]
 }
