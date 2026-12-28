@@ -16097,6 +16097,56 @@
    "kind": "patch",
    "ko_title": "HaloPSA 제로데이 공격 확산, 자체 호스팅 서버 오프라인 전환 권고",
    "summary": "대상: 미패치 자체 호스팅 HaloPSA 서버(MSP·IT 서비스 업체 사용)\n인증 우회로 관리자 API 키 생성·비밀번호 재설정, SYSTEM 권한 상승 가능\n공개된 익스플로잇으로 실제 악용 시도 확인, 3개 IP에서 220여 건 요청\n벤더는 호스팅 서비스 일시 중단 후 패치 적용, CVE 번호 미발표"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210575": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210575",
+   "title": "카카오클라우드 해킹…개인정보 유출, 관리자 계정 탈취·인증키 유출 정황",
+   "date": "2026-12-29",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "b50d4fe5f8"
+  },
+  "https://www.donga.com/news/Society/article/all/20261229/135280460/2": {
+   "url": "https://www.donga.com/news/Society/article/all/20261229/135280460/2",
+   "title": "‘대법관 증인’ 공방… 국회측 “신성불가침 아냐” 曺측 “재판독립 침해”",
+   "date": "2026-12-29",
+   "source": "동아일보",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "8bcd698f6b"
+  },
+  "https://www.mt.co.kr/living/2026/12/29/2026122817311313093": {
+   "url": "https://www.mt.co.kr/living/2026/12/29/2026122817311313093",
+   "title": "동원F&B 콜센터 대행업체 해킹…고객 전화번호 5168개 유출",
+   "date": "2026-12-29",
+   "source": "머니투데이",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "2c67b7fce2"
+  },
+  "https://www.edaily.co.kr/News/Read?newsId=02515766645683440": {
+   "url": "https://www.edaily.co.kr/News/Read?newsId=02515766645683440",
+   "title": "신년 이벤트·연말정산·택배 문자 조심…연말 피싱 경고",
+   "date": "2026-12-29",
+   "source": "이데일리",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "fa6f587ae7"
+  },
+  "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/": {
+   "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
+   "title": "Japan suspends some online services after My Number Portal breach",
+   "date": "2026-12-29",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "cves": [],
+   "kind": "incident",
+   "inc": "d98d15f21a"
   }
  },
  "incidents": {
@@ -20446,7 +20496,8 @@
     "https://www.dailysecu.com/news/articleView.html?idxno=210564",
     "https://it.chosun.com/news/articleView.html?idxno=3000000004306",
     "https://www.segye.com/newsView/20261228514771",
-    "https://view.asiae.co.kr/article/2026122818175050673"
+    "https://view.asiae.co.kr/article/2026122818175050673",
+    "https://www.mt.co.kr/living/2026/12/29/2026122817311313093"
    ],
    "title_ko": ""
   },
@@ -20495,7 +20546,8 @@
    "urls": [
     "https://zdnet.co.kr/view/?no=20261228181612",
     "https://www.chosun.com/economy/tech_it/2026/12/28/G56KO25RDFEZJDMZW3DNCWTHVE/",
-    "https://www.sedaily.com/article/20131851"
+    "https://www.sedaily.com/article/20131851",
+    "https://www.dailysecu.com/news/articleView.html?idxno=210575"
    ],
    "title_ko": ""
   },
@@ -20582,6 +20634,45 @@
     "https://www.dailysecu.com/news/articleView.html?idxno=210574"
    ],
    "title_ko": ""
+  },
+  "8bcd698f6b": {
+   "id": "8bcd698f6b",
+   "region": "kr",
+   "type": "해킹·침해",
+   "org": "대법관",
+   "title": "‘대법관 증인’ 공방… 국회측 “신성불가침 아냐” 曺측 “재판독립 침해”",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-29",
+   "urls": [
+    "https://www.donga.com/news/Society/article/all/20261229/135280460/2"
+   ]
+  },
+  "fa6f587ae7": {
+   "id": "fa6f587ae7",
+   "region": "kr",
+   "type": "피싱·스미싱",
+   "org": "신년",
+   "title": "신년 이벤트·연말정산·택배 문자 조심…연말 피싱 경고",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-29",
+   "urls": [
+    "https://www.edaily.co.kr/News/Read?newsId=02515766645683440"
+   ]
+  },
+  "d98d15f21a": {
+   "id": "d98d15f21a",
+   "region": "global",
+   "type": "해킹·침해",
+   "org": "",
+   "title": "Japan suspends some online services after My Number Portal breach",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-29",
+   "urls": [
+    "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/"
+   ]
   }
  },
  "since": "2026-12-12",
@@ -22457,9 +22548,7 @@
   "CVE-2026-96951",
   "CVE-2026-97229"
  ],
- "collected_at": "2026-12-29 07:47",
+ "collected_at": "2026-12-29 08:26",
  "summarized_at": "2026-12-29 07:49",
- "down": [
-  "rss.donga.com"
- ]
+ "down": []
 }
