@@ -15430,6 +15430,226 @@
    "kind": "patch",
    "ko_title": "Vim 엄격 모드라인 우회, 악성 텍스트 파일 열면 명령 실행(CVE-2026-160591)",
    "summary": "9.2.1608 이전 전 버전 영향, 엄격 모드라인 설정으로 막히지 않음\n파일을 연 사용자 권한으로 운영체제 명령 실행 가능\n9.2.1608 패치로 수정, CVSS 8.5(High)"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210558": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210558",
+   "title": "[단독] 네이버클라우드 해킹에 대학 AI 플랫폼 공급사 마인드로직도 피해…전국 100여 개 대학 공급망 보안 비상",
+   "date": "2026-12-28",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "12dbf65d7b"
+  },
+  "https://www.boannews.com/news/articleView.html?idxno=148285": {
+   "url": "https://www.boannews.com/news/articleView.html?idxno=148285",
+   "title": "CU 점주·근무자 4만8000명 개인정보 유출",
+   "date": "2026-12-28",
+   "source": "보안뉴스",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "f970857549"
+  },
+  "https://www.etnews.com/20261228000417": {
+   "url": "https://www.etnews.com/20261228000417",
+   "title": "동원F&B, 콜센터 위탁업체 해킹…고객 전화번호 5168개 유출",
+   "date": "2026-12-28",
+   "source": "전자신문",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "2c67b7fce2"
+  },
+  "https://www.etnews.com/20261228000414": {
+   "url": "https://www.etnews.com/20261228000414",
+   "title": "인터넷뱅킹·카드결제 암호 다 바꾼다…금융권, 양자컴 해킹 대비 착수",
+   "date": "2026-12-28",
+   "source": "전자신문",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "ab6e735a4a"
+  },
+  "https://www.etnews.com/20261228000412": {
+   "url": "https://www.etnews.com/20261228000412",
+   "title": "교보증권도 해킹 피해…고객·임직원 992명 정보 유출",
+   "date": "2026-12-28",
+   "source": "전자신문",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "7a106619b1"
+  },
+  "https://www.etnews.com/20261228000334": {
+   "url": "https://www.etnews.com/20261228000334",
+   "title": "엔비디아 그래픽카드 RTX 5090, 韓 물량 中 유출",
+   "date": "2026-12-28",
+   "source": "전자신문",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "f4cc7ba6b6"
+  },
+  "https://zdnet.co.kr/view/?no=20261228165902": {
+   "url": "https://zdnet.co.kr/view/?no=20261228165902",
+   "title": "동원F&B 고객 전화번호 5168개 유출…콜센터 대행사 해킹",
+   "date": "2026-12-28",
+   "source": "ZDNet Korea",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "2c67b7fce2"
+  },
+  "https://www.chosun.com/economy/science/2026/12/28/GIZTGODEGE2WIODBMNSTOMRQHE/": {
+   "url": "https://www.chosun.com/economy/science/2026/12/28/GIZTGODEGE2WIODBMNSTOMRQHE/",
+   "title": "GC녹십자도 해킹 피해…해커 조직, 내부 자료 공개 예고",
+   "date": "2026-12-28",
+   "source": "조선일보",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "bb381ef3de"
+  },
+  "https://www.chosun.com/economy/tech_it/2026/12/28/HBSWKOBYG4ZTKMZVGE2DANLEMU/": {
+   "url": "https://www.chosun.com/economy/tech_it/2026/12/28/HBSWKOBYG4ZTKMZVGE2DANLEMU/",
+   "title": "[비즈톡톡] 국방 AI 키우는 네이버클라우드… 공공 클라우드 해킹에 보안 신뢰성 시험대",
+   "date": "2026-12-28",
+   "source": "조선일보",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "12dbf65d7b"
+  },
+  "https://www.donga.com/news/Society/article/all/20261228/135276914/1": {
+   "url": "https://www.donga.com/news/Society/article/all/20261228/135276914/1",
+   "title": "조선대 의대 부정행위 논란…문제 유출 조사·재시험 형평성 도마",
+   "date": "2026-12-28",
+   "source": "동아일보",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "49611106b9"
+  },
+  "https://www.donga.com/news/Society/article/all/20261228/135276835/1": {
+   "url": "https://www.donga.com/news/Society/article/all/20261228/135276835/1",
+   "title": "이랜드몰, 고객 개인정보 유출 정황…챗봇에 비인가 접속 확인",
+   "date": "2026-12-28",
+   "source": "동아일보",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "36fd313f2a"
+  },
+  "https://www.donga.com/news/Economy/article/all/20261228/135277647/1": {
+   "url": "https://www.donga.com/news/Economy/article/all/20261228/135277647/1",
+   "title": "CU, 점주·근무자 4만8000여명 개인정보 유출…이달 들어 두 번째",
+   "date": "2026-12-28",
+   "source": "동아일보",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "f970857549"
+  },
+  "https://www.donga.com/news/Economy/article/all/20261228/135275374/1": {
+   "url": "https://www.donga.com/news/Economy/article/all/20261228/135275374/1",
+   "title": "CU, 한 달 새 두 번째 개인정보 유출…이번엔 점주·근무자 등 4만8000명",
+   "date": "2026-12-28",
+   "source": "동아일보",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "f970857549"
+  },
+  "https://www.donga.com/news/Economy/article/all/20261228/135273321/2": {
+   "url": "https://www.donga.com/news/Economy/article/all/20261228/135273321/2",
+   "title": "서울대 교수 “앤스로픽 AI에 입력한 미공개 연구 무단유출 의혹”",
+   "date": "2026-12-28",
+   "source": "동아일보",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "1da4e55611"
+  },
+  "https://www.donga.com/news/Society/article/all/20261226/135264225/2": {
+   "url": "https://www.donga.com/news/Society/article/all/20261226/135264225/2",
+   "title": "해킹-디지털자산 등 금융권 ‘새 리스크’ 대응",
+   "date": "2026-12-28",
+   "source": "동아일보",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "4effa760d4"
+  },
+  "https://www.mk.co.kr/news/society/12244366": {
+   "url": "https://www.mk.co.kr/news/society/12244366",
+   "title": "“진도 앞바다 기름 유출, 청정 제주까지 확산”…정부, 긴급 현장점검",
+   "date": "2026-12-29",
+   "source": "매일경제",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "2db3a03097"
+  },
+  "https://www.mt.co.kr/stock/2026/12/28/2026122817370295774": {
+   "url": "https://www.mt.co.kr/stock/2026/12/28/2026122817370295774",
+   "title": "교보證 해킹…고객·임직원 992명 정보유출",
+   "date": "2026-12-28",
+   "source": "머니투데이",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "7a106619b1"
+  },
+  "https://www.mt.co.kr/policy/2026/12/28/2026122816211529036": {
+   "url": "https://www.mt.co.kr/policy/2026/12/28/2026122816211529036",
+   "title": "유조선 충돌로 유출된 기름 제주 해역까지…정부, 긴급 방제 점검",
+   "date": "2026-12-28",
+   "source": "머니투데이",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "adffe75f50"
+  },
+  "https://www.fnnews.com/news/202612281506390132": {
+   "url": "https://www.fnnews.com/news/202612281506390132",
+   "title": "협력업체 한 곳 뚫리면 줄줄이 개인정보 유출…정부, 협력사도 관리한다",
+   "date": "2026-12-28",
+   "source": "파이낸셜뉴스",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "8248fc49bd"
+  },
+  "https://www.edaily.co.kr/News/Read?newsId=03893366645683112": {
+   "url": "https://www.edaily.co.kr/News/Read?newsId=03893366645683112",
+   "title": "교보증권도 해킹에 고객·임직원 992명 정보 유출…증권가 보안 우려",
+   "date": "2026-12-28",
+   "source": "이데일리",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "7a106619b1"
+  },
+  "https://www.ajunews.com/view/20261228172749815": {
+   "url": "https://www.ajunews.com/view/20261228172749815",
+   "title": "동원F&amp;B, 콜센터 대행업체 해킹…고객 전화번호 5168개 유출",
+   "date": "2026-12-28",
+   "source": "아주경제",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "2c67b7fce2"
+  },
+  "https://www.ajunews.com/view/20261228162303559": {
+   "url": "https://www.ajunews.com/view/20261228162303559",
+   "title": "진도 선박충돌로 유출된 기름 제주 유입…행안부, 현장 긴급점검",
+   "date": "2026-12-28",
+   "source": "아주경제",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "2db3a03097"
   }
  },
  "incidents": {
@@ -18997,7 +19217,9 @@
     "https://www.hankyung.com/article/2026122741081",
     "https://www.donga.com/news/Society/article/all/20261227/135271392/1",
     "https://www.donga.com/news/Economy/article/all/20261227/135273271/2",
-    "https://view.asiae.co.kr/article/2026122810193471211"
+    "https://view.asiae.co.kr/article/2026122810193471211",
+    "https://www.dailysecu.com/news/articleView.html?idxno=210558",
+    "https://www.chosun.com/economy/tech_it/2026/12/28/HBSWKOBYG4ZTKMZVGE2DANLEMU/"
    ],
    "title_ko": ""
   },
@@ -19625,7 +19847,10 @@
    "urls": [
     "https://www.boannews.com/news/articleView.html?idxno=148280",
     "https://www.chosun.com/economy/economy_general/2026/12/28/DNX5HHBN2NET7GBKFLPGIB4TSU/",
-    "https://www.sedaily.com/article/20131701"
+    "https://www.sedaily.com/article/20131701",
+    "https://www.etnews.com/20261228000412",
+    "https://www.mt.co.kr/stock/2026/12/28/2026122817370295774",
+    "https://www.edaily.co.kr/News/Read?newsId=03893366645683112"
    ],
    "title_ko": ""
   },
@@ -19640,7 +19865,10 @@
    "date": "2026-12-28",
    "urls": [
     "https://zdnet.co.kr/view/?no=20261228143215",
-    "https://view.asiae.co.kr/article/2026122813564340075"
+    "https://view.asiae.co.kr/article/2026122813564340075",
+    "https://www.boannews.com/news/articleView.html?idxno=148285",
+    "https://www.donga.com/news/Economy/article/all/20261228/135277647/1",
+    "https://www.donga.com/news/Economy/article/all/20261228/135275374/1"
    ],
    "title_ko": ""
   },
@@ -19656,7 +19884,8 @@
    "urls": [
     "https://www.dailysecu.com/news/articleView.html?idxno=210552",
     "https://www.boannews.com/news/articleView.html?idxno=148270",
-    "https://it.chosun.com/news/articleView.html?idxno=3000000004249"
+    "https://it.chosun.com/news/articleView.html?idxno=3000000004249",
+    "https://www.chosun.com/economy/science/2026/12/28/GIZTGODEGE2WIODBMNSTOMRQHE/"
    ],
    "title_ko": ""
   },
@@ -19744,6 +19973,139 @@
     "https://www.edaily.co.kr/News/Read?newsId=03650646645683112"
    ],
    "title_ko": ""
+  },
+  "2c67b7fce2": {
+   "id": "2c67b7fce2",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "동원F&B",
+   "title": "동원F&B, 콜센터 위탁업체 해킹…고객 전화번호 5168개 유출",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-28",
+   "urls": [
+    "https://www.etnews.com/20261228000417",
+    "https://zdnet.co.kr/view/?no=20261228165902",
+    "https://www.ajunews.com/view/20261228172749815"
+   ]
+  },
+  "ab6e735a4a": {
+   "id": "ab6e735a4a",
+   "region": "kr",
+   "type": "해킹·침해",
+   "org": "인터넷뱅킹",
+   "title": "인터넷뱅킹·카드결제 암호 다 바꾼다…금융권, 양자컴 해킹 대비 착수",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-28",
+   "urls": [
+    "https://www.etnews.com/20261228000414"
+   ]
+  },
+  "f4cc7ba6b6": {
+   "id": "f4cc7ba6b6",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "엔비디아",
+   "title": "엔비디아 그래픽카드 RTX 5090, 韓 물량 中 유출",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-28",
+   "urls": [
+    "https://www.etnews.com/20261228000334"
+   ]
+  },
+  "49611106b9": {
+   "id": "49611106b9",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "조선대",
+   "title": "조선대 의대 부정행위 논란…문제 유출 조사·재시험 형평성 도마",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-28",
+   "urls": [
+    "https://www.donga.com/news/Society/article/all/20261228/135276914/1"
+   ]
+  },
+  "36fd313f2a": {
+   "id": "36fd313f2a",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "이랜드몰",
+   "title": "이랜드몰, 고객 개인정보 유출 정황…챗봇에 비인가 접속 확인",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-28",
+   "urls": [
+    "https://www.donga.com/news/Society/article/all/20261228/135276835/1"
+   ]
+  },
+  "1da4e55611": {
+   "id": "1da4e55611",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "서울대",
+   "title": "서울대 교수 “앤스로픽 AI에 입력한 미공개 연구 무단유출 의혹”",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-28",
+   "urls": [
+    "https://www.donga.com/news/Economy/article/all/20261228/135273321/2"
+   ]
+  },
+  "4effa760d4": {
+   "id": "4effa760d4",
+   "region": "kr",
+   "type": "해킹·침해",
+   "org": "해킹-디지털자산",
+   "title": "해킹-디지털자산 등 금융권 ‘새 리스크’ 대응",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-28",
+   "urls": [
+    "https://www.donga.com/news/Society/article/all/20261226/135264225/2"
+   ]
+  },
+  "adffe75f50": {
+   "id": "adffe75f50",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "유조선",
+   "title": "유조선 충돌로 유출된 기름 제주 해역까지…정부, 긴급 방제 점검",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-28",
+   "urls": [
+    "https://www.mt.co.kr/policy/2026/12/28/2026122816211529036"
+   ]
+  },
+  "8248fc49bd": {
+   "id": "8248fc49bd",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "협력업체",
+   "title": "협력업체 한 곳 뚫리면 줄줄이 개인정보 유출…정부, 협력사도 관리한다",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-28",
+   "urls": [
+    "https://www.fnnews.com/news/202612281506390132"
+   ]
+  },
+  "2db3a03097": {
+   "id": "2db3a03097",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "진도",
+   "title": "진도 선박충돌로 유출된 기름 제주 유입…행안부, 현장 긴급점검",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-28",
+   "urls": [
+    "https://www.ajunews.com/view/20261228162303559",
+    "https://www.mk.co.kr/news/society/12244366"
+   ]
   }
  },
  "since": "2026-12-12",
@@ -21616,9 +21978,7 @@
   "CVE-2026-96951",
   "CVE-2026-97229"
  ],
- "collected_at": "2026-12-28 16:47",
+ "collected_at": "2026-12-28 17:50",
  "summarized_at": "2026-12-28 16:53",
- "down": [
-  "rss.donga.com"
- ]
+ "down": []
 }
