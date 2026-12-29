@@ -17349,6 +17349,26 @@
    "ai": true,
    "kind": "incident",
    "inc": "b6e5344697"
+  },
+  "https://www.donga.com/news/Economy/article/all/20261229/135286901/1": {
+   "url": "https://www.donga.com/news/Economy/article/all/20261229/135286901/1",
+   "title": "콜센터 업체 해킹에…식품업체 줄줄이 고객정보 유출",
+   "date": "2026-12-29",
+   "source": "동아일보",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "2c67b7fce2"
+  },
+  "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/": {
+   "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
+   "title": "Wyoming declares state of emergency after flood of cyberattacks",
+   "date": "2026-12-30",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "cves": [],
+   "kind": "incident",
+   "inc": "739dd3f235"
   }
  },
  "incidents": {
@@ -21713,7 +21733,8 @@
     "https://www.sedaily.com/article/20132237",
     "https://www.segye.com/newsView/20261229516118",
     "https://www.chosun.com/economy/market_trend/2026/12/29/3AOW3T3ARVAQPGIMGXI5ICAKGU/",
-    "https://view.asiae.co.kr/article/2026122918085850260"
+    "https://view.asiae.co.kr/article/2026122918085850260",
+    "https://www.donga.com/news/Economy/article/all/20261229/135286901/1"
    ],
    "title_ko": ""
   },
@@ -22162,6 +22183,19 @@
     "https://www.boannews.com/news/articleView.html?idxno=148333"
    ],
    "title_ko": ""
+  },
+  "739dd3f235": {
+   "id": "739dd3f235",
+   "region": "global",
+   "type": "해킹·침해",
+   "org": "",
+   "title": "Wyoming declares state of emergency after flood of cyberattacks",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-30",
+   "urls": [
+    "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/"
+   ]
   }
  },
  "since": "2026-12-12",
@@ -24037,9 +24071,7 @@
   "CVE-2026-96951",
   "CVE-2026-97229"
  ],
- "collected_at": "2026-12-30 00:46",
+ "collected_at": "2026-12-30 01:33",
  "summarized_at": "2026-12-30 00:52",
- "down": [
-  "rss.donga.com"
- ]
+ "down": []
 }
