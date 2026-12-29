@@ -17357,6 +17357,7 @@
    "source": "동아일보",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
    "inc": "2c67b7fce2"
   },
@@ -17367,8 +17368,151 @@
    "source": "BleepingComputer",
    "lang": "en",
    "cves": [],
+   "ai": true,
    "kind": "incident",
    "inc": "739dd3f235"
+  },
+  "https://www.etnews.com/20261230000041": {
+   "url": "https://www.etnews.com/20261230000041",
+   "title": "구글도 뚫렸다…해킹에 '제미나이 4' 2종 코드 털려",
+   "date": "2026-12-30",
+   "source": "전자신문",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "a77faa1b28"
+  },
+  "https://zdnet.co.kr/view/?no=20261230041806": {
+   "url": "https://zdnet.co.kr/view/?no=20261230041806",
+   "title": "이탈리아, 오픈SSH '인증 우회 취약점' 경보 발령",
+   "date": "2026-12-30",
+   "source": "ZDNet Korea",
+   "lang": "ko",
+   "cves": [
+    "CVE-2026-161184"
+   ],
+   "ai": true,
+   "kind": "patch",
+   "ko_title": "OpenSSH 10.7 미만 인증 우회 취약점 경보, 최신 버전 업데이트 권고",
+   "summary": "OpenSSH 10.7 미만 대상 인증 우회 취약점 CVE-2026-161184, CVSS 8.2 경보\n서버 Kerberos 5 티켓 치환 경로, 공격자는 중간자 위치와 유효 계정 필요\nPoC·실제 악용 정황은 확인되지 않음\n10.7 이상 버전으로 즉시 업데이트 권고"
+  },
+  "https://zdnet.co.kr/view/?no=20261230015701": {
+   "url": "https://zdnet.co.kr/view/?no=20261230015701",
+   "title": "일 디지털청, 공공 파일 공유 6만건 유출 우려…서비스 재개 미정",
+   "date": "2026-12-30",
+   "source": "ZDNet Korea",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "336a4e6632"
+  },
+  "https://www.mt.co.kr/world/2026/12/30/2026123006350381017": {
+   "url": "https://www.mt.co.kr/world/2026/12/30/2026123006350381017",
+   "title": "구글, 성탄절 해킹에 '최신 AI' 코드 털렸다...FBI 수사 착수",
+   "date": "2026-12-30",
+   "source": "머니투데이",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "a77faa1b28"
+  },
+  "https://www.mt.co.kr/tech/2026/12/30/2026122919380689111": {
+   "url": "https://www.mt.co.kr/tech/2026/12/30/2026122919380689111",
+   "title": "\"AI 해킹 심각, 범정부 대응기구 마련할 것\"",
+   "date": "2026-12-30",
+   "source": "머니투데이",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "범정부 사이버보안 대응기구 구성 추진, 클라우드 긴급 보안점검",
+   "summary": "과기정통부, 주요 클라우드 CISO 참석 보안간담회 열고 긴급 보안점검 계획 설명\n범정부 사이버보안 대응기구 구성안 조만간 발표 예정, KISA 인력 200여 명 확충 논의\n국내 클라우드 침해 사고 잇따르며 ISMS 인증 실효성 지적"
+  },
+  "https://www.edaily.co.kr/News/Read?newsId=01994246645683768": {
+   "url": "https://www.edaily.co.kr/News/Read?newsId=01994246645683768",
+   "title": "[美특징주]구글 AI 모델 코드 탈취 보도에 알파벳 1%대 하락…보안 우려 부각",
+   "date": "2026-12-30",
+   "source": "이데일리",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "a77faa1b28"
+  },
+  "https://www.edaily.co.kr/News/Read?newsId=01941766645683768": {
+   "url": "https://www.edaily.co.kr/News/Read?newsId=01941766645683768",
+   "title": "\"보안 믿고 맡겼는데\"…클라우드업체 잇단 해킹에 기업들 불안",
+   "date": "2026-12-30",
+   "source": "이데일리",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "클라우드업체 잇단 해킹에 기업 불안, 정부 긴급 보안점검",
+   "summary": "국내 클라우드업체 해킹 사고 잇따라 고객사 피해 확산 우려\n정부, 주요 클라우드업체 보안책임자 소집해 업계 전반 긴급 보안점검 착수"
+  },
+  "https://www.edaily.co.kr/News/Read?newsId=01872886645683768": {
+   "url": "https://www.edaily.co.kr/News/Read?newsId=01872886645683768",
+   "title": "구글도 뚫렸다…제미나이 AI 코드 2종 유출",
+   "date": "2026-12-30",
+   "source": "이데일리",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "a77faa1b28"
+  },
+  "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html": {
+   "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+   "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+   "date": "2026-12-30",
+   "source": "The Hacker News",
+   "lang": "en",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "a77faa1b28"
+  },
+  "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html": {
+   "url": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
+   "title": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
+   "date": "2026-12-30",
+   "source": "The Hacker News",
+   "lang": "en",
+   "cves": [],
+   "ai": true,
+   "kind": "patch",
+   "ko_title": "QEMU vhost-net 취약점 CVE-2026-137688, 호스팅 서버 재시작 요구",
+   "summary": "vhost-net 해제 메모리 재사용 취약점, 게스트 관리자 권한으로 호스트 코드 실행 가능\nRed Hat, QEMU 호스트 프로세스에서 코드 실행 악용 시연 확인, CVSS 8.2 잠정 평가\n재부팅으로는 반영되지 않아 VM 완전 종료 후 재시작 필요, netcup은 기한 후 강제 전원 차단\nProxmox도 실행 중인 VM은 재시작 또는 라이브 마이그레이션 필요 안내"
+  },
+  "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/": {
+   "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+   "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+   "date": "2026-12-30",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "cves": [],
+   "ai": true,
+   "kind": "patch",
+   "ko_title": "PaperCut NG·MF 취약점 7건 긴급 패치, 일부 제로데이 공격에 악용",
+   "summary": "NG·MF 26.0.8·25.0.15 버전으로 취약점 7건 수정, 이전 전 버전 모두 영향\n일부 취약점이 제로데이 공격에 악용, 공격은 최대 4개 취약점을 연쇄 사용\n24.x 이하 버전은 지원 종료, 25.x 또는 26.x 지원 버전으로 이전 필요\n패치 전 외부 인터넷 차단, 설치 후 침해 흔적(IoC) 점검 권고"
+  },
+  "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/": {
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+   "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+   "date": "2026-12-30",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "cves": [
+    "CVE-2026-81735"
+   ],
+   "ai": true,
+   "kind": "patch",
+   "ko_title": "UI-TARS MCP 서버 원격 명령 실행 취약점 CVE-2026-81735, 악용 확인",
+   "summary": "HTTP 모드 MCP 서버가 전체 인터페이스에 열려 인증 없이 셸 명령 실행 가능\n7월 1일 GitHub 소스는 수정됐으나 npm 최신판 1.2.4는 여전히 취약\n12월 26일 VulnCheck KEV 등재, 악용 시도 탐지\nlocalhost DNS 리바인딩 취약점 GHSA-h392-jwjc-v348도 함께 보고됨"
   }
  },
  "incidents": {
@@ -21710,7 +21854,7 @@
    "region": "kr",
    "type": "개인정보 유출",
    "org": "매트릭스클라우드",
-   "title": "콜센터 솔루션 업체 매트릭스클라우드 해킹, 식품업계 고객 정보 유출",
+   "title": "콜센터 솔루션 업체 해킹, 식품업계 고객정보 유출",
    "summary": "콜센터 솔루션 서버 외부 침입, 음성콜백 고객사 10곳 전화번호 2만4000여건 유출\n오뚜기 고객 1621건 유출(전화번호·통화 식별번호·통화 날짜), 고객명·상담 내용은 미유출\n매일유업·팔도·삼양사·동원F&B 등 식품업체 고객정보 함께 유출\n취약점 수정 및 내부 DB 접속 비밀번호 변경 등 보안 조치",
    "scale": "전화번호 2만4000여건 (음성콜백 고객사 10곳)",
    "date": "2026-12-28",
@@ -22188,14 +22332,47 @@
    "id": "739dd3f235",
    "region": "global",
    "type": "해킹·침해",
-   "org": "",
+   "org": "미국 와이오밍주 정부",
    "title": "Wyoming declares state of emergency after flood of cyberattacks",
-   "summary": "",
+   "summary": "크리스마스 연휴 웹서버·애플리케이션 취약점 공격으로 주민·직원 개인정보 탈취 확인\n12월 8일 CGI 데이터센터 침해로 재정 시스템 중단, 20일에도 IT 장애 발생\n주 비상사태 선포, 주 방위군 동원과 전체 기술 인프라 보안 진단 행정명령",
    "scale": "",
    "date": "2026-12-30",
    "urls": [
     "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/"
-   ]
+   ],
+   "title_ko": "미국 와이오밍주 정부 연쇄 사이버 공격, 주민·직원 개인정보 탈취"
+  },
+  "a77faa1b28": {
+   "id": "a77faa1b28",
+   "region": "global",
+   "type": "해킹·침해",
+   "org": "구글(Google)",
+   "title": "구글 제미나이 4 코드 해킹 유출, FBI 수사 착수",
+   "summary": "12월 24~25일 직원 인증정보 관련 취약점 악용, 독립형 AI 테스트 환경 침투\n제미나이 4 하이드로젠·카본 모델 코드 사본 탈취, 가중치 유출 여부는 확인되지 않음\n모델 변조·고객·학습 데이터 접근 흔적 없음, 법 집행기관과 공조 수사 중",
+   "scale": "",
+   "date": "2026-12-30",
+   "urls": [
+    "https://www.etnews.com/20261230000041",
+    "https://www.mt.co.kr/world/2026/12/30/2026123006350381017",
+    "https://www.edaily.co.kr/News/Read?newsId=01994246645683768",
+    "https://www.edaily.co.kr/News/Read?newsId=01872886645683768",
+    "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html"
+   ],
+   "title_ko": ""
+  },
+  "336a4e6632": {
+   "id": "336a4e6632",
+   "region": "global",
+   "type": "개인정보 유출",
+   "org": "일본 디지털청",
+   "title": "일본 디지털청 GSS 파일 공유 서비스 비정상 접근, 개인정보 6만여 건 유출 우려",
+   "summary": "7월 30일~11월 12일 GSS 파일 공유 서비스에 비정상 접근, 11월 12일 서비스 중단\n성명 약 4만1000건, 주소·전화번호 약 1만5000건 등 노출 우려, 2차 피해는 미확인\n직원·사업자·개인 대상, 일반 민원 이용자는 발표 대상에서 제외",
+   "scale": "약 6만1000건(중복 포함)",
+   "date": "2026-12-30",
+   "urls": [
+    "https://zdnet.co.kr/view/?no=20261230015701"
+   ],
+   "title_ko": ""
   }
  },
  "since": "2026-12-12",
@@ -22808,6 +22985,7 @@
   "CVE-2020-14882",
   "CVE-2020-14883",
   "CVE-2020-15069",
+  "CVE-2020-15175",
   "CVE-2020-15415",
   "CVE-2020-15505",
   "CVE-2020-15999",
@@ -23875,6 +24053,7 @@
   "CVE-2026-146879",
   "CVE-2026-146888",
   "CVE-2026-147577",
+  "CVE-2026-149358",
   "CVE-2026-151754",
   "CVE-2026-152070",
   "CVE-2026-152079",
@@ -23889,6 +24068,7 @@
   "CVE-2026-156441",
   "CVE-2026-156442",
   "CVE-2026-1603",
+  "CVE-2026-161211",
   "CVE-2026-16232",
   "CVE-2026-16812",
   "CVE-2026-1731",
@@ -23986,6 +24166,7 @@
   "CVE-2026-49869",
   "CVE-2026-50522",
   "CVE-2026-50751",
+  "CVE-2026-52728",
   "CVE-2026-5281",
   "CVE-2026-52910",
   "CVE-2026-53266",
@@ -24071,7 +24252,9 @@
   "CVE-2026-96951",
   "CVE-2026-97229"
  ],
- "collected_at": "2026-12-30 01:33",
- "summarized_at": "2026-12-30 00:52",
- "down": []
+ "collected_at": "2026-12-30 07:46",
+ "summarized_at": "2026-12-30 07:49",
+ "down": [
+  "rss.donga.com"
+ ]
 }
