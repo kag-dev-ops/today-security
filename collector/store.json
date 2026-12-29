@@ -16805,6 +16805,106 @@
    "cves": [
     "CVE-2026-155101"
    ]
+  },
+  "https://www.boannews.com/news/articleView.html?idxno=148325": {
+   "url": "https://www.boannews.com/news/articleView.html?idxno=148325",
+   "title": "‘엽떡’ 웹 서버 파일 업로드 공격 당했다... 개인정보 유출 가능성",
+   "date": "2026-12-29",
+   "source": "보안뉴스",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "bf1e9c4e7b"
+  },
+  "https://www.etnews.com/20261229000424": {
+   "url": "https://www.etnews.com/20261229000424",
+   "title": "AI 해킹 불안에 靑 직접 진화…내달 보안 특화 AI 조기 투입",
+   "date": "2026-12-29",
+   "source": "전자신문",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "8a3064f9c5"
+  },
+  "https://www.etnews.com/20261229000322": {
+   "url": "https://www.etnews.com/20261229000322",
+   "title": "해킹 공포에 뒤집힌 IT 시총…삼성·LG·현대 IT서비스 3사, 네카오 추월",
+   "date": "2026-12-29",
+   "source": "전자신문",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "212ed690d1"
+  },
+  "https://www.chosun.com/economy/market_trend/2026/12/29/G44GMZLDGBTDIOLCHFRTQYZQG4/": {
+   "url": "https://www.chosun.com/economy/market_trend/2026/12/29/G44GMZLDGBTDIOLCHFRTQYZQG4/",
+   "title": "에이피알, 메디큐브 등 4개 브랜드몰 개인정보 유출 가능성 조사",
+   "date": "2026-12-29",
+   "source": "조선일보",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "bb0be202ec"
+  },
+  "https://www.kmib.co.kr/article/20261229501586": {
+   "url": "https://www.kmib.co.kr/article/20261229501586",
+   "title": "진도 선박 충돌 유출유 제주 해안 당도⋯ 민·관·군 총력 방제",
+   "date": "2026-12-29",
+   "source": "국민일보",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "db6568e746"
+  },
+  "https://www.sedaily.com/article/20132237": {
+   "url": "https://www.sedaily.com/article/20132237",
+   "title": "오뚜기 콜센터 외부 침입에 개인정보 1621건 유출…전화번호 등 노출",
+   "date": "2026-12-29",
+   "source": "서울경제",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "35d2f4a5d3"
+  },
+  "https://view.asiae.co.kr/article/2026122917164526470": {
+   "url": "https://view.asiae.co.kr/article/2026122917164526470",
+   "title": "에이피알 \"6개 브랜드 고객정보 유출 가능성…11개 항목 노출 우려\"",
+   "date": "2026-12-29",
+   "source": "아시아경제",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "bb0be202ec"
+  },
+  "https://view.asiae.co.kr/article/2026122916434713522": {
+   "url": "https://view.asiae.co.kr/article/2026122916434713522",
+   "title": "류제명 과기정통부 차관 \"KISA 취약점관리센터 인력 200명 확충해야\"",
+   "date": "2026-12-29",
+   "source": "아시아경제",
+   "lang": "ko",
+   "cves": [],
+   "kind": "patch"
+  },
+  "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html": {
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+   "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+   "date": "2026-12-29",
+   "source": "The Hacker News",
+   "lang": "en",
+   "cves": [
+    "CVE-2026-81735"
+   ],
+   "kind": "patch"
+  },
+  "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/": {
+   "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
+   "title": "Citrix discloses breach, urges customers to rotate credentials",
+   "date": "2026-12-29",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "cves": [],
+   "kind": "incident",
+   "inc": "94b0dd7a8d"
   }
  },
  "incidents": {
@@ -21435,7 +21535,8 @@
    "scale": "",
    "date": "2026-12-29",
    "urls": [
-    "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html"
+    "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+    "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/"
    ],
    "title_ko": "Citrix 엔드포인트 관리 클라우드(CEM) 침해, 고객 데이터 유출"
   },
@@ -21452,6 +21553,85 @@
     "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html"
    ],
    "title_ko": "Ansible Galaxy 침해, GitHub OAuth 토큰 탈취 코드 삽입"
+  },
+  "bf1e9c4e7b": {
+   "id": "bf1e9c4e7b",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "엽떡",
+   "title": "‘엽떡’ 웹 서버 파일 업로드 공격 당했다... 개인정보 유출 가능성",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-29",
+   "urls": [
+    "https://www.boannews.com/news/articleView.html?idxno=148325"
+   ]
+  },
+  "8a3064f9c5": {
+   "id": "8a3064f9c5",
+   "region": "kr",
+   "type": "해킹·침해",
+   "org": "",
+   "title": "AI 해킹 불안에 靑 직접 진화…내달 보안 특화 AI 조기 투입",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-29",
+   "urls": [
+    "https://www.etnews.com/20261229000424"
+   ]
+  },
+  "212ed690d1": {
+   "id": "212ed690d1",
+   "region": "kr",
+   "type": "해킹·침해",
+   "org": "",
+   "title": "해킹 공포에 뒤집힌 IT 시총…삼성·LG·현대 IT서비스 3사, 네카오 추월",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-29",
+   "urls": [
+    "https://www.etnews.com/20261229000322"
+   ]
+  },
+  "bb0be202ec": {
+   "id": "bb0be202ec",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "에이피알",
+   "title": "에이피알, 메디큐브 등 4개 브랜드몰 개인정보 유출 가능성 조사",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-29",
+   "urls": [
+    "https://www.chosun.com/economy/market_trend/2026/12/29/G44GMZLDGBTDIOLCHFRTQYZQG4/",
+    "https://view.asiae.co.kr/article/2026122917164526470"
+   ]
+  },
+  "db6568e746": {
+   "id": "db6568e746",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "진도",
+   "title": "진도 선박 충돌 유출유 제주 해안 당도⋯ 민·관·군 총력 방제",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-29",
+   "urls": [
+    "https://www.kmib.co.kr/article/20261229501586"
+   ]
+  },
+  "35d2f4a5d3": {
+   "id": "35d2f4a5d3",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "오뚜기",
+   "title": "오뚜기 콜센터 외부 침입에 개인정보 1621건 유출…전화번호 등 노출",
+   "summary": "",
+   "scale": "1621건",
+   "date": "2026-12-29",
+   "urls": [
+    "https://www.sedaily.com/article/20132237"
+   ]
   }
  },
  "since": "2026-12-12",
@@ -23327,9 +23507,7 @@
   "CVE-2026-96951",
   "CVE-2026-97229"
  ],
- "collected_at": "2026-12-29 16:47",
+ "collected_at": "2026-12-29 17:40",
  "summarized_at": "2026-12-29 16:53",
- "down": [
-  "rss.donga.com"
- ]
+ "down": []
 }
