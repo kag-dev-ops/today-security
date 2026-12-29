@@ -17513,6 +17513,66 @@
    "kind": "patch",
    "ko_title": "UI-TARS MCP 서버 원격 명령 실행 취약점 CVE-2026-81735, 악용 확인",
    "summary": "HTTP 모드 MCP 서버가 전체 인터페이스에 열려 인증 없이 셸 명령 실행 가능\n7월 1일 GitHub 소스는 수정됐으나 npm 최신판 1.2.4는 여전히 취약\n12월 26일 VulnCheck KEV 등재, 악용 시도 탐지\nlocalhost DNS 리바인딩 취약점 GHSA-h392-jwjc-v348도 함께 보고됨"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210593": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210593",
+   "title": "[단독] 삼성그룹 1TB 데이터 탈취 주장한 하이플록, 한 달 만에 “일부 자료 공개”…해외 8개국 언급",
+   "date": "2026-12-30",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "8381b86542"
+  },
+  "https://it.chosun.com/news/articleView.html?idxno=3000000004419": {
+   "url": "https://it.chosun.com/news/articleView.html?idxno=3000000004419",
+   "title": "구글 ‘제미나이’ 코드 해킹으로 유출… 알파벳 1.6% 하락",
+   "date": "2026-12-30",
+   "source": "IT조선",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "43e382b9d9"
+  },
+  "https://www.donga.com/news/Society/article/all/20261230/135287592/2": {
+   "url": "https://www.donga.com/news/Society/article/all/20261230/135287592/2",
+   "title": "美대입시험서도 무더기 부정행위… 문제 사전유출, 강사가 대리 응시도",
+   "date": "2026-12-30",
+   "source": "동아일보",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "1967f485b9"
+  },
+  "https://www.donga.com/news/Society/article/all/20261230/135287587/2": {
+   "url": "https://www.donga.com/news/Society/article/all/20261230/135287587/2",
+   "title": "제주까지 밀려온 진도 해상 유출 기름",
+   "date": "2026-12-30",
+   "source": "동아일보",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "b81644766b"
+  },
+  "https://www.donga.com/news/Society/article/all/20261229/135287579/2": {
+   "url": "https://www.donga.com/news/Society/article/all/20261229/135287579/2",
+   "title": "콜센터 서버 해킹에… 식품업체 고객정보 줄줄이 유출",
+   "date": "2026-12-30",
+   "source": "동아일보",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "2c67b7fce2"
+  },
+  "https://www.fnnews.com/news/202612300743236499": {
+   "url": "https://www.fnnews.com/news/202612300743236499",
+   "title": "구글도 해킹에 당했다... 차세대 AI모델 코드 유출[글로벌AI브리핑]",
+   "date": "2026-12-30",
+   "source": "파이낸셜뉴스",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "766dead30f"
   }
  },
  "incidents": {
@@ -21878,7 +21938,8 @@
     "https://www.segye.com/newsView/20261229516118",
     "https://www.chosun.com/economy/market_trend/2026/12/29/3AOW3T3ARVAQPGIMGXI5ICAKGU/",
     "https://view.asiae.co.kr/article/2026122918085850260",
-    "https://www.donga.com/news/Economy/article/all/20261229/135286901/1"
+    "https://www.donga.com/news/Economy/article/all/20261229/135286901/1",
+    "https://www.donga.com/news/Society/article/all/20261229/135287579/2"
    ],
    "title_ko": ""
   },
@@ -22373,6 +22434,71 @@
     "https://zdnet.co.kr/view/?no=20261230015701"
    ],
    "title_ko": ""
+  },
+  "8381b86542": {
+   "id": "8381b86542",
+   "region": "kr",
+   "type": "해킹·침해",
+   "org": "삼성그룹",
+   "title": "삼성그룹 1TB 데이터 탈취 주장한 하이플록, 한 달 만에 “일부 자료 공개”…해외 8개국 언급",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-30",
+   "urls": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210593"
+   ]
+  },
+  "43e382b9d9": {
+   "id": "43e382b9d9",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "구글",
+   "title": "구글 ‘제미나이’ 코드 해킹으로 유출… 알파벳 1.6% 하락",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-30",
+   "urls": [
+    "https://it.chosun.com/news/articleView.html?idxno=3000000004419"
+   ]
+  },
+  "1967f485b9": {
+   "id": "1967f485b9",
+   "region": "global",
+   "type": "개인정보 유출",
+   "org": "美대입시험서도",
+   "title": "美대입시험서도 무더기 부정행위… 문제 사전유출, 강사가 대리 응시도",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-30",
+   "urls": [
+    "https://www.donga.com/news/Society/article/all/20261230/135287592/2"
+   ]
+  },
+  "b81644766b": {
+   "id": "b81644766b",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "제주",
+   "title": "제주까지 밀려온 진도 해상 유출 기름",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-30",
+   "urls": [
+    "https://www.donga.com/news/Society/article/all/20261230/135287587/2"
+   ]
+  },
+  "766dead30f": {
+   "id": "766dead30f",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "구글도",
+   "title": "구글도 해킹에 당했다... 차세대 AI모델 코드 유출[글로벌AI브리핑]",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-30",
+   "urls": [
+    "https://www.fnnews.com/news/202612300743236499"
+   ]
   }
  },
  "since": "2026-12-12",
@@ -24252,9 +24378,7 @@
   "CVE-2026-96951",
   "CVE-2026-97229"
  ],
- "collected_at": "2026-12-30 07:46",
+ "collected_at": "2026-12-30 08:19",
  "summarized_at": "2026-12-30 07:49",
- "down": [
-  "rss.donga.com"
- ]
+ "down": []
 }
