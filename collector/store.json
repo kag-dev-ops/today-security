@@ -18034,6 +18034,25 @@
     "CVE-2026-145684",
     "CVE-2026-145686"
    ]
+  },
+  "https://www.donga.com/news/It/article/all/20261230/135290482/1": {
+   "url": "https://www.donga.com/news/It/article/all/20261230/135290482/1",
+   "title": "‘해킹 잡는 AI’ 핵심 코드도 해킹 당했다…기술 노린 사이버 위협 고조",
+   "date": "2026-12-30",
+   "source": "동아일보",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "69d176c771"
+  },
+  "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/": {
+   "url": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
+   "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
+   "date": "2026-12-30",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "cves": [],
+   "kind": "patch"
   }
  },
  "incidents": {
@@ -23039,6 +23058,19 @@
     "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html"
    ],
    "title_ko": "아파치 소프트웨어 재단 침해…공개 Syncope 데모 통해 백업·자격증명 유출"
+  },
+  "69d176c771": {
+   "id": "69d176c771",
+   "region": "kr",
+   "type": "해킹·침해",
+   "org": "",
+   "title": "‘해킹 잡는 AI’ 핵심 코드도 해킹 당했다…기술 노린 사이버 위협 고조",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-30",
+   "urls": [
+    "https://www.donga.com/news/It/article/all/20261230/135290482/1"
+   ]
   }
  },
  "since": "2026-12-12",
@@ -24918,9 +24950,7 @@
   "CVE-2026-96951",
   "CVE-2026-97229"
  ],
- "collected_at": "2026-12-30 16:46",
+ "collected_at": "2026-12-30 17:38",
  "summarized_at": "2026-12-30 16:52",
- "down": [
-  "rss.donga.com"
- ]
+ "down": []
 }
