@@ -18042,8 +18042,9 @@
    "source": "동아일보",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
-   "inc": "69d176c771"
+   "inc": "9131f60abf"
   },
   "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/": {
    "url": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
@@ -18052,7 +18053,336 @@
    "source": "BleepingComputer",
    "lang": "en",
    "cves": [],
-   "kind": "patch"
+   "ai": true,
+   "kind": "patch",
+   "ko_title": "Linux 커널 BunkerBuster 취약점…IPv6 방화벽 규칙 우회 가능",
+   "summary": "12년 된 커널 취약점으로 호스트 기반 IPv6 방화벽 규칙 우회 가능\n외부 공격자가 차단된 내부망 서비스(SSH 등)에 접근 가능"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210609": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210609",
+   "title": "분석 글로벌 데이터 분석 플랫폼 ‘믹스패널’ 해킹…국내 웹·앱 서비스 개인정보 공급망 보안 비상",
+   "date": "2026-12-30",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "3e79753357"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210608": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210608",
+   "title": "페이퍼컷 인쇄관리 서버서 취약점 연계 공격 확인…보안 결함 7건 긴급 수정",
+   "date": "2026-12-30",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "patch",
+   "ko_title": "페이퍼컷 인쇄관리 서버 취약점 연계 공격 확인…보안 결함 7건 수정",
+   "summary": "인터넷 노출 NG·MF 인쇄관리 서버 대상 실제 공격 확인\n최대 4개 취약점 연계로 외부에서 서버 코드 실행 가능\n수정판 26.0.8·25.0.15 배포, 24.x 이하 버전은 수정판으로 업그레이드 필요"
+  },
+  "https://www.chosun.com/economy/tech_it/2026/12/31/RGHOSIIBRFE7TPIUYTAKBTYW2Y/": {
+   "url": "https://www.chosun.com/economy/tech_it/2026/12/31/RGHOSIIBRFE7TPIUYTAKBTYW2Y/",
+   "title": "해킹 표적 된 냉장고·TV… ‘보안 AS’ 새 과제로",
+   "date": "2026-12-31",
+   "source": "조선일보",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "해킹 표적 된 냉장고·TV…보안 AS가 새 과제로",
+   "summary": ""
+  },
+  "https://www.chosun.com/economy/tech_it/2026/12/30/GE3GGMDBGRRDKZLGMM3WMNRYGE/": {
+   "url": "https://www.chosun.com/economy/tech_it/2026/12/30/GE3GGMDBGRRDKZLGMM3WMNRYGE/",
+   "title": "‘개인정보 유출’ 티빙, 연계정보 관리 규정 없었다… 과태료 1125만원",
+   "date": "2026-12-30",
+   "source": "조선일보",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "93ed05dcc4"
+  },
+  "https://www.khan.co.kr/article/202612301822001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news": {
+   "url": "https://www.khan.co.kr/article/202612301822001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
+   "title": "개인식별정보 1323만건 유출된 티빙…안전관리 규정도 없었다",
+   "date": "2026-12-31",
+   "source": "경향신문",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "93ed05dcc4"
+  },
+  "https://www.khan.co.kr/article/202612302037005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news": {
+   "url": "https://www.khan.co.kr/article/202612302037005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+   "title": "AI가 AI를 뚫었다…제미나이 코드 유출에 빅테크들 ‘비상’",
+   "date": "2026-12-31",
+   "source": "경향신문",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "9131f60abf"
+  },
+  "https://www.kmib.co.kr/article/20261230502014": {
+   "url": "https://www.kmib.co.kr/article/20261230502014",
+   "title": "“돈 전달 알바인 줄⋯ ” 보이스피싱 덫에 걸린 노인들",
+   "date": "2026-12-31",
+   "source": "국민일보",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "보이스피싱 현금 전달책으로 검거되는 고령자 증가",
+   "summary": "80대 남성, 보이스피싱 피해금을 보관함에 넣어 전달하다 입건\n경찰청 자료로 보이스피싱 피의자 고령층 검거 증가 확인"
+  },
+  "https://www.kmib.co.kr/article/20261230501862": {
+   "url": "https://www.kmib.co.kr/article/20261230501862",
+   "title": "남해해경청, 국내 선박에 해외 해커 해킹 의심 정황 조사",
+   "date": "2026-12-30",
+   "source": "국민일보",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "563ec0a8d9"
+  },
+  "https://www.seoul.co.kr/news/newsView.php?id=20261230500265": {
+   "url": "https://www.seoul.co.kr/news/newsView.php?id=20261230500265",
+   "title": "대전수사청, ‘스마트팜 기술 유출 의혹’ 중견기업 압수수색",
+   "date": "2026-12-30",
+   "source": "서울신문",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "75085a8ba0"
+  },
+  "https://www.segye.com/newsView/20261230515491": {
+   "url": "https://www.segye.com/newsView/20261230515491",
+   "title": "조희대 측 “소추권 남용 주장 끝까지 관철”… 국회 측 “曺의 재판 독립 침해 저지” [대법원장 탄핵심판]",
+   "date": "2026-12-30",
+   "source": "세계일보",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "조희대 대법원장 탄핵심판 첫 변론준비기일…소추권 남용 각하 주장",
+   "summary": "조 대법원장 측, 탄핵소추권 남용을 이유로 청구 각하 요구 유지\n헌재, 6개 탄핵소추 사유의 쟁점 정리 후 양측에 추가 소명 요구"
+  },
+  "https://www.mk.co.kr/news/economy/12246334": {
+   "url": "https://www.mk.co.kr/news/economy/12246334",
+   "title": "네카오·구글 등 포털업체 '정보유출 면책' 약관 없애",
+   "date": "2026-12-31",
+   "source": "매일경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "네이버·카카오·구글 포털 정보유출 면책 약관 삭제",
+   "summary": "공정위, 포털·간편결제 약관의 개인정보 유출 면책 조항 시정\n사업자 귀책으로 유출 시 사업자가 상응하는 책임 부담"
+  },
+  "https://www.hankyung.com/article/2026123018551": {
+   "url": "https://www.hankyung.com/article/2026123018551",
+   "title": "구글, 성탄절 해킹으로 '제미나이4' 코드 유출",
+   "date": "2026-12-30",
+   "source": "한국경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "9131f60abf"
+  },
+  "https://www.hankyung.com/article/2026123018811": {
+   "url": "https://www.hankyung.com/article/2026123018811",
+   "title": "\"무심코 쓴 AI…기술유출 통로 우려\"",
+   "date": "2026-12-30",
+   "source": "한국경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "무심코 쓴 AI, 기술유출 통로 우려",
+   "summary": ""
+  },
+  "https://www.sedaily.com/article/20132879": {
+   "url": "https://www.sedaily.com/article/20132879",
+   "title": "법무부, 개인정보 유출에 320억 들여 출입국 시스템 전면 개편",
+   "date": "2026-12-30",
+   "source": "서울경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "4b533863ef"
+  },
+  "https://www.sedaily.com/article/20132806": {
+   "url": "https://www.sedaily.com/article/20132806",
+   "title": "우리금융, AI로 내부통제 취약점 찾는다…통합 플랫폼 가동",
+   "date": "2026-12-30",
+   "source": "서울경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "우리금융, AI 기반 내부통제 통합관리 플랫폼 가동",
+   "summary": "AI로 계열사 내부통제 이행 현황과 잠재 위험을 분석하는 플랫폼 가동\n준법·자금세탁방지·정보보호·금융소비자보호 4개 부문 활동 관리\n그룹 공통 39개와 계열사 103개 항목을 합쳐 142개 항목 관리"
+  },
+  "https://www.sedaily.com/article/20132868": {
+   "url": "https://www.sedaily.com/article/20132868",
+   "title": "해킹 막는 AI 기술 뚫려…구글 “중대한 사고”",
+   "date": "2026-12-30",
+   "source": "서울경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "9131f60abf"
+  },
+  "https://www.mt.co.kr/world/2026/12/30/2026123019505867821": {
+   "url": "https://www.mt.co.kr/world/2026/12/30/2026123019505867821",
+   "title": "AI 해킹당하기 전에 접속부터 막았다…세계 금융권 비상",
+   "date": "2026-12-30",
+   "source": "머니투데이",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "AI 해킹 대비 유럽·파키스탄 금융기관 온라인 접속 제한",
+   "summary": "벨기에 데그루프 피터컴·네덜란드 은행 3곳 이틀째 온라인 접속 중단\n파키스탄 중앙은행 모바일 플랫폼도 접속 장애 발생\n금융기관 측은 AI 해킹 예방을 위한 보안 강화 작업이라고 설명"
+  },
+  "https://www.mt.co.kr/tech/2026/12/30/2026123014572489697": {
+   "url": "https://www.mt.co.kr/tech/2026/12/30/2026123014572489697",
+   "title": "온라인 주민번호 1323만개 유출…티빙에 과태료 1125만원",
+   "date": "2026-12-30",
+   "source": "머니투데이",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "93ed05dcc4"
+  },
+  "https://www.fnnews.com/news/202612302122580041": {
+   "url": "https://www.fnnews.com/news/202612302122580041",
+   "title": "구글 차세대 AI '제미나이4' 코드 해킹 당해",
+   "date": "2026-12-30",
+   "source": "파이낸셜뉴스",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "9131f60abf"
+  },
+  "https://view.asiae.co.kr/article/2026123017530336611": {
+   "url": "https://view.asiae.co.kr/article/2026123017530336611",
+   "title": "대전중수청, '스마트팜 기술 탈취 의혹' 중견기업 압수수색",
+   "date": "2026-12-30",
+   "source": "아시아경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "75085a8ba0"
+  },
+  "https://www.edaily.co.kr/News/Read?newsId=05749846645683768": {
+   "url": "https://www.edaily.co.kr/News/Read?newsId=05749846645683768",
+   "title": "[美특징주]잇단 해킹 소식에 보안주 들썩…옥타·지스케일러, 개장 전 강세",
+   "date": "2026-12-30",
+   "source": "이데일리",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "구글·RS그룹 보안 사고 소식에 미국 보안주 개장 전 강세",
+   "summary": "구글·RS그룹 등 보안 사고 소식 이후 사이버보안주 개장 전 상승\n옥타·지스케일러·크라우드스트라이크 등 3%대 상승"
+  },
+  "https://www.ajunews.com/view/20261230190532397": {
+   "url": "https://www.ajunews.com/view/20261230190532397",
+   "title": "법무부, 출입국 홈페이지 전면 개편…개인정보 유출 후속 조치",
+   "date": "2026-12-30",
+   "source": "아주경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "4b533863ef"
+  },
+  "https://www.ajunews.com/view/20261230180044230": {
+   "url": "https://www.ajunews.com/view/20261230180044230",
+   "title": "진도 유출 벙커C유, 제주 해안 덮쳤다…마을어장·바닷새 피해 확산",
+   "date": "2026-12-30",
+   "source": "아주경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "진도 해상 충돌 벙커C유, 제주 해안 유입 피해 확산",
+   "summary": "진도 해상 선박 충돌로 유출된 벙커C유가 제주 구좌읍 해안까지 유입\n마을어장·바닷새 피해 확산, 자원봉사자 지원 4000만원 긴급 편성"
+  },
+  "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html": {
+   "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+   "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+   "date": "2026-12-31",
+   "source": "The Hacker News",
+   "lang": "en",
+   "cves": [
+    "CVE-2026-19490"
+   ],
+   "ai": true,
+   "kind": "patch",
+   "ko_title": "Citrix NetScaler 인증 우회 취약점 대량 악용…8초 만에 세션 94건 탈취",
+   "summary": "패치된 NetScaler 인증 우회 취약점 CVE-2026-19490(CVSS 9.3)\n12월 24일 69개국 엔드포인트 9337곳 대상 대량 악용 확인\n8초 만에 인증 세션 94건 무단 획득"
+  },
+  "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html": {
+   "url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+   "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+   "date": "2026-12-31",
+   "source": "The Hacker News",
+   "lang": "en",
+   "cves": [
+    "CVE-2026-162355"
+   ],
+   "ai": true,
+   "kind": "patch",
+   "ko_title": "UniFi OS 치명적 인증 우회 취약점 패치…라우터·게이트웨이·방화벽 영향",
+   "summary": "UniFi OS 보안 취약점 10건 수정, 라우터·게이트웨이·방화벽 대상\n치명적 취약점으로 민감 정보 노출 및 인증 우회 가능\nCVSS 9.6 등 치명·고위험 취약점 포함 보안 업데이트 배포"
+  },
+  "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html": {
+   "url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
+   "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
+   "date": "2026-12-30",
+   "source": "The Hacker News",
+   "lang": "en",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "Chrome 업데이터 위장 macOS 정보 탈취 악성코드 RPG Stealer",
+   "summary": "Chrome 업데이터로 위장한 macOS 정보 탈취 악성코드 RPG Stealer 발견\n브라우저 비밀번호·암호화폐 지갑·AI 코딩 도구 자격증명 탈취 가능"
+  },
+  "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/": {
+   "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
+   "title": "Apache Software Foundation discloses breach, resets credentials",
+   "date": "2026-12-30",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "00f96adf43"
+  },
+  "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/": {
+   "url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
+   "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
+   "date": "2026-12-30",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "cves": [],
+   "ai": true,
+   "kind": "patch",
+   "ko_title": "26년 된 glibc 권한 상승 취약점…주요 리눅스 배포판에서 root 획득 가능",
+   "summary": "26년 된 로컬 권한 상승 취약점, 주요 리눅스 배포판 기본 설치 환경에 영향\n비권한 로컬 공격자가 root 권한 획득 가능"
   }
  },
  "incidents": {
@@ -22723,8 +23053,8 @@
    "region": "kr",
    "type": "개인정보 유출",
    "org": "법무부",
-   "title": "법무부 출입국 홈페이지 3곳 해킹, 외국인 개인정보 약 39만8000건 유출",
-   "summary": "전자여행허가(K-ETA)·비자포털·하이코리아 홈페이지 외부 공격으로 개인정보 유출\n유출 추정 규모 비자포털 35만2000건·하이코리아 3만4000건·K-ETA 1만2000건\n유출 항목 성명·생년월일·국적·여권번호·연락처·체류자격 등, 개인별로 상이\n의심 대상자 개별 통지 및 홈페이지 공지",
+   "title": "법무부 출입국 홈페이지 해킹 후속…320억 들여 시스템 전면 개편",
+   "summary": "내년부터 2029년까지 비자포털·하이코리아 등 출입국 홈페이지 단일 플랫폼 통합\n총사업비 320억원, 내년 예산 144억원 편성\n기존 시스템 보안 취약점 보완으로 개인정보 보호 체계 강화 계획",
    "scale": "약 39만8000건",
    "date": "2026-12-29",
    "urls": [
@@ -22738,7 +23068,9 @@
     "https://view.asiae.co.kr/article/2026122919012525774",
     "https://biz.heraldcorp.com/article/10983401",
     "https://www.ajunews.com/view/20261229193249183",
-    "https://www.mk.co.kr/news/society/12245382"
+    "https://www.mk.co.kr/news/society/12245382",
+    "https://www.sedaily.com/article/20132879",
+    "https://www.ajunews.com/view/20261230190532397"
    ],
    "title_ko": ""
   },
@@ -22792,13 +23124,18 @@
    "region": "global",
    "type": "해킹·침해",
    "org": "구글(Google)",
-   "title": "구글, 제미나이 AI 모델 코드 해커 탈취 확인",
-   "summary": "구글 클라우드 테스트 환경 침해, 제미나이 AI 모델 2종 코드 탈취\n지난 24일·25일 해커 침입 사실을 구글이 공개",
-   "scale": "",
+   "title": "구글 제미나이 4 모델 코드 해킹 유출…하이드로젠·카본 탈취",
+   "summary": "12월 24~25일 클라우드 테스트 환경 침입, 직원 인증정보 관련 취약점 악용\n제미나이 4 하이드로젠·카본 모델 코드 사본 탈취, 구글 12월 29일 공식 발표\n사이버보안 특화 카본 유출 시 공격 도구로 악용될 우려 제기",
+   "scale": "모델 코드 사본 2종",
    "date": "2026-12-30",
    "urls": [
     "https://www.edaily.co.kr/News/Read?newsId=01154566645683768",
-    "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/"
+    "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+    "https://www.donga.com/news/It/article/all/20261230/135290482/1",
+    "https://www.hankyung.com/article/2026123018551",
+    "https://www.sedaily.com/article/20132868",
+    "https://www.fnnews.com/news/202612302122580041",
+    "https://www.khan.co.kr/article/202612302037005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news"
    ],
    "title_ko": ""
   },
@@ -23051,26 +23388,73 @@
    "type": "해킹·침해",
    "org": "Apache Software Foundation",
    "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
-   "summary": "12월 8일 침입 확인, 공개 Syncope 데모의 관리자 계정이 침입 경로\n기본 포함 커넥터로 서버 명령 실행 가능(CVE-2026-149407)\n데모 중단, 침입 경로 폐쇄, 노출 가능 자격증명 교체",
+   "summary": "12월 초 공격자가 내부 시스템과 백업에 접근한 사고 공개\n노출 가능성이 있는 자격증명 초기화 및 교체",
    "scale": "",
    "date": "2026-12-30",
    "urls": [
-    "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html"
+    "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+    "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/"
    ],
-   "title_ko": "아파치 소프트웨어 재단 침해…공개 Syncope 데모 통해 백업·자격증명 유출"
+   "title_ko": "아파치 소프트웨어 재단 침해…내부 시스템·백업 접근, 자격증명 초기화"
   },
-  "69d176c771": {
-   "id": "69d176c771",
+  "93ed05dcc4": {
+   "id": "93ed05dcc4",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "티빙(TVING)",
+   "title": "티빙 연계정보 1323만건 유출…안전관리 규정 없이 과태료 1125만원",
+   "summary": "올해 5월 해킹으로 연계정보(CI) 1323만건 유출\n연계정보 관리·유출 대응 내부규정 미마련, 6~8월 특별점검에서 확인\n방미통위 연계정보 안전조치 의무 위반으로 과태료 1125만원·시정명령 의결",
+   "scale": "연계정보 1323만건",
+   "date": "2026-12-30",
+   "urls": [
+    "https://www.chosun.com/economy/tech_it/2026/12/30/GE3GGMDBGRRDKZLGMM3WMNRYGE/",
+    "https://www.mt.co.kr/tech/2026/12/30/2026123014572489697",
+    "https://www.khan.co.kr/article/202612301822001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news"
+   ],
+   "title_ko": ""
+  },
+  "3e79753357": {
+   "id": "3e79753357",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "믹스패널(Mixpanel)",
+   "title": "글로벌 분석 플랫폼 믹스패널 해킹…국내 에어프레미아·라이키·탈잉 개인정보 유출",
+   "summary": "웹·앱 이용자 행동 분석 플랫폼 믹스패널 해킹 공격 발생\n국내 에어프레미아·라이키·탈잉 개인정보 유출 확인\n기업 내부 시스템 직접 침해 없이 외부 공급망을 거친 피해 발생\n믹스패널 이용 다른 국내 기업의 피해 여부 주목",
+   "scale": "",
+   "date": "2026-12-30",
+   "urls": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210609"
+   ],
+   "title_ko": ""
+  },
+  "563ec0a8d9": {
+   "id": "563ec0a8d9",
    "region": "kr",
    "type": "해킹·침해",
-   "org": "",
-   "title": "‘해킹 잡는 AI’ 핵심 코드도 해킹 당했다…기술 노린 사이버 위협 고조",
-   "summary": "",
+   "org": "국내 선사 운반선 A호",
+   "title": "남해해경, 국내 운반선 A호 해외 해킹 의심 정황 조사",
+   "summary": "국내 선사 운반선 A호, 해외 해킹 조직 공격 의심으로 해경 승선 조사\n시스템에 해외 해커 침입 추정 접속 기록 확인\n실제 해킹 여부와 피해 규모 파악 중",
    "scale": "",
    "date": "2026-12-30",
    "urls": [
-    "https://www.donga.com/news/It/article/all/20261230/135290482/1"
-   ]
+    "https://www.kmib.co.kr/article/20261230501862"
+   ],
+   "title_ko": ""
+  },
+  "75085a8ba0": {
+   "id": "75085a8ba0",
+   "region": "kr",
+   "type": "해킹·침해",
+   "org": "A사(대전 중견기업)",
+   "title": "대전중수청, 스마트팜 제어 기술 탈취 의혹 중견기업 압수수색",
+   "summary": "스마트팜 제어 기술 무단 탈취 혐의로 A사 사무실·대표 주거지 압수수색\n민사소송을 이유로 경찰이 수사 중지한 사건, 대전중수청이 이첩받아 수사\n영업비밀 침해 사건 압수수색은 대전중수청 개청 후 처음",
+   "scale": "",
+   "date": "2026-12-30",
+   "urls": [
+    "https://www.seoul.co.kr/news/newsView.php?id=20261230500265",
+    "https://view.asiae.co.kr/article/2026123017530336611"
+   ],
+   "title_ko": ""
   }
  },
  "since": "2026-12-12",
@@ -24950,7 +25334,9 @@
   "CVE-2026-96951",
   "CVE-2026-97229"
  ],
- "collected_at": "2026-12-30 17:38",
- "summarized_at": "2026-12-30 16:52",
- "down": []
+ "collected_at": "2026-12-31 00:46",
+ "summarized_at": "2026-12-31 00:50",
+ "down": [
+  "rss.donga.com"
+ ]
 }
