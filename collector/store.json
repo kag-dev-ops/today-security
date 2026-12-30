@@ -18383,6 +18383,26 @@
    "kind": "patch",
    "ko_title": "26년 된 glibc 권한 상승 취약점…주요 리눅스 배포판에서 root 획득 가능",
    "summary": "26년 된 로컬 권한 상승 취약점, 주요 리눅스 배포판 기본 설치 환경에 영향\n비권한 로컬 공격자가 root 권한 획득 가능"
+  },
+  "https://www.chosun.com/economy/tech_it/2026/12/31/QGQBKYJY2RB5RHDJMOR6STH3TI/": {
+   "url": "https://www.chosun.com/economy/tech_it/2026/12/31/QGQBKYJY2RB5RHDJMOR6STH3TI/",
+   "title": "‘가중치’까지 유출됐다면… “AI 두뇌 통째 훔친 격”",
+   "date": "2026-12-31",
+   "source": "조선일보",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "9021be15cf"
+  },
+  "https://www.chosun.com/economy/tech_it/2026/12/31/6L5XG2TC4NHY5AW5S5NOBQLQHY/": {
+   "url": "https://www.chosun.com/economy/tech_it/2026/12/31/6L5XG2TC4NHY5AW5S5NOBQLQHY/",
+   "title": "복지수당 밀리고 출생신고 막혔다, 지구촌 연말 ‘해킹 쇼크’",
+   "date": "2026-12-31",
+   "source": "조선일보",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "206df8b569"
   }
  },
  "incidents": {
@@ -23455,6 +23475,32 @@
     "https://view.asiae.co.kr/article/2026123017530336611"
    ],
    "title_ko": ""
+  },
+  "9021be15cf": {
+   "id": "9021be15cf",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "가중치",
+   "title": "‘가중치’까지 유출됐다면… “AI 두뇌 통째 훔친 격”",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-31",
+   "urls": [
+    "https://www.chosun.com/economy/tech_it/2026/12/31/QGQBKYJY2RB5RHDJMOR6STH3TI/"
+   ]
+  },
+  "206df8b569": {
+   "id": "206df8b569",
+   "region": "kr",
+   "type": "해킹·침해",
+   "org": "복지수당",
+   "title": "복지수당 밀리고 출생신고 막혔다, 지구촌 연말 ‘해킹 쇼크’",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-31",
+   "urls": [
+    "https://www.chosun.com/economy/tech_it/2026/12/31/6L5XG2TC4NHY5AW5S5NOBQLQHY/"
+   ]
   }
  },
  "since": "2026-12-12",
@@ -25068,6 +25114,8 @@
   "CVE-2026-10520",
   "CVE-2026-105519",
   "CVE-2026-106931",
+  "CVE-2026-107101",
+  "CVE-2026-107105",
   "CVE-2026-109618",
   "CVE-2026-109619",
   "CVE-2026-110447",
@@ -25113,6 +25161,7 @@
   "CVE-2026-133469",
   "CVE-2026-133968",
   "CVE-2026-1340",
+  "CVE-2026-13403",
   "CVE-2026-134624",
   "CVE-2026-136716",
   "CVE-2026-136858",
@@ -25136,6 +25185,7 @@
   "CVE-2026-146888",
   "CVE-2026-147577",
   "CVE-2026-149358",
+  "CVE-2026-149566",
   "CVE-2026-151754",
   "CVE-2026-152070",
   "CVE-2026-152079",
@@ -25150,6 +25200,9 @@
   "CVE-2026-156441",
   "CVE-2026-156442",
   "CVE-2026-1603",
+  "CVE-2026-160616",
+  "CVE-2026-160618",
+  "CVE-2026-160619",
   "CVE-2026-161211",
   "CVE-2026-16232",
   "CVE-2026-16812",
@@ -25326,6 +25379,7 @@
   "CVE-2026-93616",
   "CVE-2026-93952",
   "CVE-2026-94127",
+  "CVE-2026-94182",
   "CVE-2026-9586",
   "CVE-2026-96652",
   "CVE-2026-96654",
@@ -25334,9 +25388,7 @@
   "CVE-2026-96951",
   "CVE-2026-97229"
  ],
- "collected_at": "2026-12-31 00:46",
+ "collected_at": "2026-12-31 01:30",
  "summarized_at": "2026-12-31 00:50",
- "down": [
-  "rss.donga.com"
- ]
+ "down": []
 }
