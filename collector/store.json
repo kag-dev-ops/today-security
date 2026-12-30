@@ -18531,6 +18531,26 @@
    "ai": true,
    "kind": "incident",
    "inc": "78977cfc8b"
+  },
+  "https://www.donga.com/news/Economy/article/all/20261231/135294785/2": {
+   "url": "https://www.donga.com/news/Economy/article/all/20261231/135294785/2",
+   "title": "구글 최신AI ‘제미나이4’ 해킹에 털렸다… FBI, 수사 착수",
+   "date": "2026-12-31",
+   "source": "동아일보",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "a77faa1b28"
+  },
+  "https://www.edaily.co.kr/News/Read?newsId=01820406645684096": {
+   "url": "https://www.edaily.co.kr/News/Read?newsId=01820406645684096",
+   "title": "구글 이어 앤트로픽도 해킹 표적…AI 기술 탈취 위협 확산",
+   "date": "2026-12-31",
+   "source": "이데일리",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "a28dfaae67"
   }
  },
  "incidents": {
@@ -23396,7 +23416,8 @@
     "https://www.dailysecu.com/news/articleView.html?idxno=210605",
     "https://www.boannews.com/news/articleView.html?idxno=148340",
     "https://it.chosun.com/news/articleView.html?idxno=3000000004479",
-    "https://www.hankyung.com/article/202612300056i"
+    "https://www.hankyung.com/article/202612300056i",
+    "https://www.donga.com/news/Economy/article/all/20261231/135294785/2"
    ],
    "title_ko": ""
   },
@@ -23650,6 +23671,19 @@
     "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/"
    ],
    "title_ko": "프린세스 크루즈 고객 노린 피싱 메일, 실제 예약정보 악용"
+  },
+  "a28dfaae67": {
+   "id": "a28dfaae67",
+   "region": "kr",
+   "type": "해킹·침해",
+   "org": "구글",
+   "title": "구글 이어 앤트로픽도 해킹 표적…AI 기술 탈취 위협 확산",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-31",
+   "urls": [
+    "https://www.edaily.co.kr/News/Read?newsId=01820406645684096"
+   ]
   }
  },
  "since": "2026-12-12",
@@ -25537,9 +25571,7 @@
   "CVE-2026-96951",
   "CVE-2026-97229"
  ],
- "collected_at": "2026-12-31 07:47",
+ "collected_at": "2026-12-31 08:20",
  "summarized_at": "2026-12-31 07:49",
- "down": [
-  "rss.donga.com"
- ]
+ "down": []
 }
