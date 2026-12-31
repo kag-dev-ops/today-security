@@ -19214,6 +19214,76 @@
    "cves": [
     "CVE-2026-151086"
    ]
+  },
+  "https://www.donga.com/news/Economy/article/all/20261231/135299802/2": {
+   "url": "https://www.donga.com/news/Economy/article/all/20261231/135299802/2",
+   "title": "“AI 악용한 해킹 대비 보안 역량 강화를”",
+   "date": "2027-01-01",
+   "source": "동아일보",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "38edb3f3a9"
+  },
+  "https://www.donga.com/news/Economy/article/all/20261231/135300421/1": {
+   "url": "https://www.donga.com/news/Economy/article/all/20261231/135300421/1",
+   "title": "[단독]LG 4개 계열사, 입사지원자 개인정보 유출 가능성",
+   "date": "2026-12-31",
+   "source": "동아일보",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "5d2fb3437a"
+  },
+  "https://www.donga.com/news/Economy/article/all/20261231/135299959/2": {
+   "url": "https://www.donga.com/news/Economy/article/all/20261231/135299959/2",
+   "title": "KB국민은행, 제주 연안 기름 유출 피해 복구 지원…500인분 식사 제공",
+   "date": "2026-12-31",
+   "source": "동아일보",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "741ff2e959"
+  },
+  "https://www.donga.com/news/Economy/article/all/20261231/135298145/1": {
+   "url": "https://www.donga.com/news/Economy/article/all/20261231/135298145/1",
+   "title": "금융협회장들 새해 화두는 ‘보안’…“해킹 대비 보안 역량 강화를”",
+   "date": "2026-12-31",
+   "source": "동아일보",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "38feade07a"
+  },
+  "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html": {
+   "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+   "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+   "date": "2027-01-01",
+   "source": "The Hacker News",
+   "lang": "en",
+   "cves": [],
+   "kind": "incident",
+   "inc": "94b0dd7a8d"
+  },
+  "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/": {
+   "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+   "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+   "date": "2027-01-01",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "cves": [],
+   "kind": "incident",
+   "inc": "8270ffa0d3"
+  },
+  "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/": {
+   "url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+   "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+   "date": "2027-01-01",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "cves": [],
+   "kind": "incident",
+   "inc": "278b500f7d"
   }
  },
  "incidents": {
@@ -23866,7 +23936,8 @@
    "urls": [
     "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
     "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
-    "https://www.dailysecu.com/news/articleView.html?idxno=210604"
+    "https://www.dailysecu.com/news/articleView.html?idxno=210604",
+    "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html"
    ],
    "title_ko": ""
   },
@@ -24554,6 +24625,84 @@
     "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/"
    ],
    "title_ko": "Zoho, 직원 업무 계정 탈취로 데이터 침해 확인"
+  },
+  "5d2fb3437a": {
+   "id": "5d2fb3437a",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "LG",
+   "title": "LG 4개 계열사, 입사지원자 개인정보 유출 가능성",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-31",
+   "urls": [
+    "https://www.donga.com/news/Economy/article/all/20261231/135300421/1"
+   ]
+  },
+  "741ff2e959": {
+   "id": "741ff2e959",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "KB국민은행",
+   "title": "KB국민은행, 제주 연안 기름 유출 피해 복구 지원…500인분 식사 제공",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-31",
+   "urls": [
+    "https://www.donga.com/news/Economy/article/all/20261231/135299959/2"
+   ]
+  },
+  "38feade07a": {
+   "id": "38feade07a",
+   "region": "kr",
+   "type": "해킹·침해",
+   "org": "금융협회장들",
+   "title": "금융협회장들 새해 화두는 ‘보안’…“해킹 대비 보안 역량 강화를”",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-31",
+   "urls": [
+    "https://www.donga.com/news/Economy/article/all/20261231/135298145/1"
+   ]
+  },
+  "38edb3f3a9": {
+   "id": "38edb3f3a9",
+   "region": "kr",
+   "type": "해킹·침해",
+   "org": "",
+   "title": "“AI 악용한 해킹 대비 보안 역량 강화를”",
+   "summary": "",
+   "scale": "",
+   "date": "2027-01-01",
+   "urls": [
+    "https://www.donga.com/news/Economy/article/all/20261231/135299802/2"
+   ]
+  },
+  "8270ffa0d3": {
+   "id": "8270ffa0d3",
+   "region": "global",
+   "type": "해킹·침해",
+   "org": "",
+   "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+   "summary": "",
+   "scale": "",
+   "date": "2027-01-01",
+   "urls": [
+    "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/"
+   ]
+  },
+  "278b500f7d": {
+   "id": "278b500f7d",
+   "region": "global",
+   "type": "개인정보 유출",
+   "org": "",
+   "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+   "summary": "",
+   "scale": "",
+   "date": "2027-01-01",
+   "urls": [
+    "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/"
+   ]
   }
  },
  "since": "2026-12-12",
@@ -26256,6 +26405,7 @@
   "CVE-2026-160616",
   "CVE-2026-160618",
   "CVE-2026-160619",
+  "CVE-2026-160777",
   "CVE-2026-161211",
   "CVE-2026-16232",
   "CVE-2026-16812",
@@ -26441,9 +26591,7 @@
   "CVE-2026-96951",
   "CVE-2026-97229"
  ],
- "collected_at": "2027-01-01 00:47",
+ "collected_at": "2027-01-01 01:33",
  "summarized_at": "2027-01-01 00:50",
- "down": [
-  "rss.donga.com"
- ]
+ "down": []
 }
