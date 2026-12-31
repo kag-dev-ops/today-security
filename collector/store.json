@@ -19328,6 +19328,26 @@
    "ai": true,
    "kind": "incident",
    "inc": "11193879d5"
+  },
+  "https://zdnet.co.kr/view/?no=20261231144924": {
+   "url": "https://zdnet.co.kr/view/?no=20261231144924",
+   "title": "AI 해킹에 뚫린 싱가포르…공항·금융 고객 정보 연쇄 유출",
+   "date": "2027-01-01",
+   "source": "ZDNet Korea",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "2818e7bdcb"
+  },
+  "https://www.sedaily.com/article/20133340": {
+   "url": "https://www.sedaily.com/article/20133340",
+   "title": "해킹에 뚫린 구글, 막아낸 앤트로픽…운명 가른 차이점은? [글로벌 모닝 브리핑]",
+   "date": "2027-01-01",
+   "source": "서울경제",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "414337f540"
   }
  },
  "incidents": {
@@ -24726,6 +24746,32 @@
     "https://www.donga.com/news/Economy/article/all/20261231/135300421/1"
    ],
    "title_ko": ""
+  },
+  "2818e7bdcb": {
+   "id": "2818e7bdcb",
+   "region": "global",
+   "type": "개인정보 유출",
+   "org": "",
+   "title": "AI 해킹에 뚫린 싱가포르…공항·금융 고객 정보 연쇄 유출",
+   "summary": "",
+   "scale": "",
+   "date": "2027-01-01",
+   "urls": [
+    "https://zdnet.co.kr/view/?no=20261231144924"
+   ]
+  },
+  "414337f540": {
+   "id": "414337f540",
+   "region": "global",
+   "type": "해킹·침해",
+   "org": "해킹에",
+   "title": "해킹에 뚫린 구글, 막아낸 앤트로픽…운명 가른 차이점은? [글로벌 모닝 브리핑]",
+   "summary": "",
+   "scale": "",
+   "date": "2027-01-01",
+   "urls": [
+    "https://www.sedaily.com/article/20133340"
+   ]
   }
  },
  "since": "2026-12-12",
@@ -26614,9 +26660,10 @@
   "CVE-2026-96951",
   "CVE-2026-97229"
  ],
- "collected_at": "2027-01-01 07:47",
+ "collected_at": "2027-01-01 08:22",
  "summarized_at": "2027-01-01 07:50",
  "down": [
-  "rss.donga.com"
+  "rss.donga.com",
+  "rss.etnews.com"
  ]
 }
