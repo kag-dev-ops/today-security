@@ -18857,6 +18857,85 @@
    "ai": true,
    "kind": "incident",
    "inc": "9131f60abf"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210636": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210636",
+   "title": "KFC코리아 해킹…전·현직 임직원 급여·계좌번호·주민등록번호 일부 유출",
+   "date": "2026-12-31",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "7a5d17ea53"
+  },
+  "https://www.boannews.com/news/articleView.html?idxno=148381": {
+   "url": "https://www.boannews.com/news/articleView.html?idxno=148381",
+   "title": "구글 이어 앤트로픽도 해킹 표적... 아모데이 CEO “내년 보안을 최우선으로”",
+   "date": "2026-12-31",
+   "source": "보안뉴스",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "2118686913"
+  },
+  "https://www.donga.com/news/Society/article/all/20261231/135298676/1": {
+   "url": "https://www.donga.com/news/Society/article/all/20261231/135298676/1",
+   "title": "진도서 유출된 벙커C유 제주 동부 해안 덮쳐…해녀 어장 ‘비상’",
+   "date": "2026-12-31",
+   "source": "동아일보",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "2630a69748"
+  },
+  "https://www.donga.com/news/Inter/article/all/20261231/135297086/1": {
+   "url": "https://www.donga.com/news/Inter/article/all/20261231/135297086/1",
+   "title": "앤스로픽에도 해커 침입 시도…“AI 기술 유출은 막아냈다”",
+   "date": "2026-12-31",
+   "source": "동아일보",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "300094e6f7"
+  },
+  "https://www.khan.co.kr/article/202612311650001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news": {
+   "url": "https://www.khan.co.kr/article/202612311650001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
+   "title": "진도 유출 벙커C유 제주 북동부 해안 확산···기상 악화에 방제 차질 우려",
+   "date": "2026-12-31",
+   "source": "경향신문",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "067d66406d"
+  },
+  "https://www.sedaily.com/article/20133247": {
+   "url": "https://www.sedaily.com/article/20133247",
+   "title": "AI 해킹에 전세계 은행이 ‘흔들’…美 국가안보국 “양자내성암호 기술 도입 서둘러야”",
+   "date": "2026-12-31",
+   "source": "서울경제",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "cd933182d9"
+  },
+  "https://www.ajunews.com/view/20261231172106336": {
+   "url": "https://www.ajunews.com/view/20261231172106336",
+   "title": "KFC코리아, 전·현직 임직원 개인정보 유출…급여·계좌번호까지 털렸다",
+   "date": "2026-12-31",
+   "source": "아주경제",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "7a5d17ea53"
+  },
+  "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/": {
+   "url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+   "title": "Vim flaw lets a crafted text file run commands when opened",
+   "date": "2026-12-31",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "cves": [],
+   "kind": "patch"
   }
  },
  "incidents": {
@@ -24089,6 +24168,85 @@
     "https://it.chosun.com/news/articleView.html?idxno=3000000004538"
    ],
    "title_ko": ""
+  },
+  "7a5d17ea53": {
+   "id": "7a5d17ea53",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "KFC코리아",
+   "title": "KFC코리아 해킹…전·현직 임직원 급여·계좌번호·주민등록번호 일부 유출",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-31",
+   "urls": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210636",
+    "https://www.ajunews.com/view/20261231172106336"
+   ]
+  },
+  "2118686913": {
+   "id": "2118686913",
+   "region": "kr",
+   "type": "해킹·침해",
+   "org": "구글",
+   "title": "구글 이어 앤트로픽도 해킹 표적... 아모데이 CEO “내년 보안을 최우선으로”",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-31",
+   "urls": [
+    "https://www.boannews.com/news/articleView.html?idxno=148381"
+   ]
+  },
+  "2630a69748": {
+   "id": "2630a69748",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "진도서",
+   "title": "진도서 유출된 벙커C유 제주 동부 해안 덮쳐…해녀 어장 ‘비상’",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-31",
+   "urls": [
+    "https://www.donga.com/news/Society/article/all/20261231/135298676/1"
+   ]
+  },
+  "300094e6f7": {
+   "id": "300094e6f7",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "앤스로픽에도",
+   "title": "앤스로픽에도 해커 침입 시도…“AI 기술 유출은 막아냈다”",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-31",
+   "urls": [
+    "https://www.donga.com/news/Inter/article/all/20261231/135297086/1"
+   ]
+  },
+  "067d66406d": {
+   "id": "067d66406d",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "진도",
+   "title": "진도 유출 벙커C유 제주 북동부 해안 확산···기상 악화에 방제 차질 우려",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-31",
+   "urls": [
+    "https://www.khan.co.kr/article/202612311650001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news"
+   ]
+  },
+  "cd933182d9": {
+   "id": "cd933182d9",
+   "region": "kr",
+   "type": "해킹·침해",
+   "org": "",
+   "title": "AI 해킹에 전세계 은행이 ‘흔들’…美 국가안보국 “양자내성암호 기술 도입 서둘러야”",
+   "summary": "",
+   "scale": "",
+   "date": "2026-12-31",
+   "urls": [
+    "https://www.sedaily.com/article/20133247"
+   ]
   }
  },
  "since": "2026-12-12",
@@ -25976,9 +26134,7 @@
   "CVE-2026-96951",
   "CVE-2026-97229"
  ],
- "collected_at": "2026-12-31 16:46",
+ "collected_at": "2026-12-31 17:39",
  "summarized_at": "2026-12-31 16:50",
- "down": [
-  "rss.donga.com"
- ]
+ "down": []
 }
