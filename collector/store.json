@@ -18865,6 +18865,7 @@
    "source": "데일리시큐",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
    "inc": "7a5d17ea53"
   },
@@ -18875,6 +18876,7 @@
    "source": "보안뉴스",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
    "inc": "2118686913"
   },
@@ -18885,8 +18887,10 @@
    "source": "동아일보",
    "lang": "ko",
    "cves": [],
-   "kind": "incident",
-   "inc": "2630a69748"
+   "ai": true,
+   "kind": "other",
+   "ko_title": "진도 선박 충돌 벙커C유 유출, 제주 동부 해안 확산",
+   "summary": "진도 해상 선박 충돌로 유출된 벙커C유가 제주 북동부 해안으로 확산\n구좌읍 전역과 우도면까지 번져 마을어장·바닷새 피해 확인, 양식장 피해 우려\n강풍·풍랑·한파 예보로 방제 작업 차질 우려"
   },
   "https://www.donga.com/news/Inter/article/all/20261231/135297086/1": {
    "url": "https://www.donga.com/news/Inter/article/all/20261231/135297086/1",
@@ -18895,8 +18899,9 @@
    "source": "동아일보",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
-   "inc": "300094e6f7"
+   "inc": "2118686913"
   },
   "https://www.khan.co.kr/article/202612311650001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news": {
    "url": "https://www.khan.co.kr/article/202612311650001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
@@ -18905,8 +18910,10 @@
    "source": "경향신문",
    "lang": "ko",
    "cves": [],
-   "kind": "incident",
-   "inc": "067d66406d"
+   "ai": true,
+   "kind": "other",
+   "ko_title": "진도 선박 충돌 벙커C유 유출, 제주 동부 해안 확산",
+   "summary": "진도 해상 선박 충돌로 유출된 벙커C유가 제주 북동부 해안으로 확산\n구좌읍 전역과 우도면까지 번져 마을어장·바닷새 피해 확인, 양식장 피해 우려\n강풍·풍랑·한파 예보로 방제 작업 차질 우려"
   },
   "https://www.sedaily.com/article/20133247": {
    "url": "https://www.sedaily.com/article/20133247",
@@ -18915,8 +18922,10 @@
    "source": "서울경제",
    "lang": "ko",
    "cves": [],
-   "kind": "incident",
-   "inc": "cd933182d9"
+   "ai": true,
+   "kind": "other",
+   "ko_title": "미 NSA, 양자내성암호 전환 촉구…AI 기반 해킹 위협 고조",
+   "summary": "NSA·국가정보국장실 등 공동 성명, 기존 공개키 암호 폐기와 PQC 전환 촉구\n최첨단 AI가 기존 공개키 암호체계를 위협한다는 정부 판단 재확인\n중국에서 결제 시스템 취약점 악용으로 기업 계좌에서 수백만 위안 탈취 보고"
   },
   "https://www.ajunews.com/view/20261231172106336": {
    "url": "https://www.ajunews.com/view/20261231172106336",
@@ -18925,6 +18934,7 @@
    "source": "아주경제",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
    "inc": "7a5d17ea53"
   },
@@ -18935,7 +18945,275 @@
    "source": "BleepingComputer",
    "lang": "en",
    "cves": [],
-   "kind": "patch"
+   "ai": true,
+   "kind": "patch",
+   "ko_title": "Vim 취약점, 특수 조작된 텍스트 파일 열면 OS 명령 실행 가능",
+   "summary": "대상: Linux·macOS 등 유닉스 계열 환경의 Vim 텍스트 편집기\n영향: 특수 조작된 텍스트 파일을 열면 임의 운영체제 명령 실행"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210638": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210638",
+   "title": "[단독] 현대차·기아 협력사, 다크웹에 등장…해커 “5.3TB 데이터 탈취” 주장",
+   "date": "2026-12-31",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "f3a7f6e507"
+  },
+  "https://www.boannews.com/news/articleView.html?idxno=148383": {
+   "url": "https://www.boannews.com/news/articleView.html?idxno=148383",
+   "title": "KFC코리아, 그룹웨어 해킹으로 임직원 및 협력사 개인정보 유출",
+   "date": "2026-12-31",
+   "source": "보안뉴스",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "7a5d17ea53"
+  },
+  "https://www.boannews.com/news/articleView.html?idxno=148382": {
+   "url": "https://www.boannews.com/news/articleView.html?idxno=148382",
+   "title": "소노인터내셔널 고객 정보 유출... 내부 설정 오류가 원인",
+   "date": "2026-12-31",
+   "source": "보안뉴스",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "ffb39b3919"
+  },
+  "https://www.chosun.com/economy/market_trend/2026/12/31/GEYTSYLEGBTDMNRVHBSWKYRYGA/": {
+   "url": "https://www.chosun.com/economy/market_trend/2026/12/31/GEYTSYLEGBTDMNRVHBSWKYRYGA/",
+   "title": "KFC코리아, 임직원 급여·계좌번호 등 개인정보 유출…hy도 전자서명 시스템 뚫려",
+   "date": "2026-12-31",
+   "source": "조선일보",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "7a5d17ea53"
+  },
+  "https://www.kmib.co.kr/article/20261231501761": {
+   "url": "https://www.kmib.co.kr/article/20261231501761",
+   "title": "美 NSA “양자내성암호화 시급”⋯ 구글 이어 앤트로픽까지 해킹 시도",
+   "date": "2027-01-01",
+   "source": "국민일보",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "미 NSA, 양자내성암호 전환 촉구…AI 기반 해킹 위협 고조",
+   "summary": "NSA·국가정보국장실 등 공동 성명, 기존 공개키 암호 폐기와 PQC 전환 촉구\n최첨단 AI가 기존 공개키 암호체계를 위협한다는 정부 판단 재확인\n중국에서 결제 시스템 취약점 악용으로 기업 계좌에서 수백만 위안 탈취 보고"
+  },
+  "https://www.seoul.co.kr/news/newsView.php?id=20270101030002": {
+   "url": "https://www.seoul.co.kr/news/newsView.php?id=20270101030002",
+   "title": "구글 이어 앤트로픽에 해킹 시도, 자율형 AI 등장… 혼란 심화 우려",
+   "date": "2026-12-31",
+   "source": "서울신문",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "2118686913"
+  },
+  "https://www.segye.com/newsView/20261231513115": {
+   "url": "https://www.segye.com/newsView/20261231513115",
+   "title": "KFC코리아도 뚫렸다…전·현직 임직원과 협력사 관계자 정보 유출",
+   "date": "2026-12-31",
+   "source": "세계일보",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "7a5d17ea53"
+  },
+  "https://www.sedaily.com/article/20133307": {
+   "url": "https://www.sedaily.com/article/20133307",
+   "title": "AI 에이전트가 해킹 통로로…기억·판단까지 지키는 시대",
+   "date": "2026-12-31",
+   "source": "서울경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "AI 비서 메모리 조작…아마존 의료 AI 모의 해킹서 진료정보 노출",
+   "summary": "이스라엘 레인시큐리티, 아마존 의료 AI 비서 모의 해킹 결과 28일 공개\n자연어 명령만으로 진료 기록·처방 정보 등 내부 정보 노출\n메모리에 거짓 운영자 권한 정보를 심어 AI 판단 조작"
+  },
+  "https://www.sedaily.com/article/20133301": {
+   "url": "https://www.sedaily.com/article/20133301",
+   "title": "소노호텔앤리조트 고객 개인정보 유출…피해 규모 조사 중",
+   "date": "2026-12-31",
+   "source": "서울경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "ffb39b3919"
+  },
+  "https://www.sedaily.com/article/20133293": {
+   "url": "https://www.sedaily.com/article/20133293",
+   "title": "hy 전자서명 시스템서 개인정보 유출…임직원·매니저 약 2만 4000명",
+   "date": "2026-12-31",
+   "source": "서울경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "d90424daa1"
+  },
+  "https://www.mt.co.kr/industry/2026/12/31/2026123119480969084": {
+   "url": "https://www.mt.co.kr/industry/2026/12/31/2026123119480969084",
+   "title": "[단독]볼보차코리아 해킹에 뚫렸다…고객 이름·연락처 유출 가능성",
+   "date": "2026-12-31",
+   "source": "머니투데이",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "2492aeda40"
+  },
+  "https://www.mt.co.kr/living/2026/12/31/2026123117144758210": {
+   "url": "https://www.mt.co.kr/living/2026/12/31/2026123117144758210",
+   "title": "KFC코리아 사내 시스템 뚫렸다…임직원 급여·계좌번호까지 유출",
+   "date": "2026-12-31",
+   "source": "머니투데이",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "7a5d17ea53"
+  },
+  "https://view.asiae.co.kr/article/2026123120122654991": {
+   "url": "https://view.asiae.co.kr/article/2026123120122654991",
+   "title": "KFC코리아·hy 개인정보 유출…급여 내역·계좌번호까지 털렸다",
+   "date": "2026-12-31",
+   "source": "아시아경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "7a5d17ea53"
+  },
+  "https://www.ajunews.com/view/20261231153532012": {
+   "url": "https://www.ajunews.com/view/20261231153532012",
+   "title": "'협력사 해킹에 공장 셧다운까지'…전자업계, 공급망 보안 강화 과제",
+   "date": "2026-12-31",
+   "source": "아주경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "전자업계 공급망 보안 강화 과제…협력사 해킹 여파",
+   "summary": "국내 제조기업 사이버 피해 잇따라, 협력사 해킹으로 공장 셧다운 사례 발생\nAI 전환·스마트팩토리 확산으로 외부 연결성이 높아져 개별 기업 보안만으로는 한계\nKISA 5년 정보보호 공시 분석 결과 삼성·LG 등 해외 생산시설·협력사 보안 관리 강화"
+  },
+  "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html": {
+   "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+   "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+   "date": "2026-12-31",
+   "source": "The Hacker News",
+   "lang": "en",
+   "cves": [],
+   "ai": true,
+   "kind": "patch",
+   "ko_title": "GitHub, Actions 워크플로 침해 가능 결함 긴급 수정…일시 장애 발생",
+   "summary": "Actions 워크플로(CI/CD) 제어 영역의 보안 문제 긴급 조치\n공격자가 일부 워크플로를 침해할 수 있었던 것으로 공개, 세부 내용은 비공개\n사용자 조치는 필요 없으며 수정 배포 중 Actions 가용성 일시 저하"
+  },
+  "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html": {
+   "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+   "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+   "date": "2026-12-31",
+   "source": "The Hacker News",
+   "lang": "en",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "2118686913"
+  },
+  "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html": {
+   "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+   "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+   "date": "2026-12-31",
+   "source": "The Hacker News",
+   "lang": "en",
+   "cves": [
+    "CVE-2026-107101"
+   ],
+   "ai": true,
+   "kind": "patch",
+   "ko_title": "CISA, Trellix HX·VMware vCenter·PaperCut 취약점 8건 KEV 등재",
+   "summary": "대상: Trellix HX Console, Broadcom VMware vCenter, PaperCut NG·MF\nTrellix HX 취약점 3건을 연계하면 인증 우회·임의 코드 실행 가능, 제로데이 악용 확인\nvCenter 취약점은 관리자 권한자가 임의 명령 실행 가능, 실제 악용 확인\nBroadcom은 12월 17일 해당 취약점 패치 배포"
+  },
+  "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/": {
+   "url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+   "title": "Zoho confirms data breach after hackers compromise employee accounts",
+   "date": "2026-12-31",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "59d1c9ef5f"
+  },
+  "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73356": {
+   "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73356",
+   "title": "Linux 제품 보안 업데이트 권고",
+   "date": "2026-12-31",
+   "source": "보호나라",
+   "lang": "ko",
+   "cves": [
+    "CVE-2026-157642",
+    "CVE-2026-157840"
+   ]
+  },
+  "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73355": {
+   "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73355",
+   "title": "Glibc 제품 보안 업데이트 권고",
+   "date": "2026-12-31",
+   "source": "보호나라",
+   "lang": "ko",
+   "cves": [
+    "CVE-2026-136270"
+   ]
+  },
+  "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73354": {
+   "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73354",
+   "title": "Langfuse 제품 보안 업데이트 권고",
+   "date": "2026-12-31",
+   "source": "보호나라",
+   "lang": "ko",
+   "cves": [
+    "CVE-2026-160460"
+   ]
+  },
+  "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73353": {
+   "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73353",
+   "title": "UniFi OS 제품 보안 업데이트 권고",
+   "date": "2026-12-31",
+   "source": "보호나라",
+   "lang": "ko",
+   "cves": [
+    "CVE-2026-162355",
+    "CVE-2026-162356",
+    "CVE-2026-162357",
+    "CVE-2026-162358",
+    "CVE-2026-162359",
+    "CVE-2026-162360",
+    "CVE-2026-162361",
+    "CVE-2026-162362",
+    "CVE-2026-162363",
+    "CVE-2026-162364"
+   ]
+  },
+  "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73352": {
+   "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73352",
+   "title": "Apache Perl 제품 보안 업데이트 권고",
+   "date": "2026-12-31",
+   "source": "보호나라",
+   "lang": "ko",
+   "cves": [
+    "CVE-2026-151086"
+   ]
   }
  },
  "incidents": {
@@ -24174,79 +24452,108 @@
    "region": "kr",
    "type": "개인정보 유출",
    "org": "KFC코리아",
-   "title": "KFC코리아 해킹…전·현직 임직원 급여·계좌번호·주민등록번호 일부 유출",
-   "summary": "",
+   "title": "KFC코리아 그룹웨어 해킹, 전·현직 임직원 급여·계좌번호 등 유출",
+   "summary": "12월 26~28일 외부인이 계정정보로 사내 그룹웨어에 무단 접속해 문서 내려받음\n유출 항목: 이름·주민등록번호 일부·인사발령 내역·급여·퇴직금·은행 계좌번호\n전·현직 임직원 외 협력사 관계자 개인정보도 함께 유출\n정확한 원인·유출 범위 조사 중, 유출 확정 시 정보주체 개별 통지 예정",
    "scale": "",
    "date": "2026-12-31",
    "urls": [
     "https://www.dailysecu.com/news/articleView.html?idxno=210636",
-    "https://www.ajunews.com/view/20261231172106336"
-   ]
+    "https://www.ajunews.com/view/20261231172106336",
+    "https://www.boannews.com/news/articleView.html?idxno=148383",
+    "https://www.chosun.com/economy/market_trend/2026/12/31/GEYTSYLEGBTDMNRVHBSWKYRYGA/",
+    "https://www.segye.com/newsView/20261231513115",
+    "https://www.mt.co.kr/living/2026/12/31/2026123117144758210",
+    "https://view.asiae.co.kr/article/2026123120122654991"
+   ],
+   "title_ko": ""
+  },
+  "d90424daa1": {
+   "id": "d90424daa1",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "hy",
+   "title": "hy 전자서명 시스템 비정상 접근, 임직원·프레시 매니저 약 2만4000명 개인정보 유출",
+   "summary": "11월 14~15일 외부에서 사내 전자서명 시스템에 비정상 접근\n유출 항목: 이름·사번·주소·근로계약 정보·휴대전화번호·암호화된 비밀번호\n접속 경로 차단 후 시스템 보안 점검 진행",
+   "scale": "약 2만4000명",
+   "date": "2026-12-31",
+   "urls": [
+    "https://www.sedaily.com/article/20133293"
+   ],
+   "title_ko": ""
+  },
+  "2492aeda40": {
+   "id": "2492aeda40",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "볼보자동차코리아",
+   "title": "볼보자동차코리아 딜러관리시스템 해킹, 고객 개인정보 유출 가능성",
+   "summary": "외부 비인가 접근으로 딜러관리시스템(DMS) 보안 침해 발생, 유출 의심 시점 12월 30일\n성명·이메일·전화번호·성별·생년월일 유출 가능성, 다른 정보 영향은 조사 중\n고객에게 '개인정보 유출 가능성' 문자를 보내 사실 공지",
+   "scale": "",
+   "date": "2026-12-31",
+   "urls": [
+    "https://www.mt.co.kr/industry/2026/12/31/2026123119480969084"
+   ],
+   "title_ko": ""
+  },
+  "ffb39b3919": {
+   "id": "ffb39b3919",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "소노인터내셔널(소노호텔앤리조트)",
+   "title": "소노호텔앤리조트 고객 개인정보 유출, 시스템 권한 설정 오류가 원인",
+   "summary": "시스템 운영 중 권한 설정 오류로 일정 기간 일부 고객 정보 외부 노출\n유출 항목: 이름·입퇴실 일자·호텔·리조트명·일부 차량번호·온라인 회원번호\n비밀번호·결제 정보는 유출되지 않은 것으로 설명, 피해 규모는 조사 중",
+   "scale": "",
+   "date": "2026-12-31",
+   "urls": [
+    "https://www.boannews.com/news/articleView.html?idxno=148382",
+    "https://www.sedaily.com/article/20133301"
+   ],
+   "title_ko": ""
+  },
+  "f3a7f6e507": {
+   "id": "f3a7f6e507",
+   "region": "kr",
+   "type": "해킹·침해",
+   "org": "신영(현대차·기아 협력사)",
+   "title": "현대차·기아 협력사 신영, 5.3TB 데이터 탈취 주장 등장",
+   "summary": "해킹 조직 EXFS Team, 다크웹에 신영 데이터 5.3TB 확보 주장\n12월 26일(UTC) 공격 주장 탐지, 해외 위협 인텔리전스 플랫폼에 신영이 대상으로 등재\n공격자 주장으로 실제 유출 여부와 피해 범위는 확인되지 않음",
+   "scale": "5.3TB (공격자 주장)",
+   "date": "2026-12-31",
+   "urls": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210638"
+   ],
+   "title_ko": ""
   },
   "2118686913": {
    "id": "2118686913",
-   "region": "kr",
+   "region": "global",
    "type": "해킹·침해",
-   "org": "구글",
-   "title": "구글 이어 앤트로픽도 해킹 표적... 아모데이 CEO “내년 보안을 최우선으로”",
-   "summary": "",
+   "org": "앤트로픽(Anthropic)",
+   "title": "앤트로픽, 구글 사고와 유사한 침입 시도 차단…정보 유출 정황 없음",
+   "summary": "구글 제미나이 4 코드 탈취 사고와 유사한 시스템 침입 시도를 탐지해 차단\n소스코드·고객·임직원 데이터·모델 가중치 유출 정황은 확인되지 않음\n아모데이 CEO, 2027년 개발 속도보다 보안을 최우선 과제로 제시",
    "scale": "",
    "date": "2026-12-31",
    "urls": [
-    "https://www.boannews.com/news/articleView.html?idxno=148381"
-   ]
+    "https://www.boannews.com/news/articleView.html?idxno=148381",
+    "https://www.donga.com/news/Inter/article/all/20261231/135297086/1",
+    "https://www.seoul.co.kr/news/newsView.php?id=20270101030002",
+    "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html"
+   ],
+   "title_ko": ""
   },
-  "2630a69748": {
-   "id": "2630a69748",
-   "region": "kr",
-   "type": "개인정보 유출",
-   "org": "진도서",
-   "title": "진도서 유출된 벙커C유 제주 동부 해안 덮쳐…해녀 어장 ‘비상’",
-   "summary": "",
-   "scale": "",
-   "date": "2026-12-31",
-   "urls": [
-    "https://www.donga.com/news/Society/article/all/20261231/135298676/1"
-   ]
-  },
-  "300094e6f7": {
-   "id": "300094e6f7",
-   "region": "kr",
-   "type": "개인정보 유출",
-   "org": "앤스로픽에도",
-   "title": "앤스로픽에도 해커 침입 시도…“AI 기술 유출은 막아냈다”",
-   "summary": "",
-   "scale": "",
-   "date": "2026-12-31",
-   "urls": [
-    "https://www.donga.com/news/Inter/article/all/20261231/135297086/1"
-   ]
-  },
-  "067d66406d": {
-   "id": "067d66406d",
-   "region": "kr",
-   "type": "개인정보 유출",
-   "org": "진도",
-   "title": "진도 유출 벙커C유 제주 북동부 해안 확산···기상 악화에 방제 차질 우려",
-   "summary": "",
-   "scale": "",
-   "date": "2026-12-31",
-   "urls": [
-    "https://www.khan.co.kr/article/202612311650001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news"
-   ]
-  },
-  "cd933182d9": {
-   "id": "cd933182d9",
-   "region": "kr",
+  "59d1c9ef5f": {
+   "id": "59d1c9ef5f",
+   "region": "global",
    "type": "해킹·침해",
-   "org": "",
-   "title": "AI 해킹에 전세계 은행이 ‘흔들’…美 국가안보국 “양자내성암호 기술 도입 서둘러야”",
-   "summary": "",
+   "org": "Zoho",
+   "title": "Zoho confirms data breach after hackers compromise employee accounts",
+   "summary": "직원 2명의 업무 계정이 소셜 엔지니어링 공격으로 탈취됨\nZoho가 데이터 침해 사실을 공식 확인",
    "scale": "",
    "date": "2026-12-31",
    "urls": [
-    "https://www.sedaily.com/article/20133247"
-   ]
+    "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/"
+   ],
+   "title_ko": "Zoho, 직원 업무 계정 탈취로 데이터 침해 확인"
   }
  },
  "since": "2026-12-12",
@@ -26134,7 +26441,9 @@
   "CVE-2026-96951",
   "CVE-2026-97229"
  ],
- "collected_at": "2026-12-31 17:39",
- "summarized_at": "2026-12-31 16:50",
- "down": []
+ "collected_at": "2027-01-01 00:47",
+ "summarized_at": "2027-01-01 00:50",
+ "down": [
+  "rss.donga.com"
+ ]
 }
