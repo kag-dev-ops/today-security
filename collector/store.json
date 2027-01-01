@@ -19792,8 +19792,10 @@
    "source": "전자신문",
    "lang": "ko",
    "cves": [],
-   "kind": "incident",
-   "inc": "f023f6bf59"
+   "ai": true,
+   "kind": "other",
+   "ko_title": "MS AI CEO “올해 핵심 기반시설 해킹·AI 통제 상실 사고 발생 전망”",
+   "summary": ""
   },
   "https://www.etnews.com/20270101000033": {
    "url": "https://www.etnews.com/20270101000033",
@@ -19802,6 +19804,7 @@
    "source": "전자신문",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
    "inc": "7e9fb133ac"
   },
@@ -19812,6 +19815,7 @@
    "source": "전자신문",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
    "inc": "d613e16429"
   },
@@ -19822,6 +19826,7 @@
    "source": "동아일보",
    "lang": "ko",
    "cves": [],
+   "ai": true,
    "kind": "incident",
    "inc": "d613e16429"
   },
@@ -19832,8 +19837,112 @@
    "source": "동아일보",
    "lang": "ko",
    "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "‘AI 둠스데이’ 공포 확산, 해킹 불안에 현금·식량 비축 움직임",
+   "summary": ""
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210655": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210655",
+   "title": "연세대 420.86GB 탈취 주장한 옵소프트, 다크웹 게시물 ‘공개’ 상태로 변경",
+   "date": "2027-01-01",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
    "kind": "incident",
-   "inc": "e1dc337d72"
+   "inc": "9ec005f80a"
+  },
+  "https://zdnet.co.kr/view/?no=20270101170547": {
+   "url": "https://zdnet.co.kr/view/?no=20270101170547",
+   "title": "서울대, 유지보수 업체 해킹에 이메일 사용자 목록 유출",
+   "date": "2027-01-01",
+   "source": "ZDNet Korea",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "d613e16429"
+  },
+  "https://www.chosun.com/economy/industry-company/2027/01/01/GI4DQNRYME2TOZLBGI4GCNZUMQ/": {
+   "url": "https://www.chosun.com/economy/industry-company/2027/01/01/GI4DQNRYME2TOZLBGI4GCNZUMQ/",
+   "title": "볼보코리아, 딜러관리시스템 해킹… “고객 개인정보 유출 조사 중”",
+   "date": "2027-01-01",
+   "source": "조선일보",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "2492aeda40"
+  },
+  "https://www.khan.co.kr/article/202701011952001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news": {
+   "url": "https://www.khan.co.kr/article/202701011952001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
+   "title": "제주 해안 기름유출 방제 성산리까지 확대…제2보급센터 설치 추진",
+   "date": "2027-01-02",
+   "source": "경향신문",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "제주 해상 기름 유출 방제 구역 성산리까지 확대",
+   "summary": ""
+  },
+  "https://www.segye.com/newsView/20270101508335": {
+   "url": "https://www.segye.com/newsView/20270101508335",
+   "title": "볼보코리아, 고객 개인정보 유출 가능성…“진심으로 사과”",
+   "date": "2027-01-01",
+   "source": "세계일보",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "2492aeda40"
+  },
+  "https://www.fnnews.com/news/202701011952575166": {
+   "url": "https://www.fnnews.com/news/202701011952575166",
+   "title": "9개월 전 경고 놓친 서울대…개인정보 줄줄이 유출, 관리 책임 도마",
+   "date": "2027-01-01",
+   "source": "파이낸셜뉴스",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "896836bc17"
+  },
+  "https://view.asiae.co.kr/article/2027010119393502035": {
+   "url": "https://view.asiae.co.kr/article/2027010119393502035",
+   "title": "볼보코리아 딜러관리시스템 해킹…고객 개인정보 유출 우려",
+   "date": "2027-01-01",
+   "source": "아시아경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "2492aeda40"
+  },
+  "https://biz.heraldcorp.com/article/10986105": {
+   "url": "https://biz.heraldcorp.com/article/10986105",
+   "title": "제주 기름 유출사고 방제구역 성산리까지 확대…장기화 대책 논의",
+   "date": "2027-01-01",
+   "source": "헤럴드경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "제주 해상 기름 유출 방제 구역 성산리까지 확대",
+   "summary": ""
+  },
+  "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/": {
+   "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+   "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+   "date": "2027-01-01",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "cves": [],
+   "ai": true,
+   "kind": "patch",
+   "ko_title": "iOS 27 취약점 악용 익스플로잇 키트 ‘d0wnp0ur’ 해킹 사이트로 확산",
+   "summary": "대상 제품 iOS 27, 웹킷(WebKit) 취약점 CVE-2026-132519 악용\n해킹된 웹사이트에 악성 스크립트를 배포해 세션 쿠키 탈취와 계정 탈취 시도\n애플 iOS 27.3(12월 14일)에서 패치, 12월 27일 공개된 익스플로잇 코드가 키트에 추가"
   }
  },
  "incidents": {
@@ -23890,14 +23999,15 @@
    "region": "kr",
    "type": "랜섬웨어",
    "org": "연세대학교",
-   "title": "연세대 구성원 360만 건 탈취 주장, 옵소프트 협박",
-   "summary": "옵소프트, 다크웹 유출 사이트에 연세대를 피해 기관으로 등록하고 420GB 탈취 주장\n졸업생·교수·직원·재학생 이름·주민등록번호·연락처 등 포함 주장\n30일 오후 6시까지 협상 기한을 걸고 협박 중, 올해 두 차례 침해에 이은 추가 주장",
-   "scale": "420GB·360만9505건 이상(공격 조직 주장)",
+   "title": "옵소프트, 연세대 데이터 탈취 주장…다크웹 게시물 공개 상태로 변경",
+   "summary": "옵소프트 다크웹 게시물이 12월 30일 공개 예고에서 공개 상태로 전환\n게시물 표시 파일 수 7,000개 이상, 공격 조직 주장 규모 420.86GB\n전체 데이터의 실제 유포 여부와 추가 유출 여부는 확인되지 않음",
+   "scale": "420.86GB (공격 조직 주장)",
    "date": "2026-12-27",
    "urls": [
     "https://www.donga.com/news/Society/article/all/20261227/135270523/1",
     "https://www.sedaily.com/article/20131347",
-    "https://www.boannews.com/news/articleView.html?idxno=148267"
+    "https://www.boannews.com/news/articleView.html?idxno=148267",
+    "https://www.dailysecu.com/news/articleView.html?idxno=210655"
    ],
    "title_ko": ""
   },
@@ -25111,13 +25221,16 @@
    "region": "kr",
    "type": "개인정보 유출",
    "org": "볼보자동차코리아",
-   "title": "볼보자동차코리아 딜러관리시스템 해킹…고객 개인정보 유출 가능성",
-   "summary": "2026년 12월 30일 딜러관리시스템(DMS)에 외부 비인가 접근 침해사고 발생\n유출 가능 항목: 성명·이메일·전화번호·성별·생년월일, 그 밖의 항목은 조사 중\n12월 31일 고객 안내와 관계기관 신고 완료",
+   "title": "볼보코리아 딜러관리시스템 해킹…고객 개인정보 유출 가능성",
+   "summary": "딜러관리시스템에 외부 비인가 접근으로 보안 침해 사고 발생, 12월 30일 유출 의심\n이름·이메일·전화번호·성별·생년월일 유출 가능성, 실제 유출 여부 조사 중\n접근 경로 차단 후 사고 원인 조사와 재발 방지 대책 마련\n자사·딜러사 사칭 전화·문자·이메일 주의 당부",
    "scale": "",
    "date": "2026-12-31",
    "urls": [
     "https://www.mt.co.kr/industry/2026/12/31/2026123119480969084",
-    "https://www.dailysecu.com/news/articleView.html?idxno=210647"
+    "https://www.dailysecu.com/news/articleView.html?idxno=210647",
+    "https://www.chosun.com/economy/industry-company/2027/01/01/GI4DQNRYME2TOZLBGI4GCNZUMQ/",
+    "https://www.segye.com/newsView/20270101508335",
+    "https://view.asiae.co.kr/article/2027010119393502035"
    ],
    "title_ko": ""
   },
@@ -25245,8 +25358,8 @@
    "region": "kr",
    "type": "개인정보 유출",
    "org": "서울대학교 (유지보수 업체 에쓰비씨테크놀러지)",
-   "title": "서울대 구글 메일 이용자 개인정보 유출…유지보수 업체 침해",
-   "summary": "2026년 12월 30일 유지보수 업체 에쓰비씨테크놀러지 침해로 구글 메일 이용자 정보 유출\n유출 항목은 이름·이메일 주소·소속·학생·교직원 구분이며 비밀번호는 유출되지 않은 것으로 파악\n공격자 IP와 유출 경로 차단, 유지보수 업체 시스템 보안 점검\n구성원 대상 2단계 인증 설정 권고 및 사칭 메일 주의 당부",
+   "title": "서울대 구글 메일 유지보수 업체 해킹…이용자 정보 유출",
+   "summary": "유지보수 업체 에쓰비씨테크놀러지 해킹으로 구글 메일 사용자 목록 유출\n이름·이메일·소속·학생과 교직원 구분 정보 유출, 비밀번호 미유출·피해 인원 미확인\n공격자가 연동 정보를 악용해 구글 워크스페이스 관리 환경에 약 4시간 40분간 무단 접근\n서울대 연동 권한 회수·접근 차단 후 개인정보위·KISA·교육부 신고",
    "scale": "",
    "date": "2027-01-01",
    "urls": [
@@ -25262,7 +25375,8 @@
     "https://biz.heraldcorp.com/article/10985945",
     "https://www.mk.co.kr/news/society/12247714",
     "https://www.etnews.com/20270101000088",
-    "https://www.donga.com/news/Society/article/all/20270101/135301925/1"
+    "https://www.donga.com/news/Society/article/all/20270101/135301925/1",
+    "https://zdnet.co.kr/view/?no=20270101170547"
    ],
    "title_ko": ""
   },
@@ -25406,44 +25520,33 @@
    ],
    "title_ko": "Zapier 팀원 계정 악용 Looker 접근…고객 레코드·Zap 설정 노출"
   },
-  "f023f6bf59": {
-   "id": "f023f6bf59",
-   "region": "kr",
-   "type": "해킹·침해",
-   "org": "MS",
-   "title": "MS AI CEO “올해 국가 핵심 기반시설 해킹·AI 통제 상실 사고 발생할 것”",
-   "summary": "",
-   "scale": "",
-   "date": "2027-01-01",
-   "urls": [
-    "https://www.etnews.com/20270101000036"
-   ]
-  },
   "7e9fb133ac": {
    "id": "7e9fb133ac",
-   "region": "kr",
+   "region": "global",
    "type": "해킹·침해",
-   "org": "",
-   "title": "AI 해킹에 뚫린 美 복지·실업급여망…5개 주 비상사태 선포",
+   "org": "미국 주정부 복지·실업급여 시스템",
+   "title": "미국 5개 주 복지·실업급여 시스템 AI 해킹으로 비상사태 선포",
    "summary": "",
    "scale": "",
    "date": "2027-01-01",
    "urls": [
     "https://www.etnews.com/20270101000033"
-   ]
+   ],
+   "title_ko": ""
   },
-  "e1dc337d72": {
-   "id": "e1dc337d72",
+  "896836bc17": {
+   "id": "896836bc17",
    "region": "kr",
-   "type": "해킹·침해",
-   "org": "세계",
-   "title": "세계 덮친 ‘AI 둠스데이’ 공포… 해킹 불안에 “현금-식량 챙기자”",
-   "summary": "",
-   "scale": "",
+   "type": "개인정보 유출",
+   "org": "서울대학교 자유전공학부",
+   "title": "서울대 자유전공학부 학생 학적 정보 깃허브 9개월 공개",
+   "summary": "자유전공학부 학생 1974명의 학적 정보가 공개 깃허브 저장소에 약 23개월간 노출\n노출 정보는 이름·학번·전공 변경 이력·휴학 사유 등 학적 변동 정보\n2026년 3월 유사 노출을 인지하고도 1974명 자료는 약 9개월간 공개 상태로 방치\n저장소 삭제와 자료 파기 확인, 외부인 실제 다운로드 여부 미확인",
+   "scale": "1974명",
    "date": "2027-01-01",
    "urls": [
-    "https://www.donga.com/news/It/article/all/20270101/135300913/2"
-   ]
+    "https://www.fnnews.com/news/202701011952575166"
+   ],
+   "title_ko": ""
   }
  },
  "since": "2026-12-12",
@@ -27332,7 +27435,7 @@
   "CVE-2026-96951",
   "CVE-2026-97229"
  ],
- "collected_at": "2027-01-01 17:37",
- "summarized_at": "2027-01-01 16:54",
+ "collected_at": "2027-01-02 00:48",
+ "summarized_at": "2027-01-02 00:55",
  "down": []
 }
