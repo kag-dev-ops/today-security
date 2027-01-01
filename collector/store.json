@@ -19784,6 +19784,56 @@
    "kind": "other",
    "ko_title": "주간 사이버범죄 동향 모음",
    "summary": ""
+  },
+  "https://www.etnews.com/20270101000036": {
+   "url": "https://www.etnews.com/20270101000036",
+   "title": "MS AI CEO “올해 국가 핵심 기반시설 해킹·AI 통제 상실 사고 발생할 것”",
+   "date": "2027-01-01",
+   "source": "전자신문",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "f023f6bf59"
+  },
+  "https://www.etnews.com/20270101000033": {
+   "url": "https://www.etnews.com/20270101000033",
+   "title": "AI 해킹에 뚫린 美 복지·실업급여망…5개 주 비상사태 선포",
+   "date": "2027-01-01",
+   "source": "전자신문",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "7e9fb133ac"
+  },
+  "https://www.etnews.com/20270101000088": {
+   "url": "https://www.etnews.com/20270101000088",
+   "title": "서울대 구글 메일 개인정보 유출…대학가 사이버 보안 비상",
+   "date": "2027-01-01",
+   "source": "전자신문",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "d613e16429"
+  },
+  "https://www.donga.com/news/Society/article/all/20270101/135301925/1": {
+   "url": "https://www.donga.com/news/Society/article/all/20270101/135301925/1",
+   "title": "서울대 메일 유지보수 업체 해킹…이름·소속 등 개인정보 유출",
+   "date": "2027-01-01",
+   "source": "동아일보",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "d613e16429"
+  },
+  "https://www.donga.com/news/It/article/all/20270101/135300913/2": {
+   "url": "https://www.donga.com/news/It/article/all/20270101/135300913/2",
+   "title": "세계 덮친 ‘AI 둠스데이’ 공포… 해킹 불안에 “현금-식량 챙기자”",
+   "date": "2027-01-01",
+   "source": "동아일보",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "e1dc337d72"
   }
  },
  "incidents": {
@@ -25210,7 +25260,9 @@
     "https://www.fnnews.com/news/202701011131324334",
     "https://view.asiae.co.kr/article/2027010113361845842",
     "https://biz.heraldcorp.com/article/10985945",
-    "https://www.mk.co.kr/news/society/12247714"
+    "https://www.mk.co.kr/news/society/12247714",
+    "https://www.etnews.com/20270101000088",
+    "https://www.donga.com/news/Society/article/all/20270101/135301925/1"
    ],
    "title_ko": ""
   },
@@ -25353,6 +25405,45 @@
     "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html"
    ],
    "title_ko": "Zapier 팀원 계정 악용 Looker 접근…고객 레코드·Zap 설정 노출"
+  },
+  "f023f6bf59": {
+   "id": "f023f6bf59",
+   "region": "kr",
+   "type": "해킹·침해",
+   "org": "MS",
+   "title": "MS AI CEO “올해 국가 핵심 기반시설 해킹·AI 통제 상실 사고 발생할 것”",
+   "summary": "",
+   "scale": "",
+   "date": "2027-01-01",
+   "urls": [
+    "https://www.etnews.com/20270101000036"
+   ]
+  },
+  "7e9fb133ac": {
+   "id": "7e9fb133ac",
+   "region": "kr",
+   "type": "해킹·침해",
+   "org": "",
+   "title": "AI 해킹에 뚫린 美 복지·실업급여망…5개 주 비상사태 선포",
+   "summary": "",
+   "scale": "",
+   "date": "2027-01-01",
+   "urls": [
+    "https://www.etnews.com/20270101000033"
+   ]
+  },
+  "e1dc337d72": {
+   "id": "e1dc337d72",
+   "region": "kr",
+   "type": "해킹·침해",
+   "org": "세계",
+   "title": "세계 덮친 ‘AI 둠스데이’ 공포… 해킹 불안에 “현금-식량 챙기자”",
+   "summary": "",
+   "scale": "",
+   "date": "2027-01-01",
+   "urls": [
+    "https://www.donga.com/news/It/article/all/20270101/135300913/2"
+   ]
   }
  },
  "since": "2026-12-12",
@@ -27241,7 +27332,7 @@
   "CVE-2026-96951",
   "CVE-2026-97229"
  ],
- "collected_at": "2027-01-01 16:48",
+ "collected_at": "2027-01-01 17:37",
  "summarized_at": "2027-01-01 16:54",
  "down": []
 }
