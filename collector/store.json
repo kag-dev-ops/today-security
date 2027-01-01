@@ -19943,6 +19943,52 @@
    "kind": "patch",
    "ko_title": "iOS 27 취약점 악용 익스플로잇 키트 ‘d0wnp0ur’ 해킹 사이트로 확산",
    "summary": "대상 제품 iOS 27, 웹킷(WebKit) 취약점 CVE-2026-132519 악용\n해킹된 웹사이트에 악성 스크립트를 배포해 세션 쿠키 탈취와 계정 탈취 시도\n애플 iOS 27.3(12월 14일)에서 패치, 12월 27일 공개된 익스플로잇 코드가 키트에 추가"
+  },
+  "https://www.segye.com/newsView/20270101508479": {
+   "url": "https://www.segye.com/newsView/20270101508479",
+   "title": "​“볼보 차주들 비상”…이름·연락처·생년월일 해킹 유출 가능성",
+   "date": "2027-01-01",
+   "source": "세계일보",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "2492aeda40"
+  },
+  "https://www.mk.co.kr/news/society/12247019": {
+   "url": "https://www.mk.co.kr/news/society/12247019",
+   "title": "AI 에이전트가 해킹하는 시대, 기업은 무엇을 준비해야 하는가 [린 AI 리포트]",
+   "date": "2027-01-02",
+   "source": "매일경제",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "AI 에이전트 해킹 시대, 기업의 개인정보 법적 대응 준비 필요",
+   "summary": "AI 에이전트로 해킹 자동화, 전문성이 낮은 공격자도 복잡한 공격 가능\n국내 금융기관 대상 AI 기반 공격과 웹셸 설치 사례 확인\n외부 노출 시스템 식별과 개인정보 안전성 확보조치 점검 필요\n유출 시 개인정보 72시간, 정보통신 침해사고 24시간 내 신고 의무"
+  },
+  "https://www.mt.co.kr/world/2027/01/02/2027010206581519352": {
+   "url": "https://www.mt.co.kr/world/2027/01/02/2027010206581519352",
+   "title": "AI 해킹에 뚫린 美…5개 주 '비상사태' 선포, 주방위군 투입",
+   "date": "2027-01-02",
+   "source": "머니투데이",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "incident",
+   "inc": "7e9fb133ac"
+  },
+  "https://www.mt.co.kr/world/2027/01/02/2027010117305992860": {
+   "url": "https://www.mt.co.kr/world/2027/01/02/2027010117305992860",
+   "title": "AI 해킹에 대비한 나의 비상계획 [PADO]",
+   "date": "2027-01-02",
+   "source": "머니투데이",
+   "lang": "ko",
+   "cves": [],
+   "ai": true,
+   "kind": "other",
+   "ko_title": "AI 해킹 시대, 개인의 비상계획 점검 필요성 제기",
+   "summary": "이란 정부, 미국 에너지·상수도·금융 시스템 겨냥 경고 제기\nAI 도구 악용 해킹으로 인프라 마비 가능성 커졌다는 지적\n정전·수돗물 중단 등 생활 인프라 장애에 대한 개인 대비 강조"
   }
  },
  "incidents": {
@@ -25222,7 +25268,7 @@
    "type": "개인정보 유출",
    "org": "볼보자동차코리아",
    "title": "볼보코리아 딜러관리시스템 해킹…고객 개인정보 유출 가능성",
-   "summary": "딜러관리시스템에 외부 비인가 접근으로 보안 침해 사고 발생, 12월 30일 유출 의심\n이름·이메일·전화번호·성별·생년월일 유출 가능성, 실제 유출 여부 조사 중\n접근 경로 차단 후 사고 원인 조사와 재발 방지 대책 마련\n자사·딜러사 사칭 전화·문자·이메일 주의 당부",
+   "summary": "딜러관리시스템(DMS)에 외부 비인가 접근, 지난해 12월 30일 유출 의심\n이름·이메일·전화번호·성별·생년월일 유출 가능성, 실제 여부 조사 중\n접근 경로 차단 후 원인 규명과 재발 방지 대책 마련 중\n딜러·볼보 사칭 보이스피싱과 스미싱 주의 당부",
    "scale": "",
    "date": "2026-12-31",
    "urls": [
@@ -25230,7 +25276,8 @@
     "https://www.dailysecu.com/news/articleView.html?idxno=210647",
     "https://www.chosun.com/economy/industry-company/2027/01/01/GI4DQNRYME2TOZLBGI4GCNZUMQ/",
     "https://www.segye.com/newsView/20270101508335",
-    "https://view.asiae.co.kr/article/2027010119393502035"
+    "https://view.asiae.co.kr/article/2027010119393502035",
+    "https://www.segye.com/newsView/20270101508479"
    ],
    "title_ko": ""
   },
@@ -25525,12 +25572,13 @@
    "region": "global",
    "type": "해킹·침해",
    "org": "미국 주정부 복지·실업급여 시스템",
-   "title": "미국 5개 주 복지·실업급여 시스템 AI 해킹으로 비상사태 선포",
-   "summary": "",
-   "scale": "",
+   "title": "AI 해킹에 미국 5개 주 사이버 비상사태 선포, 주방위군 투입",
+   "summary": "메릴랜드·미주리·캔자스·와이오밍·버지니아 5개 주 비상사태 선포\n미 노동부, 최소 17개 주에서 관련 피해 정황 파악\n와이오밍 주방위군 사이버 인력 투입, 버지니아 긴급예산 최대 1200만달러 편성\n연쇄 공격의 연계성과 배후 세력은 주정부가 확인하지 못한 상태",
+   "scale": "최소 17개 주 피해 정황",
    "date": "2027-01-01",
    "urls": [
-    "https://www.etnews.com/20270101000033"
+    "https://www.etnews.com/20270101000033",
+    "https://www.mt.co.kr/world/2027/01/02/2027010206581519352"
    ],
    "title_ko": ""
   },
@@ -27435,7 +27483,9 @@
   "CVE-2026-96951",
   "CVE-2026-97229"
  ],
- "collected_at": "2027-01-02 01:32",
- "summarized_at": "2027-01-02 00:55",
- "down": []
+ "collected_at": "2027-01-02 07:47",
+ "summarized_at": "2027-01-02 07:49",
+ "down": [
+  "rss.donga.com"
+ ]
 }
