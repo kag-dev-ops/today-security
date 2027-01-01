@@ -19989,6 +19989,26 @@
    "kind": "other",
    "ko_title": "AI 해킹 시대, 개인의 비상계획 점검 필요성 제기",
    "summary": "이란 정부, 미국 에너지·상수도·금융 시스템 겨냥 경고 제기\nAI 도구 악용 해킹으로 인프라 마비 가능성 커졌다는 지적\n정전·수돗물 중단 등 생활 인프라 장애에 대한 개인 대비 강조"
+  },
+  "https://www.chosun.com/economy/stock-finance/2027/01/02/G4ZTOMBSMNTGEMRQMZQWEZBYHA/": {
+   "url": "https://www.chosun.com/economy/stock-finance/2027/01/02/G4ZTOMBSMNTGEMRQMZQWEZBYHA/",
+   "title": "해킹 손실 눈덩이, 사이버 보험은 걸음마… 기업 위험 분산 한계",
+   "date": "2027-01-02",
+   "source": "조선일보",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "b0791f2bc4"
+  },
+  "https://www.donga.com/news/It/article/all/20270102/135304788/1": {
+   "url": "https://www.donga.com/news/It/article/all/20270102/135304788/1",
+   "title": "아이폰18·18e·에어2 베일 벗나…차세대 모델 디자인 유출",
+   "date": "2027-01-02",
+   "source": "동아일보",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "c4af92a635"
   }
  },
  "incidents": {
@@ -25138,7 +25158,8 @@
    "scale": "",
    "date": "2026-12-31",
    "urls": [
-    "https://www.dailysecu.com/news/articleView.html?idxno=210631"
+    "https://www.dailysecu.com/news/articleView.html?idxno=210631",
+    "https://www.donga.com/news/It/article/all/20270102/135304788/1"
    ],
    "title_ko": ""
   },
@@ -25595,6 +25616,19 @@
     "https://www.fnnews.com/news/202701011952575166"
    ],
    "title_ko": ""
+  },
+  "b0791f2bc4": {
+   "id": "b0791f2bc4",
+   "region": "kr",
+   "type": "해킹·침해",
+   "org": "",
+   "title": "해킹 손실 눈덩이, 사이버 보험은 걸음마… 기업 위험 분산 한계",
+   "summary": "",
+   "scale": "",
+   "date": "2027-01-02",
+   "urls": [
+    "https://www.chosun.com/economy/stock-finance/2027/01/02/G4ZTOMBSMNTGEMRQMZQWEZBYHA/"
+   ]
   }
  },
  "since": "2026-12-12",
@@ -27483,9 +27517,7 @@
   "CVE-2026-96951",
   "CVE-2026-97229"
  ],
- "collected_at": "2027-01-02 07:47",
+ "collected_at": "2027-01-02 08:17",
  "summarized_at": "2027-01-02 07:49",
- "down": [
-  "rss.donga.com"
- ]
+ "down": []
 }
