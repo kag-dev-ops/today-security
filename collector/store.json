@@ -20258,6 +20258,66 @@
    "kind": "other",
    "ko_title": "iOS 27 겨냥 익스플로잇 도구 d0wnp0ur, 침해 웹사이트로 확산",
    "summary": "대상 iOS 27.0~27.2.1 웹킷 결함 CVE-2026-132519, iOS 27.3에서 수정\n패치 공개 뒤에도 침해 웹사이트를 통해 로그인 세션 쿠키 탈취 시도 관측\n악용 코드 공개 약 14시간 만에 침해 웹사이트에서 도구 탐지, 55시간 동안 449차례 수정 관측"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210669": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210669",
+   "title": "SK텔레콤 T멤버십 제휴 서비스 운영업체 에스씨컴즈 침해…파트너사 정보 유출",
+   "date": "2027-01-02",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "8e8abb7ab3"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210668": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210668",
+   "title": "의료기기 쇼핑몰 메디칼데포 해킹…회원 근무처·생년월일·비밀번호 유출",
+   "date": "2027-01-02",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "520304a0af"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210667": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210667",
+   "title": "파스토로보틱스 두 차례 해킹 피해…물류 배송정보·고객 상담내역 유출",
+   "date": "2027-01-02",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "27d35d2f03"
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210666": {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210666",
+   "title": "도서출판 그린 해킹…회원·거래처 정보 유출",
+   "date": "2027-01-02",
+   "source": "데일리시큐",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "866975f258"
+  },
+  "https://www.donga.com/news/Society/article/all/20270102/135305345/1": {
+   "url": "https://www.donga.com/news/Society/article/all/20270102/135305345/1",
+   "title": "기름 유출 피해 제주 동부로 확산…마을어장 21곳·3544㏊ 오염",
+   "date": "2027-01-02",
+   "source": "동아일보",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "69aa93679f"
+  },
+  "https://www.donga.com/news/Society/article/all/20270102/135305203/1": {
+   "url": "https://www.donga.com/news/Society/article/all/20270102/135305203/1",
+   "title": "제주 기름 유출 방제 현장 찾은 김장훈…“어민·관광객 합심해 위기 극복해야”",
+   "date": "2027-01-02",
+   "source": "동아일보",
+   "lang": "ko",
+   "cves": [],
+   "kind": "incident",
+   "inc": "c9c9d68964"
   }
  },
  "incidents": {
@@ -25966,6 +26026,84 @@
     "https://www.boannews.com/news/articleView.html?idxno=148391"
    ],
    "title_ko": ""
+  },
+  "8e8abb7ab3": {
+   "id": "8e8abb7ab3",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "SK텔레콤",
+   "title": "SK텔레콤 T멤버십 제휴 서비스 운영업체 에스씨컴즈 침해…파트너사 정보 유출",
+   "summary": "",
+   "scale": "",
+   "date": "2027-01-02",
+   "urls": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210669"
+   ]
+  },
+  "520304a0af": {
+   "id": "520304a0af",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "의료기기",
+   "title": "의료기기 쇼핑몰 메디칼데포 해킹…회원 근무처·생년월일·비밀번호 유출",
+   "summary": "",
+   "scale": "",
+   "date": "2027-01-02",
+   "urls": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210668"
+   ]
+  },
+  "27d35d2f03": {
+   "id": "27d35d2f03",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "파스토로보틱스",
+   "title": "파스토로보틱스 두 차례 해킹 피해…물류 배송정보·고객 상담내역 유출",
+   "summary": "",
+   "scale": "",
+   "date": "2027-01-02",
+   "urls": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210667"
+   ]
+  },
+  "866975f258": {
+   "id": "866975f258",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "도서출판",
+   "title": "도서출판 그린 해킹…회원·거래처 정보 유출",
+   "summary": "",
+   "scale": "",
+   "date": "2027-01-02",
+   "urls": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210666"
+   ]
+  },
+  "69aa93679f": {
+   "id": "69aa93679f",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "기름",
+   "title": "기름 유출 피해 제주 동부로 확산…마을어장 21곳·3544㏊ 오염",
+   "summary": "",
+   "scale": "",
+   "date": "2027-01-02",
+   "urls": [
+    "https://www.donga.com/news/Society/article/all/20270102/135305345/1"
+   ]
+  },
+  "c9c9d68964": {
+   "id": "c9c9d68964",
+   "region": "kr",
+   "type": "개인정보 유출",
+   "org": "제주",
+   "title": "제주 기름 유출 방제 현장 찾은 김장훈…“어민·관광객 합심해 위기 극복해야”",
+   "summary": "",
+   "scale": "",
+   "date": "2027-01-02",
+   "urls": [
+    "https://www.donga.com/news/Society/article/all/20270102/135305203/1"
+   ]
   }
  },
  "since": "2026-12-12",
@@ -27854,9 +27992,9 @@
   "CVE-2026-96951",
   "CVE-2026-97229"
  ],
- "collected_at": "2027-01-02 16:47",
+ "collected_at": "2027-01-02 17:29",
  "summarized_at": "2027-01-02 16:53",
  "down": [
-  "rss.donga.com"
+  "rss.etnews.com"
  ]
 }
